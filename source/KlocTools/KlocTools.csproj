@@ -5,36 +5,15 @@
 
 		<AssemblyTitle>Common utility methods</AssemblyTitle>
 	</PropertyGroup>
-	
-	<ItemGroup>
-	  <Compile Remove="Sorters\ColumnSorter.cs" />
-	</ItemGroup>
 
 	<ItemGroup>
+		<PackageReference Include="System.Drawing.Common" Version="[8.*,9)" />
 		<PackageReference Include="System.Management" Version="[8.*,9)" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Compile Update="Properties\Localisation.Designer.cs">
-	    <DesignTime>True</DesignTime>
-	    <AutoGen>True</AutoGen>
-	    <DependentUpon>Localisation.resx</DependentUpon>
-	  </Compile>
-	  <Compile Update="Properties\Resources.Designer.cs">
-	    <DesignTime>True</DesignTime>
-	    <AutoGen>True</AutoGen>
-	    <DependentUpon>Resources.resx</DependentUpon>
-	  </Compile>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <EmbeddedResource Update="Properties\Localisation.resx">
-	    <Generator>PublicResXFileCodeGenerator</Generator>
-	    <LastGenOutput>Localisation.Designer.cs</LastGenOutput>
-	  </EmbeddedResource>
-	  <EmbeddedResource Update="Properties\Resources.resx">
-	    <Generator>PublicResXFileCodeGenerator</Generator>
-	    <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-	  </EmbeddedResource>
+		<EmbeddedResource Include="..\Languages\KlocTools\Localisation*.resx" Link="Properties\%(Filename)%(Extension)" />
+		<EmbeddedResource Include="..\Languages\KlocTools\CommonStrings*.resx" Link="Resources\%(Filename)%(Extension)" />
+		<EmbeddedResource Include="..\Languages\KlocTools\Buttons*.resx" Link="Forms\Tools\%(Filename)%(Extension)" />
 	</ItemGroup>
 </Project>

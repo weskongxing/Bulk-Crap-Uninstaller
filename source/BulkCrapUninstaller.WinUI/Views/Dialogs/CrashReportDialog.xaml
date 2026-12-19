@@ -1,0 +1,38 @@
+<ContentDialog
+    x:Class="BulkCrapUninstaller.WinUI.Views.Dialogs.CrashReportDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Unexpected Error"
+    PrimaryButtonText="Copy Report"
+    SecondaryButtonText="GitHub Issue"
+    CloseButtonText="Close"
+    DefaultButton="Close"
+    PrimaryButtonClick="ContentDialog_PrimaryButtonClick"
+    SecondaryButtonClick="ContentDialog_SecondaryButtonClick">
+
+    <StackPanel Spacing="12" MinWidth="460" MaxWidth="560">
+        <InfoBar
+            x:Name="CrashInfoBar"
+            IsOpen="True"
+            IsClosable="False"
+            Severity="Error"
+            Title="An unhandled error occurred"
+            Message="You can copy the diagnostic report below or open an issue on GitHub so this problem can be fixed." />
+
+        <TextBlock
+            x:Name="SummaryText"
+            Style="{StaticResource BodyStrongTextBlockStyle}"
+            TextWrapping="Wrap" />
+
+        <TextBox
+            x:Name="DetailsBox"
+            IsReadOnly="True"
+            AcceptsReturn="True"
+            TextWrapping="NoWrap"
+            FontFamily="Cascadia Mono, Consolas"
+            FontSize="12"
+            Height="220"
+            ScrollViewer.HorizontalScrollBarVisibility="Auto"
+            ScrollViewer.VerticalScrollBarVisibility="Auto" />
+    </StackPanel>
+</ContentDialog>

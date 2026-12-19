@@ -1,0 +1,2127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value> Fluent Uninstaller حول</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>اغلاق</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>اصدار البرنامج</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>الاصول المستخدمة</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>معلومات المطور</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>المترجمون</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>هيكل:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>خالق</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>حقوق النشر</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>مثبت:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>الاصدار:</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>هو 64 بت:</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>عرض قائمه الكائنات</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>مزود الاعدادات المحمولة</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>ايقونات واجهه المستخدم الحديثة</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>الصفحة الرسمية</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>برنامج التضمين المدار لبرنامج جدوله المهام</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>الاختبار الابيض</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>التعليمات</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>الغاء الهروب</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>ادخال...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>نمط</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>النتائج</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>نسخ المعلومات الى الحافظة</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>اغلاق</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>نسخ الكل</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>فتح قائمه الغاء التثبيت...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>حفظ قائمه الغاء التثبيت...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>اضافه تطبيقات محدده باسم فلترة</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>حذف الافتراضي</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>افتح...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>حفظ باسم...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>حفظ باسم افتراضي</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>الفلترة الاساسيه</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>بدء مهمة الغاء تثبيت جديده</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>بدء الغاء التثبيت</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>الغاء الامر</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>استمرار</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>للخلف</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>تاكد من ان كل شيء ادناه امن لالغاء التثبيت</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>لا تزال تستخدم الملفات من قبل تشغيل العمليات</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>انشاء نقطه استعاده جديده</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>الغاء التثبيت سيكون صامتا</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>تم تمكين الغاء التثبيت المتزامن</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>غيرها/متفرقات</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>قد تحتاج بعض التطبيقات لتكون مغلقة قبل الغاء تثبيتها</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>انشاء نقطه استعاده قبل الغاء التثبيت</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>يمكنك انشاء نقطه استعاده النظام الى تسجيل النسخ الاحتياطي ، وبعض الاعدادات والملفات. من المستحسن انشاء نقطه استعاده قبل ازاله برامج التشغيل وتطبيقات النظام الهامه.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>تغيير اعدادات الغاء التثبيت</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>الرجاء التاكد من صحة المعلومات التالية قبل بدء عمليه الغاء التثبيت. هذه هي الفرصة الاخيره!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>تطبيقات لالغاء التثبيت</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>تحذير: يجب تمكين استعاده النظام لكي يعمل هذا!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>الحجم الإجمالي المقدر</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>التطبيقات ذات الصلة التي ترغب في الغاء تثبيتها</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>ذات صلة</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>التاكيد</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>تشغيل</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>الاعدادات</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>نهائي</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>مسح مخابئ</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>نتائج تفحص شهادة تطبيق ذاكره التخزين المؤقت</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>ذاكره التخزين المؤقت المجمعة معلومات مفقوده</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>تخزين</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value> قد لا تلاحظ التغييرات. (مثلا الحجم) FU يمكن للتخزين المؤقت تقليل أوقات البحث بشكل كبير ، ولكن إذا تم تعديل التطبيق  
+ لأعاده التشغيل.FU ملاحظه: لتنفيذ هذه الإعدادات قد تتطلب </value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>ارسال الملاحظات</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>اغلاق</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>GitHub المسائل المتعلقة بـ </value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>ارسال الملاحظات</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>ارسال الملاحظات</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>(تحتاج الى حساب) GitHub تقدم على </value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>FU ترجمه  </value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>شاركنا على تويتر</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>لا تظهر هذه النافذة في وقت مضى مره اخرى ، من اي وقت مضي</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>او اذا كنت ترغب في اقتراح ميزه جديده ، يرجى التحقق من هذه الروابط FU،اذا كان لديك اي مشاكل مع:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>اي مشاكل او الميزات المفقودة ؟</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>هل تريد المساعدة ؟</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>فتحي الداودية يشكركم على استخدام المثبت!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>اذا وجدت هذه الحرة مفتوحة المصدر اداه مفيده ، يرجى النظر في قضاء دقيقه للمساعدة! اخبر اصدقائك عن ذلك ، وتقاسمها على وسائل الاعلام الاجتماعية ، واعطاء ردود الفعل--كل شيء يحسب قليلا!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>ارسال الملاحظات</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>التحميل ، الرجاء الانتظار...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>ملف الارتباط او التطبيق...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>تثبيت الدليل...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>حدد اي الملفات التي تنتمي للتطبيق</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>عكس النتائج</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>الخصائص المستهدفة</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>طريقة المقارنة</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>نص الفلتر</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Fluent Uninstaller فتحي الداودية يرحبا بكم في</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>خروج من المعالج</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>انهاء الاعداد</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>عرض التعليمات</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>تطبيق</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>اعدادات اضافيه</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>مواصله</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>للخلف</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>تمييز المثبتات المعتمدة</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>تحديد استخدام مربعات الاختيار</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>"تعطيل حماية غير المثبتات التي تم وضع علامة عليها بانها "محمية </value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>اظهار الغاء التثبيت في مجموعات</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>تمييز التثبيت غير صالح</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>"اظهار المثبتات التي تم وضع علامة عليها على انها "محمية</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>"اظهار المثبتات التي تم وضع علامة عليها على انها "مكونات النظام</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>اظهار التطبيقات الغير مسجلة في القائمة</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>ارسال احصائيات الاستخدام المجهول تلقائيا</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>البحث تلقائيا عن التحديثات عند بدء تشغيل التطبيق</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>يمكنك اجبار المثبت على استخدام تعريب معين اذا كانت اللغة الافتراضية غير صحيحه. سيتم تنفيذ اعاده التشغيل لتطبيق اللغة الجديدة.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>اذا كنت على استعداد للمساعدة في ترجمه المثبت الى لغتك ، انقر على الرابط ادناه للاتصال بي. كل مساعده هو موضع تقدير كبير!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>اللغة المحددة</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>فتح نموذج جهة الاتصال</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Fluent Uninstaller فتحي الداودية يرحبا بكم في !</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>سيوفر لك هذا المعالج جولة سريعة ويساعد في تكوين التطبيق.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>يتم وضع علامة التثبيت المثبتة باللون الاخضر ، غير المتحقق منها باللون الازرق.
+تحذير: يمكن ان يستغرق التحقق وقتا طويلا.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>ويمكن التوقيع على المثبتات بالشهادات الصادرة عن السلطات المختصة. اذا اجتازت الشهادة التحقق من صحة حزمه البرامج لم يتم تغييرها والسمعة.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>المثبتات المعتمدة</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>جميع المثبتات التي وجدت في نظامك هي في قائمة العرض الرئيسية. فيما يلي بعض الطرق لاستعراض هذه البيانات:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>? (استخدام الفلاتر والبحث عن الكلمات الرئيسية (في جميع الاعمده </value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>? فرز غير التركيب من قبل اي عمود. اعاده ترتيب الاعمده بحريه.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>? مجموعه المثبتات المماثله</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>عرض قائمه الغاء التثبيت </value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>في حين يمكن استخدام المثبت بمثابه الغاء التثبيت الاساسيه ، ومعظم وظائفها تهدف الى مستخدمي السلطة. المضي قدما بحذر!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>يتم وضع علامة على العناصر المحمية بعلامة "عدم الازاله" ، مما يعني ان الناشر لا يريد منك ازالتها. غالبا ما يتم استخدام هذه العلامة من قبل حزم البرامج الكبيرة لمنعك من الغاء تثبيت الاجزاء الفردية الخاصة بهم.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>سيسمح لك هذا بالغاء تثبيت العناصر المحمية.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>المثبتات المحمية</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>التطبيقات التي تحمل علامة "مكونات النظام" مخفيه عن معظم مديري الغاء التثبيت الاساسيه. لا تعني هذه العلامة ان التطبيق هو جزء من نظام التشغيل.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>مكونات النظام</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>المستخدمون المتقدمون</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>يمكن ل "المثبت" محاولة الاتصال بالانترنت للاسباب التالية:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>? للبحث عن تحديثات البرنامج.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>? لتحميل تقارير الخطا.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>? لارسال احصاءات الاستخدام المجهول.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>الخاصة بهم في دليل المثبت. لا يتم مشاركه البيانات المرسلة مع اي اطراف ثالثه.XML في كل مره يحدث فيها خطا سيتم سؤالك عما اذا كنت تريد ارساله. يمكنك التحقق من البيانات التي يتم ارسالها في تقارير الخطا والاستخدام عن طريق فحص ملفات</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>الوصول الى الشبكة</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>يمكنك البحث عن التحديثات يدويا من شريط القوائم.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>سيساعد ارسال هذه الاحصاءات على تحسين المثبت.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>فتح نموذج جهة الاتصال</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>افتح الصفحة الرئيسية</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>يمكنك الان البدء باستخدام المثبت. اذا كان لديك اي اسئله او ترغب في اقتراح ميزه جديده زيارة الرابط ادناه.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>يمكنك قراءه سجلات التغيير التفصيلي والتحقق من المزيد من برمجياتي علي الصفحة الرئيسية.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>تم الانتهاء من الاعداد</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>مع مرور الوقت قد تجد ان بعض التطبيقات سوف ترفض الغاء التثبيت ، او سوف تختفي فقط من معظم مديري الغاء التثبيت.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>يتم وضع علامة على التطبيقات الغير مسجلة باللون اللحمر.
+لذا لم يتم العثور على الغاء التثبيت الاصلي سيكون لديك لاستخدام "للالغاء يدويا" الخيار للازاله.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>في بعض الاحيان يمكن ان تترك التطبيقات باكملها على محركاتك حتى بعد الغاء تثبيت. ويمكن ان يحدث هذا ايضا اذا تمت ازاله الغاء التثبيت فقط.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>التطبيقات غير مسجلة</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>الغاء التثبيت معطوب</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>"في بعض الحالات يمكن الحصول علي المثبتات معطوبة ، مما يجعلها من المستحيل الغاء تثبيتها. يمكن ان تزيل هذه المداخل بسهوله باستخدام الخيار "الغاء التثبيت يدويا.</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>المثبتات التالفة او المفقودة</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>يتم وضع علامة التثبيت غير صالح باللون الرمادي.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>ازاله البقايا</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>حذف محدد</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>الغاء الامر</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>تصدير...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>اخفاء المواد بثقة سيئه</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;نسخ الى الحافظة</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;تفاصيل</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>تصدير القائمه المتبقية</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>قائمه الملفات و/او مفاتيح التسجيل المتبقية بعد الغاء التثبيت</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>الكشف عن هذه البقايا هو عمليه معقده التي يمكن ان تسبب الاخطاء. وبسبب هذا ، يتم منح كافة المواد تقدير الثقة ويترك القرار النهائي للمستخدم. البنود ذات الثقة الجيدة والجيدة وعاده ما تكون امنه للازاله ، ولكن لا يزال عليك التحقق منها مرتين.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>تقييم الثقة</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>يبدو ان المواد التالية قد تركت وراءها من قبل المثبتات الخاصة بهم. قد يفشل بعض المثبتين في ازاله اجزاء من التطبيق ، مما يؤدي الى تكلفه سعة المحرك . ومع ذلك ، فان معظم هذه المواد من المرجح ان تكون اعدادات التطبيق ، والتي تاخذ مساحة صغيره وغير مؤذيه.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>مسار المادة</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>ثقة</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>اسم الغاء التثبيت</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;افتح</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>الغاء التثبيت مفقود</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>توضيحات اللون</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>تطبيق غير مسجل</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>نوافذ متجر التطبيق</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>شهادة غير متحقق منها</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>شهادة تم التحقق منها</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>ميزة النوافذ</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>حماقة  سائبة الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;حول</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>المتقدمة...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;العمليات المتقدمة</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>حق النقض</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;العمليات الاساسيه</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>فلترة متقدمة</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>التحقق من وجود تحديثات</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;تنظيف "ملفات البرنامج" المجلدات...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;المعلومات الكاملة</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;نسخ الى الحافظة...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>انشاء نسخ احتياطي لمكتب التسجيل</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>انشاء &amp;نسخ احتياطي...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>انشاء نقطه استعاده جديده</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>فتح نافذه &amp;التصحيح</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;حذف ادخال التسجيل</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;حذف مفتاح مكتب التسجيل</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>تعطيل التشغيل التلقائي</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار &amp;اعدادات الشريط الجانبي</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار شريط &amp;المعلومات</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار &amp;شريط الاداوات</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>استبعاد</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>خ&amp;روج</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>تصدير خصائص الغاء التثبيت المحددة</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;اختيار التصدير...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ملف</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;المعلومات الكاملة</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>مسار مكتب التسجيل الكامل</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>GUID/رمز المنتج</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>جوجل</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;التعليمات</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>تشمل</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;موقع التثبيت</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;افتح قائمه الغاء التثبيت...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;بحث على الانترنت</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>الغاء التثبيت &amp;يدويا</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>الغاء التثبيت &amp;يدويا</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>(/I) &amp;تثبيت او تكوين  </value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>(/X /qb) &amp;الغاء التثبيت بهدوء</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value> (/X) &amp;الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>MsiExec الغاء التثبيت باستخدام </value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>حول الرابط</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>الاصدار</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>رمز المنتج</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>تاريخ التثبيت</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>موقع التثبيت</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>مصدر التثبيت</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64 بت</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>حماية</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>الناشر</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>امر الغاء التثبيت بهدوء</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>مفتاح مكتب التسجيل</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>الحجم</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>البدء</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>مكون النظام</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>امر الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>نوع غير مثبت</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;بحث على الانترنت</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>فتح &amp;التعليمات</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>فتح في&amp;المستكشف...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;فتح المفتاح في مكتب التسجيل</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"فتح "&amp;البرامج والميزات </value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>فتح اداره بدء التشغيل</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>"فتح "استرداد النظام</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>فتح &amp;صفحه ويب</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>اسم البرنامج</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;الخصائص</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار &amp;الخصائص</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>الغاء التثبيت &amp;بهدوء</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>الغاء التثبيت &amp;بهدوء</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;تحديث المثبتات</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;اعاده تسميه...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;اعاده تسميه...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>اعاده تعيين الاعدادات</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>تشغيل...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>بحث...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;الاعدادات</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار توضيحات اللون</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>اظهار الشجرة &amp;الخريطة</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;موقع المصدر</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>بدء تشغيل معالج الاعداد</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>ارسال الملاحظات...</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>الغاء التثبيت حسب الاطار او الدليل او الملف...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>اعاده تحميل التثبيت</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>الغاء التثبيت بهدوء</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>الاعدادات</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>التعليمات</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>التعديل</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>الخصائص</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>تحديد الكل</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>عكس التحديد</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>الغاء تحديد الكل</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>الغاء التثبيت حسب الاطار او الدليل او الملف...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>فتح في &amp;المستكشف...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>اسم البرنامج</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>GUID/ رمز المنتج </value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>مسار التسجيل الكامل</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>الغاء تثبيت السلسلة</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>فتح &amp;صفحه ويب</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>جوجل</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>(/I)&amp;تثبيت او تكوين </value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>(/X)&amp;الغاء التثبيت  </value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>(/X /qb) الغاء تثبيت بهدوء</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;موقع التثبيت</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;موقع الغاء التثبيت </value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;موقع المصدر</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;نسخ الى الحافظة...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>المتقدمة...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;الاداوات</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>الغاء تثبيت المثبت</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>الغاء التثبيت من الدليل...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>الغاء تثبيت السلسلة</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;الغاء التثبيت</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>MsiExec&amp; الغاء التثبيت باستخدام ...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;موقع الغاء التثبيت </value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;استخدام موضوع النظام</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;عرض</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>عرض الغير مسجل</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>عرض التحديثات</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>عرض ميزات وندوز</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>عرض تطبيقات مخزن وندوز</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>لا تظهر هذه النافذة في وقت مضى مره اخرى ، من اي وقت مضي</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>تمييز المثبتات المعتمدة</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>تمييز المثبتات المفقودة</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>اخفاء ما نشرتها مايكروسوفت</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>اظهار المواد المحمية</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>اظهار مكونات النظام</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>اظهار التطبيقات الغير مسجلة</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>عرض تطبيقات مخزن وندوز</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>اظهار التحديثات</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>تحديد استخدام مربعات الاختيار</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>اظهار المواد في مجموعات</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>اظهار ميزات الوندوز</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>اعدادات عرض القائمة</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>الفلترة</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>الخصائص</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>نسخ الى الحافظة</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>حفظ البيانات الى ملف</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>حفظ الى ملف...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>شهادة</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>معلومات الغاء التثبيت</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>نظرة عامة</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>مكتب التسجيل</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>هذه قائمه بالتطبيقات التي قد تكون مرتبطة بالتطبيقات التي قمت بتحديدها للغاء التثبيت. يمكنك أضافه هذه التطبيقات إلى قائمه انتظار إلغاء التثبيت بواسطة التحقق منها.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>تاكد من عدم إلغاء تثبيت البرامج الهامه التي قد لا تزال التطبيقات الأخرى تحتاج إلى العمل بشكل صحيح.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>اضافة الى المهمة</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>اسم الغاء التثبيت ذات الصلة</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>تتعلق بما يلي:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>محاولة الكشف عن مجلدات التثبيت المخصصة تلقائيا</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;اغلاق</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>محاولة الكشف عن مجلدات التثبيت المخصصة تلقائيا</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>في البداية "Default.bcul"تحميل تلقائيا قائمه الغاء التثبيت المسمى  </value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>تمكين تنفيذ التطبيقات الخارجية</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>اطلب ازاله المثبتات بصوت عال من المهمة بهدوء</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>لا تطلب ابدا للحصول على ملاحظات او مساعده</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>استنادا الى قواعد محدده مسبقا</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>(المحركات  (يكتشف تطبيقات غير مسجله</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>(مكتب التسجيل (مستحسن تركة ممكن</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>يتبخر</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>تطبيقات ويندوز مخزن</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>ميزات ويندوز</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>تحديث ويندوز</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>ارسال احصائيات الاستخدام المجهول</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>تظهر دائما الغير مرغوب فيه مع انخفاض الثقة</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>البحث عن التحديثات عند بدء التشغيل</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>بحث عن التطبيقات في...</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>الشبكة</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>مخازن التطبيقات للمسح</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>نسخ احتياطي قبل ازالة البقايا</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>التطبيقات الخارجية</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>مربعات الرسائل</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>misc.5</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>مجلدات تثبيت البرنامج</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>البحث عن الخردة بعد الغاء التثبيت</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>سيتعين اعاده تشغيل التطبيق لتصبح تغييرات اللغة نافذه المفعول.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>انشاء نقطه استعاده قبل الغاء التثبيت</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>سطر الاوامر قبل بدء تشغيل الغاء التثبيت</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>سطر الاوامر بعد انتهاء التثبيت</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>يمكنك تحديد الاوامر التي سيتم تشغيلها قبل الغاء التثبيت وبعده. سطر واحد يساوي امر واحد سيتم تنفيذها كما لو كنت تستخدم "تشغيل..." مربع الحوار.
+
+ سينتظر حتى اكتمال الامر قيد التشغيل الحالي قبل تنفيذ التالية FU </value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>لغة التطبيق:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>العمل بشكل افضل. FU  للبحث عن البقايا، والتطبيقات الغير مسجلة وعدد قليل من الاشياء الاخرى. في حين انه ليس من الضروري ، فان قائمه من هذه المجلدات السماح FU  وسوف تستخدم هذه المجلدات من قبل  (e.g. D:\Applications).يمكنك تحديد المجلدات المخصصة التي تقوم بتثبيت تطبيقاتك فيها
+
+يتم دائما فحص مجلدات وندوز الافتراضية ، ولا تحتاج الى تضمينها في هذه القائمة.
+
+استخدام مسارات الدليل الكامل ، مسار واحد لكل سطر. سيتم تجاهل المسارات غير الصالحة والدلائل غير الموجودة.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>ويمكن ان يكون بطيئا او حتى يفشل على بعض الانظمه (عاده ما تشير الى تلف النظام). WMI، يستخدم الكشف عن ميزات وندوز </value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>وهو بطيء. ويمكن ان يستغرق بضع دقائق لاكمال. WUA,يستخدم الكشف عن تحديثات وندوز </value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>اطلب الانشاء دائما</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>انشاء تلقائيا في الدليل:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>لا تطلب ابدا انشاء</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>كشف</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>ادوات خارجيه</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>مجلد</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>الواجهه</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>متنوع</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>الغاء التثبيت</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>مدير بدء التشغيل</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>اغلاق</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>تصدير...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>اسم البرنامج</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>ناشر</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>موقع</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>امر</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>تمكين</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>اظهار كل شيء</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>اظهار ادخالات بدء التشغيل</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>اظهار المهام</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>اظهار ملحقات المستعرض</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>اظهار الخدمات</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;نسخ الى الحافظة</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>انشاء &amp;نسخ احتياطي...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;حذف</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ممكن</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>تصدير ادخالات بدء التشغيل...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>حدد دليل فارغ للنسخ الاحتياطي.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>قائمه بالاوامر التي يمكن تنفيذها تلقائيا دون تدخل المستخدم</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>الانتقال الى التسجيل</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;فتح الموقع القابل للتنفيذ </value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>فتح موقع الارتباط</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;تشغيل الامر</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>تشغيل لكافة المستخدمين</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Target تطبيق</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>تحديد باستخدام اطار</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>تحديد استخدام مجلد التثبيت او ملفات البرنامج</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>البحث عن تطبيق والغاء تثبيته استنادا الى احد الاطارات الخاصة به او الاختصارات او موقع التثبيت او ملفات .تنفيذية.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>ملاحظه: تاكد من ان اي ملفات تقوم بتحديدها موجودة داخل دليل تثبيت التطبيق.
+
+يمكنك تحديد دليل يحتوي على تطبيقات متعددة لالغاء تثبيتها جميعا.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>فرز ذكي</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>هذه هي قائمه من التطبيقات التي سيتم الغاء تثبيتها ، من اجل من اعلى الى اسفل. اذا قمت بالغاء تحديد الحقل "الغاء التثبيت" ، لن يتم الغاء تثبيت التطبيق. اذا لم يكن التثبيت بهدوء متوفرا لمادة ، فلا يمكن التحقق منه</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>تغيير الترتيب اذا تم تمكين الغاء التثبيت المتزامن.FU يعتمد الترتيب الاولي على اعدادات الغاء التثبيت ، ولكن يمكن تغييره عن طريق سحب المادة. ملاحظه: يمكن ل</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>الغاء التثبيت</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>موقع التثبيت </value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>اسم الغاء التثبيت</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>بهدوء</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>ظروف</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>اسم الفلتر</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>نوع</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>تضمين</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>استبعاد</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>محرر الشرط</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>شروط الفلتر</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>قائمه الفلاتر</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>اعدادات الفلتر</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>اسم:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>نوع:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>تحميل قائمه الغاء التثبيت...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>اضافه</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>اضافه</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>اضافه من القائمه...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>ازاله</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>ازاله</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>تقدم الغاء التثبيت</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>الغاء الامر</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>قائمة الغاء التثبيت</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>الحالة...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>سيتم الغاء تثبيت محتويات هذه القائمة من الاعلى الى الاسفل.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>سيتم الان تنفيذ الغاء تثبيت محدد واحد في كل مره.
+اذا كانت العملية تبدو عالقه يمكنك النقر على زر "تخطي" لتجنب الانتظار لاكماله. هذا يمكن ان يحدث اذا تم تعطل الغاء التثبيت او يبدا عمليه جديده ولا يغلق عليه.</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>هوية</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>بهدوء</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>فتح موقع التثبيت</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>التعليمات</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>الغاء التثبيت يدويا</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>خصائص</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>تشغيل الغاء المثبت</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>الاعدادات</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>تخطي</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>انهاء</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>قتل المثبتات العالقة تلقائيا بهدوء</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>فرز ذكي الغاء التثبيت</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>(تشغيل التثبيت تلقائيا بشكل متزامن (اذا كان ذلك ممكنا </value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>الغاء تثبيت واحد فقط  بصوت عال كل مرة</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>تعطيل الحماية</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>انشاء المثبتات المفقودة بهدوء اذا كان ذلك ممكنا</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>قتل تلقائيا اذا كان العالق في انتظار ادخال المستخدم</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>تعطيل منع الاصطدام عند تشغيل
+الغاء التثبيت يدويا</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>انشاء نقطه استعاده قبل الغاء التثبيت</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>فشل اعاده محاولة التثبيت بهدوء مره</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>منع ايقاف/اعاده تشغيل النظام</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>محاكاة الغاء التثبيت</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>الغاء التثبيت بهدوء</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>الاعدادات العامة</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>الغاء تثبيت متزامن</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>الحد الاقصى لعدد المثبتات التي قيد التشغيل:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>قائمة غير محفوظة</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>جارٍ الاتصال بمحرك الأتمتة...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>أتمتة إلغاء التثبيت</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>إخفاء النوافذ</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>إظهار النوافذ</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>يقوم النقر التلقائي للواجهة بمعالجة مربعات حوار إلغاء التثبيت غير الصامتة.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>أتمتة إلغاء التثبيت — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>رابط المعلومات</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>الشهادة</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>ملاحظة مخصصة</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>الاسم</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>الإصدار</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>تاريخ التثبيت</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>موقع التثبيت</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>مصدر التثبيت</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>السلامة</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>البنية</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>محمي</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>الناشر</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>أمر الإلغاء الصامت</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>مفتاح السجل</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>الحجم</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>بدء التشغيل</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>مكوّن نظام</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>نوع أداة الإلغاء</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>أمر إلغاء التثبيت</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>الكل</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>نعم دائماً</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>اسأل</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>السابق</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>استعراض...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>مسح</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>متابعة</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>نسخ</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>تصحيح</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>تعطيل</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>تمكين</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>تصدير</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>إنهاء فوري</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>دليل الألوان</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>أبداً</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>التالي</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>لا</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>بلا</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>موافق</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>إيقاف مؤقت</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>يرجى الانتظار...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>محمول</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>الخصائص</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>جاهز</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>استئناف</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>قيد التشغيل</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>محاكاة</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>تخطي</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>جارٍ العمل...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>نعم</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>أي (ذكي)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>يحتوي على</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>ينتهي بـ</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>يساوي</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>تعبير نمطي</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>يبدأ بـ</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>تم النسخ!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>يمكنك نسخ تقرير التشخيص أدناه أو فتح بلاغ على GitHub للمساعدة في إصلاح هذه المشكلة.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>فرض GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>أدوات تصحيح المطورين</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>فتح مجلد التطبيق</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>اختبارات مربعات الحوار والاستثناءات</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>تشخيصات وقت التشغيل</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>اختبار حوار التعطل</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>اختبار حوار الخطأ</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>أدوات تصحيح المطورين — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>إزالة كميات كبيرة من التطبيقات غير المرغوب فيها بسرعة وبأقل تدخل ممكن، مع تنظيف عميق للبقايا وإدارة بدء التشغيل وأتمتة كاملة.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>مستودع GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>الصفحة الرئيسية للمشروع</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>الترخيص والشكر والتقدير</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>فتح الترخيص</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>حول Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>نسخ للحافظة</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>النمط (انقر على عنصر نائب أدناه لإدراجه)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>معاينة فورية</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>نسخ متقدم إلى الحافظة</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>الرموز المتاحة</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>اختر رمز حقل لإدراجه...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>تفسير تسلسلات الهروب (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>متابعة الحذف</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>تعذر نسخ {0} عنصر متبقٍ احتياطياً. هل تريد متابعة الحذف على أي حال؟</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>فشلت بعض النسخ الاحتياطية</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>نسخ احتياطي وحذف</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>حذف مباشر</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>هل تريد إنشاء نسخة احتياطية مضغوطة بصيغة NTFS للبقايا المحددة قبل حذفها؟</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>نسخ البقايا احتياطياً قبل الحذف؟</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>خطأ</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>نسخ التقرير</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>حدث خطأ غير معالج</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>الإبلاغ على GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>خطأ غير متوقع</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>حذف المفاتيح</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>سيؤدي هذا إلى إزالة إدخال إلغاء التثبيت في السجل لـ {0} عنصر فقط دون تشغيل أدوات إلغاء التثبيت. هل تريد المتابعة؟</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>حذف إدخالات السجل؟</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>تُفتح نماذج الملاحظات مباشرة في متصفح الويب الافتراضي. يمكنك الإبلاغ عن الأخطاء أو طلب ميزات أو إرسال حالات إلغاء تثبيت خاصة عبر GitHub.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>هل تستمتع باستخدام Fluent Uninstaller؟</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>لا تذكرني بالملاحظات مجدداً</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>فتح نموذج الملاحظات</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>إرسال ملاحظات</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>إشارات سلبية:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(لا يوجد)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>إشارات إيجابية:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>درجة الثقة الخام: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>تفاصيل ثقة العناصر المتبقية</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>إجمالي درجة الثقة: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>إبقاء مخفياً</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>تحتمل العناصر منخفضة الثقة بشكل أكبر أن تكون نتائج خاطئة أو تابعة لبرامج مثبتة أخرى. راجع كل عنصر بعناية قبل الحذف.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>إظهار منخفضة الثقة</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>إظهار البقايا منخفضة الثقة؟</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>محدّث بتصميم Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>فتح ملاحظات الإصدار</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>الجديد في Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>مسح الملاحظة</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>أدخل ملاحظة مخصصة للتطبيقات المحددة...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>تعديل الملاحظة المخصصة</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>فتح {0} مجلد؟</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>فتح المجلدات</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>فتح {0} موقع؟</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>فتح المواقع</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} عناصر)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>فتح الكل</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>فتح {0} صفحة ويب في المتصفح؟</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>فتح صفحات الويب</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>إغلاق الكل بلطف</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>إنهاء الكل بالقوة</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>أغلق التطبيقات قيد التشغيل قبل المتابعة</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>تم اكتشاف عمليات قيد التشغيل</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>استبعاد المحمية</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>إبقاء المحمية</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>لقد حددت {0} تطبيق محمي. قد تؤدي إزالة عناصر النظام المحمية إلى عدم استقرار النظام.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>تم تحديد تطبيقات محمية</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>فشل فتح المفتاح في محرر السجل.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>محرر السجل</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>هل تريد إعادة تعيين جميع الإعدادات إلى القيم الافتراضية؟</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>إعادة تعيين الإعدادات</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>إنشاء نقطة</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>هل تريد إنشاء نقطة استعادة نظام Windows قبل إلغاء تثبيت {0} تطبيق؟</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>إنشاء نقطة استعادة للنظام؟</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>متابعة على أي حال</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>فشل إنشاء نقطة استعادة للنظام. هل تريد متابعة إلغاء التثبيت على أي حال؟</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>فشل إنشاء نقطة الاستعادة</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>فشلت {0} أداة إلغاء تثبيت صامتة أو لم تنتهِ بشكل سليم. هل تريد إعادة المحاولة بالوضع التفاعلي؟</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>إعادة تفاعلياً</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>إعادة محاولة الإلغاء الصامت الفاشل؟</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>انتهى إلغاء التثبيت. هل تريد الفحص بحثاً عن الملفات والمجلدات ومفاتيح السجل المتبقية؟</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>فحص البقايا</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>فحص البقايا؟</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>إلغاء تثبيت FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إلغاء تثبيت Fluent Uninstaller نفسه؟</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>إلغاء تثبيت Fluent Uninstaller؟</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>إيقاف القائمة</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>متابعة التشغيل</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>هل أنت متأكد من إيقاف قائمة انتظار إلغاء التثبيت؟ قد تحتاج المثبّتات النشطة حالياً إلى الاكتمال أولاً.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>إيقاف قائمة إلغاء التثبيت؟</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>هل تريد حفظ التغييرات على قائمة إلغاء التثبيت الحالية قبل العودة إلى التصفية الأساسية؟</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>تغييرات غير محفوظة</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>لاحقاً</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>يتوفر إصدار أحدث من Fluent Uninstaller (v{0}). هل تريد فتح صفحة التنزيل؟</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>صفحة التنزيل</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>يتوفر تحديث</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>جميع أدوات إلغاء التثبيت المتبقية في القائمة تعمل بصمت أو تلقائياً. يمكنك ترك جهازك بأمان حتى تنتهي.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>يمكنك مغادرة الجهاز</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>قاعدة استبعاد</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>تضمين الكل</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>قاعدة تضمين</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>تطبيقات يتيمة</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>تطبيقات محمية</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>منشور بواسطة Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>تطبيقات Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>مكونات النظام</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Tweaks</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>التحديثات</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>ميزات Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>كل شيء جاهز!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>يمكنك تخصيص السمات وألوان التمييز وخامات Mica/Acrylic ومصادر الفحص في أي وقت من الإعدادات.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>اختر لغة العرض (يدعم 22 لغة)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>خروج</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>معالج الإعداد الأولي</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>مساعدة</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>مزيد من الإعدادات</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>فتح نافذة الإعدادات بعد إغلاق هذا المعالج</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>اختر لغة العرض المفضلة لديك للبدء.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>مرحباً بك في Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>خصّص طريقة عرض التطبيقات المثبتة وتحديدها.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>مظهر قائمة التطبيقات</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>تحكّم في إظهار عناصر النظام الحساسة وتطبيقات Microsoft.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>الأمان والعناصر المحمية</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>ضبط فحص الشهادات في الخلفية واكتشاف التطبيقات اليتيمة وتطبيقات Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>الاكتشاف والتحقق</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>جميع الميزات المتصلة بالإنترنت اختيارية ومعطلة افتراضياً.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>الخصوصية والميزات عبر الإنترنت</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>يمكنك تغيير أي تفضيل في أي وقت من الإعدادات.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>جاهز للانطلاق</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>صفحة {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>الخصوصية أولاً</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>جميع ميزات الشبكة أدناه اختيارية ومعطلة افتراضياً ما لم تقم بتشغيلها.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>إظهار مربعات الاختيار بجانب التطبيقات للتحديد المتعدد</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>التحقق تلقائياً من إصدارات FU الجديدة</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>اكتشاف مجلدات التطبيقات غير المسجلة / اليتيمة</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>تجميع التطبيقات حسب عمود الفرز</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>إخفاء التطبيقات المنشورة بواسطة Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>تمييز حالة التطبيق بألوان دلالية</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>إرسال إحصاءات استخدام مجهولة</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>إظهار التطبيقات المحمية في القائمة</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>تضمين تطبيقات Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>إظهار مكونات نظام Windows المخفية</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>التحقق من الشهادات الرقمية في الخلفية</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>فحص إدخالات إلغاء التثبيت التالفة أو غير الصالحة</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>إظهار مخطط TreeMap التفاعلي لمساحة القرص في الأسفل</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>يساعدك Fluent Uninstaller على إزالة التطبيقات دفعة واحدة بنظافة، واكتشاف البقايا اليتيمة، وإدارة عناصر بدء التشغيل، وأتمتة إلغاء التثبيت الصامت.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>مرحباً بك في Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>الكل بما في ذلك الضعيف</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>ليس لديك صلاحية الوصول إلى هذا المسار، يرجى اختيار مسار آخر. إذا كنت تستخدم الوصول المتحكم فيه للمجلدات، جرّب إيقافه أو إضافة FU إلى الاستثناءات.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>تم رفض الوصول للنسخ الاحتياطي</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>تفاصيل الثقة</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>تمت إزالة {0} عنصر بنجاح.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>تعذرت إزالة {0} عنصر:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>ملخص إزالة البقايا</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>تعذرت إزالة {0} عنصر مقفل فوراً وتمت جدولتها للحذف عند إعادة تشغيل Windows القادمة.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>تصدير القائمة...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>جيد فأعلى (موصى به)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>تنظيف المخلفات المتبقية</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>إخفاء العناصر منخفضة الثقة</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>إخفاء العناصر منخفضة الثقة ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>فتح الموقع</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>مشكوك فيه فأعلى</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>إزالة المحدد</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>تحديد حسب الثقة</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>تخطي / إلغاء</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>محدد {0} / معروض {1}</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>إلغاء تحديد الكل</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>جيد جداً فقط</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>لماذا؟</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>إزالة البقايا — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>أداة إلغاء تثبيت غير صالحة / مفقودة</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>تطبيق Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>لوحة ألوان دلالية مناسبة لعمى الألوان</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>لوحة ألوان Fluent الدلالية القياسية</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>دليل ألوان تمييز التطبيقات</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>تطبيق غير مسجل / يتيم</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>شهادة غير موثّقة</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>شهادة موثّقة</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>ميزة Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>اختيار الأعمدة المرئية</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>جارٍ فحص التطبيقات المثبتة...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>جميع الخصائص</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>طريقة المقارنة</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>تبديل السمة (النظام / فاتح / داكن)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>عكس نتائج التطابق</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>خيارات البحث</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>خيارات مقارنة البحث</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>البحث في التطبيقات (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>الإعدادات (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>الخاصية المستهدفة</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>عمليات متقدمة</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>عمليات أساسية</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>ملف</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>خروج</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>تصدير نص إلغاء تثبيت دفعي (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>تصدير نص تطبيقات Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>تصدير المحدد (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>فتح قائمة .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>تحديث التطبيقات</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>التصفية</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>التركيز على مربع البحث</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>إعداد مسبق: تطبيقات متقدمة</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>إعداد مسبق: تبدأ تلقائياً</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>إعداد مسبق: تطبيقات أساسية</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>إعداد مسبق: متصفحات الويب</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>إعداد مسبق: كل شيء</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>إعداد مسبق: إدخالات غير صالحة</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>إعداد مسبق: تطبيقات Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>إعداد مسبق: مكونات النظام</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>إعداد مسبق: Tweaks</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>إعداد مسبق: غير مسجلة / يتيمة</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>إعداد مسبق: تحديثات Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>إعداد مسبق: ميزات Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>التبديل إلى التصفية المتقدمة (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>مساعدة</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>حول Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>التحقق من التحديثات</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>أدوات تصحيح المطورين...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>إرسال ملاحظات...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>إعادة تشغيل معالج الإعداد الأولي...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>فتح الدليل (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>إعادة تعيين جميع الإعدادات...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>إلغاء تثبيت Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>إضافة إلى المرشح المتقدم</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>نسخ مخصص متقدم...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>نسخ احتياطي لإدخال السجل...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>معلومات كاملة</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>معرفات GUID</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>أسماء التطبيقات</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>مسارات السجل</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>نسخ إلى الحافظة</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>أوامر إلغاء التثبيت</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>حذف إدخال السجل</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>تعطيل البدء التلقائي</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>تعديل الملاحظة المخصصة...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>استبعاد المحدد</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>تضمين المحدد</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>إلغاء تثبيت يدوي (تخطي الأداة)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>إلغاء يدوي</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>تعديل / إصلاح</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>تثبيت / تعديل MSI</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>أوضاع إلغاء تثبيت MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>إلغاء تثبيت MSI صامت</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>إلغاء تثبيت MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>إلغاء تثبيت MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>فتح موقع التثبيت</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>فتح مصدر التثبيت</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>فتح في محرر السجل</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>فتح موقع أداة إلغاء التثبيت</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>فتح الموقع الإلكتروني (رابط المعلومات)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>فتح الموقع</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>الخصائص</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>إلغاء تثبيت صامت</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>إعادة تسمية الإدخال</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>تشغيل الملف التنفيذي</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>بحث عبر الإنترنت</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>الحصول على ملكية مجلد التثبيت</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>إلغاء التثبيت</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>أدوات</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>تنظيف Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>إنشاء نقطة استعادة للنظام</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>تنظيف القرص</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>تثبيت .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>فتح البرامج والميزات</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>الإعدادات...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>مدير بدء التشغيل...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>فتح واجهة استعادة النظام</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>العثور على تطبيق عبر نافذة أو ملف...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>مستكشف أخطاء إلغاء التثبيت من Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>إلغاء التثبيت من مجلد...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>عرض</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>إعدادات المظهر والسمة...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>وضع التحديد بمربعات الاختيار</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>دليل الألوان...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>اختيار الأعمدة...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>تجميع العناصر حسب العمود</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>إظهار الشريط الجانبي للتصفية</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>إظهار شريط الحالة</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>إظهار شريط أدوات الأوامر</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>إظهار TreeMap</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>إلغاء السكون</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>إعدادات التزامن</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>جارٍ إلغاء تثبيت التطبيقات</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>إلغاء يدوي</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>فتح المجلد</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>منع السكون / إيقاف التشغيل</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>تشغيل تفاعلي</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>سيتم إدخال الجهاز في السكون قريباً</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>عملية إلغاء التثبيت الدفعي قيد التنفيذ.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>وضع الجهاز في السكون عند الانتهاء (عد تنازلي 30 ثانية)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>جارٍ البدء...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>يمكنك مغادرة الجهاز</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>جارٍ إلغاء تثبيت التطبيقات — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>نص برمجي Tweak</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>التطبيق:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>نسخ التبويب الحالي</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>لا توجد خصائص متاحة.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>تصدير إلى نص...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>خصائص التطبيق</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(افتراضي)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>تم تحديد {0}</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>الشهادة</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>معلومات الملف</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>نظرة عامة</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>السجل</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(بلا اسم)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>خصائص التطبيق — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>لون التمييز</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>اتبع لون تمييز نظام Windows مباشرة أو اختر أي لون Fluent مخصص مع تحديث فوري للوحة من 7 درجات.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (أساسي)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>إضافة مجلد...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>الذاكرة المؤقتة، الخصوصية والمتقدم</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>تم مسح ذاكرة التخزين المؤقت لمعلومات التطبيقات.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>سمة التطبيق</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>اختر ما إذا كان Fluent Uninstaller يتبع سمة Windows أو يستخدم الوضع الفاتح / الداكن.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>تحميل قائمة .bcul الافتراضية تلقائياً</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>تحميل Default.bcul تلقائياً عند بدء التشغيل إن وُجدت.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>مجلد النسخ الاحتياطي الافتراضي للبقايا</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>المجلد الذي تُحفظ فيه النسخ الاحتياطية المضغوطة للبقايا.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>السؤال في كل مرة</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>نسخ البقايا احتياطياً قبل الحذف</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>إنشاء نسخ احتياطية مضغوطة بصيغة NTFS قبل حذف المفاتيح والملفات المتبقية.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>تخزين معلومات التطبيقات مؤقتاً</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>تسريع عمليات إعادة الفحص عبر تخزين البيانات الوصفية المستخرجة مؤقتاً.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>تخزين الشهادات الرقمية مؤقتاً</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>حفظ توقيعات Authenticode الموثّقة في CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>تم مسح الذاكرة المؤقتة</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>تم مسح ذاكرة التخزين المؤقت للتحقق من الشهادات.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>التحقق من التحديثات عند البدء</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>إرسال إشعار عند توفر إصدار أحدث على GitHub.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>مسح الذاكرة المؤقتة</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>لوحة ألوان مناسبة لعمى الألوان</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>استخدام ألوان دلالية عالية التباين لمؤشرات حالة التطبيقات ومربعات TreeMap.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>إلغاء التثبيت المتزامن</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>تشغيل عدة أدوات إلغاء تثبيت مستقلة في وقت واحد لتوفير الوقت.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>مخصص</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>منتقي الألوان المخصص</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>ضبط دقيق لدرجة اللون والتشبع والسطوع مع معاينة فورية.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>مجلدات البرامج المخصصة (مجلد واحد في كل سطر)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>رمز Hex مخصص وتدرج من 7 درجات</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>أدخل #RRGGBB أو اختر لوناً أدناه لاشتقاق رموز Base وLight 1–3 وDark 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>داكن</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>وضع تصحيح المطورين</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>إظهار شارة التشخيص في شريط العنوان وقائمة أدوات تصحيح المطورين.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>تعطيل حماية الأمان المدمجة</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>السماح بإلغاء تثبيت عناصر النظام المحمية (يُستخدم بحذر شديد).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>لغة العرض</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>اختر من بين 22 لغة مترجمة من المجتمع أو اتبع لغة نظام Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>إجراء النقر المزدوج في القائمة</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>الإجراء المنفّذ عند النقر المزدوج على صف تطبيق.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>عدم القيام بشيء</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>فتح الخصائص</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>بدء إلغاء التثبيت</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>تمكين الأوامر الخارجية</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>تشغيل أوامر سطر أوامر مخصصة تلقائياً قبل إلغاء التثبيت الدفعي وبعده.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>أوامر خارجية قبل / بعد الإلغاء</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>إعدادات ألوان تمييز Fluent المسبقة</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>انقر على أي عينة مختارة لتطبيقها فوراً.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>اكتشاف مجلدات البرامج تلقائياً</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>البحث تلقائياً عن مجلدات Program Files في محركات الأقراص المحلية.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>فحص محركات الأقراص القابلة للإزالة</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>تضمين محركات USB/القابلة للإزالة عند فحص المجلدات.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>اتباع النظام</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>اتباع لون تمييز النظام</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>مزامنة رموز التمييز تلقائياً مع إعدادات تخصيص Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>فرز ذكي لأدوات إلغاء التثبيت</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>ترتيب قوائم إلغاء التثبيت بحيث تعمل العناصر التابعة والمثبتات الصامتة بسلاسة.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>تم تحديث لغة الواجهة فوراً.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>تم تحديث اللغة</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>فاتح</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>الحد الأقصى لأدوات الإلغاء المتزامنة</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>أقصى عدد مسموح به من أدوات إلغاء التثبيت للعمل بالتوازي.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>الذاكرة المؤقتة والمتقدم</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>المظهر</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>السلوك والتأكيدات</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>الأوامر الخارجية</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>مصادر الفحص والمجلدات</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>إلغاء التثبيت والتزامن</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>أداة إلغاء تثبيت تفاعلية واحدة في كل مرة</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>قصر معالجات إلغاء التثبيت التفاعلية على واحدة فقط في كل مرة بينما تعمل الصامتة بالتزامن.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>فتح منتقي الألوان</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>أوامر ما بعد إلغاء التثبيت (أمر واحد في كل سطر)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>أوامر ما قبل إلغاء التثبيت (أمر واحد في كل سطر)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>منع السكون / إيقاف التشغيل</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>إبقاء الجهاز نشطاً أثناء تشغيل قائمة انتظار إلغاء التثبيت.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>إنهاء أدوات الإلغاء الصامت العالقة تلقائياً</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>إنهاء أدوات إلغاء التثبيت الصامتة غير المستجيبة بعد انتهاء المهلة.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>أتمتة أدوات إلغاء التثبيت غير الصامتة</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>استخدام محرك UninstallerAutomatizer UIA3 للنقر تلقائياً عبر معالجات إلغاء التثبيت القياسية.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>استخدام وضع خدمة الأتمتة</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>إبقاء خدمة UninstallerAutomatizer نشطة عبر عمليات إلغاء التثبيت التلقائية المتتالية.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>إعادة محاولة الإلغاء الصامت الفاشل تفاعلياً</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>عرض تنبيه تلقائي لإعادة تشغيل أدوات الإلغاء الصامت الفاشلة مع إظهار واجهتها.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>إعادة تعيين جميع الإعدادات</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>استعادة جميع التفضيلات والمرشحات وإعدادات المظهر إلى الإعدادات الافتراضية.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>هل تريد إعادة تعيين جميع إعدادات Fluent Uninstaller إلى القيم الافتراضية؟</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>إعادة تعيين الإعدادات</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>إعادة للافتراضي</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>نقاط استعادة النظام</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>إنشاء نقطة استعادة في Windows قبل إلغاء تثبيت التطبيقات.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>حزم Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>اكتشاف التطبيقات المثبتة عبر Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>فحص الأقراص للتطبيقات غير المسجلة</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>اكتشاف مجلدات البرامج المحمولة واليتيمة.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>فحص البقايا بعد إلغاء التثبيت</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>البحث تلقائياً عن الملفات وإدخالات السجل المتبقية.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>تطبيقات Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>اكتشاف تطبيقات مكتبة Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>أدوات إلغاء التثبيت في سجل Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>مفاتيح إلغاء التثبيت القياسية لـ Win32/MSI في السجل.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>حزم Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>اكتشاف التطبيقات المثبتة عبر Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>ألعاب وأدوات Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>اكتشاف التثبيتات في مكتبة Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>تطبيقات Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>حزم UWP وStore المثبتة.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>مصادر الفحص والمجلدات المخصصة</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>ميزات Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>تضمين ميزات Windows الاختيارية (فحص أبطأ).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>تحديثات Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>تضمين تحديثات Windows المثبتة (فحص أبطأ).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>إحصاءات استخدام مجهولة (اختياري)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>معطلة افتراضياً. مشاركة إحصاءات مجهولة حول الإصدار والميزات.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>محاكاة إلغاء التثبيت (تجربة آمنة)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>اختبار سير العمل دون إزالة أي برامج أو بقايا فعلية.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>خامة خلفية النافذة</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>التبديل الفوري بين Mica وMica Alt وDesktop Acrylic وThin Acrylic في Windows 11 عبر جميع النوافذ المفتوحة.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>الإعدادات — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ استبعاد</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ تضمين</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>متقدم</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>مرشح متقدم (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>أساسي</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>المقارنة</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>حذف الافتراضي</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>اكتشاف الإدخالات غير الصالحة</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>استبعاد التطبيقات المطابقة</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>المرشحات</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>تجميع حسب العمود</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>إخفاء تطبيقات Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>تمييز الصفوف الخاصة</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>عكس المقارنة</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>القائمة والتحقق</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>نص المطابقة</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>فتح</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>اسم القاعدة</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>حفظ باسم</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>تعيين كافتراضي</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>إظهار مربعات الاختيار</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>إظهار غير المسجلة / اليتيمة</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>إظهار العناصر المحمية</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>إظهار تطبيقات Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>إظهار مكونات النظام</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>إظهار نصوص Tweaks</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>إظهار تحديثات Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>إظهار ميزات Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>التبديل إلى محرر مرشحات .bcul المتقدم</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>قائمة غير محفوظة *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>التحقق من الشهادات</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>مرشحات العرض</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>تم رفض الوصول</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>الكل</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>مساعدو المتصفح</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>بدء تشغيل عادي</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>الخدمات</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>المهام المجدولة</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>نسخ المعلومات</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>إنشاء نسخة احتياطية...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>لا يمكن التراجع عن هذه العملية. يُنصح بالتعطيل أو إنشاء نسخة احتياطية أولاً.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>هل أنت متأكد من حذف عناصر بدء التشغيل المحددة نهائياً؟</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>حذف عناصر بدء التشغيل</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>تصدير المحدد...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>مدير بدء التشغيل</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>جارٍ تحميل عناصر بدء التشغيل...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>نقل إلى السجل</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>فتح الملف</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>فتح الموقع</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>البحث في عناصر بدء التشغيل أو الأوامر أو المسارات...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>عرض {0} عنصر بدء تشغيل</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>معطل</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>ممكن</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>تبديل كل المستخدمين</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>مدير بدء التشغيل — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>مسح التصفية</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>مسح الفرز</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>نسخ</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>نسخ مع الرؤوس</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>إلغاء تحديد الكل</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>تصدير إلى CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>تصدير المحدد إلى CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>لصق</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>تحديد الكل</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>إلغاء تجميع الكل</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>استعراض ملف...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>استعراض مجلد...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>أفلت الملفات التنفيذية أو الاختصارات أو مجلدات التثبيت مباشرة في هذه النافذة (يدعم UIPI لوضع المسؤول)، أو استعرض أدناه.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>تحديد أو إفلات الملفات / المجلدات</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>البحث عن تطبيقات مطابقة</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>العثور على تطبيق عبر نافذة أو ملف</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>انقر على زر الاستهداف، ثم مرر وانقر على أي نافذة تطبيق خارجية (Esc للإلغاء).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>اختيار نافذة مفتوحة</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>المسارات المستهدفة</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>استهداف نافذة / ملف — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>دليل الألوان</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>الأعمدة...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>عكس</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>يدوي</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>الخصائص</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>إلغاء صامت</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>تحديد الكل</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>بلا</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>بدء التشغيل</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>استهداف نافذة</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>إلغاء التثبيت</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>حذف المحدد</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>أداة إلغاء التثبيت الشاملة</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>حدد الملفات والمجلدات المراد حذفها</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>أداة إلغاء التثبيت الشاملة — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>بدء إلغاء التثبيت</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>التزامن والطاقة</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>تشغيل عدة أدوات إلغاء تثبيت بالتزامن</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>معالج بدء مهمة إلغاء التثبيت</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>الحد الأقصى لأدوات الإلغاء المتزامنة</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>لم يتم اكتشاف تطبيقات إضافية ذات صلة. يمكنك الانتقال مباشرة إلى الخطوة التالية.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>لا توجد عمليات قيد التشغيل تقفل التطبيقات المحددة. المتابعة آمنة.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>السماح بأداة إلغاء تثبيت تفاعلية واحدة فقط في كل مرة</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>منع سكون / إيقاف تشغيل الجهاز أثناء إلغاء التثبيت</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>ملفات قيد الاستخدام بواسطة عمليات نشطة</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>راجع قائمة انتظار إلغاء التثبيت أدناه. يتم ترتيب التطبيقات باستخدام الفرز الذكي في FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>الوضع الصامت والأتمتة</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>أتمتة أدوات إلغاء التثبيت غير الصامتة (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>إعادة محاولة أدوات الإلغاء الصامت الفاشلة تفاعلياً مرة واحدة</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>تحديث قائمة العمليات</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>تم العثور على تطبيقات ذات صلة</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — مرتبط بـ: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>جارٍ التحقق من العمليات قيد التشغيل...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>محاكاة إلغاء التثبيت (تجربة آمنة)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>لن يتم تعديل أو حذف أي تطبيقات أو ملفات حقيقية.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>وضع المحاكاة مفعل</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>قيد المحاكاة</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>تضمين التطبيقات ذات الصلة المكتشفة مع اختيارك بشكل اختياري.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>التطبيقات ذات الصلة</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>التحقق من العناصر المراد إلغاء تثبيتها ومراجعة ترتيب التنفيذ الذكي.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>تأكيد التطبيقات</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>إغلاق التطبيقات التي تقفل الملفات قبل إلغاء التثبيت.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>العمليات قيد التشغيل</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>ضبط خيارات التزامن وإعادة المحاولة الصامتة والأتمتة والمحاكاة.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>إعدادات إلغاء التثبيت</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>راجع جميع التفاصيل بعناية قبل بدء إلغاء التثبيت.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>المراجعة النهائية</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>خطوة {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>التطبيقات</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>إلغاء التثبيت المتزامن</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>ملفات لا تزال قيد الاستخدام</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>أخرى</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>الوضع الصامت</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>نقطة استعادة النظام</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>إجمالي الحجم التقديري</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>معالج إلغاء التثبيت — Fluent Uninstaller</value></data>
+</root>

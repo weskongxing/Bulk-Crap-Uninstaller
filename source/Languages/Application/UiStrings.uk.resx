@@ -1,0 +1,2260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Про програму Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Версія програми</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Використані компоненти</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Інформація про розробника</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Перекладачі</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Архітектура: </value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Автор</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Copyright</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Встановлено: </value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Версія: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64-біт: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Іконки "Metro"</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Офіційна сторінка</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Обгортка .NET для Планувальника завдань Windows</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (командний рядок для Everything) </value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Довідка</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Скасувати екранування</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Вставити...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Шаблон</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Результати</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Копіювати інформацію до буфера обміну</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Копіювати все</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Відкрити список видалення...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Зберегти список видалення...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Додати вибрані програми як фільтри</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Видалити типовий</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Відкрити...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Зберегти як...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Зберегти як типовий</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Базова фільтрація</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Почати нове завдання видалення</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>ПОЧАТИ ВИДАЛЕННЯ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Продовжити</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Переконайтеся, що все нижче безпечно видаляти</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Файли досі використовуються запущеними процесами</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Створення нової точки відновлення</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Видалення буде тихим</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Увімкнено одночасне видалення</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Інше / Різне</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Деякі програми може знадобитися закрити перед видаленням</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Створення точки відновлення перед видаленням</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>Ви можете створити точку відновлення системи. Рекомендується створювати точку відновлення перед видаленням драйверів та важливих системних програм.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Змінити параметри видалення</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Будь ласка, переконайтеся, що наведена нижче інформація правильна, перш ніж почати видалення. Це останній шанс!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Програми для видалення</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Попередження: для цього має бути увімкнено відновлення системи!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Загальний орієнтовний розмір</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Пов'язані програми, які ви можете захотіти видалити</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Пов'язані</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Підтвердження</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Запущені програми</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Завершення</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Очистити кеш</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Кешувати результати сканування сертифікатів програм</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Кешувати зібрану відсутню інформацію</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Кешування</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Кешування може значно скоротити час пошуку, але якщо програму змінено, FU може не помітити ці зміни. (наприклад, розмір)
+ПРИМІТКА: Для набуття чинності цих параметрів може знадобитися перезапуск FU.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Надіслати відгук</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Проблеми на GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Надіслати відгук</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Надіслати відгук</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Повідомити на GitHub (потрібен обліковий запис)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Перекласти FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Поділитися в Twitter</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Ніколи більше не показувати це вікно</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Якщо у вас виникли проблеми з FU або ви хочете запропонувати нову функцію, перейдіть за цими посиланнями:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Є проблеми чи бракує функцій?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Хочете допомогти?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Дякуємо, що використовуєте Fluent Uninstaller!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Якщо ця безкоштовна програма з відкритим кодом виявилася корисною, будь ласка, приділіть хвилину, щоб допомогти! Розкажіть про неї друзям, поділіться нею в соціальних мережах, залиште відгук — важлива кожна дрібниця!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Надіслати відгук</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Завантаження, зачекайте...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Ярлик або файл програми...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Тека встановлення...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Виберіть файли, що належать програмі</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Інвертувати результати</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Цільова властивість</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Метод порівняння</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Текст фільтра</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Ласкаво просимо до Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Вийти з майстра</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Завершити налаштування</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Переглянути довідку</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Застосувати</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Більше налаштувань</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Підсвічувати сертифіковані деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Вибирати за допомогою прапорців</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Вимкнути захист деінсталяторів, позначених як
+"захищені"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Показувати деінсталятори групами</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Підсвічувати недійсні деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Показувати деінсталятори, позначені як "захищені"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Показувати деінсталятори, позначені як "системні компоненти"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Показувати незареєстровані програми у списку</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Автоматично надсилати анонімну статистику використання</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Автоматично шукати оновлення під час запуску програми</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Ви можете примусово встановити для Fluent Uninstaller певну локалізацію, якщо мова за замовчуванням визначена неправильно. Для застосування нової мови програму буде перезапущено.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Якщо ви готові допомогти з перекладом Fluent Uninstaller вашою мовою, натисніть посилання нижче, щоб зв'язатися зі мною. Будь-яка допомога буде щиро прийнята з вдячністю!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Обрана мова</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Відкрити форму зв'язку</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Ласкаво просимо до Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Цей майстер проведе короткий огляд і допоможе налаштувати програму.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Перевірені деінсталятори позначені зеленим кольором, неперевірені — синім.
+Попередження: перевірка може тривати досить довго.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Деінсталятори можуть бути підписані сертифікатами, виданими відповідними центрами. Якщо сертифікат проходить перевірку, це означає, що програмний пакет не було змінено і йому можна довіряти.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Сертифіковані деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Усі деінсталятори, знайдені у вашій системі, відображаються в головному списку. Ось кілька способів переглядати ці дані:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Використовуйте фільтри та пошук за ключовими словами (у всіх стовпцях)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Сортуйте деінсталятори за будь-яким стовпцем. Стовпці можна вільно переставляти.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Групуйте схожі деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Перегляд списку деінсталяторів</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Хоча Fluent Uninstaller можна використовувати як звичайний деінсталятор, більшість його функцій розраховані на досвідчених користувачів. Дійте обережно!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Захищені елементи позначені тегом "NoRemove", що означає, що видавець не бажає, щоб їх видаляли. Цей тег часто використовується великими програмними пакетами, щоб перешкодити видаленню їхніх окремих частин.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Це дозволить вам видаляти захищені елементи.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Захищені деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Програми, позначені як "системні компоненти", приховані від більшості звичайних менеджерів видалення. Цей тег НЕ означає, що програма є частиною операційної системи.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Системні компоненти</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Досвідчені користувачі</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller може намагатися підключитися до інтернету з таких причин:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Для пошуку оновлень програми.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Для надсилання звітів про помилки.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Для надсилання анонімної статистики використання.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Щоразу, коли виникає помилка, вас запитають, чи хочете ви надіслати звіт про неї. Ви можете перевірити, які дані надсилаються у звітах про помилки та використання, переглянувши відповідні XML-файли в каталозі Fluent Uninstaller. Надіслані дані не передаються третім особам.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Доступ до мережі</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Ви можете шукати оновлення вручну через рядок меню.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Надсилання цієї статистики допоможе покращити Fluent Uninstaller.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Відкрити форму зв'язку</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Відкрити домашню сторінку</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Тепер ви можете почати користуватися Fluent Uninstaller. Якщо у вас виникли запитання або ви хочете запропонувати нову функцію, перейдіть за посиланням нижче.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>На домашній сторінці ви можете переглянути детальні журнали змін та інші мої програми.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Налаштування завершено</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Згодом ви можете виявити, що деякі програми відмовляються видалятися або просто зникають із більшості менеджерів видалення.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Незареєстровані програми позначені червоним кольором.
+Якщо оригінальний деінсталятор не знайдено, для їх видалення потрібно скористатися параметром "Видалити вручну".</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Іноді цілі програми можуть залишатися на диску навіть після видалення. Це також може статися, якщо було видалено лише деінсталятор.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Незареєстровані програми</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Пошкоджені деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>У деяких випадках деінсталятори можуть бути пошкоджені, що робить видалення неможливим. Fluent Uninstaller може легко видалити такі записи за допомогою параметра "Видалити вручну".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Пошкоджені або відсутні деінсталятори</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Недійсні деінсталятори позначені сірим кольором.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Видалення залишків</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Видалити позначене</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Експорт...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Приховати елементи з низькою довірою</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Копіювати в &amp;буфер обміну</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Деталі</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Експорт списку залишків</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Список файлів та/або ключів реєстру, що залишилися після видалення</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Виявлення цих залишків — складний процес, у якому можливі помилки. Тому всім елементам присвоюється рейтинг довіри, а остаточне рішення залишається за користувачем. Елементи з хорошим і дуже хорошим рейтингом довіри зазвичай безпечно видаляти, але вам все одно варто їх перевірити.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Рейтинг довіри</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Наведені нижче елементи, схоже, залишилися після роботи деінсталяторів. Деякі деінсталятори можуть не видаляти частини програми, що призводить до витрат місця на диску. Утім, більшість цих елементів, ймовірно, є налаштуваннями програм, які займають мало місця і є безпечними.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Шлях елемента</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Довіра</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Назва деінсталятора</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Відкрити</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Відсутній деінсталятор</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Легенда кольорів</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Незареєстрована програма</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Програма Windows Store</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Неперевірений сертифікат</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Перевірений сертифікат</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Компонент Windows</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Про програму</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Типові фільтри</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Розширені...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Розширені операції</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>Альтернативи</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лише ті, що запускаються автоматично</value>
+  </data>
+  <data name="MainWindow.autosizeAllColumnsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Автоматично підібрати ширину всіх стовпців</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лише &amp;базові програми</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Базові операції</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Розширена фільтрація</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перевірити оновлення</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Очищення тек "Program Files"...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Повна інформація</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Копіювати в буфер обміну...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Створити резервну копію реєстру</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Створити &amp;резервну копію...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Створення нової точки відновлення</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити вікно &amp;налагодження</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Видалити запис реєстру</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Видалити ключ реєстру</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Вимкнути автозапуск</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показувати &amp;бічну панель налаштувань</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показувати &amp;рядок стану</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показувати &amp;панель інструментів</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Усе підряд</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Виключаючи</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ви&amp;хід</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Експорт властивостей вибраних елементів</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Експорт даних вибраних елементів...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Створити сценарій видалення PowerShell для програм Магазину...  </value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Експортувати у скрипт пакетного видалення</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Файл</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Швидка фільтрація</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Повна інформація</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Повний шлях реєстру</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Код продукту / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Пошук</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Довідка</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Включаючи</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Місце встановлення</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Відкрити список видалення...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Пошук в інтернеті</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Видалити &amp;вручну</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Видалити &amp;вручну</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Змінені</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Встановити або налаштувати (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Тихе видалення (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Видалити (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Видалити за допомогою MsiExec</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Веб-сайт програми</value>
+  </data>
+  <data name="MainWindow.olvColumnCertificate.Text" xml:space="preserve">
+    <value>Сертифікат</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Версія</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Код продукту</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Дата встановлення</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Місце встановлення</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Джерело встановлення</value>
+  </data>
+  <data name="MainWindow.olvColumnIntegrity.Text" xml:space="preserve">
+    <value>Цілісність</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>x64</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Захищено</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Видавець</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Команда тихого видалення</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Ключ реєстру</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Розмір</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Автозапуск</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Компонент системи</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Команда видалення</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Тип деінсталятора</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Пошук в інтернеті</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лише веб-браузери</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити &amp;довідку</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Відкрити в &amp;провіднику...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Відкрити ключ у Regedit</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити "&amp;Програми та компоненти"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити менеджер автозавантаження</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити "Відновлення системи"</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>Відкрити &amp;веб-сторінку</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Назва програми</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Властивості</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показати &amp;властивості</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Видалити &amp;тихо</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Видалити &amp;тихо</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Оновити список</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Перейменувати...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Перейменувати...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Скинути налаштування за замовчуванням</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запустити...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Пошук...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Налаштування</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показати легенду кольорів</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показувати карту &amp;дерева</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Розташування джерела</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запустити очищення диска</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запустити майстер налаштування</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Залишити відгук...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лише системні програми</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Взяти права власника</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Видалення за вікном, каталогом або файлом...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Оновити список</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Видалити тихо</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Довідка</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Змінити</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Властивості</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Вибрати все</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Інвертувати вибір</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Скасувати вибір</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Видалення за вікном, каталогом або файлом...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Видалення</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Відкрити в &amp;провіднику...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Назва програми</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Код продукту / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Повний шлях реєстру</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Рядок видалення</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>Відкрити &amp;веб-сторінку</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Встановити або налаштувати (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;Видалити (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Тихе видалення (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Місце встановлення</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;Розташування деінсталятора</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;Розташування джерела</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Копіювати в буфер обміну...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Розширені...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Інструменти</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Вирішити проблеми видалення...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>Встановити .NET v3.5 (додатковий компонент)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Видалити Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Видалити</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Видалити з каталогу...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Рядок видалення</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Видалити</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Видалити за допомогою &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Розташування деінсталятора</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Використовувати системну тему</value>
+  </data>
+  <data name="MainWindow.viewInvalidToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перегляд недійсних</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Перегляд</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показати твіки</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перегляд незареєстрованих</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перегляд оновлень</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перегляд компонентів Windows</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перегляд програм Магазину Windows</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Ніколи більше не показувати це вікно</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Клацніть будь-де, щоб закрити це вікно)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Пожертви допомагають мені не втрачати інтерес до цього проєкту, а також оплачувати сертифікати підпису коду, хостинг та інші необхідні речі.  </value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Переглянути примітки до випуску та журнал змін</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Переглянути вихідний код або зробити внесок</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Прочитати ліцензію</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Прочитати політику конфіденційності</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Прочитати файл довідки</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Надіслати відгук / Зв'язатися з розробником</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Виділяти підписані деінсталятори</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Виділяти особливі деінсталятори</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Виділяти відсутні деінсталятори</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Приховати опубліковані Microsoft</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Показувати захищені елементи</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Показувати системні компоненти</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Показувати незареєстровані програми</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Показувати програми Windows Store</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Показувати оновлення</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Показувати твіки</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Вибирати за допомогою прапорців </value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Групувати елементи</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Показувати компоненти Windows</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Налаштування вигляду списку</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Фільтрація</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Властивості </value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Копіювати в буфер обміну</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Зберегти дані у файл</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Зберегти у файл...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Сертифікат</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Інформація про деінсталятор</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Огляд</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Реєстр</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Це список програм, які можуть бути пов'язані з програмами, обраними для видалення. Ви можете додати ці програми до черги видалення, позначивши їх прапорцем.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Переконайтеся, що ви не видаляєте важливе програмне забезпечення, яке може знадобитися іншим програмам для правильної роботи.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Додати до завдання</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Назва пов'язаного деінсталятора</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Пов'язано з:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Налаштування Fluent Uninstaller</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Закрити</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Спробувати автоматично визначити користувацькі теки встановлення</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Автоматично завантажувати список видалення "Default.bcul" під час запуску</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Режим для дальтоніків</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>Увімкнути масштабування інтерфейсу з урахуванням DPI</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Увімкнути виконання зовнішніх програм</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Запитувати про вилучення "гучних" деінсталяторів із тихого завдання</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Ніколи не просити відгук або допомогу</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>На основі попередньо визначених правил</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Сканувати знімні носії</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Диски (виявлення незареєстрованих програм)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Реєстр (рекомендується залишити увімкненим)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Програми Windows Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Компоненти Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Оновлення Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Надсилати анонімну статистику використання</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Завжди показувати сміття з низькою достовірністю</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Шукати оновлення під час запуску</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Шукати програми в...</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Магазини програм для сканування</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Резервне копіювання перед видаленням залишків</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Зовнішні програми</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Мова</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Вікна повідомлень</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Теки встановлення програм</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Шукати сміттєві файли після видалення</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Програму потрібно перезапустити, щоб зміна мови набула чинності.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Створювати точку відновлення перед видаленням</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Подвійний клац у списку програм</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Командний рядок перед початком видалення</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Командний рядок після завершення видалення</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Ви можете вказати команди, які виконуватимуться до і після видалення. Один рядок відповідає одній команді та буде виконаний так, ніби ви скористалися діалоговим вікном «Виконати...».
+
+FU чекатиме завершення поточної команди, перш ніж виконати наступну.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Мова програми:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Ви можете вказати користувацькі теки, у які встановлюються ваші програми (наприклад, D:\Applications). Ці теки використовуватимуться FU для пошуку залишків після видалення, незареєстрованих програм та деяких інших речей. Хоча це не обов'язково, список таких тек дозволить FU працювати краще.
+
+Стандартні теки Windows перевіряються завжди, додавати їх до цього списку не потрібно.
+
+Використовуйте повні шляхи до каталогів, один шлях на рядок. Некоректні шляхи та неіснуючі каталоги буде проігноровано.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Виявлення компонентів Windows використовує WMI і може бути повільним або навіть непрацездатним у деяких системах (зазвичай це свідчить про пошкодження системи).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Виявлення оновлень Windows використовує WUA, що працює повільно. Це може зайняти кілька хвилин.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Завжди запитувати про створення</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Створювати автоматично в каталозі:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Ніколи не запитувати про створення</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Виявлення</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Зовнішні інструменти</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Теки</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Загальні</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Інтерфейс</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Різне</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Видалення</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Менеджер автозавантаження</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Експорт...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Оновити</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Назва програми</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Видавець</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Розташування</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Команда</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Увімкнено</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Показати все</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Показати записи автозавантаження</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Показати завдання</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Показати розширення браузера</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Показати служби</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Копіювати в буфер обміну</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Створити &amp;резервну копію...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Видалити</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Увімкнено</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Експорт записів автозавантаження...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Виберіть порожню теку для резервної копії.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Список команд, які можуть виконуватися автоматично без втручання користувача</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перейти до реєстру</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Відкрити розташування файлу</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити розташування ярлика</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Виконати команду</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запуск для всіх користувачів</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Вказати програму</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Вибрати за вікном</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Вибрати за текою встановлення або файлами програми</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Знайдіть і видаліть програму за одним з її вікон, ярликів, місцем встановлення або файлом .exe.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Примітка: переконайтеся, що вибрані файли знаходяться всередині каталогу встановлення програми.
+
+Ви можете вибрати каталог, що містить кілька програм, щоб видалити їх усі.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Розумне сортування</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Це список програм, які буде видалено, у порядку зверху вниз. Якщо зняти позначку в полі "Видалити", програму не буде видалено. Якщо для елемента недоступне тихе видалення, його не можна ввімкнути</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>Початковий порядок залежить від ваших налаштувань видалення, але його можна змінити, перетягуючи елементи. Примітка: FU може змінити порядок, якщо увімкнено одночасне видалення.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Місце встановлення</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Назва деінсталятора</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Тихо</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Умови</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Назва фільтра</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Включити</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Виключити</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Редактор умов</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Умови фільтра</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Список фільтрів</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Налаштування фільтра</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Назва:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Тип:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Завантажити список видалення...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Додати</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Додати</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Додати зі списку...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Вилучити</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Вилучити</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Прогрес видалення</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>Перевести комп'ютер у сплячий режим після завершення операції</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Список деінсталяції</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Статус...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Вміст цього списку буде видалятися згори вниз.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Вибрані деінсталятори будуть виконуватися по черзі.
+Якщо здається, що процес завис, ви можете натиснути кнопку "Пропустити", щоб не чекати на його завершення. Це може статися, якщо деінсталятор дав збій або запустив новий процес і не закрив його.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ручне видалення</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Тихо</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Відкрити каталог встановлення</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Властивості</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запустити деінсталятор зараз</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Пропустити</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Завершити</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Відкрити місце встановлення</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Довідка</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Видалити вручну</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Властивості</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Запустити деінсталятор</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Пропустити</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Завершити</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Відстежувати "тихі" деінсталятори на наявність спливаючих вікон або інших несподіванок і автоматизувати їх (запускати демона-автоматизатор)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Автоматично завершувати завислі тихі деінсталятори</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Розумне сортування деінсталяторів</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Автоматично запускати деінсталятори одночасно (якщо можливо)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Лише одне гучне видалення одночасно</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Вимкнути захист</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Генерувати тихе видалення, якщо можливо</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Автоматично завершувати, якщо застрягли в очікуванні введення користувача</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Вимкнути захист від конфліктів під час
+ручного запуску деінсталяторів</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Створювати точку відновлення перед видаленням</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Повторити одну спробу тихого видалення при невдачі</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Заборонити вимкнення/перезавантаження системи</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Імітувати видалення</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Тихе видалення</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Загальні налаштування</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Одночасне видалення</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Максимальна кількість запущених деінсталяторів:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Незбережений список</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Підключення до модуля автоматизації...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Автоматизатор видалення</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Сховати вікна</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Показати вікна</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Автоматичний клікер обробляє діалоги нетихих деінсталяторів.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Автоматизатор видалення — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL «Про програму»</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Сертифікат</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Нотатка</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Назва</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Версія</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Дата встановлення</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Папка встановлення</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Джерело встановлення</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Цілісність</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Архітектура</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Захищено</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Видавець</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Рядок тихого видалення</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Розділ реєстру</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Розмір</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Автозапуск</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Системний компонент</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Тип деінсталятора</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Рядок видалення</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Перервати</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Усі</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Завжди так</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Запитувати</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Назад</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Огляд...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Очистити</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Закрити</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Продовжити</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Копіювати</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Налагодження</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Видалити</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Вимкнути</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Увімкнути</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Експорт</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Готово</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Завершити</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Легенда</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Ніколи</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Далі</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Ні</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Немає</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>ОК</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Пауза</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Будь ласка, зачекайте...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Портативна</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Властивості</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Готово</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Оновити</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Видалити</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Відновити</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Запустити</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Виконується</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Зберегти</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Симуляція</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Пропустити</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Виконання...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Так</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Будь-який (розумний)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Містить</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Закінчується на</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Дорівнює</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Регулярний вираз</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Починається з</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Скопійовано!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Ви можете скопіювати діагностичний звіт нижче або відкрити звернення на GitHub, щоб допомогти виправити проблему.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Запустити GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Інструменти налагодження розробника</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Відкрити папку програми</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Перевірка діалогів і винятків</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Діагностика середовища виконання</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Тест вікна збою</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Тест вікна помилки</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Інструменти налагодження — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Швидке масове видалення непотрібних програм із мінімальною участю користувача, глибоким очищенням залишків, керуванням автозапуском і повною автоматизацією.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Репозиторій GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Сайт проєкту</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Ліцензія та подяки</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Відкрити ліцензію</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Про Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Копіювати</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Шаблон (натисніть токен нижче, щоб вставити)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Попередній перегляд</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Розширене копіювання</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Доступні токени</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Виберіть токен поля для вставки...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Інтерпретувати escape-послідовності (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Все одно видалити</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Не вдалося створити резервну копію для {0} залишкових елементів. Все одно продовжити видалення?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Помилка резервного копіювання</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Зберегти й видалити</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Видалити одразу</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Створити стиснену резервну копію NTFS для вибраних залишків перед видаленням?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Створити резервну копію залишків?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Помилка</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Копіювати звіт</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Сталася необроблена помилка</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Повідомити на GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Неочікувана помилка</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Видалити записи</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Буде видалено лише записи деінсталятора в реєстрі для {0} ел. без запуску самих деінсталяторів. Продовжити?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Видалити записи реєстру?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Форми зворотного зв’язку відкриваються у браузері за замовчуванням. На GitHub ви можете повідомляти про помилки, пропонувати функції або надсилати складні випадки видалення.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Подобається Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Більше не нагадувати про відгук</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Відкрити форму</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Надіслати відгук</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Негативні ознаки:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(немає)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Позитивні ознаки:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Початкова оцінка достовірності: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Аналіз достовірності залишку</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Загальна оцінка достовірності: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Залишити схованими</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Елементи з низькою достовірністю частіше є хибними спрацьовуваннями або належать іншим встановленим програмам. Уважно перевіряйте кожен елемент перед видаленням.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Показати всі</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Показати сумнівні залишки?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Оновлений інтерфейс Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Нотатки до випуску</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Що нового у Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Очистити</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Введіть власну нотатку для вибраних програм...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Редагувати нотатку</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Відкрити {0} папок?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Відкрити папки</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Відкрити {0} розташувань?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Відкрити розташування</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} (елементів: {1})</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Відкрити всі</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Відкрити {0} вебсторінок у браузері?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Відкрити вебсторінки</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Закрити коректно</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Завершити примусово</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Закрийте запущені програми перед продовженням</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Виявлено запущені процеси</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Виключити</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Залишити</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Вибрано захищених програм: {0}. Видалення захищених системних елементів може призвести до нестабільної роботи.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Вибрано захищені програми</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Не вдалося відкрити розділ у Редакторі реєстру.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Редактор реєстру</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Скинути всі налаштування до стандартних значень?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Скидання налаштувань</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Створити точку</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Створити точку відновлення Windows перед видаленням {0} програм?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Створити точку відновлення?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Все одно продовжити</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Не вдалося створити точку відновлення системи. Продовжити видалення без неї?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Помилка створення точки відновлення</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>Тихих деінсталяторів із помилкою або неповним завершенням: {0}. Повторити їх запуск в інтерактивному (звичайному) режимі?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Повторити</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Повторити невдалі тихі видалення?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Видалення завершено. Виконати пошук залишкових файлів, папок і розділів реєстру?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Шукати залишки</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Шукати залишки?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Видалити FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Ви впевнені, що хочете видалити сам Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Видалити Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Перервати</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Не переривати</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Зупинити поточну чергу видалення? Вже запущеним інсталяторам може знадобитися завершити роботу.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Перервати чергу видалення?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Зберегти зміни у поточному списку видалення перед поверненням до базової фільтрації?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Незбережені зміни</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Пізніше</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Доступна нова версія Fluent Uninstaller (v{0}). Відкрити сторінку завантаження?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Завантажити</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Доступне оновлення</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Усі решта деінсталяторів у черзі виконуються тихо або автоматично. Ви можете спокійно відійти від ПК до завершення.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Можна відійти від ПК</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Правило виключення</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Включити всі</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Правило включення</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Втрачені програми</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Захищені програми</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Видавець: Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Програми Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Системні компоненти</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Твіки</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Оновлення</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Компоненти Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Усе готово!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Теми, акцентні кольори, матеріали Mica/Acrylic і джерела сканування можна будь-коли змінити в Налаштуваннях.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Виберіть мову інтерфейсу (підтримується 22 мови)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Вихід</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Майстер початкового налаштування</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Довідка</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Більше налаштувань</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Відкрити вікно налаштувань після закриття майстра</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Виберіть бажану мову інтерфейсу для початку роботи.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Ласкаво просимо до Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Налаштуйте відображення та спосіб вибору встановлених програм.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Вигляд списку програм</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Керуйте відображенням важливих системних записів і програм Microsoft.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Безпека та захищені елементи</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Налаштуйте фонову перевірку сертифікатів, пошук втрачених програм і програм Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Виявлення та перевірка</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Усі мережеві функції є добровільними та вимкнені за замовчуванням.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Приватність і мережеві функції</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Будь-який параметр можна змінити пізніше в Налаштуваннях.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Готово до роботи</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Сторінка {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Приватність понад усе</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Усі мережеві функції нижче є необов’язковими та вимкнені за замовчуванням, доки ви їх не увімкнете.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Показувати прапорці біля програм для множинного вибору</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Автоматично перевіряти наявність нових версій FU</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Виявляти незареєстровані та втрачені папки програм</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Групувати програми за стовпцем сортування</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Приховувати програми від Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Підсвічувати статус програм смисловими кольорами</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Надсилати анонімну статистику використання</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Показувати захищені програми у списку</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Включати програми Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Показувати приховані системні компоненти Windows</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Перевіряти цифрові сертифікати у фоновому режимі</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Перевіряти пошкоджені або недійсні записи видалення</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Показувати інтерактивну карту диска (TreeMap) унизу</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller допомагає чисто видаляти програми пакетами, знаходити залишкові файли, керувати автозапуском і автоматизувати тихі деінсталятори.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Ласкаво просимо до Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Усі, включно з поганими</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Немає доступу до цього шляху — виберіть інший. Якщо увімкнено захист папок, вимкніть його або додайте FU до винятків.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Доступ до резервної копії заборонено</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Деталі достовірності</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>Успішно видалено елементів: {0}.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Не вдалося видалити елементів: {0}:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Підсумок очищення залишків</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>Заблокованих елементів: {0}. Їх не вдалося видалити одразу, тому видалення заплановано після наступного перезавантаження Windows.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Експорт списку...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Добрі й вище (рекомендовано)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Очищення залишкових даних</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Приховати елементи з низькою достовірністю</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Приховати з низькою достовірністю ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Відкрити розташування</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Сумнівні й вище</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Видалити вибрані</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Вибір за достовірністю</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Пропустити / Скасувати</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>Вибрано: {0} / показано: {1}</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Зняти всі позначки</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Лише дуже добрі</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Чому?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Видалення залишків — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Недійсний / відсутній деінсталятор</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Програма Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Палітра для людей із порушенням кольоросприйняття</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Стандартна семантична палітра Fluent</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Легенда підсвічування програм</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Незареєстрована / втрачена програма</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Неперевірений сертифікат</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Перевірений сертифікат</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Компонент Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Вибір видимих стовпців</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Сканування встановлених програм...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Усі властивості</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Метод порівняння</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Змінити тему (Системна / Світла / Темна)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Інвертувати збіги</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Параметри пошуку</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Параметри порівняння для пошуку</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Пошук програм (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Налаштування (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Цільова властивість</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Розширені операції</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Основні операції</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Файл</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Вихід</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Експорт пакетного скрипта видалення (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Експорт скрипта програм Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Експорт вибраного (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Відкрити список .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Оновити список програм</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Фільтрація</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Перейти до пошуку</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Набір: Розширені програми</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Набір: Автозапуск</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Набір: Основні програми</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Набір: Веббраузери</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Набір: Усе</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Набір: Недійсні записи</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Набір: Програми Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Набір: Системні компоненти</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Набір: Твіки</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Набір: Незареєстровані / втрачені</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Набір: Оновлення Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Набір: Компоненти Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Перейти до розширеної фільтрації (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Довідка</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Про Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Перевірити оновлення</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Інструменти налагодження розробника...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Надіслати відгук...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Повторити майстер першого запуску...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Відкрити посібник (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Скинути всі налаштування...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Видалити Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Додати до розширеного фільтра</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Розширене копіювання...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Зберегти розділ реєстру...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Повна інформація</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Назви програм</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Шляхи в реєстрі</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Копіювати в буфер обміну</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Рядки видалення</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Видалити запис реєстру</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Вимкнути автозапуск</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Редагувати нотатку...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Виключити вибрані</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Включити вибрані</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Видалити вручну (без деінсталятора)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Видалити вручну</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Змінити / Відновити</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI: Встановити / Змінити</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Режими видалення MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>Тихе видалення MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>Видалення MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>Видалення MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Відкрити папку встановлення</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Відкрити джерело встановлення</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Відкрити в Редакторі реєстру</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Відкрити папку деінсталятора</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Відкрити вебсайт (URL «Про програму»)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Відкрити вебсайт</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Властивості</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Видалити тихо</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Перейменувати запис</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Запустити файл</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Шукати в інтернеті</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Стати власником папки встановлення</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Видалити</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Інструменти</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Очистити Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Створити точку відновлення системи</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Очищення диска</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Встановити .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Відкрити «Програми та засоби»</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Налаштування...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Менеджер автозапуску...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Відкрити «Відновлення системи»</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Знайти програму за вікном або файлом...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Засіб усунення неполадок видалення Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Видалити з папки...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Вигляд</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Вигляд і теми...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Режим вибору прапорцями</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Легенда кольорів...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Вибір стовпців...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Групувати за стовпцем</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Показати бічну панель фільтрів</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Показати рядок стану</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Показати панель команд</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Показати TreeMap</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Скасувати сон</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Налаштування паралельності</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Видалення програм</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Видалити вручну</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Відкрити папку</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Заборонити сон і вимкнення</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Запустити з інтерфейсом</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>ПК незабаром перейде в режим сну</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Триває масове видалення програм.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Перевести ПК у сон після завершення (відлік 30 с)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Запуск...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Завершити</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Можна відійти від ПК</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Видалення програм — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Скрипт-твік</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Програма:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Копіювати вкладку</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Немає доступних властивостей.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Експорт у текст...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Властивості програми</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(За замовчуванням)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>Вибрано: {0}</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Сертифікат</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Про файл</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Огляд</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Реєстр</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Без назви)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Властивості програми — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Акцентний колір</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Синхронізація із системним акцентом Windows або вибір власного кольору Fluent із миттєвим оновленням 7-відтінкової палітри.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (базовий)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Додати папку...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Кеші, приватність і додатково</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Кеш відомостей про програми очищено.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Тема програми</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Дотримуватися системної теми Windows або використовувати світлу / темну тему.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Автозавантаження списку Default.bcul</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Автоматично завантажувати Default.bcul під час запуску, якщо файл існує.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Папка резервних копій залишків</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Папка для зберігання стиснених резервних копій залишкових даних.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Запитувати щоразу</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Резервна копія залишків перед видаленням</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Створювати резервні копії зі стисненням NTFS перед видаленням файлів і ключів реєстру.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Кешувати відомості про програми</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Прискорює повторне сканування завдяки кешуванню метаданих.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Кешувати цифрові сертифікати</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Зберігати перевірені підписи Authenticode у CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Кеш очищено</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Кеш перевірки сертифікатів очищено.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Перевіряти оновлення під час запуску</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Повідомляти про появу нового випуску на GitHub.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Очистити кеш</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Палітра для дальтоніків</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Використовувати контрастні семантичні кольори для статусів програм і плиток TreeMap.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Паралельне видалення</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Запускати кілька незалежних деінсталяторів одночасно для економії часу.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Власний</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Вибір довільного кольору</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Точне налаштування відтінку, насиченості та яскравості з попереднім переглядом.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Власні папки програм (по одній на рядок)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Власний Hex-код і палітра з 7 відтінків</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Введіть #RRGGBB або виберіть колір нижче для побудови базового, світлих (1–3) і темних (1–3) відтінків.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Темна</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Режим налагодження розробника</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Показувати значок діагностики в заголовку вікна та меню інструментів налагодження.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Вимкнути вбудований захист</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Дозволити видалення захищених системних елементів (використовуйте вкрай обережно).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Мова інтерфейсу</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Виберіть одну з 22 мов перекладу спільноти або використовуйте мову системи Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Дія при подвійному клацанні</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Дія, що виконується при подвійному клацанні по рядку програми.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Нічого не робити</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Відкрити властивості</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Почати видалення</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Увімкнути зовнішні команди</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Автоматично виконувати власні команди оболонки до та після масового видалення.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Зовнішні команди до і після видалення</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Набори акцентів Fluent</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Натисніть будь-який зразок кольору для миттєвого застосування.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Автовизначення папок програм</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Автоматично знаходити папки Program Files на локальних дисках.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Сканувати знімні диски</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Включати USB та інші знімні диски під час пошуку папок.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Як у системі</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Дотримуватися системного акценту</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Автоматично синхронізувати акцентні кольори з налаштуваннями персоналізації Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Розумне сортування деінсталяторів</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Упорядковувати чергу видалення для коректного запуску залежних і тихих деінсталяторів.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Мову інтерфейсу негайно оновлено.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Мову змінено</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Світла</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Макс. паралельних деінсталяторів</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Максимальна кількість деінсталяторів, що можуть працювати одночасно.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Кеш і додатково</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Вигляд</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Поведінка та запити</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Зовнішні команди</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Джерела та папки</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Видалення й паралельність</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Лише один інтерактивний деінсталятор одночасно</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Запускати по одному майстру видалення за раз, поки тихі деінсталятори працюють паралельно.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Відкрити палітру</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Команди після видалення (по одній на рядок)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Команди до видалення (по одній на рядок)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Заборонити сон і вимкнення</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Не давати ПК заснути, поки триває черга видалення.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Автозавершення завислих тихих деінсталяторів</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Примусово завершувати тихі деінсталятори, що не відповідають, після тайм-ауту.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Автоматизувати нетихі деінсталятори</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Використовувати рушій UninstallerAutomatizer UIA3 для проходження стандартних майстрів видалення.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Режим служби автоматизатора</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Залишати процес UninstallerAutomatizer активним між послідовними автоматичними видаленнями.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Повторювати невдалі тихі видалення вручну</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Пропонувати повторний запуск невдалих тихих деінсталяторів із видимим вікном.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Скинути всі налаштування</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Відновити всі параметри, фільтри та оформлення до заводських значень.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Скинути всі налаштування Fluent Uninstaller до стандартних значень?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Скидання налаштувань</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Скинути за замовчуванням</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Точки відновлення системи</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Створювати точку відновлення Windows перед видаленням програм.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Пакети Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Виявляти програми, встановлені через Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Пошук незареєстрованих програм на дисках</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Виявляти портативні та втрачені папки програм.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Шукати залишки після видалення</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Автоматично шукати залишкові файли та записи реєстру.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Програми Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Виявляти програми з бібліотеки Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Деінсталятори з реєстру Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Стандартні ключі видалення Win32/MSI у реєстрі.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Пакети Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Виявляти програми, встановлені через Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Ігри та інструменти Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Виявляти інсталяції з бібліотек Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Програми Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Встановлені пакети UWP та Store.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Джерела сканування та папки</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Компоненти Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Включати додаткові компоненти Windows (повільніше сканування).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Оновлення Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Включати встановлені оновлення Windows (повільніше сканування).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Анонімна статистика використання</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Вимкнено за замовчуванням. Надсилає анонімну статистику версій і функцій.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Режим симуляції (пробний запуск)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Перевірка сценаріїв без реального видалення програм або залишків.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Матеріал фону вікна</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Миттєве перемикання між Mica, Mica Alt, Acrylic і Thin Acrylic у Windows 11 для всіх відкритих вікон.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Налаштування — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Виключити</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Включити</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Розширений</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Розширений фільтр (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Базовий</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Порівняння</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Видал. станд.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Шукати биті записи</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Виключити збіги</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Фільтри</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Групувати за стовпцем</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Приховати програми Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Підсвічувати особливі рядки</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Інвертувати порівняння</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Список і перевірка</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Текст пошуку</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Відкрити</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Назва правила</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Зберегти</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Зберегти як</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Стандартний</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Показувати прапорці</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Незареєстровані / втрачені</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Захищені елементи</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Програми Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Системні компоненти</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Скрипти твіків</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Оновлення Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Компоненти Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Перейти до редактора розширених фільтрів .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Незбережений список *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Перевіряти сертифікати</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Фільтри видимості</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Доступ заборонено</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Усі</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Модулі браузерів</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Звичайний автозапуск</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Служби</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Планувальник завдань</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Копіювати</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Створити копію...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Цю дію неможливо скасувати. Спершу радимо вимкнути елемент або створити резервну копію.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Ви впевнені, що хочете назавжди видалити вибрані елементи автозапуску?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Видалення елементів автозапуску</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Експорт вибраного...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Менеджер автозапуску</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Завантаження елементів автозапуску...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Перенести в реєстр</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Відкрити файл</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Відкрити розташування</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Пошук елементів автозапуску, команд або шляхів...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>Показано елементів автозапуску: {0}</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Вимкнено</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Увімкнено</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Для всіх користувачів</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Менеджер автозапуску — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Скинути фільтри</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Скинути сортування</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Копіювати</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Копіювати із заголовками</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Зняти виділення</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Експорт у CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Експорт вибраного в CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Вставити</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Вибрати все</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Розгрупувати все</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Вибрати файл...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Вибрати папку...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Перетягніть виконувані файли, ярлики або папки встановлення прямо в це вікно (із підтримкою UIPI у режимі адміністратора) або виберіть нижче.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Виберіть або перетягніть файли / папки</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Знайти програми</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Пошук програми за вікном або файлом</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Натисніть кнопку вибору цілі, потім наведіть і клацніть по вікну потрібної програми (Esc — скасувати).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Вибрати відкрите вікно</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Вибрані шляхи</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Вибір вікна / файлу — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Легенда</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Стовпці...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Інвертувати</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Вручну</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Властивості</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Тихе видалення</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Оновити</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Вибрати все</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Зняти все</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Автозапуск</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Вибрати вікно</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Видалити</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Видалити вибрані</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Універсальний деінсталятор</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Виберіть файли та папки для видалення</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Універсальний деінсталятор — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Почати видалення</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Паралельність і живлення</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Запускати кілька деінсталяторів одночасно</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Майстер завдання видалення</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Максимум одночасних деінсталяторів</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Додаткові пов’язані програми не виявлено. Можна перейти до наступного кроку.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Немає запущених процесів, що блокують вибрані програми. Можна безпечно продовжувати.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Дозволяти лише один інтерактивний деінсталятор за раз</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Заборонити сон і вимкнення ПК під час видалення</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Файли, зайняті запущеними процесами</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Перевірте чергу видалення нижче. Програми впорядковано за допомогою розумного евристичного сортування FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Тихий режим і автоматизація</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Автоматизувати нетихі деінсталятори (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Одноразово повторити невдалі тихі видалення інтерактивно</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Оновити список процесів</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Знайдено пов’язані програми</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Пов’язано з: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Пошук запущених процесів...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Симулювати видалення (безпечний пробний запуск)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Жодні реальні програми чи файли не будуть змінені або видалені.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Увімкнено режим симуляції</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Симуляція</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>За бажанням додайте пов’язані програми, виявлені разом із вибраними.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Пов’язані програми</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Перевірте елементи для видалення та порядок їх виконання.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Підтвердження програм</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Закрийте програми, що блокують файли, перед видаленням.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Запущені процеси</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Налаштуйте паралельність, повтор тихих видалень, автоматизацію та симуляцію.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Параметри видалення</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Ретельно перевірте всі деталі перед початком видалення.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Фінальна перевірка</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Крок {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Програми</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Паралельне видалення</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Зайняті файли</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Інше</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Тихий режим</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Точка відновлення системи</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Орієнтовний загальний розмір</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Майстер видалення — Fluent Uninstaller</value></data>
+</root>

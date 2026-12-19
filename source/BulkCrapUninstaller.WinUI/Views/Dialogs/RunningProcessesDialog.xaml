@@ -1,0 +1,80 @@
+<ContentDialog
+    x:Class="BulkCrapUninstaller.WinUI.Views.Dialogs.RunningProcessesDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Running Processes Detected"
+    PrimaryButtonText="Continue"
+    SecondaryButtonText="Close All Gracefully"
+    CloseButtonText="Cancel"
+    DefaultButton="Primary"
+    SecondaryButtonClick="ContentDialog_SecondaryButtonClick">
+
+    <Grid RowSpacing="12" MinWidth="500" MaxWidth="620" MinHeight="260">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <InfoBar
+            x:Name="StatusInfoBar"
+            IsOpen="True"
+            IsClosable="False"
+            Severity="Warning"
+            Title="Close running applications before proceeding"
+            Message="These processes are currently using files belonging to the target application(s)." />
+
+        <ListView
+            x:Name="ProcessListView"
+            Grid.Row="1"
+            SelectionMode="Single"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="1"
+            CornerRadius="6"
+            MaxHeight="240">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnSpacing="12" Padding="4,6">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Spacing="2">
+                            <TextBlock Text="{Binding ProcessName}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                            <TextBlock
+                                Text="{Binding MainWindowTitle}"
+                                Style="{StaticResource CaptionTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                TextTrimming="CharacterEllipsis" />
+                            <TextBlock
+                                Text="{Binding ExecutablePath}"
+                                Style="{StaticResource CaptionTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorTertiaryBrush}"
+                                TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                            <TextBlock
+                                Text="{Binding ProcessId}"
+                                Style="{StaticResource CaptionTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                VerticalAlignment="Center" />
+                            <Button
+                                Content="Close"
+                                Tag="{Binding ProcessId}"
+                                Click="CloseOne_Click" />
+                            <Button
+                                Content="Kill"
+                                Tag="{Binding ProcessId}"
+                                Click="KillOne_Click" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
+            <Button Content="Refresh" Click="Refresh_Click" />
+            <Button Content="Force Kill All" Click="KillAll_Click" />
+        </StackPanel>
+    </Grid>
+</ContentDialog>

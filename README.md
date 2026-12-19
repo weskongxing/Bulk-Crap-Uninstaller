@@ -1,68 +1,94 @@
-[![Donate](https://img.shields.io/badge/donate-paypal-brightgreen.svg)](http://klocmansoftware.weebly.com/donate.html)
-[![GitHub release](https://img.shields.io/github/release/klocman/Bulk-Crap-Uninstaller.svg)](https://github.com/Klocman/Bulk-Crap-Uninstaller/releases)
-[![license](https://img.shields.io/github/license/klocman/Bulk-Crap-Uninstaller.svg)](https://github.com/Klocman/Bulk-Crap-Uninstaller/blob/master/Licence.txt)
+[![GitHub release](https://img.shields.io/github/release/weskongxing/Bulk-Crap-Uninstaller.svg)](https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases)
+[![CI](https://github.com/weskongxing/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml/badge.svg)](https://github.com/weskongxing/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](Licence.txt)
 
-### [:warning: Looking for maintainers :warning:](https://github.com/Klocman/Bulk-Crap-Uninstaller/discussions/289)
+# Fluent Uninstaller (FU) v0.6.0
 
-# Bulk Crap Uninstaller
-Bulk Crap Uninstaller (or BCUninstaller) is a free (as in speech) program uninstaller. It excels at removing large amounts of applications with minimal user input. It can clean up leftovers, detect orphaned applications, run uninstallers according to premade lists, and much more! Even though BCU was made with IT pros in mind, it can be used by anyone with a basic understanding of how applications are installed/uninstalled in Windows.
+**Fluent Uninstaller (FU)** is a free, open-source Windows bulk program uninstaller built with **WinUI 3** and the **Microsoft Windows 11 Fluent Design System**. It is designed for removing large numbers of applications cleanly with minimal manual effort — detecting orphaned/unregistered programs, automating uninstaller queues, cleaning up leftover files and registry entries, and managing Windows startup items in a native Fluent interface.
 
-BCU is fully compatible with Windows Store Apps, Steam, Windows Features and has special support for many uninstalling systems (NSIS, InnoSetup, Msiexec, and many other). Check below for a full list of functions.
+Fluent Uninstaller is an independent WinUI 3 project licensed under the **Apache License 2.0** (`Licence.txt` / `NOTICE`), free for both personal and commercial use.
 
-Bulk Crap Uninstaller is licensed under Apache 2.0 open source license, and can be used in both private and commercial settings for free and with no obligations, as long as no conditions of the license are broken.
+- **Repository & Homepage**: [github.com/weskongxing/Bulk-Crap-Uninstaller](https://github.com/weskongxing/Bulk-Crap-Uninstaller)
+- **Releases**: [GitHub Releases](https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases)
+- **Issues & Feedback**: [Open an Issue](https://github.com/weskongxing/Bulk-Crap-Uninstaller/issues/new)
 
-[Visit the official homepage](https://www.bcuninstaller.com/) to see the full list of quirks and features!
+---
 
-[Read the online documentation](https://htmlpreview.github.io/?https://github.com/Klocman/Bulk-Crap-Uninstaller/blob/master/doc/BCU_manual.html) if you have any questions or issues (the help file included with all releases). If you didn't find an answer to your question, feel free to [open a new issue](https://github.com/Klocman/Bulk-Crap-Uninstaller/issues/new).
+## Key Features
+
+- **Native Windows 11 Fluent Design (WinUI 3 / Windows App SDK 1.8)**
+  - Custom integrated TitleBar, Segoe UI Variable typography, and Segoe Fluent Icons.
+  - Real-time appearance customization without restart: **Theme** (`System` / `Light` / `Dark`), **Accent Color** (follow Windows system accent or custom Fluent palette + full ColorPicker), **4 Window Backdrop Materials** (`Mica`, `Mica Alt`, `Acrylic`, `Thin Acrylic`), and **Colorblind-friendly** semantic row colors.
+  - Pure .NET 8 + WinUI 3 codebase with **zero WinForms** (`System.Windows.Forms`) or legacy UI dependencies.
+- **Broad Application Detection**
+  - Standard Win32 / MSI / NSIS / Inno Setup / InstallShield uninstallers, Microsoft Store (UWP/AppX) apps, Steam games, Oculus apps, Windows Features, Windows Updates, Scoop apps, Script Tweaks, and unregistered/orphaned install folders.
+  - Background digital-signature verification with local certificate caching.
+- **Powerful Bulk Uninstallation & Leftover Cleanup**
+  - Guided 5-step Uninstall Wizard (related applications, queue review & intelligent ordering, running-process monitor, concurrency & automation options, final confirmation).
+  - Quiet/automated uninstallation with failed-silent fallback retry, sleep prevention, pre/post commands, and System Restore point creation.
+  - Confidence-scored leftover scanner with NTFS-compressed backup before deletion and SYSTEM/read-only folder removal support.
+- **Built-in System Utilities & Automation**
+  - **Startup Manager** (also launchable standalone via `FluentUninstaller.exe /sm`).
+  - **Window & File Targeter** (drag crosshair onto any window or pick files/folders to locate and uninstall the owning app).
+  - Interactive **TreeMap** disk-usage view, **Basic & Advanced `.bcul` filters**, multi-app **Properties Inspector**, and export to `.bat`, `.ps1`, XML, JSON, or CSV.
+  - Headless CLI (`BCU-console.exe`) for scripted listing and uninstallation.
+  - **22 languages** consolidated under `source/Languages/`.
+
+---
 
 ## Download
-You can get the latest version from the releases page. Alternatively you can download it from one of these hosts:
-- [Download from dAppCDN](https://dappcdn.com/download/utilities/bulk-crap-uninstaller)
-- [Download from SourceForge](https://sourceforge.net/projects/bulk-crap-uninstaller/)
-- [Download from FossHub](https://www.fosshub.com/Bulk-Crap-Uninstaller.html)
 
-#### What are the different variants?
-- Setup - Installs BCU as a normal application. If your system is missing the required .NET runtime, it is automatically installed as well.
-- Portable - Self-contained version that does not require the .NET runtime to run. It includes a runtime which is why the file size is so large.
-- net - Stand-alone portable version that requires the .NET runtime to be installed. Much smaller file size than the full Portable version.
+Get the latest release from the [GitHub Releases page](https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases), or grab recent build artifacts from [GitHub Actions](https://github.com/weskongxing/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml).
 
-#### Nightly builds
-If you want to get the latest features and fixes as soon as they are available, you can download a nightly build from the [actions page](https://github.com/Klocman/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml).
+### Release Variants (`x64` & `ARM64`)
 
-## System requirements
-#### BCUninstaller v6
-- Earliest supported OS: Windows 10 (may work on Windows 7)
-- Requirements: .NET 8 desktop runtime (not needed for portable)
+- **Setup**: Installs Fluent Uninstaller as a standard Windows application (or extracts in Portable mode).
+- **Portable (Self-Contained)**: Stand-alone archive bundling both the .NET 8 Runtime and Windows App Runtime 1.8 (`WindowsAppSDKSelfContained=true`) — no runtime prerequisites needed.
+- **Framework-Dependent**: Compact stand-alone archive requiring the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) and [Windows App Runtime 1.8](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) installed on the system.
 
-To get this version download the latest release from the links below.
+---
 
-_*Note: Since none of the supported systems have x86 versions, v6 releases no longer include an x86 build. If you need one you can still compile it yourself, or you can use the AnyCPU build instead._
+## System Requirements
 
-#### BCUninstaller v5
-- Earliest supported OS: Windows 7 SP1 with all Platform Updates (KB2670838, KB2533623, etc.)
-- Requirements: .NET 6 desktop runtime (not needed for portable)
+- **Operating System**: Windows 10 version 2004 (build 19041) or later, or Windows 11.
+- **Architecture**: `x64` or `ARM64`.
+- **Privileges**: Administrator privileges (UAC) are required for full uninstallation, registry inspection, and leftover cleanup.
+- **Runtime** *(Framework-Dependent variant only)*: .NET 8 Desktop Runtime + Windows App Runtime 1.8.
 
-If you get a DLL error on startup then try running Windows Update. If you get a framework error, install .NET6 either manually or through Windows Update.
+---
 
-To get this version download the [latest available 5.x release](https://github.com/Klocman/Bulk-Crap-Uninstaller/releases/tag/v5.9).
+## Building from Source
 
-_*Note: The Portable version does not require the .NET6 runtime to be installed, since it is included (that's why the portable version is so large)._
+### Prerequisites
 
-#### BCUninstaller v1 - v4
-- Earliest supported OS: Windows XP (XP support may be dodgy in later releases)
-- Requirements: .Net Framework 4.5 (some versions can run on .Net Framework 3.5 with reduced functionality)
+- Visual Studio 2022 (17.x+) or Visual Studio Build Tools with:
+  - **.NET 8 SDK**
+  - **Windows 11 SDK (`10.0.26100.0`)**
+  - **MSBuild** (Visual Studio MSBuild is required because `UninstallTools.csproj` includes `<COMReference Include="Scripting">`)
+  - **C++ Desktop / MFC** workload *(optional, only needed to compile the Win32 `BCU-launcher` stub)*
+- [Inno Setup 6.4+](https://jrsoftware.org/isinfo.php) *(optional, for building the installer from `installer/BcuSetup.iss`)*
 
-Make sure you have .Net Framework 4.5 installed with all available updates for your system (it is not installed on XP by default).
+### Build & Test Commands
 
-To get this version compile the [legacy 4.x branch](https://github.com/Klocman/Bulk-Crap-Uninstaller/tree/legacy-4.x) or download the [latest available 4.x release](https://github.com/Klocman/Bulk-Crap-Uninstaller/releases/tag/v4.16).
+```powershell
+# Restore & build the full x64 Release solution using Visual Studio MSBuild
+msbuild source\BulkCrapUninstaller.sln /restore /t:Build /m /p:Configuration=Release /p:Platform=x64 /verbosity:minimal
 
-## How can I help?
-Please check the [contribution](CONTRIBUTING.md) notes!
+# Build and run the automated test suite
+msbuild source\BulkCrapUninstallerTests\BulkCrapUninstallerTests.csproj /t:Build /m /p:Configuration=Release /p:Platform=x64 /verbosity:minimal
+dotnet test source\BulkCrapUninstallerTests\BulkCrapUninstallerTests.csproj -c Release -p:Platform=x64 --no-build
+```
 
-## Compiling
-Development is done on Visual Studio 2022. The solution should just load and build without doing anything extra, provided necessary VS features are installed.
-The installer is compiled with InnoSetup v6.4. To make a release you have to first run the `publish.bat` script.
+To publish both **Portable (Self-Contained)** and **Framework-Dependent** `win-x64` & `win-arm64` bundles, run:
 
-## Screenshots
-![preview](../gh-pages/assets/1.png)
-![preview](../gh-pages/assets/4.png)
+```cmd
+publish.bat
+```
+
+---
+
+## License & Acknowledgments
+
+Fluent Uninstaller is licensed under the **Apache License 2.0** — see [Licence.txt](Licence.txt) and [NOTICE](NOTICE) for full terms and third-party attributions.
+
+The pure .NET uninstallation, detection, and leftover-scanning backend engines are derived from the Apache 2.0 open-source **Bulk Crap Uninstaller** project; Fluent Uninstaller is maintained independently as a modernized WinUI 3 Fluent Design application.

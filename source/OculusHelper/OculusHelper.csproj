@@ -4,6 +4,7 @@
 
 		<AssemblyTitle>Utility for discovering and uninstalling games and apps installed through Oculus Store</AssemblyTitle>
 
+		<ApplicationIcon>..\BulkCrapUninstaller.Application\Assets\logo.ico</ApplicationIcon>
 		<StartupObject>OculusHelper.Program</StartupObject>
 	</PropertyGroup>
 

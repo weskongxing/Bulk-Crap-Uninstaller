@@ -1,0 +1,2089 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Acerca do Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Versão do programa</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Elementos activos usados</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Informação do Programador</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Translators</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Arquitectura: </value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Criador</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Direitos de Autor</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Está instalado: </value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Versão: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>É 64bit: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Ícones de Modern UI</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Página web oficial </value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Pacote de Gestão do Programador de Tarefas </value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Ajuda</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Cancelar saída</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Inserir...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Padrão</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Resultados</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Copiar a informação para a Área de Transferência</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Copiar tudo</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Abrir uma Lista de Desinstalação...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Salvar Lista de Desinstalação...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Adicionar os aplicativos selecionados como filtros</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Excluir padrão</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Abrir...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Salvar como...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Salvar como padrão</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Filtragem básica</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Inicie uma nova tarefa de desinstalação</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>COMEÇAR A DESINSTALAÇÃO</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Recuar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Confirme que é seguro desinstalar tudo o que é descrito abaixo</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Os arquivos ainda são a ser usados pelos processos em curso</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Criar um novo ponto de restauro</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>A desinstalação far-se-á em segundo plano</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>A desinstalação simultânea está activada</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Outros / Miscelânea</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Algumas aplicacões poderão ter de ser fechadas antes de serem desinstaladas.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Criar um ponto de restauro antes de desinstalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>Pode criar um ponto de restauro do sistema para o registo de backup, de algumas configurações e de arquivos. Recomenda-se criar um ponto de restauro antes de remover drivers e aplicativos importantes do sistema.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Alterar as configurações de desinstalação</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Certifique-se de que a seguinte informação está correcta antes de iniciar a desinstalação. Esta é a última oportunidade!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Aplicações para desinstalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Aviso: o restauro do sistema deve estar activo para que isto funcione!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Tamanho total estimado</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Aplicações relacionadas que possa querer desinstalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Relacionado</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Confirmação</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>A correr</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Configurações</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Final</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Limpar a cache</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Resultados da verificação do certificado de aplicativo da cache</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Informação em falta na cache recolhida </value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Cache em processamento</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>A cache pode reduzir em muito os tempos de pesquisa, mas se um aplicativo for modificado, a FU pode não notar as alterações (como, por exemplo, o tamanho).
+NOTA: Para que surta efeito, essas configurações podem exigir a reiniciação do FU.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Enviar comentário.</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Problemas com o GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Enviar comentário.</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Enviar comentário.</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Envie para GitHub (Necessita de uma conta)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Traduzir o FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Partilhe no Twitter</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Nunca mais mostrar esta janela.</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>
+105/5000
+Se teve um problema com o FU, ou se quiser sugerir um novo recurso, consulte estes links:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Problemas ou características em falta?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Quer ajudar?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Obrigado por usar o Fluent Uninstaller! </value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Se achou útil esta ferramenta gratuita de código aberto, por favor pondere arranjar um minuto para ajudar! Diga aos seus amigos, compartilhe-o nas redes sociais, envie comentários – tudo conta!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Enviar comentário</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>A carregar, por favor espere...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Link ou arquivo da aplicação...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Directório de Instalação</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Seleccione qualquer dos arquivos que pertencem à aplicação</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Inverter os resultados</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Propriedade do destino</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Método de comparação</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Filtrar o texto.</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Bem-vindo ao Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Sair do assistente</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Terminar a configuração</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Ver ajuda</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Mais configuirações</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Anterior</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Destacar desinstaladores certificadosHighlight certified uninstallers</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Seleccionar usando as caixas de selecção</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>
+Desactiva a protecção dos desinstaladores designados como "Protegidos".</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Apresentar os desinstaladores dispostos em grupos</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Destacar Desinstaladores inválidos</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Mostrar desinstaladores designados como "protegidos".</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Mostrar desinstaladores assinalados como "componentes do sistema"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Mostrar na lista as aplicações não registada</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Enviar automaticamente estatísticas anónimas de utilização.</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Procurar automaticamente por atualizações no arranque da aplicação.</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Pode obrigar o Fluent Uninstaller a usar uma localização específica se o idioma instalado por defeito for o incorreto. Será realizada uma reinicialização para aplicar o novo idioma.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Se estiver disposto a ajudar a traduzir o Fluent Uninstaller para o seu idioma, clique no link abaixo para entrar em contato comigo. Toda a ajuda é bem-vinda!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Idioma seleccionado</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Abrir o formulário de contacto</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Bem-vindo ao Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Este assistente permite-lhe fazer uma rápida ronda pelo programa e ajudá-lo-á a configurar a aplicação.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Os desinstaladores comprovados estão assinalados a verde, os não comprovados estão a azul.
+Aviso: A verificação pode levar bastante tempo.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Os desinstaladores podem ser reconhecidos por certificados emitidos pelas autoridades competentes. Se o certificado legitima a validação, o software não foi alterado e é credível.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Desinstaladores certificados</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Todos os desinstaladores encontrados no seu sistema estão na vista lista principal. Eis algumas maneiras de procurar esses dados:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Utilizar os filtros e pesquise por palavras-chave (em todas as colunas).</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Ordenar os desinstaladores em qualquer coluna. Reorganize livremente as colunas.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Agrupar desinstaladores similares.</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Exibição da lista de desinstalador.</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>
+Se bem que o Fluent Uninstaller possa ser utilizado como um desinstalador básico, a maior parte das suas funções são destinadas aos utilizadores experientes. Proceda com precaução!
+</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Os itens protegidos estão nomeados como "NoRemove (NãoRemover)", o que significa que o autor não quer que sejam removidos. Esta condição é muitas vezes imposta a grandes conjuntos de software para evitar que você desinstale partes individuais dele.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Isto permite-lhe desinstalar itens protegidos.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Desinstaladores protegidos</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>As aplicações denominadas como "Componentes do sistema" são invisíveis à maior parte dos gestores básicos de desinstalação. Esta indicação NÃO significa que a aplicação faça parte do sistema operativo.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Componentes do sistema</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Utilizadores experientes</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>O Fluent Uninstaller pode tentar ligar-se à internet, pelas seguintes razões::</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Para procurar actualizações do sistema</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Enviar relatórios de erros.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Para enviar estatísticas anónimas de utilização.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Sempre que ocorrer um erro, ser-lhe-á perguntado se deseja enviar um relatório. Poderá verificar se os dados estão a ser enviados em relatórios de erros e utilização examinando os arquivos XML no directório do Fluent Uninstaller. Os dados enviados não são participados a terceiros.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Acesso à rede</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Pode procurar manualmente por atualizações usando a barra de menu.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Enviando estas estatísticas está a contribuir para melhorar o Fluent Uninstaller.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Abra o formulário de contacto</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Abrir a homepage</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Agora pode começar a usar o Fluent Uninstaller. Se tiver alguma dúvida ou se quiser sugerir um novo recurso visite o link abaixo.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Pode ler o rol detalhado das alterações e inteirar-se mais acerca do meu software na página inicial.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>A instalação terminou</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Ao longo do tempo irá constatar que alguns aplicativos se recusarão a desinstalar ou que vão simplesmente desaparecer da maioria dos gestores de desinstalação.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>As aplicações não registada estão assinaladas a vermelho.
+Se o desinstalador original não for encontrado terá de usar a opção "Desinstalar manualmente" para os remover.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Sometimes whole applications can be left on your drive even after being uninstalled. This can also happen if only the uninstaller is removed.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Aplicação não registada</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Desinstaladores corrompidos</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>Em certos casos, alguns desinstaladores podem estar corrompidos, sendo impossível desinstalá-los. O Fluent Uninstaller pode remover essas entradas facilmente usando a opção "Desinstalar manualmente".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Desinstaladores corrompidos ou em falta</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Os desinstaladores inválidos estão assinalados a cinzento</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Remoção de vestígios residuais</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Suprimir a selecção</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exportar...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Ocultar itens duvidosos</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Copiar para a Área de Transferência</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Pormenores</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Exportar a lista de vestígios residuuais</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Lista de ficheiros e/ou de chaves de registo deixados após a desinstalação.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>A detecção destes resíduos é um processo complexo que pode provocar erros. Por esse motivo, são dados a todos os itens um nível de confiança e a decisão final fica a cargo do utilizador. Itens com avaliação de confiança bom ou muito bom são, geralmente, seguros para remover mas, ainda assim, verifique-os por duas vezes antes de se decidir.
+</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Nível de confiança</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Os itens seguintes aparentam ter ficado para trás pelos seus desinstaladores. Alguns desinstaladores falham na remoção de partes da aplicação, resultando numa ocupação da capacidade da unidade. Dito isto, a maioria destes itens são susceptíveis de serem configurações do aplicativo que ocupam pouco espaço e são inofensivos.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Percurso do item</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Confiança</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Nome do desinstalador</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Abrir</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Desinstalador invélido</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Legenda de cores</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Aplicação não registada</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>App do Windows Store</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Certificado não verificado</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Certificado verificado</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Funcionalidade do Windows</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Acerca do</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Avançado..</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Operações avançadas</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Operações básicas</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Filtragem avançada</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Verificar actualizações</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Limpar as pastas dos "Ficheiros do programa"...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Informação completa</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Copiar para a Área de Transferência...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Criar cópia de segurança do registo</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Criar &amp;cópia de segurança...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Criar um novo ponto de restauro</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir a &amp;janela de depuração</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Suprimir a entrada do registo</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Apagar a chave do registo</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Desactivar o arranque automático</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar a &amp;barra lateral de configurações</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar a barra de &amp;estado</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar a&amp;barra de ferramentas</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>S&amp;air</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Exportar as propriedades do desinstalador seleccionado</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Exportar a selecção...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ficheiro</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Informação completa</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Percurso completo do registo</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Código do produto / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Procurar</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ajuda</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Localização da&amp;instalação</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Abrir as listas de desinstalação</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>agina Web</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Desinstalar&amp;manualmente</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Desinstalar &amp;manualmente</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Instalar ou configurar (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Desinstalação em segundo plano(/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Desinstalar (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Desinstalar usando o MsiExec</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Acerca do URL</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Versão</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Código do produto</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Data da isntalação</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Localização da instalação</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Origem da instalação</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Protegido</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Comando da desinstalação em segundo plano</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Chave do registo</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Tamanho</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Inicialização</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Componente do sistema</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Comando de desinstalação</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Tipo de desinstalador</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Procuraron line</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir &amp;ajuda</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Abrir no&amp;explorador...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Abrir a chave no Regedit</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir "&amp;Programas e Funcionalidades"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir o Gestor da Inicialização</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir o "Sistema de Recuperação".</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>Abrir &amp;P</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Nome do programa</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Propriedades</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar &amp;propriedades</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Desinstalar em &amp;segundo plano</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Desinstalar em &amp;segundo plano</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Recarregar os desinstaladores</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Renomear...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Renomear...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Redefinir configurações</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Executar</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Procurar...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Configurações</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar a legenda das cores</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Localização da origem</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Iniciar o assistente de instalação</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Enviar comentário...</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Desinstalar através de janela, directório ou arquivo...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Recarregar desinstaladores</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Desinstalar em segundo plano</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Configurações</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Ajuda</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Propriedades</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Seleccionar tudo</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Inverter selecção</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Desmarcar tudo</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Desinstalar através de janela, directório ou arquivo...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Desinstalar</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Abrir em &amp;explorador...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Nome do programa</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Código do produto / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Percurso completo do registo</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Cadeia de desinstalação</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>Abrir &amp;Página Web</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Instalar e configurar (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;Desinstalar (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Desinstalar em segundo plano (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Localização da instalação</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;Localização da desinstalação</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;Localização da origem</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Copiar para a Área de Transferência</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Avançado...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ferramentas</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Desinstalar o Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Desinstalar</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Desinstalar do directório.</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Cadeia de desinstalação</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Desinstalar</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Desinstalar usando o &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Localização do desinstalador</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Usar o tema do sistema</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Visualizar</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mostrar actualizações</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ver app no Windows Store</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Nunca mais mostrar esta janela.</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Destacar os desinstaladores 
+certificados</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Destacar os desinstaladores 
+inválidos</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Ocultar se publicado pela Microsoft</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Mostrar itens protegidos</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Mostrar os componentes do sistema</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Mostrar aplicações não registada na lista.</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Mostrar as app do Windows Store</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Mostrar actualizações</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Seleccione usando as caixas 
+de selecção.</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Mostrar os itens em grupos</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Mostrar os recursos do Windows</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Configurações da lista de exibição</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Filtrando</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Propriedades</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Copiar para a Área de Transferência</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Salvar os dados num ficheiro</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Salvar num ficheiro...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Certificado</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Informação do desinstalador</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Visão geral</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Registo</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Esta é a lista de aplicativos que podem estar relacionados com os aplicativos que selecionou para desinstalar. Pode adicioná-los à lista de desinstalação, procedendo à sua verificação.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Certifique-se de que não desinstala software importante que ainda é necessário para que outras aplicações funcionem correctamente.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Juntar à tarefa</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Nome do correspondente desinstalador</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Relacionado com:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Configurações do Fluent Uninstaller </value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Fechar</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Carregamento automático no início da lista de desinstalação "Default.bcul".</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Permitir a execução de aplicações externas.</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Pedir para remover desinstaladores activos de uma tarefa em segundo plano.</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Nunca pedir comentários ou ajuda.</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Com base em regras pré-definidas</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Drives (detecta aplicativos não registados)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Registo (é recomendável deixá-lo activo)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Apps da Window Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Componentes do Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Actualização do Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Enviar estatísticas anónimas de utilização</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Mostra sempre que um determinado programa não é de confiança.</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Verificar actualizações no arranque.</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Procurar aplicativos em...</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Armazenamento de aplicativos para digitalizar</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Aplicações externas</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Caixas de mensagens</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Diversos</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Pastas de instalação dos programas</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Procurar lixo após a desinstalação</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>A aplicação terá de ser reiniciada para que a alteração do idioma tenha efeito.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Criar um ponto de restauro antes da desinstalação</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Linha de comando antes do início da desinstalação</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Linha de comando após o fim da desinstalação</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Pode especificar comandos que serão executados antes e após a desinstalação. Uma linha é igual a um comando e este será executado como se você usasse a caixa de diálogo "Executar ...".
+
+O FU vai esperar até que o comando actualmente em execução esteja concluído antes de executar o próximo.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Idioma da aplicação:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Pode especificar pastas personalizadas onde instalará as suas aplicações (por exemplo, D: \ Applicações). Essas pastas serão utilizadas pela FU para procurar restos da desinstalação, aplicações não registada e algumas coisas mais. Embora não seja necessário, uma lista dessas pastas vai permitir que o FU tenha um melhor desempenho.
+
+As pastas padrão Windows são sempre verificadas, não precisa de as incluir na lista.
+
+Utilize caminhos de diretório completos, um caminho por linha. Caminhos inválidos e diretórios inexistentes serão ignorados.
+</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>A detecção de recursos do Windows é feita pelo WMI e pode ser lenta ou mesmo falhar em alguns sistemas (geralmente indicando corrupção do sistema).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>A detecção das actualizações do Windows é feita pelo WUA, que é lento. Pode levar alguns minutos até estar concluído.</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Detecção</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Ferramentas externas</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Pastas</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Geral</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Diversos</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Gestor de inicialização</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exportar...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Refrescar</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Nome do programa</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Localização</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Comando</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Activado</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Mostrar tudo</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Mostrar as entradas de inicialização</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Mostrar as tarefas</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Mostrar as extensões do navegador</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Mostrar serviços</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Copiar para a área de transferência</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Criar &amp;cópia de segurança...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Suprimido</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Activado</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Exportar as entradas de inicialização...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Seleccionar uma pasta vazia para a cópia de segurança</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Lista de comandos que podem ser executados sem a intervgenção do utilizador</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mover para o registo</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Abrir a localização do executável</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Abrir a localização do link</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Executar o comando</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Executar para todos os utilizadores</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Destruir uma aplicação</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seleccione usando uma janela</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Selecionar usando a pasta de instalação ou os arquivos de programa</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Encontrar e desinstalar uma aplicação existente na base de uma das janelas, atalhos, o seu local de instalação ou arquivos .exe</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Nota: Certifique-se de que todos os arquivos seleccionados estão na pasta de instalação do aplicativo.
+
+Pode seleccionar uma pasta que contenha vários aplicativos para os desinstalar a todos.
+</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Classificação inteligente</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Esta é uma lista de aplicativos que serão desinstalados, do princípio ao fim. Se desmarcar o campo "Desinstalar", o aplicativo não será desinstalado. Se a desinstalação em segundo plano não estiver disponível para um item, não poderá ser verificada</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>A ordem inicial depende das configurações de desinstalação, mas pode ser alterada arrastando os itens. Nota: O FU pode alterar a ordem se a desinstalação simultânea estiver activada.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Desinstalar</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Local de desinstalação</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Nome do desinstalador</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Silencioso</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Condições</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Nome do filtro</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Incluir</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Excluir</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Editor de condição</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Condições de filtro</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Filtrar a lista</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Configurações do filtro</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Nome:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Tipo:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Carregar a Lista de Desinstalação...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Adicionar</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Adicionar</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Adicionar da lista...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Remover</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Remover</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Progresso da desinstalação</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Lista dos desinstaladores</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Estado...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>O conteúdo desta lista será desinstalado desde o topo à base.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Os desinstaladores selecionadas serão executados um de cada vez.
+Se o processo lhe parecer ter bloqueado, pode clicar no botão "Ignorar" para evitar de esperar pela sua conclusão. Isto pode acontecer se o desinstalador falhar ou iniciar um novo processo e não o fechar. </value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>segundo plano</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Abrir a localização da instalação</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Ajuda</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Desinstalar manualmente</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Propriedades</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Executar agora o desinstalador</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Configurações</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Passar à frente</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Concluir</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Eliminar automaticamente os desinstaladores de segunto plano bloqueados</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Ordenação inteligente do desinstalador </value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Correr automaticamente desinstaladores em simultâneo (se possível)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Só um desinstalador de primeiro plano de cada vez</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Descativar a protecção</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Criar os desinstaladores de segundo plano em falta, se possível</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Eliminar automaticamente se bloqueado à espera da intervenção do utilizador</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Desactivar a função anticonflito quando se correr manualmente os desinstaladores</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Criar um ponto de restauro antes de desinstalar</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Tentar de novo os desinstaladores de segundo plano fracassados</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Impedir o fecho/reinício do sistema</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Simulate uninstallation</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Desinstalação em segundo plano</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Configurações gerais</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Desinstalação simultânea</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Número máximo de desisnataldores em função:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Lista não guardada</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>A ligar ao motor de automatização...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Automatizador de Desinstalação</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Ocultar janelas</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Mostrar janelas</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>O clique automático da interface está a processar caixas de diálogo não silenciosas.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Automatizador de Desinstalação — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL de informações</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Certificado</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Nota personalizada</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Nome</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Versão</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Instalado em</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Localização da instalação</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Origem da instalação</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Integridade</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Arquitetura</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Protegida</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Editor</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Comando de desinstalação silenciosa</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Chave de registo</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Tamanho</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Arranque</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Componente do sistema</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Tipo de desinstalador</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Comando de desinstalação</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Abortar</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Tudo</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Sim, sempre</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Perguntar</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Anterior</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Procurar...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Limpar</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Fechar</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Continuar</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Copiar</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Depuração</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Desativar</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Ativar</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Exportar</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Concluir</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Terminar</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Nunca</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Seguinte</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Não</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Nenhum</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Aguarde...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Portátil</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Propriedades</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Pronto</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Atualizar</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Remover</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Retomar</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Executar</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Em execução</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Guardar</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Definições</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Simular</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Ignorar</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>A processar...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Sim</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Qualquer (inteligente)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Contém</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Termina com</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Igual a</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Expressão regular</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Começa por</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Copiado!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Pode copiar o relatório de diagnóstico abaixo ou abrir um problema no GitHub para que este erro seja corrigido.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Forçar GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Ferramentas de Depuração</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Abrir diretório da aplicação</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Testes de diálogos e exceções</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Diagnóstico em tempo de execução</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Testar diálogo de falha</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Testar diálogo de erro</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Ferramentas de Depuração — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Remova grandes quantidades de aplicações indesejadas rapidamente com intervenção mínima, limpeza profunda de resíduos, gestão de arranque e automatização completa.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Repositório GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Página do projeto</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Licença e agradecimentos</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Abrir licença</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Acerca do Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Copiar</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Padrão (clique num marcador abaixo para inserir)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Pré-visualização em tempo real</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Cópia avançada para a área de transferência</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Marcadores disponíveis</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Selecione um marcador de campo para inserir...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Interpretar sequências de escape (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Continuar</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Não foi possível efetuar cópia de segurança de {0} resíduo(s). Continuar a eliminar mesmo assim?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Algumas cópias de segurança falharam</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Guardar e eliminar</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Eliminar já</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Pretende criar uma cópia de segurança NTFS comprimida dos resíduos selecionados antes de os eliminar?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Guardar cópia de segurança dos resíduos?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Erro</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Copiar relatório</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Ocorreu um erro não tratado</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Reportar no GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Erro inesperado</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Eliminar chaves</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Isto remove apenas a entrada de registo do desinstalador de {0} item(ns) sem executar os respetivos desinstaladores. Continuar?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Eliminar entradas de registo?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Os formulários de comentários abrem diretamente no seu navegador predefinido. Pode reportar erros, sugerir funcionalidades ou enviar casos especiais de desinstaladores no GitHub.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Está a gostar do Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Não voltar a lembrar sobre comentários</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Abrir formulário</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Enviar comentários</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Sinais negativos:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(nenhum)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Sinais positivos:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Pontuação de confiança bruta: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Detalhes da confiança dos resíduos</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Pontuação total de confiança: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Manter ocultos</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Os itens de baixa confiança têm maior probabilidade de serem falsos positivos ou de pertencerem a outros programas instalados. Reveja cada item com cuidado antes de eliminar.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Mostrar itens</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Mostrar resíduos de baixa confiança?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Modernizado com Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Notas de versão</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Novidades no Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Limpar nota</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Introduza uma nota personalizada para a(s) aplicação(ões) selecionada(s)...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Editar nota personalizada</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Abrir {0} pasta(s)?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Abrir pastas</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Abrir {0} localização(ões)?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Abrir localizações</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} itens)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Abrir tudo</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Abrir {0} página(s) Web no navegador?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Abrir páginas Web</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Fechar normalmente</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Forçar fecho</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Feche as aplicações em execução antes de continuar</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Processos em execução detetados</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Excluir protegidas</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Manter protegidas</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Selecionou {0} aplicação(ões) protegida(s). Remover itens protegidos do sistema pode causar instabilidade.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Aplicações protegidas selecionadas</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Não foi possível abrir a chave no Editor de Registo.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Editor de Registo</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Repor todas as definições para os valores predefinidos?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Repor definições</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Criar ponto</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Pretende criar um Ponto de Restauro do Sistema do Windows antes de desinstalar {0} aplicação(ões)?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Criar Ponto de Restauro do Sistema?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Continuar</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Falha ao criar um Ponto de Restauro do Sistema. Pretende continuar a desinstalação mesmo assim?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Falha ao criar ponto de restauro</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} desinstalador(es) silencioso(s) falhou/falharam ou não terminou/terminaram corretamente. Pretende tentar novamente em modo interativo?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Tentar interativo</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Repetir desinstalações silenciosas falhadas?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Desinstalação concluída. Pretende procurar ficheiros, pastas e chaves de registo residuais?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Procurar resíduos</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Procurar resíduos?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Desinstalar FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Tem a certeza de que pretende desinstalar o próprio Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Desinstalar o Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Abortar fila</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Continuar</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Tem a certeza de que pretende parar a fila de desinstalação em curso? Os instaladores atualmente em execução poderão ainda ter de terminar.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Abortar fila de desinstalação?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Pretende guardar as alterações à lista de desinstalação atual antes de regressar à filtragem básica?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Alterações não guardadas</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Mais tarde</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Está disponível uma nova versão do Fluent Uninstaller (v{0}). Abrir a página de transferência?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Transferir</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Atualização disponível</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Todos os desinstaladores restantes na fila estão a decorrer de forma silenciosa ou automática. Pode ausentar-se do PC em segurança até terminarem.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Pode ausentar-se</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Regra de exclusão</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Incluir tudo</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Regra de inclusão</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Aplicações órfãs</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Aplicações protegidas</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Publicadas pela Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Aplicações da Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Componentes do sistema</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Ajustes</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Atualizações</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Funcionalidades do Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Tudo pronto!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Pode personalizar temas, cores de destaque, materiais Mica/Acrylic e origens de análise a qualquer momento nas Definições.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Escolher idioma de apresentação (22 idiomas suportados)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Sair</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Assistente de Configuração Inicial</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Ajuda</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Mais definições</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Abrir janela de Definições após fechar este assistente</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Escolha o seu idioma de apresentação preferido para começar.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Bem-vindo ao Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Personalize o modo como as aplicações instaladas são apresentadas e selecionadas.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Aspeto da lista de aplicações</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Controle se as entradas sensíveis do sistema e da Microsoft são mostradas.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Segurança e itens protegidos</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Configure a verificação de certificados em segundo plano, deteção de órfãos e aplicações da Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Deteção e verificação</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Todas as funcionalidades online são opcionais e estão desativadas por predefinição.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Privacidade e funcionalidades online</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Pode alterar qualquer preferência a qualquer momento nas Definições.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Pronto a utilizar</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Página {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Privacidade em primeiro lugar</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Todas as funcionalidades de rede abaixo são opcionais e estão desativadas por predefinição, a menos que as ative.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Mostrar caixas de verificação junto às aplicações para seleção múltipla</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Procurar novas versões do FU automaticamente</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Detetar pastas de aplicações não registadas / órfãs</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Agrupar aplicações pela coluna ordenada</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Ocultar aplicações publicadas pela Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Destacar o estado das aplicações com cores semânticas</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Enviar estatísticas anónimas de utilização</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Mostrar aplicações protegidas na lista</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Incluir aplicações da Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Mostrar componentes ocultos do sistema Windows</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Verificar certificados digitais em segundo plano</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Detetar entradas de desinstalador danificadas ou inválidas</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Mostrar mapa de árvore interativo de uso de disco na parte inferior</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>O Fluent Uninstaller ajuda-o a remover aplicações em massa de forma limpa, detetar resíduos órfãos, gerir entradas de arranque e automatizar desinstaladores silenciosos.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Bem-vindo ao Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Todos, incluindo maus</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Não tem acesso a este caminho; escolha um caminho diferente. Se utiliza pastas controladas, tente desativá-las ou adicionar o FU às exclusões.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Acesso negado à cópia de segurança</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Detalhes de confiança</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>{0} item(ns) removido(s) com êxito.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Não foi possível remover {0} item(ns):</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Resumo da remoção de resíduos</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} item(ns) bloqueado(s) não pôde/puderam ser removido(s) de imediato e foi/foram agendado(s) para eliminação no próximo reinício do Windows.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Exportar lista...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Bom ou superior (Recomendado)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Limpeza de Resíduos</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Ocultar itens de baixa confiança</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Ocultar itens de baixa confiança ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Abrir localização</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Questionável ou superior</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Remover selecionados</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Selecionar por confiança</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Ignorar / Cancelar</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} selecionado(s) / {1} visível(is)</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Desmarcar tudo</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Apenas muito bom</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Porquê?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Remover Resíduos — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Desinstalador inválido / em falta</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Aplicação Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Paleta semântica adaptada a daltonismo</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Paleta semântica Fluent padrão</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Legenda de destaque das aplicações</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Aplicação não registada / órfã</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Certificado não verificado</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Certificado verificado</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Funcionalidade do Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Escolher colunas visíveis</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>A analisar aplicações instaladas...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Todas as propriedades</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Método de comparação</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Alternar tema (Sistema / Claro / Escuro)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Inverter resultados correspondentes</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Opções de pesquisa</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Opções de comparação da pesquisa</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Pesquisar aplicações (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Definições (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Propriedade de destino</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Operações avançadas</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Operações básicas</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Ficheiro</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Sair</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Exportar script de desinstalação em lote (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Exportar script de aplicações da Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Exportar selecionadas (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Abrir lista .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Atualizar aplicações</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Filtragem</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Focar caixa de pesquisa</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Predefinição: Aplicações avançadas</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Predefinição: Iniciadas automaticamente</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Predefinição: Aplicações básicas</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Predefinição: Navegadores Web</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Predefinição: Tudo</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Predefinição: Entradas inválidas</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Predefinição: Aplicações Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Predefinição: Componentes do sistema</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Predefinição: Ajustes</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Predefinição: Não registadas / Órfãs</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Predefinição: Atualizações do Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Predefinição: Funcionalidades do Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Mudar para filtragem avançada (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Ajuda</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Acerca do Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Procurar atualizações</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Ferramentas de depuração...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Enviar comentários...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Executar novamente o assistente inicial...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Abrir manual (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Repor todas as definições...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Desinstalar o Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Adicionar ao filtro avançado</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Cópia personalizada avançada...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Criar cópia de segurança do registo...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Informações completas</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUIDs</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Nomes das aplicações</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Caminhos do registo</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Copiar para a área de transferência</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Comandos de desinstalação</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Eliminar entrada de registo</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Desativar arranque automático</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Editar nota personalizada...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Excluir selecionadas</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Incluir selecionadas</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Desinstalar manualmente (ignorar desinstalador)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Desinstalar manualmente</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Modificar / Reparar</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>Instalar / Modificar MSI</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Modos de desinstalação MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>Desinstalação silenciosa MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>Desinstalação MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>Desinstalação MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Abrir localização da instalação</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Abrir origem da instalação</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Abrir no Editor de Registo</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Abrir localização do desinstalador</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Abrir site (URL de informações)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Abrir site</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Propriedades</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Desinstalar silenciosamente</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Mudar nome da entrada</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Executar ficheiro executável</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Pesquisar online</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Obter propriedade da pasta de instalação</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Desinstalar</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Ferramentas</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Limpar Programas (Program Files)...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Criar Ponto de Restauro do Sistema</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Limpeza do disco</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Instalar .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Abrir Programas e Funcionalidades</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Definições...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Gestor de Arranque...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Abrir interface do Restauro do Sistema</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Encontrar aplicação por janela ou ficheiro...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Resolução de problemas de desinstalação Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Desinstalar a partir de diretório...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Ver</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Definições de aspeto e tema...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Modo de seleção por caixas</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Legenda de cores...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Seletor de colunas...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Agrupar itens por coluna</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Mostrar barra lateral de filtros</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Mostrar barra de estado</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Mostrar barra de comandos</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Mostrar mapa de árvore</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Cancelar suspensão</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Definições de simultaneidade</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>A desinstalar aplicações</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Desinstalação manual</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Abrir pasta</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Impedir suspensão / encerramento</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Executar interativo</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>O PC será suspenso em breve</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Desinstalação em massa em curso.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Suspender o PC ao concluir (contagem de 30 s)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>A iniciar...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Terminar</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Pode ausentar-se</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>A desinstalar aplicações — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>É script de ajuste</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Aplicação:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Copiar separador atual</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Sem propriedades disponíveis.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Exportar para texto...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Propriedades da Aplicação</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Predefinição)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} selecionada(s)</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Certificado</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Info do ficheiro</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Resumo</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Registo</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Sem nome)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Propriedades da Aplicação — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Cor de destaque</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Siga a cor de destaque do Windows em tempo real ou escolha qualquer cor Fluent personalizada com atualização imediata da paleta de 7 tons.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Base)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Adicionar pasta...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Caches, Privacidade e Avançadas</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>A cache de informações das aplicações foi limpa.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Tema da aplicação</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Escolha se o Fluent Uninstaller segue o tema do Windows ou usa o modo Claro / Escuro.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Carregar lista Default.bcul automaticamente</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Carrega automaticamente Default.bcul no arranque, se existir.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Pasta predefinida de cópias de segurança de resíduos</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Pasta onde são guardadas as cópias de segurança comprimidas de resíduos.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Perguntar sempre</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Criar cópia de segurança dos resíduos antes de eliminar</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Cria cópias de segurança com compressão NTFS antes de eliminar chaves e ficheiros residuais.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Guardar informações das aplicações em cache</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Acelera novas análises ao guardar metadados extraídos em cache.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Guardar certificados digitais em cache</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Guarda assinaturas Authenticode verificadas em CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Cache limpa</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>A cache de verificação de certificados foi limpa.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Procurar atualizações no arranque</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Notifica quando existir uma versão mais recente disponível no GitHub.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Limpar cache</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Paleta segura para daltonismo</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Utiliza cores semânticas de alto contraste para indicadores de estado e mosaicos do mapa de árvore.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Desinstalação simultânea</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Executa vários desinstaladores independentes em simultâneo para poupar tempo.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Personalizada</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Seletor de cor personalizado</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Ajuste a tonalidade, saturação e brilho com pré-visualização imediata.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Diretórios de programas personalizados (um por linha)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Hex personalizado e escala de 7 tons</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Introduza #RRGGBB ou escolha uma cor abaixo para gerar os tokens Base, Claro 1–3 e Escuro 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Escuro</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Modo de depuração de programador</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Mostra o emblema de diagnóstico na barra de título e o menu Ferramentas de Depuração.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Desativar proteção de segurança integrada</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Permite desinstalar entradas protegidas do sistema (utilize com extrema cautela).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Idioma de apresentação</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Escolha entre 22 idiomas traduzidos pela comunidade ou siga a região do sistema Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Ação de duplo clique na lista</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Ação executada ao fazer duplo clique numa linha de aplicação.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Não fazer nada</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Abrir propriedades</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Iniciar desinstalação</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Ativar comandos externos</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Executa comandos de consola personalizados antes e depois da desinstalação em massa.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Comandos externos pré / pós-desinstalação</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Predefinições de destaque Fluent</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Clique em qualquer amostra selecionada para aplicar de imediato.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Detetar pastas de programas automaticamente</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Deteta automaticamente pastas Program Files nas unidades locais.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Analisar unidades amovíveis</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Inclui unidades USB/amovíveis ao analisar pastas.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Seguir o sistema</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Seguir cor de destaque do sistema</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Sincroniza automaticamente os tokens de destaque com a personalização do Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Ordenação inteligente de desinstaladores</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Ordena as filas de desinstalação para que itens dependentes e silenciosos corram sem problemas.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>O idioma da interface foi atualizado de imediato.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Idioma atualizado</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Claro</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Máximo de desinstaladores simultâneos</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Número máximo de desinstaladores autorizados a correr em paralelo.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Caches e avançadas</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Aspeto</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Comportamento e avisos</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Comandos externos</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Origens de análise e pastas</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Desinstalação e simultaneidade</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Um desinstalador interativo de cada vez</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Limita os assistentes interativos a um de cada vez enquanto os silenciosos correm em paralelo.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Abrir seletor de cor</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Comandos pós-desinstalação (um por linha)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Comandos pré-desinstalação (um por linha)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Impedir suspensão / encerramento</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Mantém o PC ativo enquanto uma fila de desinstalação estiver em execução.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Terminar automaticamente desinstaladores silenciosos bloqueados</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Termina desinstaladores silenciosos que deixem de responder após o tempo limite.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Automatizar desinstaladores não silenciosos</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Usa o motor UninstallerAutomatizer UIA3 para clicar automaticamente em assistentes padrão.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Usar modo daemon do Automatizer</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Mantém o daemon UninstallerAutomatizer ativo entre desinstalações automatizadas consecutivas.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Repetir desinstaladores silenciosos falhados em modo interativo</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Pergunta automaticamente se pretende repetir desinstaladores silenciosos falhados com a interface visível.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Repor todas as definições</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Repõe todas as preferências, filtros e definições de aspeto para os valores de fábrica.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Repor todas as definições do Fluent Uninstaller para os valores predefinidos?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Repor definições</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Repor predefinições</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Pontos de restauro do sistema</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Cria um ponto de restauro do Windows antes de desinstalar aplicações.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Pacotes Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Deteta aplicações instaladas através do Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Analisar unidades para aplicações não registadas</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Deteta diretórios de programas portáteis e órfãos.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Procurar resíduos após desinstalação</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Procura automaticamente ficheiros e entradas de registo residuais.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Aplicações Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Deteta aplicações da biblioteca Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Desinstaladores do Registo do Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Chaves padrão de desinstalação Win32/MSI no registo.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Pacotes Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Deteta aplicações instaladas através do Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Jogos e ferramentas Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Deteta instalações da biblioteca Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Aplicações Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Pacotes UWP e da Microsoft Store instalados.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Origens de análise e pastas personalizadas</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Funcionalidades do Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Inclui funcionalidades opcionais do Windows (análise mais lenta).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Atualizações do Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Inclui atualizações instaladas do Windows (análise mais lenta).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Estatísticas anónimas de utilização (opcional)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Desativado por predefinição. Partilha estatísticas anónimas de versão/funcionalidades.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simular desinstalação (ensaio seguro)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Testa fluxos sem remover programas reais nem resíduos.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Material de fundo da janela</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Alterne em tempo real entre Mica, Mica Alt, Desktop Acrylic e Thin Acrylic do Windows 11 em todas as janelas abertas.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Definições — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Excluir</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Incluir</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Avançado</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Filtro avançado (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Básico</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Comparação</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Elim. predef.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Detetar entradas inválidas</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Excluir aplicações correspondentes</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Filtros</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Agrupar por coluna</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Ocultar aplicações Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Destacar linhas especiais</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Inverter comparação</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Lista e verificação</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Texto a corresponder</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Abrir</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Nome da regra</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Guardar</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Guardar como</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Predefinir</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Mostrar caixas de verificação</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Mostrar não registadas / órfãs</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Mostrar itens protegidos</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Mostrar aplicações Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Mostrar componentes do sistema</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Mostrar scripts de ajustes</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Mostrar atualizações do Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Mostrar funcionalidades do Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Mudar para o editor avançado de filtros .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Lista não guardada *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Verificar certificados</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Filtros de visibilidade</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Acesso negado</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Tudo</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Extensões do navegador</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Arranque normal</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Serviços</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Tarefas agendadas</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Copiar info</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Criar cópia de segurança...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Esta operação não pode ser anulada. Considere desativar ou criar primeiro uma cópia de segurança.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Tem a certeza de que pretende eliminar permanentemente o(s) item(ns) de arranque selecionado(s)?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Eliminar itens de arranque</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Exportar selecionados...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Gestor de Arranque</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>A carregar itens de arranque...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Mover para o registo</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Abrir ficheiro</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Abrir localização</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Pesquisar itens de arranque, comandos ou caminhos...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>{0} item(ns) de arranque apresentado(s)</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Desativado</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Ativado</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Alternar todos os utilizadores</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Gestor de Arranque — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Limpar filtragem</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Limpar ordenação</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Copiar</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Copiar com cabeçalhos</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Desselecionar tudo</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Exportar para CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Exportar selecionados para CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Colar</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Selecionar tudo</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Desagrupar tudo</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Procurar ficheiro...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Procurar pasta...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Arraste executáveis, atalhos ou pastas de instalação diretamente para esta janela (UIPI ativado em modo elevado) ou procure abaixo.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Selecionar ou largar ficheiros / pastas</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Encontrar aplicações correspondentes</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Encontrar aplicação por janela ou ficheiro</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Clique no botão alvo e depois aponte e clique em qualquer janela de aplicação externa (Esc para cancelar).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Escolher uma janela aberta</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Caminhos selecionados</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Janela / Ficheiro Alvo — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Legenda de cores</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Colunas...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Inverter</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Propriedades</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Desinst. silenciosa</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Atualizar</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Selecionar tudo</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Nenhum</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Definições</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Arranque</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Janela alvo</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Desinstalar</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Eliminar selecionados</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Desinstalador Universal</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Selecione os ficheiros e pastas a eliminar</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Desinstalador Universal — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Iniciar desinstalação</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Simultaneidade e energia</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Executar vários desinstaladores em simultâneo</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Assistente de Tarefa de Desinstalação</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Máximo de desinstaladores simultâneos</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Não foram detetadas aplicações relacionadas adicionais. Pode avançar diretamente para o passo seguinte.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Nenhum processo em execução está a bloquear as aplicações selecionadas. É seguro continuar.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Permitir apenas um desinstalador interativo de cada vez</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Impedir suspensão / encerramento do PC durante a desinstalação</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Ficheiros em utilização por processos em execução</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Reveja a fila de desinstalação abaixo. As aplicações estão ordenadas pela heurística inteligente do FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Modo silencioso e automatização</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Automatizar desinstaladores não silenciosos (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Repetir desinstaladores silenciosos falhados uma vez em modo interativo</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Atualizar lista de processos</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Aplicações relacionadas encontradas</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Relacionada com: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>A verificar processos em execução...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Simular desinstalação (ensaio seguro)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Nenhuma aplicação nem ficheiro real será modificado ou eliminado.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Modo de simulação ativado</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>A simular</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Inclua opcionalmente aplicações relacionadas detetadas em conjunto com a sua seleção.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Aplicações relacionadas</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Verifique os itens a desinstalar e reveja a ordem inteligente de execução.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Confirmar aplicações</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Feche as aplicações que bloqueiam ficheiros antes de desinstalar.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Processos em execução</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Ajuste as opções de simultaneidade, repetição silenciosa, automatização e simulação.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Definições de desinstalação</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Verifique todos os detalhes antes de iniciar a desinstalação.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Revisão final</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Passo {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Aplicações</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Desinstalação simultânea</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Ficheiros ainda em utilização</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Outros</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Modo silencioso</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Ponto de restauro do sistema</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tamanho total estimado</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Assistente de Desinstalação — Fluent Uninstaller</value></data>
+</root>

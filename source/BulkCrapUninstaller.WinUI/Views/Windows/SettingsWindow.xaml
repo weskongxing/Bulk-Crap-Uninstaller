@@ -1,0 +1,445 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.SettingsWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ctk="using:CommunityToolkit.WinUI.Controls"
+    Title="Settings — Fluent Uninstaller">
+
+    <Grid Background="Transparent" UseLayoutRounding="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Standard 32px Custom TitleBar (matches Windows standard caption buttons) -->
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="16" Height="16" VerticalAlignment="Center" />
+            <TextBlock x:Name="TitleBarCaption" Grid.Column="1" Text="Settings — Fluent Uninstaller" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        </Grid>
+
+        <NavigationView
+            x:Name="SettingsNav"
+            Grid.Row="1"
+            PaneDisplayMode="Left"
+            IsBackButtonVisible="Collapsed"
+            IsSettingsVisible="False"
+            OpenPaneLength="230"
+            CompactModeThresholdWidth="680"
+            SelectionChanged="SettingsNav_SelectionChanged">
+
+            <NavigationView.MenuItems>
+                <NavigationViewItem x:Name="NavAppearance" Content="Appearance" Tag="0" IsSelected="True">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE790;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="NavBehavior" Content="Behavior &amp; Prompts" Tag="1">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE713;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="NavUninstall" Content="Uninstallation &amp; Concurrency" Tag="2">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE74D;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="NavScan" Content="Scan Sources &amp; Folders" Tag="3">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE8B7;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="NavExternal" Content="External Commands" Tag="4">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE756;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="NavAdvanced" Content="Caches &amp; Advanced" Tag="5">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE9D9;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
+
+            <ScrollViewer
+                Padding="20,12,20,24"
+                HorizontalScrollMode="Disabled"
+                HorizontalScrollBarVisibility="Disabled"
+                VerticalScrollBarVisibility="Auto">
+                <Grid MaxWidth="900" HorizontalAlignment="Stretch">
+
+                    <!-- SECTION 0: APPEARANCE (Fluent Design Flagship Section) -->
+                    <StackPanel x:Name="SectionAppearance" Spacing="6" Visibility="Visible">
+                        <TextBlock x:Name="HeaderAppearance" Text="Appearance" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <InfoBar
+                            x:Name="LanguageRestartBar"
+                            IsOpen="False"
+                            IsClosable="True"
+                            Severity="Informational"
+                            Title="Language Updated"
+                            Message="Interface language has been updated." />
+
+                        <!-- Theme Mode -->
+                        <ctk:SettingsCard
+                            x:Name="CardAppTheme"
+                            Header="App Theme"
+                            Description="Choose whether Fluent Uninstaller follows Windows theme or uses Light / Dark mode.">
+                            <ctk:SettingsCard.HeaderIcon>
+                                <FontIcon Glyph="&#xE706;" />
+                            </ctk:SettingsCard.HeaderIcon>
+                            <ComboBox x:Name="ThemeModeCombo" MinWidth="156" SelectionChanged="ThemeModeCombo_SelectionChanged">
+                                <ComboBoxItem x:Name="ThemeItemSystem" Content="Follow System" Tag="System" />
+                                <ComboBoxItem x:Name="ThemeItemLight" Content="Light" Tag="Light" />
+                                <ComboBoxItem x:Name="ThemeItemDark" Content="Dark" Tag="Dark" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <!-- Window Backdrop Material (4 materials live hot-switched) -->
+                        <ctk:SettingsCard
+                            x:Name="CardBackdrop"
+                            Header="Window Backdrop Material"
+                            Description="Switch between Windows 11 Mica, Mica Alt, Desktop Acrylic, and Thin Acrylic live across all open windows.">
+                            <ctk:SettingsCard.HeaderIcon>
+                                <FontIcon Glyph="&#xF158;" />
+                            </ctk:SettingsCard.HeaderIcon>
+                            <ComboBox x:Name="BackdropCombo" MinWidth="168" SelectionChanged="BackdropCombo_SelectionChanged">
+                                <ComboBoxItem x:Name="MatItemMica" Content="Mica" Tag="Mica" />
+                                <ComboBoxItem x:Name="MatItemMicaAlt" Content="Mica Alt" Tag="MicaAlt" />
+                                <ComboBoxItem x:Name="MatItemAcrylic" Content="Acrylic (Base)" Tag="Acrylic" />
+                                <ComboBoxItem x:Name="MatItemThinAcrylic" Content="Thin Acrylic" Tag="ThinAcrylic" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <!-- Accent Color Expander: compact status pill in header; Follow System toggle cleanly at BOTTOM of items; zero blank void at any window size -->
+                        <ctk:SettingsExpander
+                            x:Name="ExpanderAccent"
+                            Header="Accent Color"
+                            Description="Customize accent color with instant 7-shade Fluent palette refresh (no restart required)."
+                            IsExpanded="True">
+                            <ctk:SettingsExpander.HeaderIcon>
+                                <FontIcon Glyph="&#xE790;" />
+                            </ctk:SettingsExpander.HeaderIcon>
+
+                            <!-- Header Summary Pill (not ToggleSwitch!) -->
+                            <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                <Border
+                                    x:Name="AccentStatusDot"
+                                    Width="16"
+                                    Height="16"
+                                    CornerRadius="8"
+                                    BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
+                                    BorderThickness="1" />
+                                <TextBlock
+                                    x:Name="AccentStatusLabel"
+                                    Style="{StaticResource CaptionTextBlockStyle}"
+                                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                    VerticalAlignment="Center" />
+                            </StackPanel>
+
+                            <ctk:SettingsExpander.Items>
+                                <!-- 1. Curated Fluent Accent Swatches (Compact 2x7 Grid - never overflows narrow windows!) -->
+                                <ctk:SettingsCard x:Name="CardAccentPresets" Header="Fluent Accent Presets" Description="Click any swatch to apply immediately.">
+                                    <Grid x:Name="SwatchesGrid" ColumnSpacing="6" RowSpacing="6" VerticalAlignment="Center" />
+                                </ctk:SettingsCard>
+
+                                <!-- 2. Custom Hex Input + 7-Shade Ramp + ColorPicker Flyout -->
+                                <ctk:SettingsCard x:Name="CardAccentCustom" Header="Custom Color &amp; 7-Shade Ramp" Description="Enter #RRGGBB or open the color picker to customize live.">
+                                    <StackPanel Spacing="8" HorizontalAlignment="Right">
+                                        <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
+                                            <TextBox
+                                                x:Name="HexInputBox"
+                                                Width="106"
+                                                PlaceholderText="#0078D4"
+                                                TextChanged="HexInputBox_TextChanged" />
+                                            <DropDownButton x:Name="OpenColorPickerBtn" Content="Color Picker">
+                                                <DropDownButton.Flyout>
+                                                    <Flyout Placement="BottomEdgeAlignedRight">
+                                                        <ColorPicker
+                                                            x:Name="AccentColorPicker"
+                                                            IsAlphaEnabled="False"
+                                                            IsColorSpectrumVisible="True"
+                                                            IsColorSliderVisible="True"
+                                                            IsHexInputVisible="True"
+                                                            ColorSpectrumShape="Box"
+                                                            ColorChanged="AccentColorPicker_ColorChanged" />
+                                                    </Flyout>
+                                                </DropDownButton.Flyout>
+                                            </DropDownButton>
+                                        </StackPanel>
+                                        <StackPanel x:Name="ShadeRampPanel" Orientation="Horizontal" Spacing="3" HorizontalAlignment="Right" />
+                                    </StackPanel>
+                                </ctk:SettingsCard>
+
+                                <!-- 3. Follow System Accent Color Toggle (at the BOTTOM of Accent Color items!) -->
+                                <ctk:SettingsCard
+                                    x:Name="CardFollowSystemAccent"
+                                    Header="Follow System Accent Color"
+                                    Description="Automatically synchronize with the Windows system accent color in real time.">
+                                    <ToggleSwitch
+                                        x:Name="FollowSystemAccentToggle"
+                                        OnContent="System"
+                                        OffContent="Custom"
+                                        Toggled="FollowSystemAccentToggle_Toggled" />
+                                </ctk:SettingsCard>
+                            </ctk:SettingsExpander.Items>
+                        </ctk:SettingsExpander>
+
+                        <!-- Colorblind Mode -->
+                        <ctk:SettingsCard
+                            x:Name="CardColorblind"
+                            Header="Colorblind-Safe Palette"
+                            Description="Use high-distinction semantic colors for application status indicators and TreeMap tiles.">
+                            <ctk:SettingsCard.HeaderIcon>
+                                <FontIcon Glyph="&#xE7B3;" />
+                            </ctk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch x:Name="ColorblindToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <!-- Language Selector (22 Languages) -->
+                        <ctk:SettingsCard
+                            x:Name="CardLanguage"
+                            Header="Display Language"
+                            Description="Select from 22 community-translated languages or follow the Windows system locale.">
+                            <ctk:SettingsCard.HeaderIcon>
+                                <FontIcon Glyph="&#xF2B7;" />
+                            </ctk:SettingsCard.HeaderIcon>
+                            <ComboBox
+                                x:Name="LanguageCombo"
+                                MinWidth="210"
+                                DisplayMemberPath="Label"
+                                SelectionChanged="LanguageCombo_SelectionChanged" />
+                        </ctk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- SECTION 1: BEHAVIOR & PROMPTS -->
+                    <StackPanel x:Name="SectionBehavior" Spacing="6" Visibility="Collapsed">
+                        <TextBlock x:Name="HeaderBehavior" Text="Behavior &amp; Prompts" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <ctk:SettingsCard x:Name="CardDoubleClick" Header="List Double-Click Action" Description="Action performed when double-clicking an application row.">
+                            <ComboBox x:Name="DoubleClickCombo" MinWidth="170" SelectionChanged="BehaviorCombo_Changed">
+                                <ComboBoxItem Content="Do Nothing" Tag="DoNothing" />
+                                <ComboBoxItem Content="Open Properties" Tag="OpenProperties" />
+                                <ComboBoxItem Content="Start Uninstall" Tag="Uninstall" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardRestorePoints" Header="System Restore Points" Description="Create a Windows restore point before uninstalling applications.">
+                            <ComboBox x:Name="RestorePointCombo" MinWidth="140" SelectionChanged="BehaviorCombo_Changed">
+                                <ComboBoxItem Content="Ask" Tag="Ask" />
+                                <ComboBoxItem Content="Always Yes" Tag="Yes" />
+                                <ComboBoxItem Content="Never" Tag="No" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardRemoveJunk" Header="Scan for Leftovers After Uninstall" Description="Automatically look for leftover files and registry entries.">
+                            <ComboBox x:Name="RemoveJunkCombo" MinWidth="140" SelectionChanged="BehaviorCombo_Changed">
+                                <ComboBoxItem Content="Ask" Tag="Ask" />
+                                <ComboBoxItem Content="Always Yes" Tag="Yes" />
+                                <ComboBoxItem Content="Never" Tag="No" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardBackupLeftovers" Header="Backup Leftovers Before Deletion" Description="Create NTFS-compressed backups before deleting leftover keys and files.">
+                            <ComboBox x:Name="BackupLeftoversCombo" MinWidth="140" SelectionChanged="BehaviorCombo_Changed">
+                                <ComboBoxItem Content="Ask" Tag="Ask" />
+                                <ComboBoxItem Content="Always Yes" Tag="Yes" />
+                                <ComboBoxItem Content="Never" Tag="No" />
+                            </ComboBox>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardBackupDir" Header="Default Leftover Backup Folder" Description="Folder where compressed leftover backups are stored.">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBox x:Name="BackupDirBox" Width="220" PlaceholderText="Prompt each time" TextChanged="TextSetting_Changed" />
+                                <Button x:Name="BrowseBackupBtn" Content="Browse..." Click="BrowseBackupDir_Click" />
+                            </StackPanel>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardIntelSort" Header="Intelligent Uninstaller Sorting" Description="Order uninstall queues so dependent items and quiet installers run cleanly.">
+                            <ToggleSwitch x:Name="IntelligentSortToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardSimulate" Header="Simulate Uninstallation (Dry-Run)" Description="Test workflows without removing any real programs or leftovers.">
+                            <ToggleSwitch x:Name="SimulateModeToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardDisableProt" Header="Disable Built-In Safety Protection" Description="Allow uninstalling protected system entries (use with extreme caution).">
+                            <ToggleSwitch x:Name="DisableProtectionToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardAutoLoadList" Header="Auto-Load Default .bcul List" Description="Automatically load Default.bcul on startup if present.">
+                            <ToggleSwitch x:Name="AutoLoadDefaultListToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard x:Name="CardCheckUpdates" Header="Check for Updates on Startup" Description="Notify when a newer release is available on GitHub.">
+                            <ToggleSwitch x:Name="CheckUpdatesToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- SECTION 2: UNINSTALLATION & CONCURRENCY -->
+                    <StackPanel x:Name="SectionUninstall" Spacing="6" Visibility="Collapsed">
+                        <TextBlock x:Name="HeaderUninstall" Text="Uninstallation &amp; Concurrency" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <ctk:SettingsCard Header="Prevent Sleep / Shutdown" Description="Keep the PC awake while an uninstall queue is actively running.">
+                            <ToggleSwitch x:Name="PreventShutdownToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Concurrent Uninstallation" Description="Run multiple independent uninstallers simultaneously to save time.">
+                            <ToggleSwitch x:Name="ConcurrencyToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Max Concurrent Uninstallers" Description="Maximum number of uninstallers allowed to run in parallel.">
+                            <NumberBox x:Name="MaxConcurrentBox" Minimum="1" Maximum="16" SpinButtonPlacementMode="Inline" ValueChanged="MaxConcurrentBox_ValueChanged" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="One Interactive (Loud) Uninstaller at a Time" Description="Limit interactive wizard uninstallers to one at a time while quiet ones run concurrently.">
+                            <ToggleSwitch x:Name="OneLoudToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Retry Failed Quiet Uninstallers Interactively" Description="Automatically prompt to rerun failed quiet uninstallers with their UI visible.">
+                            <ToggleSwitch x:Name="QuietRetryToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Auto-Kill Stuck Quiet Uninstallers" Description="Terminate unresponsive silent uninstallers after timeout.">
+                            <ToggleSwitch x:Name="QuietAutoKillToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Automate Non-Quiet Uninstallers" Description="Use UninstallerAutomatizer UIA3 engine to click through standard uninstaller wizards.">
+                            <ToggleSwitch x:Name="QuietAutomatizationToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Use Automatizer Daemon Mode" Description="Keep UninstallerAutomatizer daemon alive across consecutive automated uninstalls.">
+                            <ToggleSwitch x:Name="QuietDaemonToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- SECTION 3: SCAN SOURCES & FOLDERS -->
+                    <StackPanel x:Name="SectionScan" Spacing="6" Visibility="Collapsed">
+                        <TextBlock x:Name="HeaderScan" Text="Scan Sources &amp; Custom Folders" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <ctk:SettingsCard Header="Windows Registry Uninstallers" Description="Standard Win32/MSI registry uninstall keys.">
+                            <ToggleSwitch x:Name="ScanRegistryToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Microsoft Store Apps (AppX/MSIX)" Description="Installed UWP and Store packages.">
+                            <ToggleSwitch x:Name="ScanStoreAppsToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Steam Games &amp; Tools" Description="Detect Steam library installations.">
+                            <ToggleSwitch x:Name="ScanSteamToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Chocolatey Packages" Description="Detect apps installed via Chocolatey.">
+                            <ToggleSwitch x:Name="ScanChocoToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Scoop Packages" Description="Detect apps installed via Scoop.">
+                            <ToggleSwitch x:Name="ScanScoopToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Oculus Apps" Description="Detect Oculus library apps.">
+                            <ToggleSwitch x:Name="ScanOculusToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Windows Features (DISM)" Description="Include optional Windows features (slower scan).">
+                            <ToggleSwitch x:Name="ScanWinFeaturesToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Windows Updates" Description="Include installed Windows updates (slower scan).">
+                            <ToggleSwitch x:Name="ScanWinUpdatesToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Scan Drives for Unregistered Apps" Description="Detect portable and orphaned program directories.">
+                            <ToggleSwitch x:Name="ScanDrivesToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Auto-Detect Program Folders" Description="Automatically discover Program Files folders across local drives.">
+                            <ToggleSwitch x:Name="FoldersAutoDetectToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+                        <ctk:SettingsCard Header="Scan Removable Drives" Description="Include USB/removable drives when scanning for folders.">
+                            <ToggleSwitch x:Name="FoldersRemovableToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <Border Style="{StaticResource FluentCardBorderStyle}" Margin="0,4,0,0">
+                            <StackPanel Spacing="8">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Custom Program Directories (one per line)" Style="{StaticResource BodyStrongTextBlockStyle}" VerticalAlignment="Center" />
+                                    <Button Grid.Column="1" Content="Add Folder..." Click="AddCustomDir_Click" />
+                                </Grid>
+                                <TextBox
+                                    x:Name="CustomDirsBox"
+                                    AcceptsReturn="True"
+                                    Height="100"
+                                    TextChanged="TextSetting_Changed"
+                                    ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- SECTION 4: EXTERNAL COMMANDS -->
+                    <StackPanel x:Name="SectionExternal" Spacing="6" Visibility="Collapsed">
+                        <TextBlock x:Name="HeaderExternal" Text="External Pre / Post Commands" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <ctk:SettingsCard Header="Enable External Commands" Description="Run custom shell commands automatically before and after bulk uninstallation.">
+                            <ToggleSwitch x:Name="ExternalEnableToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <Border Style="{StaticResource FluentCardBorderStyle}">
+                            <StackPanel Spacing="8">
+                                <TextBlock Text="Pre-Uninstall Commands (one per line)" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <TextBox
+                                    x:Name="ExternalPreBox"
+                                    AcceptsReturn="True"
+                                    FontFamily="Cascadia Mono, Consolas"
+                                    Height="110"
+                                    TextChanged="TextSetting_Changed" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border Style="{StaticResource FluentCardBorderStyle}">
+                            <StackPanel Spacing="8">
+                                <TextBlock Text="Post-Uninstall Commands (one per line)" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <TextBox
+                                    x:Name="ExternalPostBox"
+                                    AcceptsReturn="True"
+                                    FontFamily="Cascadia Mono, Consolas"
+                                    Height="110"
+                                    TextChanged="TextSetting_Changed" />
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- SECTION 5: CACHES & ADVANCED -->
+                    <StackPanel x:Name="SectionAdvanced" Spacing="6" Visibility="Collapsed">
+                        <TextBlock x:Name="HeaderAdvanced" Text="Caches, Privacy &amp; Advanced" Style="{StaticResource TitleTextBlockStyle}" Margin="0,0,0,8" />
+
+                        <ctk:SettingsCard Header="Cache Application Information" Description="Speed up rescans by caching extracted metadata.">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <ToggleSwitch x:Name="CacheAppInfoToggle" Toggled="GeneralToggle_Changed" MinWidth="0" />
+                                <Button Content="Clear Cache" Click="ClearAppCache_Click" />
+                            </StackPanel>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Cache Digital Certificates" Description="Store verified Authenticode signatures in CertCache.xml.">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <ToggleSwitch x:Name="CacheCertToggle" Toggled="GeneralToggle_Changed" MinWidth="0" />
+                                <Button Content="Clear Cache" Click="ClearCertCache_Click" />
+                            </StackPanel>
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Anonymous Usage Statistics (Opt-In)" Description="Disabled by default. Share anonymous version/feature statistics.">
+                            <ToggleSwitch x:Name="SendStatsToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Developer Debug Mode" Description="Show diagnostic badge in TitleBar and Developer Debug Tools menu.">
+                            <ToggleSwitch x:Name="DebugModeToggle" Toggled="GeneralToggle_Changed" />
+                        </ctk:SettingsCard>
+
+                        <ctk:SettingsCard Header="Reset All Settings" Description="Restore all preferences, filters, and appearance settings to factory defaults.">
+                            <Button Content="Reset to Defaults" Click="ResetAll_Click" />
+                        </ctk:SettingsCard>
+                    </StackPanel>
+
+                </Grid>
+            </ScrollViewer>
+        </NavigationView>
+    </Grid>
+</Window>

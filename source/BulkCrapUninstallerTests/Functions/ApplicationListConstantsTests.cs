@@ -1,5 +1,6 @@
-using BulkCrapUninstaller.Functions.ApplicationList;
-using BulkCrapUninstaller.Properties;
+using BulkCrapUninstaller.Application.Configuration;
+using BulkCrapUninstaller.Application.Resources;
+using BulkCrapUninstaller.Application.Services;
 using Klocman.Resources;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using UninstallTools;
@@ -9,19 +10,17 @@ namespace BulkCrapUninstallerTests.Functions
     [TestClass]
     public class ApplicationListConstantsTests
     {
-        private bool _advancedTestCertificates;
+        private AppSettings _settings = null!;
+        private ApplicationPresentationMapper _mapper = null!;
 
         [TestInitialize]
         public void TestInitialize()
         {
-            _advancedTestCertificates = Settings.Default.AdvancedTestCertificates;
-            Settings.Default.AdvancedTestCertificates = true;
-        }
-
-        [TestCleanup]
-        public void TestCleanup()
-        {
-            Settings.Default.AdvancedTestCertificates = _advancedTestCertificates;
+            _settings = new AppSettings
+            {
+                AdvancedTestCertificates = true
+            };
+            _mapper = new ApplicationPresentationMapper(_settings);
         }
 
         [TestMethod]
@@ -32,7 +31,7 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = true
             };
 
-            var result = ApplicationListConstants.GetApplicationCertificateText(entry);
+            var result = _mapper.GetCertificateText(entry);
 
             Assert.AreEqual(Localisable.CertificateColumn_NotFound, result);
         }
@@ -46,7 +45,7 @@ namespace BulkCrapUninstallerTests.Functions
             };
             entry.SetCertificate(null, true);
 
-            var result = ApplicationListConstants.GetApplicationCertificateText(entry);
+            var result = _mapper.GetCertificateText(entry);
 
             Assert.AreEqual(Localisable.CertificateColumn_Verified, result);
         }
@@ -60,7 +59,7 @@ namespace BulkCrapUninstallerTests.Functions
             };
             entry.SetCertificate(null, false);
 
-            var result = ApplicationListConstants.GetApplicationCertificateText(entry);
+            var result = _mapper.GetCertificateText(entry);
 
             Assert.AreEqual(Localisable.CertificateColumn_Unverified, result);
         }
@@ -72,9 +71,9 @@ namespace BulkCrapUninstallerTests.Functions
             {
                 IsValid = true
             };
-            Settings.Default.AdvancedTestCertificates = false;
+            _settings.AdvancedTestCertificates = false;
 
-            var result = ApplicationListConstants.GetApplicationCertificateText(entry);
+            var result = _mapper.GetCertificateText(entry);
 
             Assert.AreEqual(CommonStrings.Unknown, result);
         }
@@ -88,7 +87,7 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = true
             };
 
-            var result = ApplicationListConstants.GetApplicationIntegrityText(entry);
+            var result = _mapper.GetIntegrityValue(entry);
 
             Assert.AreEqual(UninstallTools.Properties.Localisation.Confidence_Good, result);
         }
@@ -102,7 +101,7 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = false
             };
 
-            var result = ApplicationListConstants.GetApplicationIntegrityText(entry);
+            var result = _mapper.GetIntegrityValue(entry);
 
             Assert.AreEqual(Localisable.IntegrityColumn_Invalid, result);
         }
@@ -116,7 +115,7 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = true
             };
 
-            var result = ApplicationListConstants.GetApplicationIntegrityText(entry);
+            var result = _mapper.GetIntegrityValue(entry);
 
             Assert.AreEqual(Localisable.IntegrityColumn_Unregistered, result);
         }
@@ -131,7 +130,7 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = true
             };
 
-            var result = ApplicationListConstants.GetApplicationIntegrityText(entry);
+            var result = _mapper.GetIntegrityValue(entry);
 
             Assert.AreEqual(Localisable.IntegrityColumn_Unregistered, result);
         }
@@ -145,9 +144,11 @@ namespace BulkCrapUninstallerTests.Functions
                 IsValid = false
             };
 
-            var result = ApplicationListConstants.GetApplicationIntegrityText(entry);
+            var result = _mapper.GetIntegrityValue(entry);
 
-            CollectionAssert.AreEqual(new[] { Localisable.IntegrityColumn_Invalid, Localisable.IntegrityColumn_Unregistered }, (object[])result);
+            CollectionAssert.AreEqual(
+                new[] { Localisable.IntegrityColumn_Invalid, Localisable.IntegrityColumn_Unregistered },
+                (string[])result);
         }
     }
 }

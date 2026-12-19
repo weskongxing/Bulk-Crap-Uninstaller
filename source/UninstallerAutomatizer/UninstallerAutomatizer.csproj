@@ -13,27 +13,13 @@
 		<ProjectReference Include="..\UninstallTools\UninstallTools.csproj" />
 	</ItemGroup>
 
-
 	<ItemGroup>
 		<PackageReference Include="FlaUI.Adapter.White" Version="0.2.1" />
 		<PackageReference Include="FlaUI.UIA3" Version="5.0.0" />
 		<PackageReference Include="System.Drawing.Common" Version="[8.*,9)" />
 	</ItemGroup>
 
-
 	<ItemGroup>
-	  <Compile Update="Properties\Localization.Designer.cs">
-	    <DesignTime>True</DesignTime>
-	    <AutoGen>True</AutoGen>
-	    <DependentUpon>Localization.resx</DependentUpon>
-	  </Compile>
-	</ItemGroup>
-
-
-	<ItemGroup>
-	  <EmbeddedResource Update="Properties\Localization.resx">
-	    <Generator>ResXFileCodeGenerator</Generator>
-	    <LastGenOutput>Localization.Designer.cs</LastGenOutput>
-	  </EmbeddedResource>
+		<EmbeddedResource Include="..\Languages\UninstallerAutomatizer\Localization*.resx" Link="Properties\%(Filename)%(Extension)" />
 	</ItemGroup>
 </Project>

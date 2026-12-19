@@ -220,3 +220,26 @@ _Pvt_Extensions
 # Misc
 *.odt#
 *.DotSettings
+
+# Fluent Uninstaller / WinUI 3 / Runtime & Packaging Outputs
+**/[Bb]in/
+**/[Oo]bj/
+ARM64/
+arm64/
+publish*/
+*.pri
+*.xbf
+*.trx
+*.snupkg
+*.settings
+!source/**/Properties/Settings.settings
+FluentUninstaller.settings
+BCUninstaller.settings
+InfoCache.xml
+CertCache.xml
+CustomNotes.xml
+UsageStatistics.xml
+Exception_*.zip
+installer/Output/
+scratch/
+

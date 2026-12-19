@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>FluentUninstaller</AssemblyName>
+    <RootNamespace>BulkCrapUninstaller.WinUI</RootNamespace>
+    <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained Condition="'$(WindowsAppSDKSelfContained)' == ''">false</WindowsAppSDKSelfContained>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+
+    <Product>Fluent Uninstaller</Product>
+    <Version>0.6.0</Version>
+    <AssemblyTitle>Remove large amounts of unwanted applications quickly</AssemblyTitle>
+    <ApplicationIcon>..\BulkCrapUninstaller.Application\Assets\logo.ico</ApplicationIcon>
+    <ApplicationManifest>..\app.manifest</ApplicationManifest>
+    <StartupObject>BulkCrapUninstaller.WinUI.Program</StartupObject>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Platform)' == 'x64'">
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)' == 'ARM64'">
+    <RuntimeIdentifier>win-arm64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
+    <PackageReference Include="WinUI.TableView" Version="1.5.2" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.3.261208" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.3.261208" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Sizers" Version="8.3.261208" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BulkCrapUninstaller.Application\BulkCrapUninstaller.Application.csproj" />
+    <ProjectReference Include="..\KlocTools\KlocTools.csproj" />
+    <ProjectReference Include="..\UninstallTools\UninstallTools.csproj" />
+    <ProjectReference Include="..\SimpleTreeMap\SimpleTreeMap.csproj" />
+    <ProjectReference Include="..\PortableSettingsProvider\PortableSettingsProvider.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\NOTICE" Link="NOTICE" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\..\PrivacyPolicy.txt" Link="PrivacyPolicy.txt" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\..\Licence.txt" Link="Licence.txt" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\..\doc\BCU_manual.html" Link="BCU_manual.html" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\es.exe" Link="es.exe" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\BulkCrapUninstaller.Application\Assets\CleanLogs.bat" Link="CleanLogs.bat" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+    <Content Include="..\BulkCrapUninstaller.Application\Assets\logo.ico" Link="Assets\logo.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\BulkCrapUninstaller.Application\Assets\AppIcon.png" Link="Assets\AppIcon.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\BulkCrapUninstaller.Application\Assets\MicrosoftProgram_Install_and_Uninstall.meta.diagcab" Link="Resources\MicrosoftProgram_Install_and_Uninstall.meta.diagcab" CopyToOutputDirectory="PreserveNewest" Visible="False" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Manifest Include="..\app.manifest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BulkCrapUninstallerTests" />
+  </ItemGroup>
+</Project>

@@ -1,54 +1,215 @@
-name: CI
+name: Fluent Uninstaller CI
 
-on: 
+on:
   push:
     branches:
-    - master
+      - master
   pull_request:
 
 permissions:
   contents: read
 
 jobs:
-
-  build:
+  zero-winforms-audit:
+    name: Zero-WinForms Static Audit
     runs-on: windows-2022
 
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-    
-    - uses: microsoft/setup-msbuild@6fb02220983dee41ce7ae257b6f4d8f9bf5ed4ce # v2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-    - name: Restore
-      run: msbuild source\BulkCrapUninstaller.sln /t:Restore /p:Configuration=Release /p:Platform="Any CPU" /verbosity:minimal
-    
-    - name: Build
-      run: >
-           msbuild source\BulkCrapUninstaller.sln /t:Publish /p:Configuration=Release /p:Platform="Any CPU" /verbosity:minimal
-           /p:filealignment=512 /p:DeployOnBuild=true /p:PublishSingleFile=False /p:SelfContained=False /p:PublishReadyToRun=false /p:PublishTrimmed=False
-           /p:PublishProtocol=FileSystem /p:PublishDir="${{ github.workspace }}\bin\publish"
+      - name: Verify zero WinForms / legacy GUI references
+        shell: powershell
+        run: |
+          $pattern = 'System\.Windows\.Forms|UseWindowsForms|BrightIdeasSoftware|ObjectListView|NBug|NetSettingBinder'
+          $allowedExtensions = @('.cs', '.csproj', '.props')
+          $hits = Get-ChildItem source -Recurse -File |
+            Where-Object { ($allowedExtensions -contains $_.Extension.ToLowerInvariant()) -and ($_.FullName -notmatch '[\\/](obj|bin)[\\/]') } |
+            Select-String -Pattern $pattern
+          if ($hits) {
+            Write-Host "ERROR: Forbidden WinForms / legacy GUI references detected:" -ForegroundColor Red
+            $hits | ForEach-Object { Write-Host "$($_.Path):$($_.LineNumber): $($_.Line.Trim())" -ForegroundColor Red }
+            exit 1
+          }
+          Write-Host "PASS: Zero WinForms / legacy GUI references found in source/." -ForegroundColor Green
 
-    - name: Build launcher
-      run: >
-           msbuild "source\BCU-launcher\BCU-launcher.vcxproj" /t:Build /p:Configuration=Release /p:Platform=Win32 /m /verbosity:minimal
+  build:
+    name: Build & Publish (${{ matrix.platform }})
+    needs: zero-winforms-audit
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: x64
+            rid: win-x64
+            run_tests: true
+          - platform: ARM64
+            rid: win-arm64
+            run_tests: false
 
-    - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-      with:
-        name: ${{ github.event.repository.name }}_${{ github.sha }}
-        path: bin\publish
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-    - name: Test
-      run: >
-           dotnet test source\BulkCrapUninstallerTests\BulkCrapUninstallerTests.csproj
-           --configuration Release
-           --no-restore
-           --logger "trx;LogFileName=BulkCrapUninstallerTests.trx"
-           --results-directory "${{ github.workspace }}\TestResults"
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
 
-    - name: Upload test results
-      if: always()
-      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-      with:
-        name: windows-test-results_${{ github.sha }}
-        path: TestResults\*.trx
-        if-no-files-found: warn
+      - uses: microsoft/setup-msbuild@6fb02220983dee41ce7ae257b6f4d8f9bf5ed4ce # v2
+
+      - name: Restore Solution (${{ matrix.platform }})
+        run: >
+          msbuild source\BulkCrapUninstaller.sln
+          /t:Restore
+          /p:Configuration=Release
+          /p:Platform=${{ matrix.platform }}
+          /verbosity:minimal
+
+      - name: Build Solution (${{ matrix.platform }})
+        run: >
+          msbuild source\BulkCrapUninstaller.sln
+          /t:Build
+          /m
+          /p:Configuration=Release
+          /p:Platform=${{ matrix.platform }}
+          /verbosity:minimal
+
+      - name: Build Tests (${{ matrix.platform }})
+        if: matrix.run_tests
+        run: >
+          msbuild source\BulkCrapUninstallerTests\BulkCrapUninstallerTests.csproj
+          /t:Build
+          /m
+          /p:Configuration=Release
+          /p:Platform=${{ matrix.platform }}
+          /verbosity:minimal
+
+      - name: Test (x64)
+        if: matrix.run_tests
+        run: >
+          dotnet test source\BulkCrapUninstallerTests\BulkCrapUninstallerTests.csproj
+          --configuration Release
+          -p:Platform=${{ matrix.platform }}
+          --no-build
+          --logger "trx;LogFileName=BulkCrapUninstallerTests.trx"
+          --results-directory "${{ github.workspace }}\TestResults"
+
+      - name: Upload test results
+        if: always() && matrix.run_tests
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: windows-test-results_${{ matrix.platform }}_${{ github.sha }}
+          path: TestResults\*.trx
+          if-no-files-found: warn
+
+      - name: Build BCU-launcher (Win32)
+        run: >
+          msbuild "source\BCU-launcher\BCU-launcher.vcxproj"
+          /t:Build
+          /p:Configuration=Release
+          /p:Platform=Win32
+          "/p:SolutionDir=${{ github.workspace }}\source\\"
+          /m
+          /verbosity:minimal
+
+      - name: Publish Portable Self-Contained (${{ matrix.rid }})
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $platform = '${{ matrix.platform }}'
+          $rid = '${{ matrix.rid }}'
+          $tfm = 'net8.0-windows10.0.26100.0'
+          $bundleRoot = Join-Path '${{ github.workspace }}' "bin\publish-portable-$rid"
+          $publishDir = Join-Path $bundleRoot $rid
+          New-Item -ItemType Directory -Path $publishDir -Force | Out-Null
+
+          $winUiProj = (Resolve-Path 'source\BulkCrapUninstaller.WinUI\BulkCrapUninstaller.WinUI.csproj').Path
+          $exeProjects = Get-ChildItem source -Recurse -File -Filter *.csproj | Where-Object {
+            $_.Name -ne 'BulkCrapUninstaller.WinUI.csproj' -and
+            $_.Name -ne 'BulkCrapUninstallerTests.csproj' -and
+            (Select-String -LiteralPath $_.FullName -SimpleMatch 'exe</OutputType>' -Quiet)
+          }
+
+          foreach ($proj in $exeProjects) {
+            Write-Host "Publishing helper (Portable): $($proj.Name)"
+            msbuild $proj.FullName /restore /m /t:Publish /p:filealignment=512 /p:DeployOnBuild=true `
+              /p:PublishSingleFile=False /p:SelfContained=True /p:PublishProtocol=FileSystem `
+              /p:Configuration=Release /p:Platform=$platform /p:TargetFramework=$tfm `
+              /p:RuntimeIdentifier=$rid /p:PublishDir="$publishDir" `
+              /p:PublishReadyToRun=false /p:PublishTrimmed=False /verbosity:minimal
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+
+          Write-Host "Publishing WinUI 3 host (Portable): BulkCrapUninstaller.WinUI.csproj"
+          msbuild $winUiProj /restore /m /t:Publish /p:filealignment=512 /p:DeployOnBuild=true `
+            /p:PublishSingleFile=False /p:SelfContained=True /p:WindowsPackageType=None `
+            /p:WindowsAppSDKSelfContained=true /p:AppxPackageSigningEnabled=false `
+            /p:GenerateAppxPackageOnBuild=false /p:PublishProtocol=FileSystem `
+            /p:Configuration=Release /p:Platform=$platform /p:TargetFramework=$tfm `
+            /p:RuntimeIdentifier=$rid /p:PublishDir="$publishDir" `
+            /p:PublishReadyToRun=false /p:PublishTrimmed=False /verbosity:minimal
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          Copy-Item 'bin\launcher\BCU-launcher.exe' (Join-Path $bundleRoot 'FluentUninstaller.exe') -Force
+          foreach ($doc in @('BCU_manual.html', 'FU_manual.html', 'Licence.txt', 'PrivacyPolicy.txt', 'NOTICE')) {
+            $src = Join-Path $publishDir $doc
+            if (Test-Path -LiteralPath $src) { Copy-Item -LiteralPath $src -Destination (Join-Path $bundleRoot $doc) -Force }
+          }
+          Get-ChildItem -LiteralPath $bundleRoot -Recurse -Filter *.pdb | Remove-Item -Force -ErrorAction SilentlyContinue
+
+      - name: Publish Framework-Dependent (${{ matrix.rid }})
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $platform = '${{ matrix.platform }}'
+          $rid = '${{ matrix.rid }}'
+          $tfm = 'net8.0-windows10.0.26100.0'
+          $bundleRoot = Join-Path '${{ github.workspace }}' "bin\publish-framework-dependent-$rid"
+          $publishDir = Join-Path $bundleRoot $rid
+          New-Item -ItemType Directory -Path $publishDir -Force | Out-Null
+
+          $winUiProj = (Resolve-Path 'source\BulkCrapUninstaller.WinUI\BulkCrapUninstaller.WinUI.csproj').Path
+          $exeProjects = Get-ChildItem source -Recurse -File -Filter *.csproj | Where-Object {
+            $_.Name -ne 'BulkCrapUninstaller.WinUI.csproj' -and
+            $_.Name -ne 'BulkCrapUninstallerTests.csproj' -and
+            (Select-String -LiteralPath $_.FullName -SimpleMatch 'exe</OutputType>' -Quiet)
+          }
+
+          foreach ($proj in $exeProjects) {
+            Write-Host "Publishing helper (Framework-Dependent): $($proj.Name)"
+            msbuild $proj.FullName /restore /m /t:Publish /p:filealignment=512 /p:DeployOnBuild=true `
+              /p:PublishSingleFile=False /p:SelfContained=False /p:PublishProtocol=FileSystem `
+              /p:Configuration=Release /p:Platform=$platform /p:TargetFramework=$tfm `
+              /p:RuntimeIdentifier=$rid /p:PublishDir="$publishDir" `
+              /p:PublishReadyToRun=false /p:PublishTrimmed=False /verbosity:minimal
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+
+          Write-Host "Publishing WinUI 3 host (Framework-Dependent): BulkCrapUninstaller.WinUI.csproj"
+          msbuild $winUiProj /restore /m /t:Publish /p:filealignment=512 /p:DeployOnBuild=true `
+            /p:PublishSingleFile=False /p:SelfContained=False /p:WindowsPackageType=None `
+            /p:WindowsAppSDKSelfContained=false /p:AppxPackageSigningEnabled=false `
+            /p:GenerateAppxPackageOnBuild=false /p:PublishProtocol=FileSystem `
+            /p:Configuration=Release /p:Platform=$platform /p:TargetFramework=$tfm `
+            /p:RuntimeIdentifier=$rid /p:PublishDir="$publishDir" `
+            /p:PublishReadyToRun=false /p:PublishTrimmed=False /verbosity:minimal
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          Copy-Item 'bin\launcher\BCU-launcher.exe' (Join-Path $bundleRoot 'FluentUninstaller.exe') -Force
+          foreach ($doc in @('BCU_manual.html', 'FU_manual.html', 'Licence.txt', 'PrivacyPolicy.txt', 'NOTICE')) {
+            $src = Join-Path $publishDir $doc
+            if (Test-Path -LiteralPath $src) { Copy-Item -LiteralPath $src -Destination (Join-Path $bundleRoot $doc) -Force }
+          }
+          Get-ChildItem -LiteralPath $bundleRoot -Recurse -Filter *.pdb | Remove-Item -Force -ErrorAction SilentlyContinue
+
+      - name: Upload Portable Artifact (${{ matrix.rid }})
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: FluentUninstaller_portable_${{ matrix.rid }}_${{ github.sha }}
+          path: bin\publish-portable-${{ matrix.rid }}
+
+      - name: Upload Framework-Dependent Artifact (${{ matrix.rid }})
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: FluentUninstaller_framework-dependent_${{ matrix.rid }}_${{ github.sha }}
+          path: bin\publish-framework-dependent-${{ matrix.rid }}

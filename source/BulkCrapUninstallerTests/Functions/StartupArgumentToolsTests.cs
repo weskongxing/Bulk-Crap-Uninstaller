@@ -1,6 +1,6 @@
 using System;
 using System.IO;
-using BulkCrapUninstaller.Functions.Tools;
+using BulkCrapUninstaller.Application.Services;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace BulkCrapUninstallerTests.Functions

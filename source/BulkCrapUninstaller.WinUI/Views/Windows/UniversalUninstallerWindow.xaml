@@ -1,0 +1,105 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.UniversalUninstallerWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:models="using:BulkCrapUninstaller.Application.Models"
+    Title="Universal Uninstaller — Fluent Uninstaller">
+
+    <Grid Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Custom TitleBar -->
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="18" Height="18" />
+            <TextBlock
+                Grid.Column="1"
+                Text="Universal Uninstaller"
+                Style="{StaticResource CaptionTextBlockStyle}"
+                VerticalAlignment="Center" />
+        </Grid>
+
+        <!-- Header Card -->
+        <Border Grid.Row="1" Margin="16,4,16,8" Style="{StaticResource FluentCardBorderStyle}">
+            <StackPanel Spacing="6">
+                <TextBlock Text="Select files and folders to delete" Style="{StaticResource SubtitleTextBlockStyle}" />
+                <TextBlock
+                    x:Name="TargetDirectoryText"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    TextWrapping="Wrap" />
+                <InfoBar
+                    x:Name="StatusBanner"
+                    IsOpen="True"
+                    IsClosable="False"
+                    Severity="Warning"
+                    Message="Checked items will be permanently removed from disk. Uncheck anything you want to keep." />
+            </StackPanel>
+        </Border>
+
+        <!-- Directory Tree -->
+        <Border Grid.Row="2" Margin="16,0,16,8" Style="{StaticResource FluentCompactCardBorderStyle}" Padding="8">
+            <TreeView
+                x:Name="FilesTreeView"
+                SelectionMode="None"
+                CanDragItems="False"
+                CanReorderItems="False">
+                <TreeView.ItemTemplate>
+                    <DataTemplate x:DataType="models:DirectoryTreeNode">
+                        <TreeViewItem
+                            ItemsSource="{x:Bind Children}"
+                            IsExpanded="True">
+                            <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                <CheckBox
+                                    IsChecked="{x:Bind IsSelected, Mode=TwoWay}"
+                                    MinWidth="0"
+                                    Padding="0" />
+                                <FontIcon
+                                    Glyph="&#xE8B7;"
+                                    FontSize="14"
+                                    Visibility="{Binding IsDirectory, Converter={StaticResource BoolToVisibilityConverter}}"
+                                    Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                                <FontIcon
+                                    Glyph="&#xE7C3;"
+                                    FontSize="14"
+                                    Visibility="{Binding IsDirectory, Converter={StaticResource InverseBoolToVisibilityConverter}}"
+                                    Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                <TextBlock Text="{x:Bind Name}" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </TreeViewItem>
+                    </DataTemplate>
+                </TreeView.ItemTemplate>
+            </TreeView>
+        </Border>
+
+        <!-- Action Bar -->
+        <Grid Grid.Row="3" Margin="16,4,16,16" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <Button Content="Select All" Click="SelectAll_Click" />
+            <Button Grid.Column="1" Content="Select None" Click="SelectNone_Click" />
+            <ProgressRing x:Name="BusyRing" Grid.Column="2" Width="20" Height="20" HorizontalAlignment="Right" IsActive="False" Visibility="Collapsed" />
+            <Button Grid.Column="3" Content="Cancel" Click="Cancel_Click" />
+            <Button
+                x:Name="DeleteButton"
+                Grid.Column="4"
+                Content="Delete Selected"
+                Style="{StaticResource AccentButtonStyle}"
+                Click="Delete_Click" />
+        </Grid>
+    </Grid>
+</Window>

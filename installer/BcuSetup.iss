@@ -1,35 +1,36 @@
 ﻿; Tested with innosetup-6.4.3
-
-; Normal: include self-contained binaries for both x86 and x64
-; Light: include only AnyCPU binaries and automatically download net8 if needed
-#define Light
+; Fluent Uninstaller (FU) v0.6.0 Installer Script
+;
+; Default (Normal): self-contained WinUI 3 Unpackaged binaries for x64 and ARM64 (supports Standard & Portable install)
+; Light (#define Light): framework-dependent binaries for x64 and ARM64 (downloads .NET 8 Desktop Runtime if needed)
+;#define Light
 
 ; =============================================================================
 
-#define MyAppName          "BCUninstaller"
-#define MyAppNameShort     "BCUninstaller"
-#define MyAppPublisher     "Marcin Szeniak"
-#define MyAppURL           "https://github.com/Klocman/Bulk-Crap-Uninstaller"
-#define MyAppExeName       "BCUninstaller.exe"
+#define MyAppName          "Fluent Uninstaller"
+#define MyAppNameShort     "FluentUninstaller"
+#define MyAppPublisher     "Fluent Uninstaller Contributors"
+#define MyAppURL           "https://github.com/weskongxing/Bulk-Crap-Uninstaller"
+#define MyAppExeName       "FluentUninstaller.exe"
 #define CurrentYear        GetDateTimeString('yyyy','','')
 #define MyAppCopyright     "Copyright " + CurrentYear + " " + MyAppPublisher
 
 #ifdef Light
-#define InputDir           "..\bin\publish-AnyCPU-net8.0"
-#define MainExePath        InputDir+'\'+MyAppExeName
-; Downloading net8 is only necessary in light mode
+#define InputDir           "..\bin\publish-framework-dependent"
+#define MainExePath        InputDir+'\win-x64\'+MyAppExeName
+; Downloading .NET 8 Desktop Runtime is only necessary in light (framework-dependent) mode
 #include "CodeDependencies.iss"
 #else
 #define InputDir           "..\bin\publish"
 #define MainExePath        InputDir+'\win-x64\'+MyAppExeName
-; Portable page only works in normal mode
+; Portable page works in self-contained mode
 #include "PortablePage.iss"
 #endif
 
-#define                    MajorVersion    
-#define                    MinorVersion    
-#define                    RevisionVersion    
-#define                    BuildVersion    
+#define                    MajorVersion
+#define                    MinorVersion
+#define                    RevisionVersion
+#define                    BuildVersion
 #define TempVersion        ParseVersion(MainExePath, MajorVersion, MinorVersion, RevisionVersion, BuildVersion)
 #define MyAppVersion       str(MajorVersion) + "." + str(MinorVersion) + "." + str(RevisionVersion) + "." + str(BuildVersion)
 #define MyAppVersionShort  str(MajorVersion) + "." + str(MinorVersion) + "." + str(RevisionVersion)
@@ -44,8 +45,8 @@ AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 AppPublisherURL={#MyAppURL}
 
-AppSupportURL={#MyAppURL}
-AppUpdatesURL={#MyAppURL}
+AppSupportURL={#MyAppURL}/issues
+AppUpdatesURL={#MyAppURL}/releases
 
 DefaultDirName={commonpf}\{#MyAppName}
 DefaultGroupName={#MyAppName}
@@ -68,11 +69,12 @@ LZMANumFastBytes=273
 LZMANumBlockThreads=8
 
 PrivilegesRequired=admin
-ArchitecturesAllowed=x86compatible
-ArchitecturesInstallIn64BitMode=x64compatible
+MinVersion=10.0.19041
+ArchitecturesAllowed=x64compatible or arm64
+ArchitecturesInstallIn64BitMode=x64compatible or arm64
 
 VersionInfoCompany={#MyAppPublisher}
-;VersionInfoDescription=desc
+VersionInfoDescription=Fluent Uninstaller (FU) Setup
 VersionInfoCopyright={#MyAppCopyright}
 VersionInfoProductName={#MyAppName}
 VersionInfoProductTextVersion={#MyAppVersion}
@@ -101,96 +103,73 @@ Name: "main"; Description: "{cm:MainFiles}"; Types: full compact custom; Flags: 
 Name: "lang"; Description: "{cm:ExtraLanguages}"; Types: full
 
 [Files]
-#ifdef Light
-
-; Need to do this to separate the language resource folders from main app file
-Source: "{#InputDir}\*";                DestDir: "{app}\";          Components: main; Flags: ignoreversion recursesubdirs; Excludes: "CleanLogs.bat,\??\*,\??-??\*,\??-????\*";
-; If installing languages, copy everything
-Source: "{#InputDir}\*";                DestDir: "{app}\";          Components: lang; Flags: ignoreversion recursesubdirs; Excludes: "CleanLogs.bat";
-
-; Always install the translation matching the language chosen during setup, even when the
-; "Extra Languages" component is deselected. The compiler deduplicates identical source
-; files, so these entries do not increase the installer size.
-Source: "{#InputDir}\fr\*";      DestDir: "{app}\fr";      Components: not lang; Languages: fr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\pl\*";      DestDir: "{app}\pl";      Components: not lang; Languages: pl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\de\*";      DestDir: "{app}\de";      Components: not lang; Languages: de;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\sl\*";      DestDir: "{app}\sl";      Components: not lang; Languages: sl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\nl\*";      DestDir: "{app}\nl";      Components: not lang; Languages: nl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\es\*";      DestDir: "{app}\es";      Components: not lang; Languages: es;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\pt\*";      DestDir: "{app}\pt";      Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\pt-BR\*";   DestDir: "{app}\pt-BR";   Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\ru\*";      DestDir: "{app}\ru";      Components: not lang; Languages: ru;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\it\*";      DestDir: "{app}\it";      Components: not lang; Languages: it;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\hu\*";      DestDir: "{app}\hu";      Components: not lang; Languages: hu;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\tr\*";      DestDir: "{app}\tr";      Components: not lang; Languages: tr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\vi\*";      DestDir: "{app}\vi";      Components: not lang; Languages: vi;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\zh-Hans\*"; DestDir: "{app}\zh-Hans"; Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-Source: "{#InputDir}\zh-CN\*";   DestDir: "{app}\zh-CN";   Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist
-
-#else 
-
 Source: "{#InputDir}\*";                        DestDir: "{app}"; Components: main; Flags: ignoreversion; Check: IsPortable or not IsPortable
-Source: "{#InputDir}\BCU_manual.html";          DestDir: "{app}"; Components: main; Flags: ignoreversion isreadme; Check: IsPortable or not IsPortable
+Source: "{#InputDir}\BCU_manual.html";          DestDir: "{app}"; Components: main; Flags: ignoreversion isreadme skipifsourcedoesntexist; Check: IsPortable or not IsPortable
 
-; Need to do this to separate the language resource folders from main app files
-Source: "{#InputDir}\win-x64\*";                DestDir: "{app}\win-x64";           Components: main; Flags: ignoreversion; Excludes: "CleanLogs.bat"; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\Resources\*";      DestDir: "{app}\win-x64\Resources"; Components: main; Flags: ignoreversion recursesubdirs;             Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\*";                DestDir: "{app}\win-x86";           Components: main; Flags: ignoreversion; Excludes: "CleanLogs.bat"; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\Resources\*";      DestDir: "{app}\win-x86\Resources"; Components: main; Flags: ignoreversion recursesubdirs;             Check: not Is64BitInstallMode or IsPortable
+; Separate language satellite folders (under Languages\) from main app files (x64 & ARM64)
+Source: "{#InputDir}\win-x64\*";                DestDir: "{app}\win-x64";           Components: main; Flags: ignoreversion; Excludes: "CleanLogs.bat"; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Assets\*";         DestDir: "{app}\win-x64\Assets";    Components: main; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Resources\*";      DestDir: "{app}\win-x64\Resources"; Components: main; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-arm64\*";              DestDir: "{app}\win-arm64";           Components: main; Flags: ignoreversion; Excludes: "CleanLogs.bat"; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Assets\*";       DestDir: "{app}\win-arm64\Assets";    Components: main; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Resources\*";    DestDir: "{app}\win-arm64\Resources"; Components: main; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
 
-; If installing languages, copy everything
-Source: "{#InputDir}\win-x64\*";                DestDir: "{app}\win-x64"; Components: lang; Flags: ignoreversion recursesubdirs; Excludes: "CleanLogs.bat"; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\*";                DestDir: "{app}\win-x86"; Components: lang; Flags: ignoreversion recursesubdirs; Excludes: "CleanLogs.bat"; Check: not Is64BitInstallMode or IsPortable
+; If installing all extra languages, copy everything under Languages\ recursively
+Source: "{#InputDir}\win-x64\Languages\*";      DestDir: "{app}\win-x64\Languages";   Components: lang; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\*";    DestDir: "{app}\win-arm64\Languages"; Components: lang; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
 
-; Always install the translation matching the language chosen during setup, even when the
-; "Extra Languages" component is deselected. The compiler deduplicates identical source
-; files, so these entries do not increase the installer size.
-Source: "{#InputDir}\win-x64\fr\*";      DestDir: "{app}\win-x64\fr";      Components: not lang; Languages: fr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\pl\*";      DestDir: "{app}\win-x64\pl";      Components: not lang; Languages: pl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\de\*";      DestDir: "{app}\win-x64\de";      Components: not lang; Languages: de;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\sl\*";      DestDir: "{app}\win-x64\sl";      Components: not lang; Languages: sl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\nl\*";      DestDir: "{app}\win-x64\nl";      Components: not lang; Languages: nl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\es\*";      DestDir: "{app}\win-x64\es";      Components: not lang; Languages: es;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\pt\*";      DestDir: "{app}\win-x64\pt";      Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\pt-BR\*";   DestDir: "{app}\win-x64\pt-BR";   Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\ru\*";      DestDir: "{app}\win-x64\ru";      Components: not lang; Languages: ru;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\it\*";      DestDir: "{app}\win-x64\it";      Components: not lang; Languages: it;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\hu\*";      DestDir: "{app}\win-x64\hu";      Components: not lang; Languages: hu;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\tr\*";      DestDir: "{app}\win-x64\tr";      Components: not lang; Languages: tr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\vi\*";      DestDir: "{app}\win-x64\vi";      Components: not lang; Languages: vi;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\zh-Hans\*"; DestDir: "{app}\win-x64\zh-Hans"; Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x64\zh-CN\*";   DestDir: "{app}\win-x64\zh-CN";   Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\fr\*";      DestDir: "{app}\win-x86\fr";      Components: not lang; Languages: fr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\pl\*";      DestDir: "{app}\win-x86\pl";      Components: not lang; Languages: pl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\de\*";      DestDir: "{app}\win-x86\de";      Components: not lang; Languages: de;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\sl\*";      DestDir: "{app}\win-x86\sl";      Components: not lang; Languages: sl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\nl\*";      DestDir: "{app}\win-x86\nl";      Components: not lang; Languages: nl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\es\*";      DestDir: "{app}\win-x86\es";      Components: not lang; Languages: es;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\pt\*";      DestDir: "{app}\win-x86\pt";      Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\pt-BR\*";   DestDir: "{app}\win-x86\pt-BR";   Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\ru\*";      DestDir: "{app}\win-x86\ru";      Components: not lang; Languages: ru;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\it\*";      DestDir: "{app}\win-x86\it";      Components: not lang; Languages: it;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\hu\*";      DestDir: "{app}\win-x86\hu";      Components: not lang; Languages: hu;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\tr\*";      DestDir: "{app}\win-x86\tr";      Components: not lang; Languages: tr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\vi\*";      DestDir: "{app}\win-x86\vi";      Components: not lang; Languages: vi;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\zh-Hans\*"; DestDir: "{app}\win-x86\zh-Hans"; Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
-Source: "{#InputDir}\win-x86\zh-CN\*";   DestDir: "{app}\win-x86\zh-CN";   Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: not Is64BitInstallMode or IsPortable
+; Always install the translation matching the language chosen during setup, even when
+; "Extra Languages" is deselected. Inno Setup deduplicates identical source files.
+Source: "{#InputDir}\win-x64\Languages\fr\*";      DestDir: "{app}\win-x64\Languages\fr";      Components: not lang; Languages: fr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\pl\*";      DestDir: "{app}\win-x64\Languages\pl";      Components: not lang; Languages: pl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\de\*";      DestDir: "{app}\win-x64\Languages\de";      Components: not lang; Languages: de;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\sl\*";      DestDir: "{app}\win-x64\Languages\sl";      Components: not lang; Languages: sl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\nl\*";      DestDir: "{app}\win-x64\Languages\nl";      Components: not lang; Languages: nl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\es\*";      DestDir: "{app}\win-x64\Languages\es";      Components: not lang; Languages: es;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\pt\*";      DestDir: "{app}\win-x64\Languages\pt";      Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\pt-BR\*";   DestDir: "{app}\win-x64\Languages\pt-BR";   Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\ru\*";      DestDir: "{app}\win-x64\Languages\ru";      Components: not lang; Languages: ru;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\it\*";      DestDir: "{app}\win-x64\Languages\it";      Components: not lang; Languages: it;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\hu\*";      DestDir: "{app}\win-x64\Languages\hu";      Components: not lang; Languages: hu;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\tr\*";      DestDir: "{app}\win-x64\Languages\tr";      Components: not lang; Languages: tr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\vi\*";      DestDir: "{app}\win-x64\Languages\vi";      Components: not lang; Languages: vi;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\uk\*";      DestDir: "{app}\win-x64\Languages\uk";      Components: not lang; Languages: uk;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\zh-Hans\*"; DestDir: "{app}\win-x64\Languages\zh-Hans"; Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+Source: "{#InputDir}\win-x64\Languages\zh-CN\*";   DestDir: "{app}\win-x64\Languages\zh-CN";   Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsX64OS or IsPortable
+
+Source: "{#InputDir}\win-arm64\Languages\fr\*";      DestDir: "{app}\win-arm64\Languages\fr";      Components: not lang; Languages: fr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\pl\*";      DestDir: "{app}\win-arm64\Languages\pl";      Components: not lang; Languages: pl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\de\*";      DestDir: "{app}\win-arm64\Languages\de";      Components: not lang; Languages: de;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\sl\*";      DestDir: "{app}\win-arm64\Languages\sl";      Components: not lang; Languages: sl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\nl\*";      DestDir: "{app}\win-arm64\Languages\nl";      Components: not lang; Languages: nl;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\es\*";      DestDir: "{app}\win-arm64\Languages\es";      Components: not lang; Languages: es;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\pt\*";      DestDir: "{app}\win-arm64\Languages\pt";      Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\pt-BR\*";   DestDir: "{app}\win-arm64\Languages\pt-BR";   Components: not lang; Languages: bpt;   Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\ru\*";      DestDir: "{app}\win-arm64\Languages\ru";      Components: not lang; Languages: ru;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\it\*";      DestDir: "{app}\win-arm64\Languages\it";      Components: not lang; Languages: it;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\hu\*";      DestDir: "{app}\win-arm64\Languages\hu";      Components: not lang; Languages: hu;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\tr\*";      DestDir: "{app}\win-arm64\Languages\tr";      Components: not lang; Languages: tr;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\vi\*";      DestDir: "{app}\win-arm64\Languages\vi";      Components: not lang; Languages: vi;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\uk\*";      DestDir: "{app}\win-arm64\Languages\uk";      Components: not lang; Languages: uk;    Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\zh-Hans\*"; DestDir: "{app}\win-arm64\Languages\zh-Hans"; Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
+Source: "{#InputDir}\win-arm64\Languages\zh-CN\*";   DestDir: "{app}\win-arm64\Languages\zh-CN";   Components: not lang; Languages: zh_cn; Flags: ignoreversion recursesubdirs skipifsourcedoesntexist; Check: IsARM64 or IsPortable
 
 ; Only copy the cleaning script if installing as portable
-Source: "{#InputDir}\win-x64\CleanLogs.bat";    DestDir: "{app}\win-x64"; Components: main; Flags: ignoreversion; Check: IsPortable
-Source: "{#InputDir}\win-x86\CleanLogs.bat";    DestDir: "{app}\win-x86"; Components: main; Flags: ignoreversion; Check: IsPortable
-
-#endif
+Source: "{#InputDir}\win-x64\CleanLogs.bat";    DestDir: "{app}\win-x64";   Components: main; Flags: ignoreversion skipifsourcedoesntexist; Check: IsPortable
+Source: "{#InputDir}\win-arm64\CleanLogs.bat";  DestDir: "{app}\win-arm64"; Components: main; Flags: ignoreversion skipifsourcedoesntexist; Check: IsPortable
 
 [InstallDelete]
 Name: {app}\BCU-launcher.exe; Type: files
-; Make sure there are no old stale versions. Settings file is kept in the root directory so it will survive.
+Name: {app}\BCUninstaller.exe; Type: files
+; Ensure there are no stale architecture folders. Root settings survive in {app}.
 Name: {app}\win-x64; Type: filesandordirs
+Name: {app}\win-arm64; Type: filesandordirs
 Name: {app}\win-x86; Type: filesandordirs
 
 [UninstallDelete]
-; Remove files generated by BCU itself. Installed files are removed automatically by Inno Setup.
+; Remove files generated by Fluent Uninstaller itself. Installed files are removed automatically by Inno Setup.
 Type: files; Name: "{app}\CleanLogs.bat"
+Type: files; Name: "{app}\FluentUninstaller.settings"
 Type: files; Name: "{app}\BCUninstaller.settings"
 Type: files; Name: "{app}\*.log"
 Type: files; Name: "{app}\Exception_*.zip"
@@ -198,8 +177,8 @@ Type: files; Name: "{app}\CustomNotes.xml"
 Type: files; Name: "{app}\InfoCache.xml"
 Type: files; Name: "{app}\CertCache.xml"
 Type: files; Name: "{app}\UsageStatistics.xml"
-Type: files; Name: "{app}\RatingCashe*"
 Type: files; Name: "{app}\*\CleanLogs.bat"
+Type: files; Name: "{app}\*\FluentUninstaller.settings"
 Type: files; Name: "{app}\*\BCUninstaller.settings"
 Type: files; Name: "{app}\*\*.log"
 Type: files; Name: "{app}\*\Exception_*.zip"
@@ -207,7 +186,6 @@ Type: files; Name: "{app}\*\CustomNotes.xml"
 Type: files; Name: "{app}\*\InfoCache.xml"
 Type: files; Name: "{app}\*\CertCache.xml"
 Type: files; Name: "{app}\*\UsageStatistics.xml"
-Type: files; Name: "{app}\*\RatingCashe*"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Check: IsNotPortable
@@ -238,55 +216,11 @@ begin
 end;
 #endif
 
-// The same as CleanLogs.bat except ran at the end of uninstallation
-// TODO: Test, fix issues and enable
-//procedure DeinitializeUninstall();
-//var
-//  AppDataSafe: string;
-//  MicrosoftPath: string;
-//  SettingsDir: string;
-//  ResultCode: Integer;
-//  Cmd: string;
-//begin
-//  // Choose LOCALAPPDATA if available, otherwise fall back to APPDATA
-//  if DirExists(ExpandConstant('{localappdata}')) then
-//    AppDataSafe := ExpandConstant('{localappdata}')
-//  else
-//    AppDataSafe := ExpandConstant('{userappdata}');
-//
-//  // Delete .NET Assembly Usage Logs under %LOCALAPPDATA%\Microsoft (recursively)
-//  MicrosoftPath := AppDataSafe + '\\Microsoft';
-//  if DirExists(MicrosoftPath) then
-//  begin
-//    Cmd := '/C del /f /s BCUninstaller.exe.log SteamHelper.exe.log StoreAppHelper.exe.log UninstallerAutomatizer.exe.log UpdateHelper.exe.log';
-//    Exec(ExpandConstant('{cmd}'), Cmd, MicrosoftPath, SW_HIDE, ewWaitUntilTerminated, ResultCode);
-//  end;
-//
-//  // Remove settings directories created by .NET under %LOCALAPPDATA%\\Marcin_Szeniak\\BCUninstaller*
-//  SettingsDir := AppDataSafe + '\\Marcin_Szeniak';
-//  if DirExists(SettingsDir) then
-//  begin
-//    // Remove matching directories
-//    Cmd := '/C for /d %G in ("' + SettingsDir + '\\BCUninstaller*") do rd /s /q "%G"';
-//    Exec(ExpandConstant('{cmd}'), Cmd, '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
-//
-//    // If the settings dir is now empty, remove it
-//    try
-//      if RemoveDir(SettingsDir) then
-//      begin
-//        // removed
-//      end;
-//    except
-//      // ignore
-//    end;
-//  end;
-//end;
-
-[CustomMessages] 
+[CustomMessages]
 en.MainFiles=Main Files
 pl.MainFiles=Główne pliki
 fr.MainFiles=Principaux fichiers
-de.MainFiles=Haupt Dateien 
+de.MainFiles=Haupt Dateien
 hu.MainFiles=Fő fájlok
 sl.MainFiles=Glavne datoteke
 nl.MainFiles=Hoofdbestanden
@@ -303,7 +237,7 @@ hi.MainFiles=मुख्य फ़ाइलें
 en.ExtraLanguages=Extra Languages
 pl.ExtraLanguages=Dodatkowe języki
 fr.ExtraLanguages=Langues supplémentaires
-de.ExtraLanguages=Zusätzliche Sprachen 
+de.ExtraLanguages=Zusätzliche Sprachen
 hu.ExtraLanguages=Extra nyelvek
 sl.ExtraLanguages=Dodatni jeziki
 nl.ExtraLanguages=Extra talen

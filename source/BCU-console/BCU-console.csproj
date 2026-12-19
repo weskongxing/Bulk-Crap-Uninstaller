@@ -3,10 +3,10 @@
 		<OutputType>Exe</OutputType>
 		<RootNamespace>BCU_console</RootNamespace>
 
-		<Product>Command Line Interface for Bulk Crap Uninstaller</Product>
-		<AssemblyTitle>Command line utility that offers some of BCU's functionality for scripting</AssemblyTitle>
+		<Product>Fluent Uninstaller (FU) Command Line Interface</Product>
+		<AssemblyTitle>Command line utility that offers Fluent Uninstaller (FU) functionality for scripting</AssemblyTitle>
 		
-		<ApplicationIcon>..\BulkCrapUninstaller\Resources\logo.ico</ApplicationIcon>
+		<ApplicationIcon>..\BulkCrapUninstaller.Application\Assets\logo.ico</ApplicationIcon>
 		<StartupObject>BCU_console.Program</StartupObject>
 	</PropertyGroup>
 

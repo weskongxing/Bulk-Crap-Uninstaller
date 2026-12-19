@@ -1,0 +1,129 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.UninstallProgressWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:BulkCrapUninstaller.WinUI.Views.Windows"
+    Title="Uninstalling Applications — Fluent Uninstaller">
+
+    <Grid Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="18" Height="18" />
+            <TextBlock Grid.Column="1" Text="Uninstalling Applications" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        </Grid>
+
+        <!-- Action CommandBar -->
+        <CommandBar Grid.Row="1" DefaultLabelPosition="Right" Background="Transparent" Margin="8,0">
+            <AppBarButton x:Name="ForceLoudBtn" Label="Run Loud" Icon="Play" IsEnabled="False" Click="ForceLoud_Click" />
+            <AppBarButton x:Name="SkipBtn" Label="Skip" Icon="Next" IsEnabled="False" Click="Skip_Click" />
+            <AppBarButton x:Name="TerminateBtn" Label="Terminate" Icon="Cancel" IsEnabled="False" Click="Terminate_Click" />
+            <AppBarButton x:Name="ManualBtn" Label="Manual Uninstall" Icon="Repair" IsEnabled="False" Click="Manual_Click" />
+            <AppBarSeparator />
+            <AppBarButton x:Name="OpenFolderBtn" Label="Open Folder" Icon="Folder" IsEnabled="False" Click="OpenFolder_Click" />
+            <AppBarButton x:Name="PropertiesBtn" Label="Properties" Icon="Tag" IsEnabled="False" Click="Properties_Click" />
+            <AppBarButton Label="Concurrency Settings" Icon="Setting" Click="ConcurrencySettings_Click" />
+        </CommandBar>
+
+        <!-- WalkAway & 30s Sleep Countdown InfoBars -->
+        <StackPanel Grid.Row="2" Margin="16,4,16,8" Spacing="6">
+            <InfoBar
+                x:Name="WalkAwayBar"
+                IsOpen="False"
+                IsClosable="True"
+                Severity="Success"
+                Title="You can walk away"
+                Message="All remaining uninstallers are quiet or automated and require no further input." />
+            <InfoBar
+                x:Name="SleepCountdownBar"
+                IsOpen="False"
+                IsClosable="False"
+                Severity="Warning"
+                Title="Putting PC to sleep soon">
+                <InfoBar.ActionButton>
+                    <Button Content="Cancel Sleep" Click="CancelSleep_Click" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+        </StackPanel>
+
+        <!-- Uninstall Queue List -->
+        <Border Grid.Row="3" Margin="16,0,16,8" Style="{StaticResource FluentCompactCardBorderStyle}" Padding="0">
+            <ListView
+                x:Name="QueueListView"
+                SelectionMode="Extended"
+                SelectionChanged="QueueListView_SelectionChanged">
+                <ListView.ItemTemplate>
+                    <DataTemplate x:DataType="local:UninstallProgressRowSnapshot">
+                        <Grid ColumnSpacing="12" Padding="12,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="90" />
+                                <ColumnDefinition Width="140" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Spacing="2">
+                                <TextBlock Text="{x:Bind DisplayName}" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                                <TextBlock
+                                    Text="{x:Bind ErrorMessage}"
+                                    Style="{StaticResource CaptionTextBlockStyle}"
+                                    Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                                    Visibility="{Binding ErrorMessage, Converter={StaticResource NullToVisibilityConverter}}"
+                                    TextTrimming="CharacterEllipsis" />
+                            </StackPanel>
+                            <Border Grid.Column="1" Style="{StaticResource FluentPillBadgeStyle}" HorizontalAlignment="Left">
+                                <TextBlock Text="{x:Bind IsSilentText}" Style="{StaticResource CaptionTextBlockStyle}" />
+                            </Border>
+                            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                                <Ellipse Width="8" Height="8" Fill="{Binding Status, Converter={StaticResource UninstallStatusToBrushConverter}}" />
+                                <TextBlock Text="{x:Bind StatusText}" Style="{StaticResource CaptionTextBlockStyle}" />
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Border>
+
+        <!-- Bottom Progress & Power Controls -->
+        <Border Grid.Row="4" Margin="16,0,16,16" Style="{StaticResource FluentCardBorderStyle}">
+            <StackPanel Spacing="10">
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="StatusSummaryText" Style="{StaticResource BodyStrongTextBlockStyle}" Text="Starting..." />
+                    <TextBlock x:Name="ProgressCountText" Grid.Column="1" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                </Grid>
+
+                <ProgressBar x:Name="OverallProgressBar" Minimum="0" Maximum="1" Value="0" />
+
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <CheckBox x:Name="PreventSleepCheckBox" Content="Prevent sleep / shutdown" Click="PreventSleep_Click" />
+                    <CheckBox x:Name="SleepWhenDoneCheckBox" Grid.Column="1" Content="Sleep PC when finished (30s countdown)" Click="SleepWhenDone_Click" />
+                    <Button
+                        x:Name="CloseOrAbortButton"
+                        Grid.Column="3"
+                        Content="Abort"
+                        Style="{StaticResource AccentButtonStyle}"
+                        Click="CloseOrAbort_Click" />
+                </Grid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

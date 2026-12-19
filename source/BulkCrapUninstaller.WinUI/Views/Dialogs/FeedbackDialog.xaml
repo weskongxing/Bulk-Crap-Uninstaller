@@ -1,0 +1,33 @@
+<ContentDialog
+    x:Class="BulkCrapUninstaller.WinUI.Views.Dialogs.FeedbackDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Send Feedback"
+    PrimaryButtonText="Open Feedback Form in Browser"
+    SecondaryButtonText="Open GitHub Issues"
+    CloseButtonText="Close"
+    DefaultButton="Primary"
+    PrimaryButtonClick="ContentDialog_PrimaryButtonClick"
+    SecondaryButtonClick="ContentDialog_SecondaryButtonClick">
+
+    <StackPanel Spacing="12" MinWidth="420" MaxWidth="500">
+        <InfoBar
+            x:Name="NagInfoBar"
+            IsOpen="False"
+            IsClosable="False"
+            Severity="Informational"
+            Title="Enjoying Fluent Uninstaller?"
+            Message="Your feedback helps improve detection accuracy, leftover rules, and Windows 11 support." />
+
+        <TextBlock
+            Text="Feedback forms open directly in your default web browser. You can report bugs, request features, or submit uninstaller edge cases on GitHub."
+            Style="{StaticResource BodyTextBlockStyle}"
+            Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+            TextWrapping="Wrap" />
+
+        <CheckBox
+            x:Name="NeverShowAgainCheckBox"
+            Content="Do not remind me about feedback again"
+            Visibility="Collapsed" />
+    </StackPanel>
+</ContentDialog>

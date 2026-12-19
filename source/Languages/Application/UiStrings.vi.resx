@@ -1,0 +1,2246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Giới thiệu về Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Phiên bản ứng dụng</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Thư viện và tài nguyên sử dụng</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Thông tin nhà phát triển</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Các dịch giả</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Kiến trúc phần cứng:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Tác giả</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Bản quyền</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Trạng thái cài đặt:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Phiên bản: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>Bản 64bit: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Modern UI Icons</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Trang web chính thức</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Task Scheduler Managed Wrapper</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (CLI for Everything)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Cho phép ký tự thoát (Unescape)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Chèn...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Chuỗi regex</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Sao chép tất cả</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Mở danh sách bộ lọc gỡ cài đặt...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Lưu danh sách bộ lọc gỡ cài đặt...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Thêm các ứng dụng đã chọn làm bộ lọc</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Xoá danh sách mặc định</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Mở...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Lưu thành...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Lưu thành mặc định</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Bộ lọc cơ bản</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Bắt đầu tác vụ gỡ cài đặt mới</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>BẮT ĐẦU QUÁ TRÌNH GỠ CÀI ĐẶT</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Huỷ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Kế tiếp</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Xác nhận rằng tất cả các mục dưới đây đều an toàn để gỡ cài đặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Các tệp tin vẫn đang được sử dụng bởi các tiến trình khác</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Tạo một điểm khôi phục (Restore point) mới</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Quá trình gỡ cài đặt sẽ chạy ở chế độ im lặng (Silent)</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Tính năng gỡ cài đặt đồng thời đang được bật</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Khác / Lặt vặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Một số ứng dụng có thể cần phải đóng lại trước khi tiến hành gỡ cài đặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Thay đổi cài đặt mặc định của bạn</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Vui lòng đảm bảo các thông tin sau đây đã chính xác trước khi bắt đầu. Đây là cơ hội cuối cùng của bạn!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Các ứng dụng sẽ gỡ cài đặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Tổng dung lượng ước tính</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Các ứng dụng liên quan có thể bạn muốn gỡ cài đặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Có liên quan đến</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Xác nhận</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Ứng dụng đang chạy</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Xác nhận cuối cùng</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Xoá bộ nhớ đệm</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Lưu bộ nhớ đệm kết quả quét chứng chỉ ứng dụng</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Lưu bộ nhớ đệm các thông tin còn thiếu đã thu thập được</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Bộ nhớ đệm (Cache)</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Việc lưu bộ nhớ đệm có thể giảm đáng kể thời gian tìm kiếm nhưng nếu một ứng dụng có sự thay đổi thì FU có thể sẽ không nhận biết được.
+LƯU Ý: Bạn có thể cần phải khởi động lại FU để các cài đặt này có hiệu lực.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Gửi phản hồi</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Báo cáo lỗi trên GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Gửi phản hồi</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Gửi phản hồi</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Gửi lên GitHub (Cần có tài khoản)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Đóng góp dịch thuật</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Chia sẻ lên Twitter</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Không hiện lại cửa sổ này nữa</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Nếu bạn gặp phải bất kỳ sự cố nào với FU hoặc muốn đề xuất tính năng mới, vui lòng truy cập các liên kết này:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Có trục trặc hay là thiếu tính năng?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Bạn có muốn góp chút công không?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Cảm ơn bạn đã sử dụng Fluent Uninstaller!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Bạn đã thấy công cụ mã nguồn mở miễn phí này hữu ích chưa? Nếu có, hãy dành một phút để giúp chúng tôi nhé! Hãy giới thiệu nó với bạn bè của bạn, chia sẻ nó lên mạng xã hội, hay cung cấp phản hồi - mọi đóng góp nhỏ đều có giá trị!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Gửi phản hồi</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Đang tải, vui lòng đợi...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Đường dẫn hoặc tệp tin của ứng dụng...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Thư mục cài đặt...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Chọn bất kỳ tệp tin nào thuộc về ứng dụng</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Đảo ngược kết quả lọc</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Thuộc tính áp dụng</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Phương thức so sánh</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Từ khoá lọc</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Chào mừng đến với Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Xem trợ giúp</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Chấp nhận</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Cài đặt thêm</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Kế tiếp</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Đánh dấu các trình gỡ cài đặt có chứng chỉ</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Chọn bằng ô tích (Checkbox)</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Tắt tính năng bảo vệ của các trình gỡ cài đặt được đánh dấu là "được bảo vệ"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Hiển thị các trình gỡ cài đặt theo nhóm</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Đánh dấu các trình gỡ cài đặt không hợp lệ</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Hiển thị các trình gỡ cài đặt được đánh dấu là "được bảo vệ"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Hiển thị các trình gỡ cài đặt được đánh dấu là "thành phần hệ thống"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Hiển thị các ứng dụng không có thông tin đăng ký</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Tự động gửi số liệu thống kê sử dụng ẩn danh</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Tự động kiểm tra các bản cập nhật khi khởi động ứng dụng</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Bạn có thể bắt buộc Fluent Uninstaller sử dụng một ngôn ngữ cụ thể nếu ngôn ngữ mặc định chưa chính xác. Ứng dụng sẽ cần khởi động lại để áp dụng ngôn ngữ mới.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Nếu bạn sẵn lòng giúp dịch thuật Fluent Uninstaller sang ngôn ngữ mẹ đẻ của mình, hãy nhấp vào liên kết bên dưới để liên hệ với tôi. Mọi sự giúp đỡ đều rất đáng trân trọng!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Ngôn ngữ đã chọn</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Mở biểu mẫu liên hệ</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Chào mừng bạn đến với Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Trình hướng dẫn này sẽ giúp bạn xem qua tổng quan cũng như là cấu hình ứng dụng.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Các trình gỡ cài đặt được xác minh thành công sẽ đánh dấu bằng màu xanh lá, ngược lại sẽ là màu xanh dương.
+Cảnh báo: Quá trình xác minh có thể mất nhiều thời gian.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Các trình gỡ cài đặt có thể được ký bằng chứng chỉ số do các cơ quan có thẩm quyền cấp. Nếu chứng chỉ vượt qua xác thực, gói phần mềm đó đảm bảo chưa bị can thiệp và có uy tín cao.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt có chứng chỉ</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Tất cả các trình gỡ cài đặt được tìm thấy trên hệ thống của bạn sẽ nằm trong danh sách chính. Dưới đây là một số cách để duyệt qua dữ liệu này:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Sử dụng bộ lọc và tìm kiếm theo từ khóa (áp dụng trên tất cả các cột)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Sắp xếp các bộ gỡ cài đặt theo bất kỳ cột nào. Tự do sắp xếp lại vị trí các cột</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Nhóm các bộ gỡ cài đặt tương tự lại với nhau</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Chế độ hiển thị danh sách</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Mặc dù Fluent Uninstaller có thể được sử dụng như một trình gỡ cài đặt cơ bản, nhưng hầu hết các chức năng của nó đều hướng đến người dùng chuyên sâu. Hãy cẩn thận khi sử dụng!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Các mục được bảo vệ sẽ có thẻ "NoRemove", nghĩa là nhà phát hành không muốn bạn gỡ bỏ chúng. Thường được sử dụng bởi các gói phần mềm lớn để ngăn bạn gỡ cài đặt riêng lẻ từng thành phần của chúng.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Tùy chọn này sẽ cho phép bạn gỡ cài đặt các mục được bảo vệ.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt được bảo vệ</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Các ứng dụng được đánh dấu là "thành phần hệ thống" sẽ bị ẩn khỏi hầu hết các trình quản lý gỡ cài đặt cơ bản. Nhưng KHÔNG đồng nghĩa với việc ứng dụng đó là một phần của hệ điều hành Windows.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Thành phần hệ thống</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Dành cho người dùng nâng cao</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller có thể cố gắng kết nối Internet vì các lý do sau:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Để kiểm tra các bản cập nhật.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Để gửi các báo cáo lỗi.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Để gửi số liệu thống kê sử dụng ẩn danh.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Mỗi khi có lỗi xảy ra, bạn sẽ được hỏi có muốn gửi báo cáo lỗi hay không. Bạn có thể kiểm tra dữ liệu nào đang được gửi bằng cách xem các tệp XML tương ứng trong thư mục của Fluent Uninstaller. Dữ liệu được gửi sẽ không bị chia sẻ với bất kỳ bên thứ ba nào.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Truy cập mạng</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Bạn có thể kiểm tra cập nhật thủ công từ thanh menu.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Việc gửi các số liệu thống kê này sẽ giúp cải thiện Fluent Uninstaller tốt hơn.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Mở biểu mẫu liên hệ</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Mở trang chủ</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Giờ đây bạn đã có thể bắt đầu sử dụng Fluent Uninstaller. Nếu bạn có bất kỳ câu hỏi nào hoặc muốn đề xuất tính năng mới, hãy truy cập liên kết bên dưới.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Bạn có thể đọc nhật ký thay đổi chi tiết và xem thêm các phần mềm khác của tôi tại trang chủ.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Quá trình thiết lập đã hoàn tất</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Theo thời gian, bạn có thể thấy một số ứng dụng từ chối gỡ cài đặt hoặc biến mất hoàn toàn khỏi hầu hết các trình quản lý gỡ cài đặt thông thường.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Các ứng dụng không có thông tin đăng ký sẽ được đánh dấu bằng màu đỏ.
+Nếu không tìm thấy trình gỡ cài đặt gốc, bạn sẽ phải sử dụng tùy chọn "Gỡ cài đặt thủ công".</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Đôi khi toàn bộ ứng dụng vẫn có thể bị bỏ lại trên ổ đĩa ngay cả sau khi đã gỡ cài đặt. Điều này cũng có thể xảy ra nếu chỉ có bộ gỡ cài đặt bị xóa mất.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Ứng dụng không có thông tin đăng ký</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt bị lỗi</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>Trong một số trường hợp, các trình gỡ cài đặt có thể bị hỏng, khiến chúng không thể gỡ cài đặt theo cách thông thường. FU có thể gỡ bỏ các mục này một cách dễ dàng bằng tùy chọn "Gỡ cài đặt thủ công".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt bị hỏng hoặc bị mất</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt không hợp lệ được đánh dấu bằng màu xám.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Dọn dẹp tàn dư</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Xóa các mục đã chọn</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Huỷ</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Xuất...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Ẩn các mục có độ tin cậy thấp</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm (&amp;C)</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chi tiết (&amp;D)</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Xuất danh sách tệp tàn dư</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Danh sách các tệp tin và/hoặc các khóa registry còn sót lại sau khi gỡ cài đặt</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Việc phát hiện các tàn dư này là một quá trình phức tạp và có thể xảy ra sai sót. Do đó, tất cả các mục đều được gắn một mức độ tin cậy và quyết định cuối cùng thuộc về bạn. Các mục có độ tin cậy tốt và rất tốt thường an toàn để xóa nhưng vẫn nên kiểm tra kỹ lại chúng.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Mức độ tin cậy</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Các mục sau đây dường như bị trình gỡ cài đặt của chúng bỏ lại. Một số trình gỡ cài đặt có thể không xóa sạch hoàn toàn, dẫn đến việc lãng phí dung lượng ổ cứng. Tuy nhiên, hầu hết các mục này có khả năng chỉ là các tệp cài đặt của ứng dụng, thường chiếm rất ít dung lượng và vô hại.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Đường dẫn</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Độ tin cậy</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Tên trình gỡ cài đặt</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở (&amp;O)</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Thiếu trình gỡ cài đặt</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Đánh dấu bằng màu sắc</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Không có thông tin đăng ký</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Ứng dụng từ Windows Store</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Chứng chỉ chưa xác minh</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Chứng chỉ đã xác minh</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Tính năng Windows (Windows Features)</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>Giới thiệu (&amp;A)</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bộ lọc mặc định (&amp;D)</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Nâng cao...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thao tác nâng cao (&amp;A)</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chỉ những ứng dụng tự động khởi chạy</value>
+  </data>
+  <data name="MainWindow.autosizeAllColumnsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tự động căn chỉnh kích thước các cột</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chỉ những ứng dụng cơ bản (&amp;B)</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thao tác cơ bản (&amp;B)</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Bộ lọc nâng cao</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kiểm tra cập nhật</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Dọn dẹp các thư mục "Program Files"... (&amp;C)</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thông tin đầy đủ (&amp;F)</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm... (&amp;C)</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Tạo bản sao lưu Registry</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tạo bản sao lưu... (&amp;B)</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tạo một điểm khôi phục (restore point) mới</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở cửa sổ sửa lỗi (&amp;Debug)</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>Xoá mục registry này (&amp;D)</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xóa khóa registry (&amp;D)</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tắt tự động khởi động cùng Windows</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị cài đặt ở cạnh bên (&amp;S)</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị thanh trạng thái (&amp;B)</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị thanh công cụ (&amp;T)</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tất cả mọi thứ (&amp;E)</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ngoại trừ</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thoát (&amp;E)</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Xuất thuộc tính của các trình gỡ cài đặt đã chọn</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xuất dữ liệu của các trình gỡ cài đặt đã chọn... (&amp;E)</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tạo script PowerShell để xóa Store App...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xuất thành script gỡ cài đặt hàng loạt (.bat)...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tệp (&amp;F)</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bộ lọc nhanh (&amp;Q)</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Thông tin đầy đủ (&amp;F)</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Đường dẫn registry</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Mã sản phẩm / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Trợ giúp (&amp;H)</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bao gồm</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Thư mục cài đặt (&amp;I)</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở danh sách bộ lọc gỡ cài đặt... (&amp;O)</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tìm kiếm trên mạng (&amp;S)</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt thủ công (&amp;M)</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Gỡ cài đặt thủ công (&amp;M)</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sửa đổi</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Cài đặt hoặc cấu hình (&amp;I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (&amp;Quiet)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt bằng &amp;MsiExec</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Mã sản phẩm (Product code)</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Ngày cài đặt</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Vị trí cài đặt</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Nguồn cài đặt</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Được bảo vệ</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Nhà phát hành</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Lệnh gỡ cài đặt yên lặng (Quiet)</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Khoá registry</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Kích thước</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Khởi động cùng hệ thống (Startup)</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Thành phần hệ thống</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Lệnh gỡ cài đặt</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Loại trình gỡ cài đặt</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tìm kiếm trên mạng (&amp;S)</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chỉ những trình duyệt web</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở tài liệu hướng dẫn (&amp;H)</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Mở trong &amp;Explorer...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở trong Regedit (&amp;O)</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở "&amp;Programs and Features"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở Startup Manager</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở "System Recovery"</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>Mở Trang &amp;web</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Tên ứng dụng</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>Chi tiết (&amp;P)</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thông tin chi tiết (&amp;P)</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (&amp;Quiet)</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (&amp;Quiet)</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tải lại danh sách trình gỡ cài đặt (&amp;R)</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>Đổi tên... (&amp;R)</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>Đổi tên... (&amp;R)</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Thiết đặt lại cài đặt gốc</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Khởi chạy...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tìm kiếm...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Cài đặt (&amp;S)</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị đánh dấu bằng màu sắc</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị sơ đồ cây (Tree&amp;map)</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Thư mục nguồn (&amp;S)</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chạy Disk Cleanup</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chạy "Setup Wizard"</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gửi phản hồi...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chỉ những thành phần hệ thống</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chiếm quyền sở hữu (Take ownership)</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt qua cửa sổ, thư mục, hoặc tệp tin...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Tải lại danh sách</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (Quiet)</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Sửa đổi</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Chi tiết</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Chọn tất cả</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Đảo ngược vùng chọn</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Bỏ chọn tất cả</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Định vị bằng cửa sổ, thư mục, hoặc tệp tin...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Mở trong &amp;Explorer...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Tên chương trình</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Mã sản phẩm / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Đường dẫn registry</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Chuỗi lệnh gỡ cài đặt</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>Mở Trang &amp;web</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>Cài đặt hoặc cấu hình (&amp;I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>Gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (&amp;Quiet)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>Thư mục cài đặt (&amp;I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>Thư mục chứa trình gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>Thư mục nguồn (&amp;S)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm... (&amp;C)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Nâng cao...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Công cụ (&amp;T)</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Khắc phục sự cố gỡ cài đặt...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>Cài đặt .NET v3.5 (và các tính năng đi kèm)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt từ thư mục...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Chuỗi lệnh gỡ cài đặt</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt bằng &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Thư mục chứa trình gỡ cài đặt (&amp;U)</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sử dụng giao diện hệ thống (&amp;U)</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hiển thị (&amp;V)</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xem các tinh chỉnh (Tweaks)</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xem ứng dụng không có thông tin đăng ký</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xem bản cập nhật</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xem Windows Features</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xem Windows Store App</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Không hiện lại cửa sổ này nữa</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Nhấp vào bất kỳ đâu để đóng hộp thoại này)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Các khoản quyên góp giúp tôi duy trì niềm đam mê với dự án này, cũng như có chi phí để chi trả cho chứng chỉ ký mã nguồn (code signing certificate), dịch vụ lưu trữ (hosting) và các nhu cầu thiết yếu khác.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Xem ghi chú phát hành và nhật ký thay đổi (changelog)</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Xem mã nguồn hoặc đóng góp cho dự án</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Đọc điều khoản giấy phép</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Đọc chính sách bảo mật</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Đọc tài liệu hướng dẫn</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Gửi phản hồi / Liên hệ với nhà phát triển</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Đánh dấu trình gỡ cài đặt có chứng chỉ</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Đánh dấu các trình gỡ cài đặt đặc biệt</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Đánh dấu các ứng dụng thiếu trình gỡ cài đặt</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Ẩn ứng dụng do Microsoft phát hành</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Hiển thị các mục được bảo vệ</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Hiển thị các thành phần hệ thống</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Hiển thị các ứng dụng không có thông tin đăng ký</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Hiển thị ứng dụng từ Windows Store</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Hiển thị các ứng dụng cập nhật</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Hiển thị các bản tinh chỉnh (Tweaks)</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Chọn bằng ô tích (checkbox)</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Hiển thị các mục theo nhóm</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Hiển thị tính năng Windows (Windows Features)</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Chế độ hiển thị danh sách</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Bộ lọc</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Thông tin chi tiết </value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Lưu dữ liệu vào tệp tin...</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Lưu vào tệp tin...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Chứng chỉ (Certificate)</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Trình gỡ cài đặt</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Registry</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Đây là danh sách các ứng dụng có thể liên quan đến các ứng dụng bạn đã chọn để gỡ cài đặt. Bạn có thể thêm vào hàng đợi gỡ cài đặt bằng cách tích chọn chúng.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Hãy đảm bảo rằng bạn không gỡ cài đặt các phần mềm quan trọng mà các ứng dụng khác có thể vẫn cần để hoạt động bình thường.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Thêm vào danh sách tác vụ</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Tên trình gỡ cài đặt liên quan</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Liên quan đến: </value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Cài đặt Fluent Uninstaller</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>Đóng (&amp;C)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Cố gắng tự động phát hiện các thư mục cài đặt tùy chỉnh</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Tự động tải Danh sách bộ lọc gỡ cài đặt "Default.bcul" khi khởi động</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Chế độ cho người mù màu</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>Bật tính năng DPI-aware</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Cho phép thực thi các ứng dụng bên ngoài</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Hỏi trước khi xóa các trình gỡ có giao diện (Loud) khỏi tác vụ yên lặng</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Không bao giờ hỏi xin phản hồi hoặc trợ giúp</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Dựa trên các quy tắc đã định nghĩa trước</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Quét các ổ đĩa di động (USB, ổ cứng ngoài)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Ổ đĩa (Để phát hiện các ứng dụng không có thông tin đăng ký)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Registry (khuyến nghị nên bật)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windows Store App</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Windows Features</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Gửi số liệu thống kê sử dụng ẩn danh</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Luôn hiển thị dữ liệu rác có độ tin cậy thấp</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Tự động kiểm tra cập nhật khi khởi động</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Tìm kiếm ứng dụng trong...</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>Khởi động cùng hệ thống (Startup)</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Mạng (Network)</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Các chợ ứng dụng cần quét</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Sao lưu trước khi dọn dẹp tàn dư</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Ứng dụng bên ngoài</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Hộp thoại thông báo</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Lặt vặt</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Thư mục cài đặt ứng dụng</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Tìm kiếm dữ liệu rác sau khi gỡ cài đặt</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Ứng dụng sẽ phải khởi động lại để thay đổi ngôn ngữ có hiệu lực.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Tạo điểm khôi phục (Restore point) trước khi gỡ cài đặt</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Nhấp đúp vào danh sách ứng dụng</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Câu lệnh thực thi trước khi bắt đầu gỡ cài đặt</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Câu lệnh thực thi sau khi bắt đầu gỡ cài đặt</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Bạn có thể chỉ định các lệnh sẽ chạy trước và sau khi gỡ cài đặt. Mỗi dòng tương đương với một lệnh và sẽ được thực thi tương tự như khi bạn dùng hộp thoại "Run..." của Windows.
+
+FU sẽ đợi cho đến khi lệnh hiện tại chạy xong rồi mới thực hiện lệnh tiếp theo.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Ngôn ngữ ứng dụng:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Bạn có thể chỉ định các thư mục tùy chỉnh mà bạn thường cài đặt ứng dụng vào đó (ví dụ: D:\Applications). FU sẽ sử dụng các thư mục này để tìm kiếm tàn dư gỡ cài đặt, các ứng dụng không đăng ký và một số thứ khác. Mặc dù không bắt buộc, danh sách các thư mục này sẽ giúp FU hoạt động hiệu quả hơn.
+
+Các thư mục mặc định của Windows luôn được tự động quét, bạn không cần thêm chúng vào danh sách này.
+
+Sử dụng đường dẫn thư mục đầy đủ, mỗi dòng một đường dẫn. Các đường dẫn không hợp lệ hoặc thư mục không tồn tại sẽ bị bỏ qua.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Việc phát hiện các Tính năng Windows (Windows Features) sử dụng dịch vụ WMI nên có thể chạy chậm hoặc thậm chí bị lỗi trên một số hệ thống (thường là dấu hiệu hệ thống đã bị lỗi/hỏng tệp).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Việc phát hiện các bản cập nhật Windows sử dụng dịch vụ WUA nên khá chậm. Quá trình này có thể mất vài phút để hoàn thành.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Luôn hỏi trước khi tạo</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Tự động tạo trong thư mục:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Không bao giờ hỏi</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Quét &amp; Phát hiện</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Công cụ bên ngoài</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Thư mục</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Giao diện</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Lặt vặt</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Trình quản lý khởi động (Startup Manager)</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Xuất...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Tải lại</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Tên chương trình</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Nhà phát hành</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Lệnh thực thi</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Đang bật</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Hiển thị tất cả mọi thứ</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Hiển thị các mục khởi động cùng hệ thống (Startup)</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Hiển thị các tác vụ lịch trình (Tasks)</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Hiển thị các tiện ích mở rộng trình duyệt (Extensions)</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Hiển thị các dịch vụ hệ thống (Services)</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sao chép vào bảng nhớ tạm (&amp;C)</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tạo bản sao lưu (&amp;B)</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>Xoá (&amp;D)</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kích hoạt (&amp;E)</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Xuất các mục khởi động...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Vui lòng chọn một thư mục trống để lưu bản sao lưu.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Danh sách các lệnh có thể tự động thực thi mà không cần sự can thiệp của người dùng</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chuyển vào Registry</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở vị trí tệp thực thi (&amp;O)</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở vị trí liên kết (Shortcut)</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chạy lệnh này (&amp;R)</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chạy cho tất cả người dùng</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Định vị ứng dụng</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Chọn bằng cửa sổ ứng dụng</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Chọn bằng thư mục cài đặt hoặc tệp tin chương trình</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Tìm và gỡ cài đặt một ứng dụng dựa trên: cửa sổ, lối tắt (shortcut), vị trí cài đặt hoặc tệp tin ".exe".</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Hãy đảm bảo rằng bất kỳ tệp tin nào bạn chọn phải nằm bên trong thư mục cài đặt của ứng dụng.
+
+Bạn có thể chọn một thư mục chứa nhiều ứng dụng để gỡ cài đặt tất cả chúng cùng một lúc.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Sắp xếp thông minh</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Đây là danh sách các ứng dụng sẽ bị gỡ cài đặt, theo thứ tự từ trên xuống dưới. Nếu bạn bỏ chọn ở cột "Gỡ cài đặt", ứng dụng đó sẽ không bị gỡ. Nếu một ứng dụng không hỗ trợ gỡ cài đặt qua "Chế độ yên lặng (Quiet)", bạn sẽ không thể tích chọn ô đó.</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>Thứ tự ban đầu phụ thuộc vào cài đặt gỡ bỏ của bạn nhưng bạn có thể thay đổi bằng cách kéo thả các mục. Lưu ý: FU có thể tự động thay đổi thứ tự này nếu tính năng gỡ cài đặt đồng thời được bật.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Vị trí cài đặt</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Tên trình gỡ cài đặt</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Chế độ yên lặng (Quiet)</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Các điều kiện lọc</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Tên bộ lọc</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Loại bộ lọc</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Bao gồm</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Loại trừ</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Trình chỉnh sửa điều kiện</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Các điều kiện lọc</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Danh sách bộ lọc</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Cài đặt bộ lọc</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Tên: </value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Loại:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Mở danh sách bộ lọc gỡ cài đặt</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Thêm từ danh sách...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Xoá</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Xoá</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Tiến trình gỡ cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Huỷ</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>Chuyển PC của bạn sang chế độ ngủ (Sleep) khi hoàn tất</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Danh sách trình gỡ cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Trạng thái...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Các mục trong danh sách này sẽ bị gỡ cài đặt theo thứ tự từ trên xuống dưới.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Các bộ gỡ cài đặt được chọn sẽ lần lượt được thực thi theo thứ tự.
+Nếu quá trình có vẻ bị treo, bạn có thể nhấp vào nút "Bỏ qua" để tránh phải chờ đợi tốn thời gian. Điều này có thể xảy ra nếu bộ gỡ cài đặt bị lỗi (crash) hoặc khởi chạy một tiến trình mới mà không tự đóng lại.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ cài đặt thủ công</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Chế độ yên lặng (Quiet)</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mở thư mục cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Chi tiết</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gỡ ngay bây giờ</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Buộc dừng (Terminate)</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Mở thư mục cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Gỡ cài đặt thủ công</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Chi tiết</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Chạy trình gỡ cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Buộc dừng (Terminate)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Giám sát các trình gỡ cài đặt "im lặng" (Silent) để phát
+hiện cửa sổ bật lên (popup) hoặc lỗi trì hoãn và tự động
+xử lý chúng</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Tự động dừng các trình gỡ cài đặt yên lặng (Quiet) bị treo</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Sắp xếp trình gỡ cài đặt một cách thông minh</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Tự động chạy đồng thời các trình gỡ cài đặt (nếu có thể)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Mỗi lần chỉ chạy một trình gỡ cài đặt có giao diện (Loud)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Tắt tính năng bảo vệ</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Tự động tạo lệnh gỡ cài đặt yên lặng (Quiet) nếu có thể</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Tự động dừng nếu trình gỡ cài đặt bị treo khi chờ người dùng nhập liệu</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Tắt tính năng chống xung đột khi chạy trình
+gỡ cài đặt theo cách thủ công</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Tạo điểm khôi phục (Restore Point) trước khi gỡ cài đặt</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Thử lại một lần nếu bộ gỡ cài đặt yên lặng (Quiet) bị lỗi</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Ngăn hệ thống tắt nguồn/khởi động lại</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Mô phỏng quá trình gỡ cài đặt</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Gỡ cài đặt yên lặng (Quiet)</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Cài đặt chung</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Gỡ cài đặt đồng thời</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Số trình gỡ cài đặt tối đa được chạy cùng lúc:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Danh sách chưa lưu</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Đang kết nối tới công cụ tự động hóa...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Trình tự động hóa gỡ cài đặt</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Ẩn cửa sổ</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Hiện cửa sổ</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Trình nhấp UI tự động đang xử lý các hộp thoại gỡ cài đặt không im lặng.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Trình tự động hóa gỡ cài đặt — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL giới thiệu</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Chứng chỉ</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Ghi chú tùy chỉnh</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Tên</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Phiên bản</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Ngày cài đặt</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Vị trí cài đặt</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Nguồn cài đặt</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Tính toàn vẹn</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Kiến trúc</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Được bảo vệ</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Nhà phát hành</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Chuỗi gỡ cài đặt im lặng</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Khóa Registry</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Kích thước</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Khởi động</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Thành phần hệ thống</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Loại trình gỡ cài đặt</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Chuỗi gỡ cài đặt</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Hủy bỏ</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Tất cả</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Luôn chọn Có</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Hỏi</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Quay lại</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Duyệt...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Xóa sạch</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Đóng</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Tiếp tục</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Sao chép</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Gỡ lỗi</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Xóa</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Tắt</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Bật</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Xuất</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Hoàn tất</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Buộc dừng</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Chú giải</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Không bao giờ</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Tiếp theo</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Không</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Không có</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Tạm dừng</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Vui lòng đợi...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Di động</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Thuộc tính</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Sẵn sàng</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Làm mới</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Gỡ bỏ</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Tiếp tục</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Chạy</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Đang chạy</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Lưu</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Cài đặt</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Mô phỏng</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Bỏ qua</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Đang xử lý...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Có</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Bất kỳ (Thông minh)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Chứa</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Kết thúc bằng</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Bằng</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Biểu thức chính quy</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Bắt đầu bằng</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Đã sao chép!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Bạn có thể sao chép báo cáo chẩn đoán bên dưới hoặc mở issue trên GitHub để khắc phục sự cố này.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Ép chạy GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Công cụ gỡ lỗi nhà phát triển</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Mở thư mục ứng dụng</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Kiểm thử hộp thoại &amp; ngoại lệ</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Chẩn đoán thời gian chạy</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Thử hộp thoại sự cố</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Thử hộp thoại lỗi</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Công cụ gỡ lỗi nhà phát triển — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Gỡ cài đặt nhanh lượng lớn ứng dụng không mong muốn với thao tác tối thiểu, dọn sạch mục còn sót, quản lý khởi động và tự động hóa hoàn toàn.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Kho lưu trữ GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Trang chủ dự án</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Giấy phép &amp; Ghi nhận</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Mở giấy phép</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Giới thiệu Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Sao chép vào bộ nhớ tạm</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Mẫu (nhấp vào thẻ bên dưới để chèn)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Xem trước trực tiếp</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Sao chép bộ nhớ tạm nâng cao</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Thẻ khả dụng</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Chọn thẻ trường để chèn...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Diễn giải ký tự thoát (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Tiếp tục xóa</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Không thể sao lưu {0} mục còn sót. Vẫn tiếp tục xóa?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Một số bản sao lưu thất bại</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Sao lưu &amp; Xóa</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Xóa trực tiếp</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Bạn có muốn tạo bản sao lưu NTFS nén cho các mục còn sót đã chọn trước khi xóa không?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Sao lưu mục còn sót trước khi xóa?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Lỗi</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Sao chép báo cáo</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Đã xảy ra lỗi chưa được xử lý</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Báo cáo trên GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Lỗi không mong muốn</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Xóa khóa</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Thao tác này chỉ xóa mục gỡ cài đặt trong Registry của {0} mục mà không chạy trình gỡ cài đặt. Tiếp tục?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Xóa mục Registry?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Biểu mẫu phản hồi mở trực tiếp trong trình duyệt mặc định. Bạn có thể báo lỗi, đề xuất tính năng hoặc gửi trường hợp gỡ cài đặt đặc biệt trên GitHub.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Bạn có thích Fluent Uninstaller không?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Không nhắc tôi gửi phản hồi nữa</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Mở biểu mẫu phản hồi</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Gửi phản hồi</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Tín hiệu tiêu cực:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(không có)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Tín hiệu tích cực:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Điểm tin cậy thô: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Chi tiết độ tin cậy mục còn sót</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Tổng điểm tin cậy: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Giữ ẩn</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Các mục độ tin cậy thấp có nguy cơ cao là báo nhầm hoặc thuộc về chương trình đã cài khác. Hãy kiểm tra kỹ từng mục trước khi xóa.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Hiện độ tin cậy thấp</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Hiện mục còn sót có độ tin cậy thấp?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Hiện đại hóa với Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Mở ghi chú phát hành</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Tính năng mới trong Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Xóa ghi chú</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Nhập ghi chú tùy chỉnh cho ứng dụng đã chọn...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Chỉnh sửa ghi chú tùy chỉnh</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Mở {0} thư mục?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Mở thư mục</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Mở {0} vị trí?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Mở vị trí</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} mục)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Mở tất cả</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Mở {0} trang web trong trình duyệt?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Mở trang web</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Đóng êm tất cả</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Buộc dừng tất cả</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Đóng các ứng dụng đang chạy trước khi tiếp tục</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Phát hiện tiến trình đang chạy</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Loại trừ mục bảo vệ</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Giữ mục bảo vệ</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Bạn đã chọn {0} ứng dụng được bảo vệ. Gỡ bỏ các mục hệ thống được bảo vệ có thể gây mất ổn định.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Đã chọn ứng dụng được bảo vệ</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Không thể mở khóa trong Trình chỉnh sửa Registry.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Trình chỉnh sửa Registry</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Đặt lại tất cả cài đặt về giá trị mặc định?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Đặt lại cài đặt</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Tạo điểm</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Bạn có muốn tạo Điểm khôi phục hệ thống Windows trước khi gỡ cài đặt {0} ứng dụng không?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Tạo điểm khôi phục hệ thống?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Vẫn tiếp tục</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Không thể tạo Điểm khôi phục hệ thống. Bạn vẫn muốn tiếp tục gỡ cài đặt?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Tạo điểm khôi phục thất bại</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} trình gỡ cài đặt im lặng bị lỗi hoặc kết thúc không trọn vẹn. Bạn có muốn thử lại ở chế độ tương tác (có giao diện)?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Thử lại tương tác</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Thử lại các lần gỡ im lặng bị lỗi?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Đã hoàn tất gỡ cài đặt. Bạn có muốn quét tệp, thư mục và khóa Registry còn sót lại không?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Quét mục còn sót</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Quét mục còn sót?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Gỡ cài đặt FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Bạn có chắc muốn gỡ cài đặt chính Fluent Uninstaller không?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Gỡ cài đặt Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Hủy hàng đợi</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Tiếp tục chạy</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Bạn có chắc muốn dừng hàng đợi gỡ cài đặt đang chạy? Các trình cài đặt đang hoạt động có thể vẫn cần chạy xong.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Hủy hàng đợi gỡ cài đặt?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Bạn có muốn lưu thay đổi của danh sách gỡ cài đặt hiện tại trước khi quay về bộ lọc cơ bản không?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Thay đổi chưa lưu</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Để sau</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Đã có phiên bản mới của Fluent Uninstaller (v{0}). Mở trang tải xuống?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Trang tải xuống</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Có bản cập nhật mới</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Tất cả trình gỡ cài đặt còn lại trong hàng đợi đang chạy im lặng hoặc tự động. Bạn có thể yên tâm rời khỏi máy tính cho đến khi hoàn tất.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Bạn có thể rời khỏi máy</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Quy tắc loại trừ</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Bao gồm tất cả</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Quy tắc bao gồm</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Ứng dụng mồ côi</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Ứng dụng được bảo vệ</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Do Microsoft phát hành</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Ứng dụng Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Thành phần hệ thống</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Tweaks</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Bản cập nhật</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Tính năng Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Bạn đã sẵn sàng!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Bạn có thể tùy chỉnh giao diện, màu nhấn, chất liệu Mica/Acrylic và nguồn quét bất kỳ lúc nào trong Cài đặt.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Chọn ngôn ngữ hiển thị (hỗ trợ 22 ngôn ngữ)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Thoát</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Trình hướng dẫn thiết lập lần đầu</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Trợ giúp</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Thêm cài đặt</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Mở cửa sổ Cài đặt sau khi đóng trình hướng dẫn này</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Chọn ngôn ngữ hiển thị ưu tiên của bạn để bắt đầu.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Chào mừng đến với Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Tùy chỉnh cách hiển thị và chọn các ứng dụng đã cài đặt.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Giao diện danh sách ứng dụng</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Kiểm soát việc hiển thị các mục hệ thống nhạy cảm và ứng dụng Microsoft.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>An toàn &amp; Mục được bảo vệ</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Cấu hình kiểm tra chứng chỉ nền, phát hiện ứng dụng mồ côi và ứng dụng Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Phát hiện &amp; Xác minh</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Mọi tính năng trực tuyến đều tự chọn và tắt theo mặc định.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Quyền riêng tư &amp; Tính năng trực tuyến</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Bạn có thể thay đổi mọi tùy chọn bất kỳ lúc nào trong Cài đặt.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Sẵn sàng sử dụng</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Trang {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Ưu tiên quyền riêng tư</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Tất cả tính năng mạng bên dưới đều là tùy chọn và bị tắt mặc định trừ khi bạn bật lên.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Hiển thị hộp kiểm bên cạnh ứng dụng để chọn nhiều mục</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Tự động kiểm tra bản phát hành FU mới</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Phát hiện thư mục ứng dụng chưa đăng ký / mồ côi</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Nhóm ứng dụng theo cột đang sắp xếp</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Ẩn ứng dụng do Microsoft phát hành</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Đánh dấu trạng thái ứng dụng bằng màu ngữ nghĩa</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Gửi thống kê sử dụng ẩn danh</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Hiển thị ứng dụng được bảo vệ trong danh sách</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Bao gồm ứng dụng Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Hiển thị thành phần hệ thống Windows ẩn</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Xác minh chứng chỉ số ở chế độ nền</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Kiểm tra các mục gỡ cài đặt bị hỏng hoặc không hợp lệ</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Hiển thị biểu đồ TreeMap dung lượng đĩa tương tác ở phía dưới</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller giúp bạn gỡ sạch hàng loạt ứng dụng, phát hiện mục còn sót, quản lý mục khởi động và tự động hóa trình gỡ cài đặt im lặng.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Chào mừng đến với Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Tất cả bao gồm Kém</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Bạn không có quyền truy cập đường dẫn này, hãy chọn đường dẫn khác. Nếu bạn bật Kiểm soát quyền truy cập thư mục, hãy thử tắt hoặc thêm FU vào danh sách ngoại lệ.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Truy cập sao lưu bị từ chối</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Chi tiết độ tin cậy</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>Đã xóa thành công {0} mục.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Không thể xóa {0} mục:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Tóm tắt xóa mục còn sót</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} mục đang bị khóa không thể xóa ngay và đã được lên lịch xóa vào lần khởi động lại Windows tiếp theo.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Xuất danh sách...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Tốt trở lên (Khuyên dùng)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Dọn dẹp rác còn sót</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Ẩn mục độ tin cậy thấp</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Ẩn mục độ tin cậy thấp ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Mở vị trí</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Nghi ngờ trở lên</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Xóa mục đã chọn</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Chọn theo độ tin cậy</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Bỏ qua / Hủy</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>Đã chọn {0} / hiển thị {1}</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Bỏ chọn tất cả</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Chỉ Rất tốt</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Tại sao?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Xóa mục còn sót — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Trình gỡ cài đặt hỏng / thiếu</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Ứng dụng Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Bảng màu ngữ nghĩa thân thiện người mù màu</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Bảng màu ngữ nghĩa Fluent tiêu chuẩn</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Chú giải màu đánh dấu ứng dụng</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Ứng dụng chưa đăng ký / mồ côi</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Chứng chỉ chưa xác minh</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Chứng chỉ đã xác minh</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Tính năng Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Chọn cột hiển thị</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Đang quét các ứng dụng đã cài đặt...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Tất cả thuộc tính</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Phương pháp so sánh</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Đổi giao diện (Hệ thống / Sáng / Tối)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Đảo ngược kết quả khớp</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Tùy chọn tìm kiếm</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Tùy chọn so sánh tìm kiếm</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Tìm kiếm ứng dụng (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Cài đặt (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Thuộc tính đích</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Thao tác nâng cao</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Thao tác cơ bản</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Tệp</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Thoát</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Xuất tập lệnh gỡ hàng loạt (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Xuất tập lệnh ứng dụng Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Xuất mục đã chọn (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Mở danh sách .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Làm mới ứng dụng</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Lọc</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Đưa con trỏ vào ô tìm kiếm</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Mẫu lọc: Ứng dụng nâng cao</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Mẫu lọc: Tự động khởi động</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Mẫu lọc: Ứng dụng cơ bản</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Mẫu lọc: Trình duyệt web</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Mẫu lọc: Mọi thứ</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Mẫu lọc: Mục không hợp lệ</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Mẫu lọc: Ứng dụng Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Mẫu lọc: Thành phần hệ thống</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Mẫu lọc: Tweaks</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Mẫu lọc: Chưa đăng ký / Mồ côi</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Mẫu lọc: Bản cập nhật Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Mẫu lọc: Tính năng Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Chuyển sang lọc nâng cao (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Trợ giúp</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Giới thiệu Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Kiểm tra cập nhật</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Công cụ gỡ lỗi nhà phát triển...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Gửi phản hồi...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Chạy lại trình thiết lập lần đầu...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Mở hướng dẫn (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Đặt lại tất cả cài đặt...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Gỡ cài đặt Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Thêm vào bộ lọc nâng cao</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Sao chép tùy chỉnh nâng cao...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Sao lưu mục Registry...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Thông tin đầy đủ</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Tên ứng dụng</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Đường dẫn Registry</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Sao chép vào bộ nhớ tạm</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Chuỗi gỡ cài đặt</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Xóa mục Registry</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Tắt tự động khởi động</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Chỉnh sửa ghi chú tùy chỉnh...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Loại trừ mục đã chọn</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Bao gồm mục đã chọn</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Gỡ cài đặt thủ công (Bỏ qua trình gỡ)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Gỡ thủ công</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Chỉnh sửa / Sửa chữa</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>Cài đặt / Chỉnh sửa MSI</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Chế độ gỡ cài đặt MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>Gỡ cài đặt MSI im lặng</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>Gỡ cài đặt MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>Gỡ cài đặt MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Mở vị trí cài đặt</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Mở nguồn cài đặt</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Mở trong Trình chỉnh sửa Registry</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Mở vị trí trình gỡ cài đặt</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Mở trang web (URL giới thiệu)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Mở trang web</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Thuộc tính</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Gỡ cài đặt im lặng</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Đổi tên mục</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Chạy tệp thực thi</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Tìm kiếm trực tuyến</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Chiếm quyền sở hữu thư mục cài đặt</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Gỡ cài đặt</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Công cụ</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Dọn dẹp Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Tạo điểm khôi phục hệ thống</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Dọn dẹp ổ đĩa</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Cài đặt .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Mở Chương trình và Tính năng</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Cài đặt...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Trình quản lý Khởi động...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Mở giao diện Khôi phục hệ thống</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Tìm ứng dụng theo cửa sổ hoặc tệp...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Trình khắc phục sự cố gỡ cài đặt Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Gỡ cài đặt từ thư mục...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Hiển thị</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Cài đặt giao diện &amp; chủ đề...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Chế độ chọn bằng hộp kiểm</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Chú giải màu sắc...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Chọn cột...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Nhóm mục theo cột</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Hiện thanh bên bộ lọc</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Hiện thanh trạng thái</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Hiện thanh công cụ lệnh</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Hiện TreeMap</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Hủy chế độ ngủ</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Cài đặt chạy đồng thời</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Đang gỡ cài đặt ứng dụng</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Gỡ thủ công</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Mở thư mục</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Ngăn ngủ / tắt máy</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Chạy tương tác</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Sắp đưa máy tính vào chế độ ngủ</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Đang tiến hành gỡ cài đặt hàng loạt.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Đưa máy về chế độ ngủ khi xong (đếm ngược 30 giây)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Đang bắt đầu...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Chấm dứt</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Bạn có thể rời khỏi máy</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Đang gỡ cài đặt ứng dụng — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Là tập lệnh Tweak</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Ứng dụng:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Sao chép thẻ hiện tại</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Không có thuộc tính khả dụng.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Xuất ra văn bản...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Thuộc tính ứng dụng</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Mặc định)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>Đã chọn {0}</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Chứng chỉ</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Thông tin tệp</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Tổng quan</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Registry</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Chưa đặt tên)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Thuộc tính ứng dụng — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Màu nhấn</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Đồng bộ trực tiếp màu nhấn hệ thống Windows hoặc chọn màu Fluent tùy chỉnh với bảng 7 sắc độ cập nhật tức thì.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Cơ bản)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Thêm thư mục...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Bộ nhớ đệm, Quyền riêng tư &amp; Nâng cao</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Đã xóa bộ nhớ đệm thông tin ứng dụng.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Chủ đề ứng dụng</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Chọn để Fluent Uninstaller theo chủ đề Windows hoặc dùng chế độ Sáng / Tối.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Tự động tải danh sách .bcul mặc định</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Tự động tải Default.bcul khi khởi động nếu có.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Thư mục sao lưu mục còn sót mặc định</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Thư mục lưu trữ các bản sao lưu nén của mục còn sót.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Hỏi mỗi lần</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Sao lưu mục còn sót trước khi xóa</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Tạo bản sao lưu nén NTFS trước khi xóa khóa và tệp còn sót.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Lưu đệm thông tin ứng dụng</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Tăng tốc độ quét lại bằng cách lưu đệm siêu dữ liệu đã trích xuất.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Lưu đệm chứng chỉ số</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Lưu chữ ký Authenticode đã xác minh vào CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Đã xóa bộ nhớ đệm</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Đã xóa bộ nhớ đệm xác minh chứng chỉ.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Kiểm tra cập nhật khi khởi động</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Thông báo khi có bản phát hành mới hơn trên GitHub.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Xóa bộ nhớ đệm</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Bảng màu thân thiện người mù màu</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Dùng màu ngữ nghĩa dễ phân biệt cho chỉ báo trạng thái ứng dụng và ô TreeMap.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Gỡ cài đặt đồng thời</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Chạy đồng thời nhiều trình gỡ cài đặt độc lập để tiết kiệm thời gian.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Tùy chỉnh</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Bộ chọn màu tùy chỉnh</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Tinh chỉnh sắc độ, độ bão hòa và độ sáng với xem trước trực tiếp.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Thư mục chương trình tùy chỉnh (mỗi dòng một thư mục)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Mã Hex tùy chỉnh &amp; Dải 7 sắc độ</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Nhập #RRGGBB hoặc chọn màu bên dưới để tạo các token Base, Light 1–3 và Dark 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Tối</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Chế độ gỡ lỗi nhà phát triển</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Hiển thị huy hiệu chẩn đoán trên thanh tiêu đề và menu Công cụ gỡ lỗi nhà phát triển.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Tắt bảo vệ an toàn tích hợp</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Cho phép gỡ cài đặt các mục hệ thống được bảo vệ (hãy hết sức cẩn trọng).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Ngôn ngữ hiển thị</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Chọn từ 22 ngôn ngữ do cộng đồng dịch hoặc theo ngôn ngữ hệ thống Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Thao tác nhấp đúp trong danh sách</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Hành động được thực hiện khi nhấp đúp vào một hàng ứng dụng.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Không làm gì</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Mở Thuộc tính</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Bắt đầu gỡ cài đặt</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Bật lệnh bên ngoài</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Tự động chạy lệnh shell tùy chỉnh trước và sau khi gỡ cài đặt hàng loạt.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Lệnh bên ngoài Trước / Sau</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Bộ màu nhấn Fluent có sẵn</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Nhấp vào bất kỳ ô màu nào để áp dụng ngay lập tức.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Tự động phát hiện thư mục chương trình</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Tự động tìm các thư mục Program Files trên các ổ đĩa cục bộ.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Quét ổ đĩa di động</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Bao gồm ổ USB/ổ đĩa di động khi quét tìm thư mục.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Theo hệ thống</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Theo màu nhấn hệ thống</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Tự động đồng bộ màu nhấn với cài đặt cá nhân hóa của Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Sắp xếp trình gỡ cài đặt thông minh</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Sắp xếp hàng đợi gỡ cài đặt để các mục phụ thuộc và trình gỡ im lặng chạy trơn tru.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Ngôn ngữ giao diện đã được cập nhật ngay lập tức.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Đã cập nhật ngôn ngữ</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Sáng</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Số trình gỡ đồng thời tối đa</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Số lượng trình gỡ cài đặt tối đa được phép chạy song song.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Bộ đệm &amp; Nâng cao</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Giao diện</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Hành vi &amp; Lời nhắc</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Lệnh bên ngoài</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Nguồn quét &amp; Thư mục</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Gỡ cài đặt &amp; Đồng thời</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Chỉ chạy một trình gỡ tương tác mỗi lúc</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Giới hạn chỉ chạy từng trình gỡ tương tác một trong khi các trình gỡ im lặng vẫn chạy đồng thời.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Mở bộ chọn màu</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Lệnh sau gỡ cài đặt (mỗi dòng một lệnh)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Lệnh trước gỡ cài đặt (mỗi dòng một lệnh)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Ngăn ngủ / tắt máy</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Giữ máy tính luôn thức trong khi hàng đợi gỡ cài đặt đang chạy.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Tự động dừng trình gỡ im lặng bị treo</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Chấm dứt trình gỡ cài đặt im lặng không phản hồi sau khi hết thời gian chờ.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Tự động hóa trình gỡ không im lặng</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Dùng công cụ UninstallerAutomatizer UIA3 để tự động nhấp qua trình hướng dẫn gỡ cài đặt tiêu chuẩn.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Dùng chế độ tiến trình nền Automatizer</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Giữ tiến trình nền UninstallerAutomatizer hoạt động liên tục qua nhiều lần gỡ tự động nối tiếp.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Thử lại tương tác khi gỡ im lặng thất bại</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Tự động nhắc chạy lại trình gỡ im lặng bị lỗi với giao diện hiển thị.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Đặt lại tất cả cài đặt</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Khôi phục tất cả tùy chọn, bộ lọc và cài đặt giao diện về mặc định gốc.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Đặt lại tất cả cài đặt của Fluent Uninstaller về giá trị mặc định?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Đặt lại cài đặt</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Đặt lại mặc định</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Điểm khôi phục hệ thống</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Tạo điểm khôi phục Windows trước khi gỡ cài đặt ứng dụng.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Gói Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Phát hiện ứng dụng cài đặt qua Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Quét ổ đĩa tìm ứng dụng chưa đăng ký</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Phát hiện thư mục chương trình di động và mồ côi.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Quét mục còn sót sau khi gỡ cài đặt</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Tự động tìm các tệp và mục Registry còn sót lại.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Ứng dụng Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Phát hiện ứng dụng trong thư viện Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Trình gỡ cài đặt Registry Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Các khóa gỡ cài đặt Registry Win32/MSI tiêu chuẩn.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Gói Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Phát hiện ứng dụng cài đặt qua Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Trò chơi &amp; Công cụ Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Phát hiện các bản cài đặt trong thư viện Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Ứng dụng Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Các gói UWP và Store đã cài đặt.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Nguồn quét &amp; Thư mục tùy chỉnh</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Tính năng Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Bao gồm các tính năng tùy chọn của Windows (quét chậm hơn).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Bản cập nhật Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Bao gồm các bản cập nhật Windows đã cài (quét chậm hơn).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Thống kê sử dụng ẩn danh (Tự chọn)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Tắt theo mặc định. Chia sẻ thống kê ẩn danh về phiên bản/tính năng.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Mô phỏng gỡ cài đặt (Chạy thử)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Kiểm thử quy trình mà không xóa bất kỳ chương trình hay mục còn sót nào thật sự.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Chất liệu nền cửa sổ</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Chuyển đổi trực tiếp giữa Windows 11 Mica, Mica Alt, Desktop Acrylic và Thin Acrylic trên tất cả cửa sổ đang mở.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Cài đặt — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Loại trừ</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Bao gồm</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Nâng cao</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Bộ lọc nâng cao (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Cơ bản</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>So sánh</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Xóa mặc định</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Phát hiện mục không hợp lệ</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Loại trừ ứng dụng khớp</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Bộ lọc</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Nhóm theo cột</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Ẩn ứng dụng Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Đánh dấu hàng đặc biệt</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Đảo ngược so sánh</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Danh sách &amp; Xác minh</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Văn bản khớp</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Mở</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Tên quy tắc</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Lưu</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Lưu thành</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Đặt mặc định</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Hiện hộp kiểm</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Hiện chưa đăng ký / mồ côi</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Hiện mục được bảo vệ</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Hiện ứng dụng Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Hiện thành phần hệ thống</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Hiện tập lệnh Tweaks</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Hiện bản cập nhật Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Hiện tính năng Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Chuyển sang trình chỉnh sửa bộ lọc nâng cao .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Danh sách chưa lưu *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Xác minh chứng chỉ</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Bộ lọc hiển thị</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Truy cập bị từ chối</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Tất cả</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Tiện ích trình duyệt</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Khởi động thường</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Dịch vụ</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Tác vụ đã lên lịch</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Sao chép thông tin</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Tạo bản sao lưu...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Không thể hoàn tác thao tác này. Hãy cân nhắc tắt hoặc tạo bản sao lưu trước.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Bạn có chắc muốn xóa vĩnh viễn các mục khởi động đã chọn?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Xóa mục khởi động</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Xuất mục đã chọn...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Trình quản lý Khởi động</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Đang tải mục khởi động...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Chuyển vào Registry</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Mở tệp</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Mở vị trí</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Tìm mục khởi động, lệnh hoặc đường dẫn...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>Đang hiển thị {0} mục khởi động</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Đã tắt</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Đã bật</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Chuyển mọi người dùng</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Trình quản lý Khởi động — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Xóa bộ lọc</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Xóa sắp xếp</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Sao chép</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Sao chép kèm tiêu đề</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Bỏ chọn tất cả</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Xuất ra CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Xuất mục đã chọn ra CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Dán</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Chọn tất cả</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Bỏ nhóm tất cả</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Duyệt tệp...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Duyệt thư mục...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Kéo thả tệp thực thi, lối tắt hoặc thư mục cài đặt trực tiếp vào cửa sổ này (hỗ trợ UIPI ở chế độ quản trị) hoặc duyệt bên dưới.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Chọn hoặc kéo thả tệp / thư mục</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Tìm ứng dụng khớp</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Tìm ứng dụng theo cửa sổ hoặc tệp</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Nhấp nút chọn đích, sau đó trỏ và nhấp vào bất kỳ cửa sổ ứng dụng bên ngoài nào (nhấn Esc để hủy).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Chọn cửa sổ đang mở</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Đường dẫn đích</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Chọn cửa sổ / tệp — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Chú giải màu</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Cột...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Đảo chọn</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Thủ công</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Thuộc tính</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Gỡ im lặng</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Làm mới</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Chọn tất cả</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Bỏ chọn</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Cài đặt</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Khởi động</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Chọn cửa sổ</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Gỡ cài đặt</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Xóa mục đã chọn</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Trình gỡ cài đặt đa năng</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Chọn tệp và thư mục để xóa</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Trình gỡ cài đặt đa năng — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Bắt đầu gỡ cài đặt</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Chạy đồng thời &amp; Nguồn điện</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Chạy nhiều trình gỡ cài đặt cùng lúc</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Trình hướng dẫn tác vụ gỡ cài đặt</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Số trình gỡ đồng thời tối đa</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Không phát hiện thêm ứng dụng liên quan nào. Bạn có thể chuyển thẳng sang bước tiếp theo.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Không có tiến trình đang chạy nào khóa ứng dụng đã chọn. An toàn để tiếp tục.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Chỉ cho phép một trình gỡ tương tác mỗi lúc</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Ngăn máy tính ngủ / tắt trong khi gỡ cài đặt</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Tệp đang được các tiến trình sử dụng</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Xem lại hàng đợi gỡ cài đặt bên dưới. Các ứng dụng được sắp xếp bằng thuật toán thông minh của FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Chế độ im lặng &amp; Tự động hóa</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Tự động hóa trình gỡ không im lặng (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Thử lại tương tác một lần khi gỡ im lặng thất bại</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Làm mới danh sách tiến trình</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Đã tìm thấy ứng dụng liên quan</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Liên quan đến: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Đang kiểm tra tiến trình đang chạy...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Mô phỏng gỡ cài đặt (chạy thử an toàn)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Sẽ không có ứng dụng hay tệp thật nào bị thay đổi hoặc xóa.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Đã bật chế độ mô phỏng</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Đang mô phỏng</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Tùy chọn bao gồm các ứng dụng liên quan được phát hiện cùng lựa chọn của bạn.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Ứng dụng liên quan</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Xác nhận các mục cần gỡ cài đặt và xem lại thứ tự thực thi thông minh.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Xác nhận ứng dụng</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Đóng các ứng dụng đang khóa tệp trước khi gỡ cài đặt.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Tiến trình đang chạy</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Điều chỉnh tùy chọn đồng thời, thử lại im lặng, tự động hóa và mô phỏng.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Cài đặt gỡ cài đặt</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Kiểm tra kỹ mọi chi tiết trước khi bắt đầu gỡ cài đặt.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Xem lại lần cuối</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Bước {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Ứng dụng</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Gỡ cài đặt đồng thời</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Tệp vẫn đang sử dụng</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Khác</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Chế độ im lặng</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Điểm khôi phục hệ thống</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tổng dung lượng ước tính</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Trình hướng dẫn gỡ cài đặt — Fluent Uninstaller</value></data>
+</root>

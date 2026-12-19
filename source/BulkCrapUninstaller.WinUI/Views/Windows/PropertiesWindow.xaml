@@ -1,0 +1,121 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.PropertiesWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:models="using:BulkCrapUninstaller.Application.Models"
+    Title="Application Properties — Fluent Uninstaller">
+
+    <Grid Background="Transparent" UseLayoutRounding="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="18" Height="18" />
+            <TextBlock Grid.Column="1" Text="Application Properties" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        </Grid>
+
+        <!-- Multi-Application Selector Strip -->
+        <Border Grid.Row="1" Margin="16,4,16,8" Style="{StaticResource FluentCompactCardBorderStyle}">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="Application:" Style="{StaticResource BodyStrongTextBlockStyle}" VerticalAlignment="Center" />
+                <ComboBox
+                    x:Name="AppSelectorCombo"
+                    Grid.Column="1"
+                    HorizontalAlignment="Stretch"
+                    SelectionChanged="AppSelectorCombo_SelectionChanged" />
+                <TextBlock
+                    x:Name="AppCountText"
+                    Grid.Column="2"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    VerticalAlignment="Center" />
+            </Grid>
+        </Border>
+
+        <!-- 4 Dimensions SelectorBar -->
+        <SelectorBar
+            x:Name="CategorySelector"
+            Grid.Row="2"
+            Margin="16,0,16,8"
+            SelectionChanged="CategorySelector_SelectionChanged">
+            <SelectorBarItem x:Name="TabOverview" Text="Overview" IsSelected="True" Tag="Overview">
+                <SelectorBarItem.Icon>
+                    <FontIcon Glyph="&#xE946;" />
+                </SelectorBarItem.Icon>
+            </SelectorBarItem>
+            <SelectorBarItem x:Name="TabFileInfo" Text="File Info" Tag="FileInfo">
+                <SelectorBarItem.Icon>
+                    <FontIcon Glyph="&#xE8A5;" />
+                </SelectorBarItem.Icon>
+            </SelectorBarItem>
+            <SelectorBarItem x:Name="TabRegistry" Text="Registry" Tag="Registry">
+                <SelectorBarItem.Icon>
+                    <FontIcon Glyph="&#xE7B8;" />
+                </SelectorBarItem.Icon>
+            </SelectorBarItem>
+            <SelectorBarItem x:Name="TabCertificate" Text="Certificate" Tag="Certificate">
+                <SelectorBarItem.Icon>
+                    <FontIcon Glyph="&#xEB95;" />
+                </SelectorBarItem.Icon>
+            </SelectorBarItem>
+        </SelectorBar>
+
+        <!-- Property Key-Value Table -->
+        <Border Grid.Row="3" Margin="16,0,16,8" Style="{StaticResource FluentCompactCardBorderStyle}" Padding="0">
+            <ListView
+                x:Name="PropertiesListView"
+                SelectionMode="Extended">
+                <ListView.ItemTemplate>
+                    <DataTemplate x:DataType="models:PropertyItem">
+                        <Grid ColumnSpacing="16" Padding="12,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="220" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock
+                                Text="{x:Bind Name}"
+                                Style="{StaticResource BodyStrongTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                TextWrapping="Wrap"
+                                IsTextSelectionEnabled="True" />
+                            <TextBlock
+                                Grid.Column="1"
+                                Text="{x:Bind Value}"
+                                Style="{StaticResource BodyTextBlockStyle}"
+                                TextWrapping="Wrap"
+                                IsTextSelectionEnabled="True" />
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Border>
+
+        <!-- Footer Actions -->
+        <Grid Grid.Row="4" Margin="16,4,16,16" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <Button Content="Copy Current Tab" Click="CopyTab_Click" />
+            <Button Grid.Column="1" Content="Export to Text..." Click="ExportText_Click" />
+            <Button Grid.Column="3" Content="Close" Style="{StaticResource AccentButtonStyle}" Click="Close_Click" />
+        </Grid>
+    </Grid>
+</Window>

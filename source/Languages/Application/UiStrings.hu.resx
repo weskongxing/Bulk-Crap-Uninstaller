@@ -1,0 +1,2244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>A Fluent Uninstaller névjegye</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Programverzió</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Használt eszközök</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Fejlesztői infó</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Fordítók</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Architektúra: </value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Készítő</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Copyright</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Telepítve: </value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Verzió: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64-bites: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider by CodeChimp</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Modern UI ikonok</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Hivatalos weboldal</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug by Teoman Soygul</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Task Scheduler Managed Wrapper</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (CLI Everything-hez)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Unescape</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Beszúrás...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Minta</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Eredmény</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Információk másolása a Vágólapra</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Mindent másol</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Eltávolítási lista megnyitása...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Mentés egy eltávolítási listába...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Szűrőként adja hozzá a kiválasztott alkalmazásokat</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Alapértelmezett törlés</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Megnyitás...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Mentés másként...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Mentés alapértékként</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Alap szűrés</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Új eltávolítási feladat indítása</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>ELTÁVOLÍTÁS INDÍTÁSA</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Tovább</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Erősítse meg, hogy az alábbiak közül mindent biztonságosan el lehet távolítani</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Futó programok használják a fájlokat</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Visszaállítási pont létrehozása</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Csendes eltávolítás</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Egyidejű eltávolítás engedélyezve van</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Egyéb</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Egyes alkalmazásokat az eltávolítás előtt lehet, hogy be kell zárni.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Eltávolítási beállítások módosítása</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Az eltávolítás megkezdése előtt győződjön meg arról, hogy az alábbi adatok helyesek. Ez az utolsó lehetőség!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Eltávolítandó alkalmazások</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Becsült teljes méret</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Hasonló alkalmazások, amelyeket esetleg érdemes eltávolítani</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Kapcsolódó</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Megerősítés</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Futó alkalmazások</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Vége</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Gyorsítótár törlése</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Az alkalmazástanúsítvány vizsgálat eredményeinek gyorsítótárazása</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Az összegyűjtött hiányzó információk gyorsítótárazása</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Gyorsítótározás</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>A gyorsítótárazással nagymértékben csökkenthető a keresési idő, de ha egy alkalmazás módosul, a FU nem feltétlenül veszi észre a változásokat. (pl. méret)
+MEGJEGYZÉS: Ahhoz, hogy ezek a beállítások érvénybe lépjenek, a FU újraindítása szükséges lehet.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Visszajelzés</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>GitHub kérdés</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Visszajelzés</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Visszajelzés</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>GitHub visszajelzés (fiók szükséges)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>FU lefordítása</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Twitter megosztás</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Ne jelenjen meg ez az oldal többé</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Hibát talált, vagy javaslata van? Kérem, használja ezeket a lehetőségeket:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Hibát talált, vagy hiányzik valamilyen funkció?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Szeretne segíteni nekünk?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Köszönjük, hogy a Fluent Uninstaller-t használja!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Ha ezt az ingyenes nyílt forráskódú eszközt hasznosnak találta, szánjon egy percet az elterjesztésére! Ajánlja a barátainak a közösségi médiákban. A legkisebb segítség is sokat jelent nekünk!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Visszajelzés</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Betöltés, kérem várjon...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Hivatkozás vagy programfájl...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Telepítési hely...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Válassza ki az alkalmazáshoz tartozó fájlokat</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Eredmények megfordítása</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Céltulajdonság</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Összehasonlító módszer</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Szűrő szövege</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Üdvözli a Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Befejezés</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Alkalmaz</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>További beállítások</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Tovább</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Hitelesítettek megjelölése</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Kijelölés jelölőnégyzetekkel</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>"Védettként" megjelölt eltávolítók védelmének kikapcsolása</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Elemek csoportosítása</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Érvénytelen eltávolítók jelölése</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>"Védettként" megjelölt eltávolítók mutatása</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>"Rendszerelemként" megjelölt eltávolítók mutatása</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Nem regisztrált mutatása a listában</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Névtelen használati statisztika elküldése</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Frissítések automatikus keresése a program indításakor</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Kényszerítheti a Fluent Uninstaller-t, egy adott nyelv használatára, ha az alap nyelv nem felel meg. Az új nyelv alkalmazásához újra kell indítani a programot.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Ha lefordítaná a saját nyelvére a Fluent Uninstaller-t, kattintson az alábbi hivatkozásra a kapcsolatfelvételhez. Minden segítséget szívesen fogadunk!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Kiválasztott nyelv</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Kapcsolat űrlap megnyitása</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Üdvözli Önt a Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>A varázslóban gyors segítséget kap az alkalmazás megfelelő beállításához.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>A hitelesített eltávolítók zölddel, egyébként kékkel lesznek jelölve.
+Figyelem: Az ellenőrzés hosszabb ideig is eltarthat.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Az eltávolítók aláírásra kerülhetnek a fejlesztők által kiadott tanúsítványokkal. Ha a tanúsítvány átment a hitelesítésen, a programcsomag nem lett módosítva és megbízható.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Hitelesített eltávolítók</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>A rendszerében levő összes eltávolító megnézhető a fő listanézetben. Néhány módszer az adatok áttekintéséhez:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Szűrőhasználat és kulcsszavas keresés (az összes oszlopban)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Rendezés bármely oszlop szerint. Az oszlopok átrendezhetők.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Hasonló eltávolítók csoportosítása</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Eltávolító lista-nézet</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>A Fluent Uninstaller ugyan egy alap eltávolítóként használható, azonban számos funkciója szakértő felhasználóknak ajánlott. Óvatosan menjen tovább!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Védett elemek, amelyek "NoRemove" címkével vannak ellátva. Ebben az esetben a kiadó nem akarja, hogy eltávolítsa ezeket. Ezt általában nagy szoftvercsomagok használják, hogy megakadályozzák az egyes részeik eltávolítását.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Ezzel eltávolíthatja a védett elemeket.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Védett eltávolítók</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>A programok által "rendszerelemként" jelöltek nem láthatók az alap eltávolításkezelőkben. Ez a címke NEM jelenti azt, hogy az alkalmazás az operációs rendszer része lenne.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Rendszerelemek</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Speciális felhasználók</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>A Fluent Uninstaller a következők miatt, adott esetekben csatlakozhat az Internethez:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Programfrissítések keresése.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Hibajelentések elküldése.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Névtelen használati statisztika elküldése.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Amikor hiba történik a program megkérdi önt, hogy szeretne-e arról jelentést küldeni. Csak jelölje ki az elküldendő jelentéseket, amelyek a Fluent Uninstaller könyvtárában levő XML fájlokban találhatók. Az elküldött adatokat nem osztjuk meg semmilyen harmadik féllel.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Hálózati hozzáférés</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>A frissítéseket kézzel is megkeresheti a menüsorban.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Ezeknek a statisztikáknak az elküldésével segíthet a program jobbá tételében.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Kapcsolat űrlap megnyitása</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Honlap megnyitása</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Most már használhatja a Fluent Uninstaller-t. Ha kérdése lenne, vagy egy újabb funkciót szeretne javasolni kattintson a lenti hivatkozásra.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>A módosítások részleteit elolvashatja a honlapunkon, illetve ott további információkat kaphat.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>A telepítés befejeződött</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Idővel előfordulhat, hogy néhány alkalmazást már nem tud eltávolítani, vagy azok eltűnnek a legtöbb eltávolításkezelő elől.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Az nem regisztrált alkalmazások pirossal vannak jelölve.
+Ha az eredeti eltávolító nem található meg, ezekhez használhatja a "Kézi eltávolítás" lehetőséget.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Néha teljes alkalmazások maradhatnak vissza a lemezén egy eltávolítást követően. Ez akkor is előfordulhat, ha csak az eltávolító kerül törlésre.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Nem regisztrált alkalmazás</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Sérült eltávolítók</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>Néha az eltávolítók megsérülhetnek, így ezekkel nem lehetséges az eltávolítás. A Fluent Uninstaller az ilyen jellegű bejegyzéseket is eltávolítja a "Kézi eltávolítás" opcióval.</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Sérült vagy hiányzó eltávolítók</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Az érvénytelen eltávolítók szürkével lesznek megjelölve.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Maradvány eltávolítás</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Kijelölt törlése</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exportálás...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Nem biztonságos elemek elrejtése</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Más&amp;olás a Vágólapra</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Részletek</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Maradványlista exportálása</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Eltávolítás után visszamaradt fájlok és beállításkulcsok listája</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>A maradványoknak a beazonosítása egy összetett folyamat, amely néha hibás lehet. Emiatt az összes elem biztonságosságának besorolásában a végső döntést a felhasználónak kell meghoznia. A jó és a nagyon jó besorolású elemek általában biztonsággal eltávolíthatók, de mindig ellenőrizze azokat.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Biztonsági besorolás</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Úgy tűnik, hogy a következő elemeket hátrahagyták az eltávolítóik. Néhány eltávolító nem távolítja el az összes programelemet, és ezek feleslegesen foglalják a területet. A legtöbb itt látható elem általában programbeállításokat tartalmaz, amelyek kis helyen is elférnek és veszélytelenek.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Útvonal</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Biztonságosság</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Eltávolító neve</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>Megnyi&amp;tás</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Hiányzó eltávolító</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Színjelmagyarázat</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Nem regisztrált alkalmazás</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windows Store alkalmazás</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Nem ellenőrzött</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Ellenőrzött tanúsítvány</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Windows szolgáltatás</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Névjegy</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alapértelmezett szűrők</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Speciális...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Speciális műveletek</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Csak automatikusan indulók</value>
+  </data>
+  <data name="MainWindow.autosizeAllColumnsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Összes oszlop automatikus méretezése</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Csak sima alkalmazások</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Alapműveletek</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Speciális szűrés</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Frissítések ellenőrzése</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Program Files" mappák &amp;kitakarítása...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Teljes információ</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>Másolás a &amp;Vágólapra...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Beállításjegyzék mentésének létrehozása</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Men&amp;tés készítése...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Új visszaállítási pont létrehozása</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Hibakeresés ablak megnyitása</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Registry bejegyzés törlése</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Beállításkulcs törlése</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Automatikus indítás letiltása</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Beállítások oldalsáv mutatása</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Állapot&amp;sor mutatása</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eszk&amp;ztár mutatása</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Minden</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ne tartalmazza</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kilépés</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Kijelölt eltávolító-tulajdonságok exportálása</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kijelöltek e&amp;xportálása...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>PowerShell eltávolító szkript létrehozása a Microsoft Store alkalmazásokhoz...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Exportálás egy kötegelt eltávolítási szkriptbe...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Fájl</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Gyorsszűrők</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Teljes információ</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Teljes registry útvonal</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Termékkód / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Súgó</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tartalmazza</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Tele&amp;pítési hely</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítási &amp;lista megnyitása...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Keresés az Interneten</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kézi eltávolítás</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>&amp;Kézi eltávolítás</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Módosítás</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Telepítés, vagy beállítás (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Cse&amp;ndes eltávolítás (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Eltá&amp;volítás (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítás az &amp;MsiExec-el</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Névjegy URL</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Verzió</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Termékkód</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Telepítés dátuma</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Telepítési hely</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Telepítési forrás</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64-bites</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Védett</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Kiadó</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Csendes eltávolító parancs</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Beállításkulcs</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Méret</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Indítópult</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Rendszerösszetevő</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Eltávolítási parancs</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Eltávolító fajtája</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Keresés az Interneten</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Csak böngészők</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sú&amp;gó megnyitása</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Megnyitás az &amp;Intézőben...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kulcs megnyitása a &amp;Regedit-ben</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"&amp;Programok és szolgáltatások" megnyitása</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Indítópult kezelő megnyitása</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Rendszer-helyreállítás" megnyitása</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Weboldal megnyitása</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Programnév</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>T&amp;ulajdonságok</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tula&amp;jdonságok mutatása</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Csendes eltávolítás</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Csendes eltávolítás</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítók ú&amp;jratöltése</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>Át&amp;nevezés...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>Át&amp;nevezés...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Beállítások visszaállítása</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Futtatás...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Keresés...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Beállítás&amp;ok</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Színmagyarázat mutatása</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mappafa&amp;térkép mutatása</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Forrá&amp;s helye</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Lemezkarbantartó indítása</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Telepítővarázsló elindítása</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Visszajelzés küldése...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Csak rendszerösszetevők</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tulajdonba vétel</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítás ablak, mappa vagy fájl segítségével...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Eltávolítók újratöltése</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Csendes eltávolítás</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Módosítás</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Tulajdonságok</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Mindet kijelöl</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Kijelölés megfordítása</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Egyiket sem</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Eltávolítás ablak, mappa vagy fájl segítségével...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Megnyitás az &amp;Intézőben...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Programnév</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Termékkód / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Teljes registry útvonal</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Eltávolítási karakterlánc</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>&amp;Weboldal megnyitása</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Telepítés, vagy beállítás (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>Eltá&amp;volítás (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>Cse&amp;ndes eltávolítás (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>Tele&amp;pítési hely</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>Eltáv&amp;olító helye</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>Forrá&amp;s helye</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>Másolás a &amp;Vágólapra...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Speciális...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Esz&amp;közök</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítási problémák hibaelhárítása...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>.NET v3.5 telepítése (funkcíó hozzádása)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>A Fluent Uninstaller eltávolítása</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>El&amp;távolítás</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolítás a könyvtárból...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Eltávolítási karakterlánc</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>El&amp;távolítás</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Eltávolítás az &amp;MsiExec-el...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Eltáv&amp;olító helye</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ren&amp;dszertéma használata</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Nézet</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Javítások mutatása</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Nem regisztráltak mutatása</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Frissítések mutatása</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Windows-szolgáltatások mutatása</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Microsoft Store alkalmazások mutatása</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Ne jelenjen meg ez az oldal többé</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Kattintson bárhová az ablak bezárásához)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Adományok segítségével tudom fenntartani érdeklődésemet a projekt iránt, valamint fedezni tudom a kódaláírási tanúsítványokat, a tárhelyszolgáltatásokat és egyéb szükséges költségeket.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Kiadási megjegyzések és változásnapló megtekintése</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Forráskód megtekintése és közreműködés</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Licensz elolvasása</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Adatvédelmi nyilatkozat elolvasása</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Sugófájl elolvasása</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Visszajelzés küldése / Kapcsolatfelvétel a fejlesztővel</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Hitelesítettek megjelölése</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Különleges eltávolítók kiemelése</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Hiányzók megjelölése</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Microsoft kiadások elrejtése</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Védett elemek mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Rendszerelemek mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Nem regisztrált alkalmazás mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Áruházbeli alk. mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Frissítések mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Javítások mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Kijelölés jelölőnégyzetekkel</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Elemek csoportosítása</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Windows-szolg. mutatása</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Listanézet beállításai</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Szűrés</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Tulajdonságok </value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Másolás a Vágólapra</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Adatmentés egy fájlba</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mentés fájlba...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Tanúsítvány</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Eltávolítási információ</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Áttekintés</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Beállításjegyzék</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Ezek olyan alkalmazások, amelyek az eltávolítandó alkalmazásokhoz kapcsolódhatnak. Ezeket az alkalmazásokat hozzáadhatja az eltávolítási várólistához.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Ne távolítson el fontos programokat, mert más alkalmazásoknak továbbra is szükségük lehet rájuk ahhoz, hogy megfelelően működjenek.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Feladathoz adás</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Kapcsolódó eltávolító neve</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Kapcsolódik ehhez:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>A Fluent Uninstaller beállításai</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Bezárás</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Egyéni telepítési mappák automatikus felismerése</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Indításkor automatikusan töltse be a "Default.bcul" eltávolítási listát</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Színvak mód</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>Felhasználó felület DPI-méretezésének engedélyezése</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Külső alkalmazások futtatásának engedélyezése</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Kérdezzen rá a normál eltávolítók eltávolítására egy csendes feladatból</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Ne kérjen visszajelzést vagy segítséget</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Előre meghatározott szabályok alapján</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Cserélhető meghajtók ellenőrzése</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Meghajtókban (nem regisztrált alkalmazásokat észlel)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Beállításjegyzékben (ajánlott)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Microsoft Store alkalmazások</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Windows-szolgáltatások</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Névtelen használati statisztika küldése</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Mindig mutatja, ha egy program kevésbé megbízható</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Frissítések keresése a program elindításakor</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Alkalmazások keresése...</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>Inditás</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Hálózat</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Alkalmazásforrások az ellenőrzéshez</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Biztonsági mentés a maradványok eltávolítása előtt</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Külső alkalmazások</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Üzenetablakok</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Vegyes</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Programtelepítési mappák</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Maradványok keresése az eltávolítást követően</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>A programot újra kell indítani, a nyelvi módosítások érvényesítéséhez.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Visszaállítási pont készítése az eltávolítás előtt</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Dupla kattintás az alkalmazáslistán</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Az eltávolítás elindítása előtt végrehajtandó parancsok</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Az eltávolítás befejeződése után végrehajtandó parancsok</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Megadhat olyan parancsokat, amelyek az eltávolítás előtt, vagy után fognak végrehajtódni. Egy sorba egy parancs kerüljön, és az úgy kerül végrehajtásra, mintha a "Futtatás..." ablakot használná. 
+
+A FU, a következő elindítása előtt megvárja amíg az adott parancs befejeződik.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>A program nyelve:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Az alkalmazások telepítéséhez megadhat egyéni mappákat is (pl. D:\Applications). A FU ezeket a mappákat is használni fogja az eltávolítás utáni maradványok, nem regisztrált alkalmazások, és egyéb nyomok felkutatásához. Bár nem szükségesek, de ezeknek a mappáknak a megadásával a FU hatékonyabban használható.
+
+Az alapértelmezett Windows mappák mindig ellenőrzésre kerülnek, így azokat nem kell megadnia ebben a listában.
+
+Soronként egy teljes elérési útvonalat adjon meg. Az érvénytelen útvonalak, vagy nem létező mappák kihagyásra kerülnek.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>A Windows-szolgáltatások keresése a WMI-t használja, ami lassú. Egyes rendszereken ez a folyamat akár meg is hiúsulhat (ami általában a rendszer sérülését jelzi).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>A Windows-frissítések keresése a WUA-t használja, ami lassú. Több percig is eltarthat, mire befejeződik.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Mindig kérdezze</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Automatikusan ebbe a mappába:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Soha ne kérdezze</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Ellenőrzés</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Külső eszközök</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Mappák</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Felület</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Vegyes</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Indítópult kezelő</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exportálás...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Program neve</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Kiadó</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Hely</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Parancs</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Engedélyezve</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Minden tartalom mutatása</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Indítópult bejegyzések mutatása</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Feladatok mutatása</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Böngésző kiterjesztések mutatása</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Show szolgáltatások</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Másolás a &amp;Vágólapra</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Me&amp;ntés létrehozása...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Törlés</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Engedélyezve</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Indítópult bejegyzések exportálása...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Válasszon ki egy üres könyvtárat a mentéshez.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Felhasználói beavatkozás nélkül automatikusan végrehajtható parancsok listája</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Áthelyezés a registry-be</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>F&amp;uttatható helyének megnyitása</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hivatkozás helyének megnyitása</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Parancs futtatása</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Futtatás az összes felhasználó részére</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Alkalmazás kiválasztása</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Kiválasztás egy ablak segítségével</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Kiválasztás mappa vagy fájl segítségével</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Alkalmazások keresése és eltávolítása ablakok, parancsikonok, telepítési hely vagy .exe fájlok alapján.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Megjegyzés: Győződjön meg róla, hogy a kiválasztott fájlok az alkalmazás telepítési mappájában vannak.
+
+Több alkalmazást tartalmazó mappát is kiválaszthat az összes mappában lévő alkalmazás eltávolításához.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Intelligens rendezés</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Ez az eltávolítandó alkalmazások listája, felülről lefelé haladva. Ha az „Eltávolítás” mezőt nem jelöli be, az alkalmazás nem lesz eltávolítva. Ha egy elemhez nem áll rendelkezésre a csendes eltávolítás, az nem jelölhető be</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>A kezdeti sorrend az eltávolítási beállításoktól függ, de az elemek áthúzásával megváltoztatható. Megjegyzés: A FU megváltoztathatja a sorrendet, ha az egyidejű eltávolítás engedélyezve van.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Telepítés helye</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Eltávolító neve</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Csendes</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Feltételek</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Szűrőnév</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Típus</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Tartalmazza</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Kihagyva</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Feltételszerkesztő</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Szűrőfeltételek</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Szűrőlista</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Szűrőbeállítások</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Név:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Típus:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Eltávolítási lista betöltése...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Hozzáad</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Hozzáad</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Hozzáadás listából...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Eltávolítási folyamat</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>Számítógép alvó üzemmódba helyezése ha készen van</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Eltávolítási lista</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Állapot...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Ez a lista az eltávolítandókat tartalmazza felülről lefelé haladva.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>A kijelölt eltávolítók, egyesével kerülnek végrehajtásra.
+Ha úgy tűnik, hogy egy folyamat beragadt kattintson a "Kihagyás" gombra, hogy elkerülje a felesleges várakozást. Ez akkor fordulhat elő, ha egy eltávolító összeomlik, vagy úgy indul el egy új folyamat, hogy az előző nem záródott be.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kézi eltávolítás</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Csendes</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Telepítési hely megnyitása</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tulajdonságok</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eltávolító futtatása most</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Leállítás</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Telepítési hely megnyitása</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Kézi eltávolítás</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Tulajdonságok</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Eltávolító futtatása most</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Leállítás</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>„Csendes” eltávolítók figyelése és automatizálása felugró ablakok vagy egyéb akadozások esetén (automatizáló szolgáltatás futtatása)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Automatikus folytatás a beragadt eltávolításkor</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Intelligens eltávolító kiválasztás</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Eltávolítók egyidejű autom. futtatása (ha lehetséges)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Egyidejűleg csak egy beavatkozást kérő fusson</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Védelem kikapcsolása</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Hiányzó eltávolító létrehozása, ha lehetséges</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Folytatás beragadt beavatkozási várakozás esetén</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Ütközéselhárító kikapcsolása, amikor 
+kézzel indítja az eltávolítót</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Visszaállítási pont létrehozása az eltávolítás előtt</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Egyszer ismételje meg a sikertelen eltávolítást</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Rendszer leállítás/újraindítás megakadályozása</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Szimulált eltávolítás</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Csendes eltávolítás</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Általános beállítások</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Egyidejű eltávolítás</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Max. futtatható eltávolítók száma:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Nem mentett lista</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Csatlakozás az automatizálási motorhoz...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Eltávolítás-automatizáló</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Ablakok elrejtése</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Ablakok megjelenítése</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Az automatizált felületi kattintó kezeli a nem csendes eltávolítók párbeszédablakait.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Eltávolítás-automatizáló — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>Névjegy URL</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Tanúsítvány</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Egyéni megjegyzés</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Név</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Verzió</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Telepítés dátuma</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Telepítési hely</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Telepítési forrás</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Integritás</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Architektúra</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Védett</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Kiadó</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Csendes eltávolítási parancs</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Beállításkulcs</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Méret</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Indítópult</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Rendszerösszetevő</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Eltávolító típusa</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Eltávolítási parancs</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Megszakítás</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Mind</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Mindig igen</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Kérdezzen rá</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Vissza</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Tallózás...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Törlés</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Folytatás</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Másolás</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Hibakeresés</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Törlés</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Letiltás</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Engedélyezés</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Exportálás</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Befejezés</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Leállítás</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Jelmagyarázat</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Soha</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Tovább</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Nem</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Nincs</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Szünet</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Kérjük, várjon...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Hordozható</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Tulajdonságok</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Kész</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Frissítés</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Folytatás</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Futtatás</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Fut</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Mentés</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Szimuláció</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Kihagyás</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Folyamatban...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Igen</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Bármely (okos)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Tartalmazza</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Végződik</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Egyenlő</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Reguláris kifejezés</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Kezdődik</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Másolva!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Másolhatja az alábbi diagnosztikai jelentést, vagy nyithat egy hibajegyet a GitHubon a probléma javításához.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>GC kényszerítése</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Fejlesztői hibakereső eszközök</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Alkalmazásmappa megnyitása</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Párbeszéd- és kivételtesztek</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Futásidejű diagnosztika</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Összeomlás-ablak tesztje</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Hibaablak tesztje</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Fejlesztői hibakereső eszközök — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Távolítson el gyorsan nagy mennyiségű nem kívánt alkalmazást minimális beavatkozással, mély maradványtisztítással, indítópult-kezeléssel és teljes automatizálással.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>GitHub-tárhely</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Projekt honlapja</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Licenc és köszönetnyilvánítás</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Licenc megnyitása</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>A Fluent Uninstaller névjegye</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Másolás vágólapra</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Minta (kattintson egy helyőrzőre alább a beszúráshoz)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Élő előnézet</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Speciális vágólapra másolás</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Elérhető tokenek</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Válasszon egy mezőtokent a beszúráshoz...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Escape-szekvenciák értelmezése (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Törlés folytatása</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>{0} maradvány elemről nem sikerült biztonsági mentést készíteni. Folytatja a törlést ennek ellenére?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Néhány mentés sikertelen</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Mentés és törlés</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Azonnali törlés</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Szeretne tömörített NTFS biztonsági mentést készíteni a kijelölt maradványokról törlés előtt?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Maradványok mentése törlés előtt?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Hiba</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Jelentés másolása</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Kezeletlen hiba történt</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Jelentés GitHubon</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Váratlan hiba</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Kulcsok törlése</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Ez csak {0} elem eltávolítási beállításkulcsát törli az eltávolítók futtatása nélkül. Folytatja?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Beállításjegyzék-bejegyzések törlése?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>A visszajelzési űrlapok közvetlenül az alapértelmezett böngészőben nyílnak meg. A GitHubon hibákat jelenthet, funkciókat kérhet, vagy speciális eltávolítási eseteket küldhet be.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Elégedett a Fluent Uninstaller használatával?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Ne emlékeztessen többet a visszajelzésre</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Visszajelzési űrlap</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Visszajelzés küldése</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Negatív jelek:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(nincs)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Pozitív jelek:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Nyers megbízhatósági pontszám: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Maradvány-megbízhatóság részletei</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Összesített megbízhatósági pontszám: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Maradjon rejtve</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Az alacsony megbízhatóságú elemek nagyobb eséllyel téves találatok, vagy más telepített programokhoz tartoznak. Törlés előtt gondosan vizsgáljon meg minden elemet.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Alacsony megbízhatóságúak</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Megjeleníti az alacsony megbízhatóságú maradványokat?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Modernizálva Windows 11 Fluent Design (WinUI 3) felülettel</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Kiadási megjegyzések</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Újdonságok a Fluent Uninstallerben</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Megjegyzés törlése</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Írjon be egyéni megjegyzést a kijelölt alkalmazás(ok)hoz...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Egyéni megjegyzés szerkesztése</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Megnyit {0} mappát?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Mappák megnyitása</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Megnyit {0} helyet?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Helyek megnyitása</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} elem)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Összes megnyitása</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Megnyit {0} weboldalt a böngészőben?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Weboldalak megnyitása</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Összes normál bezárása</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Összes kényszerített leállítása</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Zárja be a futó alkalmazásokat a folytatás előtt</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Futó folyamatok észlelve</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Védettek kizárása</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Védettek megtartása</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>{0} védett alkalmazást jelölt ki. A védett rendszerelemek eltávolítása instabilitást okozhat.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Védett alkalmazások kijelölve</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Nem sikerült megnyitni a kulcsot a Beállításszerkesztőben.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Beállításszerkesztő</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Visszaállít minden beállítást az alapértelmezett értékre?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Beállítások visszaállítása</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Létrehozás</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Szeretne Windows rendszer-visszaállítási pontot létrehozni {0} alkalmazás eltávolítása előtt?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Visszaállítási pont létrehozása?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Folytatás</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Nem sikerült létrehozni a rendszer-visszaállítási pontot. Folytatja az eltávolítást ennek ellenére?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Sikertelen visszaállítási pont</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} csendes eltávolító sikertelen volt vagy nem fejeződött be tisztán. Megpróbálja újra interaktív (látható) módban?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Interaktív újrapróbálás</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Sikertelen csendes eltávolítások újrapróbálása?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Az eltávolítás befejeződött. Szeretne maradvány fájlokat, mappákat és beállításkulcsokat keresni?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Maradványok keresése</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Maradványok keresése?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>FU eltávolítása</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Biztosan el szeretné távolítani magát a Fluent Uninstallert?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Fluent Uninstaller eltávolítása?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Sor megszakítása</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Futtatás folytatása</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Biztosan le szeretné állítani a futó eltávolítási sort? Az éppen futó telepítők befejezésére még szükség lehet.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Eltávolítási sor megszakítása?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Szeretné menteni az aktuális eltávolítási lista módosításait az egyszerű szűrésre való visszatérés előtt?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Nem mentett módosítások</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Később</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Elérhető a Fluent Uninstaller újabb verziója (v{0}). Megnyitja a letöltési oldalt?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Letöltési oldal</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Frissítés érhető el</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>A sorban lévő összes hátralévő eltávolító csendesen vagy automatikusan fut. Nyugodtan felügyelet nélkül hagyhatja a számítógépet a befejezésig.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Nyugodtan otthagyhatja a gépet</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Kizárási szabály</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Összes bevonása</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Bevonási szabály</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Árva alkalmazások</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Védett alkalmazások</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Kiadó: Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Store-alkalmazások</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Rendszerösszetevők</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Finomhangolások</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Frissítések</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Windows-szolgáltatások</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Minden készen áll!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>A témákat, kiemelőszíneket, Mica/Acrylic anyagokat és vizsgálati forrásokat bármikor módosíthatja a Beállításokban.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Megjelenítési nyelv választása (22 támogatott nyelv)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Kilépés</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Első indítási varázsló</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Súgó</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>További beállítások</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Beállítások ablak megnyitása a varázsló bezárása után</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>A kezdéshez válassza ki a kívánt megjelenítési nyelvet.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Üdvözli a Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Szabja testre a telepített alkalmazások megjelenítését és kijelölését.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Alkalmazáslista megjelenése</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Szabályozza, hogy megjelenjenek-e az érzékeny rendszer- és Microsoft-bejegyzések.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Biztonság és védett elemek</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Állítsa be a háttérben futó tanúsítvány-ellenőrzést, az árva elemek észlelését és a Store-alkalmazásokat.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Észlelés és ellenőrzés</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Minden online funkció önkéntes és alapértelmezés szerint ki van kapcsolva.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Adatvédelem és online funkciók</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Bármely beállítást bármikor megváltoztathat a Beállításokban.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Használatra kész</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>{0} / {1}. oldal</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Adatvédelem mindenekelőtt</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Az alábbi hálózati funkciók opcionálisak, és alapértelmezés szerint ki vannak kapcsolva, amíg be nem kapcsolja őket.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Jelölőnégyzetek megjelenítése az alkalmazások mellett többes kijelöléshez</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Új FU kiadások automatikus keresése</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Nem regisztrált / árva alkalmazásmappák észlelése</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Alkalmazások csoportosítása a rendezett oszlop szerint</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>A Microsoft által kiadott alkalmazások elrejtése</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Alkalmazások állapotának kiemelése szemantikus színekkel</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Névtelen használati statisztikák küldése</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Védett alkalmazások megjelenítése a listában</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Microsoft Store (AppX/MSIX) alkalmazások bevonása</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Rejtett Windows rendszerösszetevők megjelenítése</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Digitális tanúsítványok ellenőrzése a háttérben</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Hibás vagy érvénytelen eltávolítási bejegyzések ellenőrzése</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Interaktív lemezhasználati TreeMap megjelenítése alul</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>A Fluent Uninstaller segít az alkalmazások tömeges, alapos eltávolításában, az árva maradványok felderítésében, az indítópult kezelésében és a csendes eltávolítók automatizálásában.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Üdvözli a Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Mind, a rosszakat is beleértve</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Nincs hozzáférése ehhez az elérési úthoz, válasszon másikat. Ha felügyelt mappahozzáférést használ, kapcsolja ki vagy adja hozzá a FU-t a kivételekhez.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Biztonsági mentés hozzáférés megtagadva</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Megbízhatósági részletek</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>{0} elem sikeresen eltávolítva.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>{0} elemet nem sikerült eltávolítani:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Maradványeltávolítás összegzése</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} zárolt elemet nem sikerült azonnal törölni, ezért a következő Windows újraindításra lettek ütemezve.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Lista exportálása...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Jó és jobb (ajánlott)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Maradvány szemét tisztítása</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Alacsony megbízhatóságú elemek elrejtése</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Alacsony megbízhatóságú elemek elrejtése ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Hely megnyitása</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Kérdéses és jobb</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Kijelöltek törlése</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Kijelölés megbízhatóság szerint</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Kihagyás / Mégse</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} kijelölve / {1} látható</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Kijelölések törlése</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Csak nagyon jó</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Miért?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Maradványok eltávolítása — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Érvénytelen / hiányzó eltávolító</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Microsoft Store-alkalmazás</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Színtévesztő-barát szemantikus paletta</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Alapértelmezett Fluent szemantikus paletta</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Alkalmazáskiemelési jelmagyarázat</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Nem regisztrált / árva alkalmazás</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Nem ellenőrzött tanúsítvány</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Ellenőrzött tanúsítvány</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Windows-szolgáltatás</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Látható oszlopok kiválasztása</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Telepített alkalmazások keresése...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Minden tulajdonság</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Összehasonlítási mód</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Téma váltása (Rendszer / Világos / Sötét)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Találatok megfordítása</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Keresési beállítások</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Keresési összehasonlítási beállítások</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Alkalmazások keresése (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Beállítások (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Céltulajdonság</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Speciális műveletek</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Alapműveletek</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Fájl</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Kilépés</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Kötegelt eltávolítási parancsfájl exportálása (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Store-alkalmazás parancsfájl exportálása (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Kijelöltek exportálása (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>.bcul lista megnyitása...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Alkalmazások frissítése</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Szűrés</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Ugrás a keresőmezőre</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Előbeállítás: Haladó alkalmazások</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Előbeállítás: Automatikusan indulók</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Előbeállítás: Alapvető alkalmazások</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Előbeállítás: Webböngészők</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Előbeállítás: Minden</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Előbeállítás: Érvénytelen bejegyzések</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Előbeállítás: Microsoft Store-alkalmazások</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Előbeállítás: Rendszerösszetevők</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Előbeállítás: Finomhangolások</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Előbeállítás: Nem regisztrált / árva</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Előbeállítás: Windows-frissítések</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Előbeállítás: Windows-szolgáltatások</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Váltás speciális szűrésre (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Súgó</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>A Fluent Uninstaller névjegye</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Frissítések keresése</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Fejlesztői hibakereső eszközök...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Visszajelzés küldése...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Első indítási varázsló újrafuttatása...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Kézikönyv megnyitása (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Összes beállítás visszaállítása...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Fluent Uninstaller eltávolítása</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Hozzáadás a speciális szűrőhöz</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Speciális egyéni másolás...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Beállításjegyzék-bejegyzés mentése...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Teljes információ</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID-ok</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Alkalmazásnevek</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Beállításjegyzék elérési utak</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Másolás vágólapra</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Eltávolítási parancsok</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Beállításjegyzék-bejegyzés törlése</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Automatikus indítás letiltása</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Egyéni megjegyzés szerkesztése...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Kijelöltek kizárása</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Kijelöltek bevonása</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Kézi eltávolítás (eltávolító kihagyása)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Kézi eltávolítás</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Módosítás / Javítás</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI telepítés / módosítás</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>MSI eltávolítási módok</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>MSI csendes eltávolítás</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>MSI eltávolítás</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>MSI eltávolítás</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Telepítési hely megnyitása</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Telepítési forrás megnyitása</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Megnyitás Beállításszerkesztőben</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Eltávolító helyének megnyitása</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Weboldal megnyitása (Névjegy URL)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Weboldal megnyitása</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Tulajdonságok</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Csendes eltávolítás</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Bejegyzés átnevezése</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Végrehajtható fájl futtatása</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Keresés online</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Telepítési mappa tulajdonjogának átvétele</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Eszközök</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Program Files tisztítása...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Rendszer-visszaállítási pont létrehozása</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Lemezkarbantartó</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>.NET Framework 3.5 telepítése</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Programok és szolgáltatások megnyitása</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Beállítások...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Indítópult-kezelő...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Rendszer-visszaállítás megnyitása</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Alkalmazás keresése ablak vagy fájl alapján...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Microsoft eltávolítási hibaelhárító</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Eltávolítás mappából...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Nézet</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Megjelenés és téma beállításai...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Jelölőnégyzetes kijelölési mód</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Színmagyarázat...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Oszlopválasztó...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Elemek csoportosítása oszlop szerint</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Szűrő oldalsáv megjelenítése</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Állapotsor megjelenítése</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Parancs eszköztár megjelenítése</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>TreeMap megjelenítése</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Alvás megszakítása</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Párhuzamossági beállítások</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Alkalmazások eltávolítása</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Kézi eltávolítás</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Mappa megnyitása</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Alvás / leállítás megakadályozása</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Látható futtatás</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>A gép hamarosan alvó állapotba lép</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Tömeges eltávolítás van folyamatban.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Gép altatása befejezéskor (30 mp visszaszámlálás)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Indítás...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Leállítás</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Nyugodtan otthagyhatja a gépet</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Alkalmazások eltávolítása — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Parancsfájl-finomhangolás</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Alkalmazás:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Aktuális lap másolása</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Nincsenek elérhető tulajdonságok.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Exportálás szövegként...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Alkalmazás tulajdonságai</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Alapértelmezett)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} kijelölve</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Tanúsítvány</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Fájlinformáció</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Áttekintés</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Beállításjegyzék</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Névtelen)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Alkalmazás tulajdonságai — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Kiemelőszín</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Kövesse élőben a Windows rendszer kiemelőszínét, vagy válasszon tetszőleges Fluent színt azonnali 7 árnyalatú palettafrissítéssel.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Alap)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Mappa hozzáadása...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Gyorsítótárak, adatvédelem és haladó</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Az alkalmazásadatok gyorsítótára törölve lett.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Alkalmazástéma</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Válassza ki, hogy a Fluent Uninstaller kövesse-e a Windows témáját, vagy Világos / Sötét módot használjon.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Alapértelmezett .bcul lista automatikus betöltése</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Indításkor automatikusan betölti a Default.bcul fájlt, ha létezik.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Alapértelmezett maradvány-mentési mappa</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>A tömörített maradvány-mentések tárolására szolgáló mappa.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Kérdezzen rá minden alkalommal</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Maradványok mentése törlés előtt</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>NTFS-tömörített biztonsági mentés készítése a maradvány kulcsok és fájlok törlése előtt.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Alkalmazásadatok gyorsítótárazása</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Az ismételt vizsgálatok gyorsítása a kinyert metaadatok gyorsítótárazásával.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Digitális tanúsítványok gyorsítótárazása</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Ellenőrzött Authenticode aláírások tárolása a CertCache.xml fájlban.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Gyorsítótár törölve</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>A tanúsítvány-ellenőrzési gyorsítótár törölve lett.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Frissítések keresése indításkor</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Értesítés, ha újabb kiadás érhető el a GitHubon.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Gyorsítótár törlése</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Színtévesztő-barát paletta</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Jól megkülönböztethető szemantikus színek használata az állapotjelzőkhöz és a TreeMap csempékhez.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Párhuzamos eltávolítás</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Több független eltávolító egyidejű futtatása időmegtakarítás céljából.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Egyéni</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Egyéni színválasztó</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Árnyalat, telítettség és világosság finomhangolása élő előnézettel.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Egyéni programkönyvtárak (soronként egy)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Egyéni hex és 7 árnyalatú skála</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Adjon meg egy #RRGGBB kódot vagy válasszon színt alább az Alap, Világos 1–3 és Sötét 1–3 árnyalatokhoz.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Sötét</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Fejlesztői hibakereső mód</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Diagnosztikai jelvény megjelenítése a címsorban és a Fejlesztői hibakereső eszközök menüben.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Beépített biztonsági védelem letiltása</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Védett rendszerbejegyzések eltávolításának engedélyezése (fokozott óvatossággal használja).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Megjelenítési nyelv</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Válasszon a 22 közösségi fordítás közül, vagy kövesse a Windows rendszernyelvét.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Dupla kattintás művelete a listán</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Alkalmazás sorára való dupla kattintáskor végrehajtott művelet.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Ne tegyen semmit</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Tulajdonságok megnyitása</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Eltávolítás indítása</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Külső parancsok engedélyezése</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Egyéni parancssori parancsok automatikus futtatása tömeges eltávolítás előtt és után.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Külső elő- / utóparancsok</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Fluent kiemelőszín-sablonok</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Kattintson bármely válogatott színmintára az azonnali alkalmazáshoz.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Programmappák automatikus felismerése</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>A Program Files mappák automatikus felderítése a helyi meghajtókon.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Cserélhető meghajtók vizsgálata</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>USB- és cserélhető meghajtók bevonása a mappák keresésekor.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Rendszer követése</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Rendszer kiemelőszínének követése</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Kiemelőszínek automatikus szinkronizálása a Windows személyre szabási beállításaival.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Intelligens eltávolító-rendezés</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Az eltávolítási sor rendezése úgy, hogy a függő elemek és a csendes telepítők tisztán fussanak le.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>A felület nyelve azonnal frissült.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Nyelv frissítve</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Világos</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Max. párhuzamos eltávolító</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Az egyszerre párhuzamosan futtatható eltávolítók maximális száma.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Gyorsítótárak és haladó</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Megjelenés</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Viselkedés és kérdések</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Külső parancsok</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Vizsgálati források és mappák</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Eltávolítás és párhuzamosság</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Egyszerre egy interaktív (látható) eltávolító</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Az interaktív varázslós eltávolítók korlátozása egyszerre egyre, míg a csendesek párhuzamosan futnak.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Színválasztó megnyitása</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Eltávolítás utáni parancsok (soronként egy)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Eltávolítás előtti parancsok (soronként egy)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Alvás / leállítás megakadályozása</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>A számítógép ébren tartása, amíg az eltávolítási sor aktívan fut.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Elakadt csendes eltávolítók automatikus leállítása</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>A nem válaszoló csendes eltávolítók leállítása időtúllépés után.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Nem csendes eltávolítók automatizálása</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Az UninstallerAutomatizer UIA3 motor használata a szabványos eltávolító varázslók végigkattintásához.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Automatizer démon mód használata</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Az UninstallerAutomatizer démon életben tartása az egymást követő automatizált eltávolítások között.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Sikertelen csendes eltávolítók interaktív újrapróbálása</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Automatikus rákérdezés a sikertelen csendes eltávolítók látható felülettel történő újrafuttatására.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Összes beállítás visszaállítása</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Minden beállítás, szűrő és megjelenési opció visszaállítása gyári alapértékre.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Visszaállítja a Fluent Uninstaller összes beállítását az alapértelmezett értékekre?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Beállítások visszaállítása</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Alapértékek visszaállítása</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Rendszer-visszaállítási pontok</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Windows visszaállítási pont létrehozása az alkalmazások eltávolítása előtt.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Chocolatey-csomagok</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>A Chocolatey segítségével telepített alkalmazások észlelése.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Meghajtók vizsgálata nem regisztrált alkalmazásokhoz</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Hordozható és árva programkönyvtárak észlelése.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Maradványok keresése eltávolítás után</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>A visszamaradt fájlok és beállításjegyzék-bejegyzések automatikus keresése.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Oculus-alkalmazások</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Az Oculus-könyvtár alkalmazásainak észlelése.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Windows beállításjegyzék-eltávolítók</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Szabványos Win32/MSI eltávolítási kulcsok a beállításjegyzékben.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Scoop-csomagok</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>A Scoop segítségével telepített alkalmazások észlelése.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Steam játékok és eszközök</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>A Steam-könyvtár telepítéseinek észlelése.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Microsoft Store-alkalmazások (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Telepített UWP- és Store-csomagok.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Vizsgálati források és egyéni mappák</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Windows-szolgáltatások (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Opcionális Windows-szolgáltatások bevonása (lassabb vizsgálat).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Windows-frissítések</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Telepített Windows-frissítések bevonása (lassabb vizsgálat).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Névtelen használati statisztikák (önkéntes)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Alapértelmezés szerint kikapcsolva. Névtelen verzió- és funkcióstatisztikák megosztása.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Eltávolítás szimulálása (próbafutás)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Munkafolyamatok tesztelése valódi programok vagy maradványok törlése nélkül.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Ablakháttér anyaga</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Élő váltás a Windows 11 Mica, Mica Alt, Desktop Acrylic és Thin Acrylic között minden nyitott ablakon.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Beállítások — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Kizárás</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Bevonás</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Speciális</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Speciális szűrő (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Alap</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Összehasonlítás</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Alap. törl.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Érvénytelen bejegyzések észlelése</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Egyező alkalmazások kizárása</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Szűrők</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Csoportosítás oszlop szerint</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Microsoft-alkalmazások elrejtése</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Speciális sorok kiemelése</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Összehasonlítás megfordítása</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Lista és ellenőrzés</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Keresett szöveg</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Megnyitás</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Szabály neve</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Mentés</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Mentés másként</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Alapértelmezett</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Jelölőnégyzetek megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Nem regisztrált / árva megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Védett elemek megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Microsoft Store-alkalmazások megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Rendszerösszetevők megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Finomhangoló parancsfájlok megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Windows-frissítések megjelenítése</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Windows-szolgáltatások megjelenítése</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Váltás a speciális .bcul szűrőszerkesztőre</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Nem mentett lista *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Tanúsítványok ellenőrzése</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Láthatósági szűrők</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Hozzáférés megtagadva</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Mind</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Böngészőbővítmények</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Normál indítópult</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Szolgáltatások</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Ütemezett feladatok</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Adatok másolása</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Biztonsági mentés...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Ez a művelet nem vonható vissza. Fontolja meg előbb a letiltást vagy biztonsági mentés készítését.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Biztosan véglegesen törli a kijelölt indítópult-eleme(ke)t?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Indítópult-elemek törlése</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Kijelöltek exportálása...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Indítópult-kezelő</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Indítópult-elemek betöltése...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Áthelyezés a beállításjegyzékbe</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Fájl megnyitása</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Hely megnyitása</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Indítópult-elemek, parancsok vagy útvonalak keresése...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>{0} indítópult-elem megjelenítve</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Letiltva</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Engedélyezve</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Minden felhasználó váltása</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Indítópult-kezelő — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Szűrés törlése</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Rendezés törlése</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Másolás</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Másolás fejlécekkel</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Kijelölés megszüntetése</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Exportálás CSV-be</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Kijelöltek exportálása CSV-be</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Beillesztés</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Összes kijelölése</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Csoportosítás feloldása</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Fájl tallózása...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Mappa tallózása...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Húzzon végrehajtható fájlokat, parancsikonokat vagy telepítési mappákat közvetlenül erre az ablakra (UIPI engedélyezve emelt szintű módhoz), vagy tallózzon alább.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Fájlok / mappák kiválasztása vagy behúzása</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Egyező alkalmazások keresése</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Alkalmazás keresése ablak vagy fájl alapján</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Kattintson a célgombra, majd mutasson egy külső alkalmazásablakra és kattintson rá (Esc: mégse).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Nyitott ablak kiválasztása</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Célzott útvonalak</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Célablak / fájl — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Színmagyarázat</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Oszlopok...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Megfordítás</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Kézi</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Tulajdonságok</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Csendes eltávolítás</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Frissítés</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Összes</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Egyik sem</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Indítópult</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Célablak</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Kijelöltek törlése</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Univerzális eltávolító</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Válassza ki a törlendő fájlokat és mappákat</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Univerzális eltávolító — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Eltávolítás indítása</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Párhuzamosság és energiagazdálkodás</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Több eltávolító párhuzamos futtatása</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Eltávolítási feladat varázsló</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Párhuzamos eltávolítók maximális száma</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Nem található további kapcsolódó alkalmazás. Közvetlenül továbbléphet a következő lépésre.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Egyetlen futó folyamat sem zárolja a kijelölt alkalmazásokat. Biztonságosan folytathatja.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Egyszerre csak egy interaktív (látható) eltávolító engedélyezése</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Alvó állapot / leállítás megakadályozása eltávolítás közben</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Futó folyamatok által használt fájlok</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Ellenőrizze az alábbi eltávolítási sort. Az alkalmazások sorrendjét a FU intelligens heurisztikus rendezése állította össze.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Csendes mód és automatizálás</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Nem csendes eltávolítók automatizálása (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Sikertelen csendes eltávolítók egyszeri interaktív újrapróbálása</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Folyamatlista frissítése</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Kapcsolódó alkalmazások találhatók</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Kapcsolódik ehhez: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Futó folyamatok ellenőrzése...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Eltávolítás szimulálása (biztonságos próbafutás)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Egyetlen valódi alkalmazás vagy fájl sem lesz módosítva vagy törölve.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Szimulációs mód engedélyezve</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Szimuláció</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Opcionálisan vonja be a kijelölés mellett észlelt kapcsolódó alkalmazásokat.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Kapcsolódó alkalmazások</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Ellenőrizze az eltávolítandó elemeket és az intelligens végrehajtási sorrendet.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Alkalmazások megerősítése</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Zárja be a fájlokat zároló alkalmazásokat az eltávolítás előtt.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Futó folyamatok</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Hangolja finomra a párhuzamosság, csendes újrapróbálás, automatizálás és szimuláció opcióit.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Eltávolítási beállítások</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Ellenőrizzen minden részletet még egyszer az eltávolítás megkezdése előtt.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Végső áttekintés</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>{0} / {1}. lépés</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Alkalmazások</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Párhuzamos eltávolítás</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Még használatban lévő fájlok</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Egyéb</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Csendes mód</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Rendszer-visszaállítási pont</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Becsült teljes méret</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Eltávolítási varázsló — Fluent Uninstaller</value></data>
+</root>

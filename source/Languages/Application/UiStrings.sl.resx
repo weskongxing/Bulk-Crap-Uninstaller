@@ -1,0 +1,2205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Vizitka Fluent Uninstallerja (Fluent Uninstaller)</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Zapri</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Različica programa</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Uporabljena sredstva</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Podatki o razvijalcu</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Prevajalci</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Ahitektura: </value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Izdelovalec</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Avtorske pravice</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Nameščen: </value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Različica: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64 bitni: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider by CodeChimp</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Sodobne ikone uporabniškega vmesnika</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Uradna spletna stran</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug od Teoman Soygul</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Wrapper upravljan z urnikom opravil </value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Pomoč</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Ne zbeži</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Vstavi</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Vzorec</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Rezultati</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Kopiraj informacijo v odložišče</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Zapri</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Kopiraj vse</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Odpri seznam odstranjevanj...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Shrani seznam odstranjevanja...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Dodaj izbrane aplikacije kot filtre</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Izbriši privzeto</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Odpri...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Shrani kot...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Shrani kot privzeto</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Osnovno filtriranje</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Začni novo odstranjevanje</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>ZAČETEK ODSTRANITVE</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Prekliči</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Nadaljuj</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Nazaj</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Potrdite, da je vse spodaj varno odstraniti</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Datoteke še vedno uporabljajo delujoči procesi</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Ustvari novo obnovitveno točko</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Odstranitev bo tiha</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Sočasna odstranitev je omogočena</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Drugo/Razno</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Nekatere aplikacije je morda treba zapreti, preden jih odstranite</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Preden odstranite program, ustvarite obnovitveno točko</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>Ustvarite lahko obnovitveno točko sistema za varnostni kopirni register, nekatere nastavitve in datoteke. Pred odstranjevanjem gonilnikov in pomembnih sistemskih aplikacij priporočamo, da ustvarite obnovitveno točko.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Spremeni nastavitve odstranitve</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Prepričajte se, da so naslednji podatki pravilni, preden začnete z odstranitvijo. To je zadnja priložnost!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Aplikacije za odstranitev</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Opozorilo: Obnovitev sistema mora biti omogočena, da bo to delovalo!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Skupna ocenjena velikost</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Povezane aplikacije, ki jih morda želite odstraniti</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Povezana</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Potrditev</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Delovanje</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Nastavitve</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Končno</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Počisti medpomnilnike</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Rezultati pregleda certifikata aplikacije za medpomnjenje
+</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Manjkajoče informacije zbranega medpomnilnika</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Medpomnjenje</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value> Medpomnjenje lahko izjemno skrajša čas iskanja toda, če je aplikacija spremenjena, FU morda ne bodo opazili sprememb. (npr. velikost)
+OPOMBA: Za uveljavitev teh nastavitev bo morda potrebno FU ponovno zagnati.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Pošlji povratne informacije</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Zapri</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Zadeve na GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Pošlji povratne informacije</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Pošlji povratno informacijo</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Pošlji na GitHub (Potreben je račun)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Prevedite FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Deli na Twitterju</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Tega okna ne prikazuj nikoli več</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Če ste imeli kakršne koli težave z FU ali pa, če bi radi predlagali novo funkcijo, si oglejte te povezave:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Kakršne koli težave ali manjkajoče funkcije?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Ali želite pomagati?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Hvala, ker uporabljate Fluent Uninstaller!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Če menite, da je to brezplačno, odprtokodno orodje uporabno za vas, razmislite kakšno minutko o majhni pomoči! Povejte svojim prijateljem o tem, delite svoje mnenje na družbenih omrežjih, pošljite jim vaše povratne informacije - vse, kar je potrebno, malo, šteje!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Pošlji povratne informacije</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Nalagam. Počakajte, prosim...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Povezava ali datoteka aplikacije...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Mapa za nameščanje...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Izberite vse datoteke, ki pripadajo aplikaciji</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Obrni rezultate</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Lastnost cilja</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Metoda primerjave</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Filtriraj besedilo</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Dobrodošli v Fluent Uninstallerju</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Zapri čarovnika</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Končaj namestitev</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Prikaz pomoči</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Uporabi</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Več nastavitev</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Nadaljuj</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Nazaj</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Označi overjene odstranjevalce</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Izberi s pomočjo potrditvenih polj</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Onemogoči zaščito odstranjevalcev, ki so označeni kot "zaščiteni"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Prikaži odstranjevalce v skupinah</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>
+Označi neveljavne odstranjevalce</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Prikaži odstranjevalce, ki so označene kot "zaščiteni"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Prikaži odstranjevalce, ki so označene kot  "sistemske sestavine"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Prikaži neregistrirane aplikacije na seznamu</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Samodejno pošlji anonimno statistiko uporabe</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Ob zagonu aplikacije, samodejno preveri obstoj posodobitev</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1/6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller lahko prisilite, da uporablja določen jezik, če je privzeti jezik napačen. Za začetek uporabe novega jezika bo opravljen ponovni zagon programa.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Če ste pripravljeni pomagati prevesti Fluent Uninstaller v vaš jezik, kliknite na spodnjo povezavo, da stopite v stik z mano. Vsa pomoč je zelo cenjena!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Izbran jezik</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Odpri obrazec za stik</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Dobrodošli v Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Ta čarovnik vam bo nudil hiter ogled in pomagal nastaviti aplikacijo.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Preverjeni odstranjevalci so označeni z zeleno barvo, nepreverjeni pa so v modri barvi.
+Opozorilo: Preverjanje lahko traja dlje časa.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Odstranjevalci so lahko podpisani s potrdili, ki so jih izdali pomembni organi. Če potrdila opravijo potrditev, programski paket ni bil spreminjan in je pristen.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Overjeni odstranjevalci</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Vsi najdeni odstranjevalci v vašem sistemu so v glavnem pogledu seznama. Tukaj je nekaj načinov za brskanje teh podatkov:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Uporabite filtre in poiščite ključne besede (v vseh stolpcih)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Razvrstite odstranjevalce po vsakem stolpcu. Prosto preuredite stolpce.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Grupiraj podobne odstranjevalce</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Pogled seznama odstranjevalcev</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Medtem, ko se Fluent Uninstaller lahko uporablja kot osnovni odstranjevalec, je  večina njegovih funkcij namenjenih naprednejšim uporabnikom. Nadaljujte previdno!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Zaščitene vnosi so označeni z oznako "NeOdstrani", kar pomeni, da izdajatelj ne želi, da jih odstranite. Ta oznaka se pogosto uporablja v velikih programskih paketih, da vam preprečuje odstranjevanje njihovih posameznih delov.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>To vam bo dovolilo odstraniti zaščitene vnose.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Zaščiteni odstranjevalci</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Aplikacije, ki so označene kot "sistemske sestavine", so skrite za večino osnovnih upraviteljev odstranjevanj. Ta oznaka NE pomeni, da je aplikacija del operacijskega sistema.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Sestavine sistema</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Napredni uporabniki</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller se lahko poskuša povezati z internetom iz naslednjih razlogov:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Za iskanje posodobitev programa.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Za pošiljanje poročil o napakah.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Za pošiljanje anonimne statistike o uporabi.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Vsakič, ko pride do napake boste vprašani, če želite poslati sporočilo o napaki. Lahko preverite kateri podatki bodo poslani v poročilu o napaki in v poročilu o uporabi, z upogledom v njune XML datoteke (v imeniku Fluent Uninstallerja). Poslani podatki ne bodo dostopni drugim osebam.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Omrežni dostop</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>
+Iz menijske vrstice lahko ročno poiščete posodobitve.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Pošiljanje teh statistik nam bo pomagalo izboljšati Fluent Uninstaller.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Odpri obrazec za stik</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Odpri domačo stran</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Zdaj lahko začnete uporabljati Fluent Uninstaller. Če imate kakršna koli vprašanja ali, če želite predlagati nove funkcije, obiščite spodnjo povezavo.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Lahko preberete podrobne dnevnike sprememb in preverite več mojih programov na domači spletni strani.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Namestitev je končana</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Sčasoma boste morda ugotovili, da bodo nekatere aplikacije zavrnile odstranjevanje, ali bodo samo izginile iz večine upraviteljev odstranjevanja.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Neregistrirane aplikacije so označene z rdečo barvo.
+Če ni mogoče najti izvirnega odstranjevalca, boste morali uporabiti možnost "Odstrani ročno", da jih odstranite.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Včasih cele aplikacije lahko ostanejo na vašem pogonu, tudi po odstranitvi. To se lahko zgodi tudi, če je odstranjen samo odstranjevalec.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Neregistrirane aplikacije</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Poškodovani odstranjevalci</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>V nekaterih primerih lahko prejmete poškodovane odstranjevalce, zaradi česar ni možno odstranjevanje aplikacij. Fluent Uninstaller lahko preprosto odstrani te vnose z uporabo možnosti "Odstrani ročno".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Poškodovani ali manjkajoči odstranjevalci</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Neveljavni odstranjevalci so označeni  v sivi barvi.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Odstranjevanje ostankov</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Izbriši izbrano</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Prekliči</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Izvozi...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Skrij vnose slabega zaupanja</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kopiraj v odložišče</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Po&amp;drobnosti</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Izvoz seznama ostankov</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seznam datotek in/ali, preostalih registrskih ključev, po odstranjevanju</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Odkrivanje teh ostankov je kompleksen proces, ki lahko povzroči napake. Zaradi tega so vsi vnosi podani glede na oceno zaupanja in končna odločitev je prepuščena vam kot uporabniku. Vnose z dobrim in zelo dobrim zaupanjem je ponavadi varno odstraniti, vendar jih še vedno treba dva krat preveriti.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Ocena zaupanja</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Naslednji vnosi so videti kot, da so ostali z njihovimi odstranjevalci. Nekateri odstranjevalci morda ne odstranijo dele aplikacij in so rezultat cene kapacitete pogona. Kot je rečeno, večina teh vnosov so verjetno nastavitve aplikacij, ki zavzamejo malo prostora in so neškodljive.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Pot vnosa</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Zaupanje</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Ime odstranjevalca</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odpri</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Neveljaven odstranjevalec</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Barvna legenda</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Neregistrirane aplikacije</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windows Store aplikacija</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Nepreverjeno digitalno potrdilo</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Preverjeno digitalno potrdilo</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Windows funkcija</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vizitka</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Privzeti &amp;filtri</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Napredno...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Napredne operacije</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>Neobvezno za</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Samo zagnane aplikacije</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Samo &amp;osnovne aplikacije</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Osnov&amp;ne operacije</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Napredno filtriranje</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Preveri obstoj posodobitev</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Čiščenje map "Programske datoteke"...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Polna informacija</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kopiraj v odložišče</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Ustvari varnostno kopijo registra</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ustvari &amp;varnostno kopijo...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ustvari novo obnovitveno točko</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri o&amp;kno za razhroščanje</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Izbriši registrski vnos</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>Iz&amp;briši registrski ključ</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Onemogoči samodejni zagon</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži &amp;stransko vrstico z nastavitvami</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži statusno &amp;vrstico</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži  o&amp;rodno vrstico</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vse</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Izključi</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Izhod</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Izvozi izbrane lastnosti odstranjevalca</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>I&amp;zvozi izbor...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ustvarite PowerShell skripto za shranjevanje aplikacij...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Izvozi v serijsko skripto za odstranitev...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Datoteka</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Hitri filtri</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Pol&amp;ne informacije</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Polna pot registra</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Koda programa / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Poišči</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Po&amp;moč</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Vključi</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Mesto namestitve</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odpri seznam odstranjevanja...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>Po&amp;išči na spletu</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ročno odstrani</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Odstrani &amp;ročno</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Spremeni
+</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Namesti ali nastavi (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Tiho odstrani (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Odstrani (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>Ods&amp;trani z uporabo MsiExec</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>O URL naslovu</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Ime</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Različica</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Koda izdelka</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Datum namestitve</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Mesto namestitve</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Vir namestitve</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64-bitni</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Zaščiten</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Založnik</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Ukaz tihega odstranjevanja</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Registrski ključ</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Zagon</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Sistemska sestavina</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Ukaz za odstranjevanje</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Vrsta odstranjevalca</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Poišči na s&amp;pletu</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Samo spletne brskalnike</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri po&amp;moč</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odpri v Ra&amp;ziskovalcu...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odpri ključ z Regeditom</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri "&amp;Programi in funkcije"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri upravitelja zagona</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri "Obnovitev sistema"</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odpri &amp;spletno stran</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Ime programa</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Lastnosti</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži &amp;lastnosti</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odstrani &amp;tiho</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odstrani ti&amp;ho</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Znova naloži odstranjevalce</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>P&amp;reimenuj...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>P&amp;reimenuj...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ponastavi nastavitve</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zaženi...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Poišči...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Na&amp;stavitve</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži barvno legendo</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaži drevo &amp;map</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Mesto &amp;vira</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Začni čiščenje diska</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zažni čarovnika za namestitev</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Pošlji povratne informacije...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Samo sistemske komponente</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Odstranitev  z oknom, imenikom ali datoteko...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Znova naloži odstranjevalce</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Odstrani tiho</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Odpri sezname odstranjevanja...</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Pomoč</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Spremeni</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Lastnosti</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Izberi vse</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Obrni izbor</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Odstrani vse</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Odstranitev po oknu, imeniku ali datoteki...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Odstrani</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Odpri v &amp;Raziskovalcu...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Ime programa</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Koda izdelka/GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Polna registrska pot</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Niz za odstranjevanje</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>Odpri sple&amp;tno stran</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>Neobvezno</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>Namest&amp;i ali konfiguriraj (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;Odstrani (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Tiho odstrani (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Mesto namestitve</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>Mesto od&amp;stranjevalca</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>Mesto &amp;vira</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Kopiraj v odložišče...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Napredno...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>O&amp;rodja</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpravljanje težav pri odstranjevanju...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>Namesti .NET v3.5 (dodaj funkcijo)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Odstrani Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Odstrani</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odstrani iz imenika...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odstranjevalni niz</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ods&amp;trani</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odstrani z &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Mesto o&amp;dstranjevalca</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Uporabi sistemsko temo</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>O&amp;gled</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaz izboljšav</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaz neregistriranih</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaz posodobitev</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaz Windows funkcij</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Prikaz Windows Store aplikacije</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Tega okna ne prikazuj nikoli več</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Kliknite kjerkoli, da zaprete to pogovorno okno)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Darila mi pomagajo, da ohranim zanimanje za ta projekt, pa tudi kot plačailo potrebnih digitalnih potrdil kode, gostovanja in drugih potreb.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Ogled opomb o izdaji in dnevnika sprememb</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Ogled izvorne kodo ali prispevkov</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Preberite licenco</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Preberite pravilnik o zasebnosti</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Preberite datoteko pomoči</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Pošljite povratne informacije/obrnite se na razvijalca</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Označi overjene odstranjevalce</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Označi posebne odstranjevalce</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Označi neveljavne odstranjevalce</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Skrij objavljeno od Microsofta</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Prikaži zaščitene vnose</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Prikaži sistemske sestavine</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Prikaži neregistrirane aplikacije</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Prikaži Windows Store aplikacije</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Prikaži posodobitve</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Prikaži izboljšave</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Izberi s potrditvenimi polji</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Prikaži vnose v skupinah</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Prikaži Windows funkcije</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Nastavitve pogleda seznama</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Filtriranje</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Lastnosti</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kopiraj v odložišče</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Shrani podatke v datoteko</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Shrani v datoteko...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Digitalno potrdilo</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Informacije odstranjevalca</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Pregled</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>To je seznam aplikacij, ki so lahko povezane z izbranimi aplikacijami za odstranitev. Te programe lahko dodate v čakalno vrsto za odstranitev, tako da jih preverite.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Prepričajte se, da ne odstranite pomembne programe, ki bi jih lahko še vedno uporabljale druge aplikacije za pravilno delovanje.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Dodaj v opravilo</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Povezano ime odstranjevalca</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Povezan z:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Nastavitve Fluent Uninstallerja</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Zapri</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Poskusi samodejno odkriti namestitvene mape po meri</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Ob zagonu, samodejno naloži seznam odstranjevanja "Default.bcul"</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Omogoči izvajanje zunanjih aplikacij</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Vprašaj za odstranjevanje glasnih odstranjevalcev iz tihega opravila</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Nikoli ne prosi za pomoč</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Temelji na pred določnih pravilih</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Preišči odstranljive diske</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Pogoni (zaznava neregistrirane aplikacije)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Register (priporočeno, da pustite omogočeno)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windows Store aplikacije</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Lastnosti sistema Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Posodobitev Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Pošlji anonimno statistiko uporabe</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Vedno pokaži smeti z nizko oceno</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Ob zagonu, pošči posodobitve</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Poišči aplikacije v...</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Omrežje</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Shranjena aplikacija za pregled</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Varnostno kopiraj pred odstranjevanjem ostankov</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Zunanje aplikacije</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Sporočilna okna</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Razno</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Mape namestitve programa</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Po odstranjevanju poišči neuporabne datoteke</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Za spremembo jezika morate ponovno zagnati aplikacijo.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Pred odstranjevanjem ustvari obnovitveno točko</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Ukazna vrstica pred začetkom odstranjevanja</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Ukazna vrstica po koncu odstranjevanja</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Lahko določite ukaze, ki bodo zagnani pred, ali po odstranjevanju. Ena vrstica je enaka enemu ukazu in bo izvedena kot, če bi uporabili pogovorno okno "Zaženi...". 
+
+FU bo počakal, da se trenutno delujoč ukaz konča preden izvede naslednjega.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Jezik aplikacije:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Lahko določite mape po meri, kamor boste namestili vaše aplikacije (npr. D:\Aplikacije). Te mape bo FU uporabil za iskanje ostankov odstranjevanja, neregistriranih aplikacij in še nekaj drugih stvari. Čeprav to ni potrebno, bo seznam teh datotek omogočil boljše delo FU.
+
+Privzete se Windows mape  vedno pregledujejo. Ni jih potrebno vključiti na seznam.
+
+Uporabite polne poti imenikov, eno pot na vrstico. Neveljavne poti in neobstoječi imeniki bodo prezrti.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Odkrivanje funkcij Windows uporablja WMI in je lahko v nekaterih sistemih počasno ali celo neuspešno (ponavadi kaže na okvaro sistema).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Odkrivanje posodobitev Windows uporablja WUA, kar je počasno. Za dokončanje lahko vzame nekaj minut časa,</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Vedno vprašaj za ustvarjanje</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Samodejno ustvari v imeniku:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Nikoli ne vprašaj za ustvarjanje</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Odkrivanje</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Zunanja orodja</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Mape</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Splošno</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Vmesnik</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Razno</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Odstranjevanje</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Upravitelj zagona</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Zapri</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Izvozi...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Osveži</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Ime programa</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Založnik</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Mesto</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Ukaz</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Omogočen</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Prikaži vse</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Prikaži zagonske vnose</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Prikaži opravila</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Prikaži razširitve brskalnika</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Prikaži storitve</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kopiraj v odložišče</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Naredi &amp;varnostno kopijo...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Izbriši</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Omogočen</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Izvozi zagonske vnose...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Izberite prazen imenik za varnostno kopijo.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seznam ukazov, ki jih je mogoče samodejno izvesti brez uporabnikovega posega</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Premakni v register</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odpri mesto izvršljive</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odpri mesto povezave</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zaženi &amp;ukaz</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zaženi za vse uporabnike</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Uniči aplikacijo</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Izberi z oknom</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Izberi s pomočjo namestitvene mape ali programskimi datotekami</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Poiščite in odstranite aplikacijo na podlagi enega od njunih oken, bližnjic, mesta njune namestitve ali datoteke .exe.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Opomba: Prepričajte se, da so vse izbrane datoteke znotraj mape nameščene aplikacije.
+
+Izberete lahko mapo, ki vsebuje več aplikacij, da jih vse odstranite.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Inteligentno razvrsti</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>To je seznam aplikacij, ki bodo odstranjene, v zaporedju od zgoraj navzdol. Če počistite polje »Odstrani«, aplikacija ne bo odstranjena. Če za vnos ni na voljo tiho odstranjevanje, ga ni mogoče vklopiti</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>Začetno zaporedje je odvisno od vaših nastavitev za odstranitev, vendar ga lahko spremenite tako, da povlečete vnose. Opomba: FU lahko spremeni vrstni red, če je omogočeno sočasno odstranjevanje.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Odstrani</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Mesto namestitve</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Ime odstranjevalca</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Tiho</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Pogoji</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Ime filtra</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Vrsta</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Vključi</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Izključi</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Urejevalnik pogoja</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Pogoji filtra</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Filtriraj seznam</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Nastavitve filtra</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Ime:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Vrsta:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Naloži seznam odstranjevanja...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Dodaj s seznama...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Odstrani</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Odstrani</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Napredek odstranjevanja</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Prekliči</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seznam odstranjevalcev</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Stanje...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Vsebina tega seznama bo odstranjena od zgoraj navzdol.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Izbrani odstranjevalci bodo zdaj naenkrat izvedeni.
+Če se vam zdi, da se je postopek zataknil, lahko kliknite na gumb "Preskoči", da se boste izognili čakanju na njegovo dokončanje. To se lahko zgodi, če se odstranjevalec sesuje ali se začenja nov proces, in se ga ne da zapreti.</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Tiho</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Ime</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Stanje</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Odpri mesto namestitve</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Pomoč</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Ročno odstrani</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Lastnosti</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Zaženi odstranjevalca</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Nastavitve</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Preskoči</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Prekini</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Nadziraj pojavna okna "tihih" odstranjevalcev ali druge stojnice in jih avtomatiziraj (zaženi demona za avtomatizacijo)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Samodejno uniči obtičale tihe odstranjevalce</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Inteligentno razvrščanje odstranjevalca</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Samodejno zaženi hkratne odstranjevalce (če je mogoče)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Samo en glasnen odstranjevalec naenkrat</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Onemogoči zaščito</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Če je mogoče, ustvari manjkajoče tihe odstranjevalce</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Samodejno uniči, če obtičalo čakanje zahteva vnos uporabnika</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Onemogoči preprečevanje sporov, ko se  izvajajo ročna odstranjevanja.</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Preden odstranite program, ustvarite obnovitveno točko</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Enkrat ponovi spodletele tihe odstranjevalce</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Prepreči ustavitev/ponovni zagon sistema</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Simuliraj odstranitev</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Tiho odstranjevanje</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Splošne nastavitve</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Hkratno odstranjevanje</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Največje število zagnanih odstranjevalcev:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Neshranjen seznam</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Povezovanje s pogonom za avtomatizacijo...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Avtomatizator odstranjevanja</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Skrij okna</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Prikaži okna</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Avtomatizirani klikalnik vmesnika upravlja netiha pogovorna okna odstranjevalnikov.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Avtomatizator odstranjevanja — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL s podatki</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Potrdilo</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Opomba po meri</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Ime</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Različica</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Datum namestitve</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Mesto namestitve</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Vir namestitve</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Celovitost</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Arhitektura</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Zaščiteno</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Izdajatelj</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Niz za tiho odstranitev</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Registrski ključ</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Velikost</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Zagon</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Sistemska komponenta</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Vrsta odstranjevalnika</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Niz za odstranitev</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Prekini</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Vse</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Vedno da</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Vprašaj</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Nazaj</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Prebrskaj...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Prekliči</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Počisti</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Zapri</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Nadaljuj</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Kopiraj</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Razhroščevanje</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Izbriši</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Onemogoči</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Omogoči</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Izvozi</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Dokončaj</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Končaj</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Nikoli</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Naprej</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Ne</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Brez</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>V redu</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Premor</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Počakajte...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Prenosno</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Lastnosti</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Pripravljeno</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Osveži</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Odstrani</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Nadaljuj</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Zaženi</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Se izvaja</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Shrani</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Nastavitve</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Simuliraj</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Preskoči</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Obdelava...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Da</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Katero koli (pametno)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Vsebuje</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Se konča z</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Je enako</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Regularni izraz</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Se začne z</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Kopirano!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Spodnje diagnostično poročilo lahko kopirate ali odprete prijavo napake na GitHubu, da jo bomo lahko odpravili.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Vsili GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Razvijalska orodja za razhroščevanje</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Odpri mapo aplikacije</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Testi pogovornih oken in izjem</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Diagnostika izvajalnega okolja</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Preizkusi okno sesutja</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Preizkusi okno napake</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Razvijalska orodja za razhroščevanje — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Hitro odstranite večje število neželenih aplikacij z minimalnim posredovanjem, temeljitim čiščenjem ostankov, upravljanjem zagona in popolno avtomatizacijo.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Repozitorij GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Domača stran projekta</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Licenca in zahvale</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Odpri licenco</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>O aplikaciji Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Kopiraj v odložišče</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Vzorec (kliknite spodnji označevalnik za vstavljanje)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Predogled v živo</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Napredno kopiranje v odložišče</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Razpoložljivi žetoni</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Izberite žeton polja za vstavljanje...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Tolmači ubežna zaporedja (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Nadaljuj brisanje</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Za {0} ostankov ni bilo mogoče ustvariti varnostne kopije. Vseeno nadaljujete z brisanjem?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Nekatere varnostne kopije niso uspele</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Kopiraj in izbriši</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Izbriši neposredno</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Ali želite pred brisanjem ustvariti stisnjeno NTFS varnostno kopijo izbranih ostankov?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Varnostno kopiranje ostankov pred brisanjem?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Napaka</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Kopiraj poročilo</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Prišlo je do neobravnavane napake</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Prijavi na GitHubu</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Nepričakovana napaka</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Izbriši ključe</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>To bo odstranilo samo registrski vnos odstranjevalnika za {0} element(ov) brez zagona njihovih odstranjevalnikov. Nadaljujete?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Izbrišem registrske vnose?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Obrazci za povratne informacije se odprejo neposredno v privzetem brskalniku. Na GitHubu lahko prijavite napake, predlagate funkcije ali oddate posebne primere odstranjevalnikov.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Vam je Fluent Uninstaller všeč?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Ne opominjaj me več glede povratnih informacij</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Odpri obrazec</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Pošlji povratne informacije</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Negativni znaki:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(brez)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Pozitivni znaki:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Osnovna ocena zanesljivosti: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Razčlenitev zanesljivosti ostankov</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Skupna ocena zanesljivosti: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Ohrani skrito</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Elementi z nizko zanesljivostjo so pogosteje lažno pozitivni ali pripadajo drugim nameščenim programom. Pred brisanjem skrbno preglejte vsak element.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Prikaži nizko zanesljivost</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Prikažem ostanke z nizko zanesljivostjo?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Posodobljeno z Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Odpri opombe ob izdaji</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Novosti v Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Počisti opombo</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Vnesite opombo po meri za izbrane aplikacije...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Uredi opombo po meri</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Odprem {0} map(o)?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Odpri mape</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Odprem {0} lokacij(o)?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Odpri lokacije</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} elementov)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Odpri vse</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Odprem {0} spletnih strani v brskalniku?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Odpri spletne strani</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Zapri vse običajno</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Vsili končanje vseh</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Pred nadaljevanjem zaprite zagnane aplikacije</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Zaznani aktivni procesi</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Izključi zaščitene</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Obdrži zaščitene</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Izbrali ste {0} zaščitenih aplikacij. Odstranjevanje zaščitenih sistemskih elementov lahko povzroči nestabilnost.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Izbrane so zaščitene aplikacije</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Ključa ni bilo mogoče odpreti v urejevalniku registra.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Urejevalnik registra</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Ponastavim vse nastavitve na privzete vrednosti?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Ponastavi nastavitve</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Ustvari točko</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Ali želite pred odstranitvijo {0} aplikacij(e) ustvariti obnovitveno točko sistema Windows?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Ustvarim obnovitveno točko sistema?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Vseeno nadaljuj</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Obnovitvene točke sistema ni bilo mogoče ustvariti. Ali želite vseeno nadaljevati z odstranjevanjem?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Ustvarjanje obnovitvene točke ni uspelo</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} tihih odstranjevalnikov ni uspelo ali se ni pravilno zaključilo. Ali želite poskusiti znova interaktivno (vidni način)?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Poskusi interaktivno</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Znova poskusim neuspele tihe odstranitve?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Odstranjevanje je končano. Ali želite poiskati preostale datoteke, mape in registrske ključe?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Poišči ostanke</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Poiščem ostanke?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Odstrani FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Ali ste prepričani, da želite odstraniti sam Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Odstranim Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Prekini čakalno vrsto</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Nadaljuj izvajanje</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Ali ste prepričani, da želite ustaviti tekočo čakalno vrsto odstranjevanja? Trenutno aktivni namestilniki bodo morda še morali končati.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Prekinem čakalno vrsto odstranjevanja?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Ali želite shraniti spremembe trenutnega seznama za odstranjevanje pred vrnitvijo na osnovno filtriranje?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Neshranjene spremembe</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Pozneje</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Na voljo je novejša različica Fluent Uninstaller (v{0}). Odprem stran za prenos?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Stran za prenos</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Na voljo je posodobitev</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Vsi preostali odstranjevalniki v čakalni vrsti se izvajajo tiho ali samodejno. Računalnik lahko varno pustite brez nadzora, dokler ne končajo.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Lahko se umaknete od računalnika</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Pravilo izključitve</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Vključi vse</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Pravilo vključitve</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Osirotele aplikacije</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Zaščitene aplikacije</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Izdajatelj Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Aplikacije Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Sistemske komponente</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Prilagoditve</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Posodobitve</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Funkcije Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Vse je pripravljeno!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Teme, poudarne barve, materiale Mica/Acrylic in vire pregledovanja lahko kadar koli spremenite v Nastavitvah.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Izberite jezik prikaza (podprtih 22 jezikov)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Izhod</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Čarovnik za prvi zagon</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Pomoč</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Več nastavitev</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Odpri okno Nastavitve po zaprtju čarovnika</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Za začetek izberite želeni jezik prikaza.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Dobrodošli v Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Prilagodite prikaz in izbiranje nameščenih aplikacij.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Videz seznama aplikacij</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Nadzorujte, ali so prikazani občutljivi sistemski in Microsoftovi vnosi.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Varnost in zaščiteni elementi</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Nastavite preverjanje potrdil v ozadju, zaznavanje osirotelih map in aplikacije Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Zaznavanje in preverjanje</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Vse spletne funkcije so izbirne in privzeto onemogočene.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Zasebnost in spletne funkcije</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Katero koli nastavitev lahko kadar koli spremenite v Nastavitvah.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Pripravljeni za začetek</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Stran {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Zasebnost na prvem mestu</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Vse spodnje omrežne funkcije so izbirne in privzeto onemogočene, dokler jih ne vklopite.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Prikaži potrditvena polja ob aplikacijah za večkratni izbor</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Samodejno preverjaj nove izdaje FU</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Zaznaj neregistrirane / osirotele mape aplikacij</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Združi aplikacije po razvrščenem stolpcu</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Skrij aplikacije, ki jih je izdal Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Označi stanje aplikacij s semantičnimi barvami</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Pošiljaj anonimno statistiko uporabe</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Prikaži zaščitene aplikacije na seznamu</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Vključi aplikacije Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Prikaži skrite sistemske komponente Windows</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Preverjaj digitalna potrdila v ozadju</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Preveri poškodovane ali neveljavne vnose odstranjevalnikov</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Prikaži interaktivni prikaz porabe diska TreeMap na dnu</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller vam pomaga množično in čisto odstranjevati aplikacije, zaznavati osirotele ostanke, upravljati zagonske vnose in avtomatizirati tihe odstranjevalnike.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Dobrodošli v Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Vse vključno s slabimi</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Nimate dostopa do te poti, izberite drugo pot. Če uporabljate nadzorovani dostop do map, ga izklopite ali dodajte FU med izjeme.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Dostop do varnostne kopije zavrnjen</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Podrobnosti zanesljivosti</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>Uspešno odstranjenih elementov: {0}.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Naslednjih {0} elementov ni bilo mogoče odstraniti:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Povzetek odstranjevanja ostankov</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} zaklenjenih elementov ni bilo mogoče odstraniti takoj, zato so načrtovani za brisanje ob naslednjem ponovnem zagonu sistema Windows.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Izvozi seznam...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Dobro in boljše (priporočeno)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Čiščenje preostale navlake</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Skrij elemente z nizko zanesljivostjo</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Skrij elemente z nizko zanesljivostjo ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Odpri lokacijo</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Vprašljivo in boljše</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Odstrani izbrane</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Izberi po zanesljivosti</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Preskoči / Prekliči</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>Izbranih: {0} / vidnih: {1}</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Odznači vse</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Samo zelo dobro</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Zakaj?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Odstrani ostanke — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Neveljaven / manjkajoč odstranjevalnik</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Aplikacija Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Semantična paleta za barvno slepe</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Standardna semantična paleta Fluent</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Legenda označevanja aplikacij</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Neregistrirana / osirotela aplikacija</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Nepreverjeno potrdilo</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Preverjeno potrdilo</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Funkcija Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Izberite vidne stolpce</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Pregledovanje nameščenih aplikacij...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Vse lastnosti</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Način primerjave</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Preklopi temo (Sistem / Svetla / Temna)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Obrni rezultate ujemanja</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Možnosti iskanja</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Možnosti primerjave pri iskanju</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Išči aplikacije (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Nastavitve (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Ciljna lastnost</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Napredna opravila</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Osnovna opravila</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Datoteka</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Izhod</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Izvozi paketni skript za odstranitev (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Izvozi skript za aplikacije Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Izvozi izbrane (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Odpri seznam .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Osveži aplikacije</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Filtriranje</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Fokusiraj iskalno polje</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Prednastavitev: Napredne aplikacije</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Prednastavitev: Samodejni zagon</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Prednastavitev: Osnovne aplikacije</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Prednastavitev: Spletni brskalniki</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Prednastavitev: Vse</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Prednastavitev: Neveljavni vnosi</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Prednastavitev: Aplikacije Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Prednastavitev: Sistemske komponente</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Prednastavitev: Prilagoditve</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Prednastavitev: Neregistrirane / osirotele</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Prednastavitev: Posodobitve Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Prednastavitev: Funkcije Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Preklopi na napredno filtriranje (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Pomoč</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>O aplikaciji Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Preveri posodobitve</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Razvijalska orodja za razhroščevanje...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Pošlji povratne informacije...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Znova zaženi čarovnika za prvi zagon...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Odpri priročnik (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Ponastavi vse nastavitve...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Odstrani Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Dodaj v napredni filter</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Napredno kopiranje po meri...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Varnostno kopiraj registrski vnos...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Polni podatki</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID-i</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Imena aplikacij</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Registrske poti</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Kopiraj v odložišče</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Nizi za odstranitev</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Izbriši registrski vnos</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Onemogoči samodejni zagon</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Uredi opombo po meri...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Izključi izbrane</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Vključi izbrane</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Ročna odstranitev (preskoči odstranjevalnik)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Ročna odstranitev</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Spremeni / Popravi</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI namesti / spremeni</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Načini odstranitve MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>MSI tiha odstranitev</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>MSI odstranitev</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>MSI odstranitev</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Odpri mesto namestitve</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Odpri vir namestitve</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Odpri v urejevalniku registra</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Odpri mesto odstranjevalnika</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Odpri spletno stran (URL s podatki)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Odpri spletno stran</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Lastnosti</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Tiha odstranitev</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Preimenuj vnos</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Zaženi izvršljivo datoteko</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Išči na spletu</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Prevzemi lastništvo namestitvene mape</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Odstrani</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Orodja</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Počisti Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Ustvari obnovitveno točko sistema</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Čiščenje diska</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Namesti .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Odpri Programi in funkcije</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Nastavitve...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Upravitelj zagona...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Odpri Obnovitev sistema</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Poišči aplikacijo po oknu ali datoteki...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Microsoftov odpravljalnik težav pri odstranjevanju</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Odstrani iz mape...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Pogled</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Nastavitve videza in teme...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Način izbire s potrditvenimi polji</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Barvna legenda...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Izbirnik stolpcev...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Združi elemente po stolpcu</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Prikaži stransko vrstico filtrov</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Prikaži vrstico stanja</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Prikaži orodno vrstico ukazov</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Prikaži TreeMap</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Prekliči spanje</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Nastavitve vzporednosti</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Odstranjevanje aplikacij</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Ročna odstranitev</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Odpri mapo</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Prepreči spanje / izklop</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Zaženi vidno</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Računalnik bo kmalu prešel v spanje</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Poteka množično odstranjevanje.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Po zaključku uspavaj računalnik (30s odštevanje)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Zaganjanje...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Končaj</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Lahko se umaknete od računalnika</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Odstranjevanje aplikacij — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Je skriptna prilagoditev</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Aplikacija:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Kopiraj trenutni zavihek</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Ni razpoložljivih lastnosti.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Izvozi v besedilo...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Lastnosti aplikacije</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Privzeto)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>Izbranih: {0}</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Potrdilo</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Podatki o datoteki</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Pregled</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Register</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Brez imena)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Lastnosti aplikacije — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Poudarna barva</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Sledite sistemski poudarni barvi Windows v živo ali izberite poljubno barvo Fluent s takojšnjo osvežitvijo 7-odtenkovne palete.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Osnovni)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Dodaj mapo...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Predpomnilniki, zasebnost in napredno</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Predpomnilnik podatkov o aplikacijah je bil počiščen.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Tema aplikacije</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Izberite, ali naj Fluent Uninstaller sledi temi Windows ali uporablja svetli / temni način.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Samodejno naloži privzeti seznam .bcul</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Ob zagonu samodejno naloži Default.bcul, če obstaja.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Privzeta mapa za varnostne kopije ostankov</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Mapa, v kateri so shranjene stisnjene varnostne kopije ostankov.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Vprašaj vsakič</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Varnostno kopiraj ostanke pred brisanjem</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Ustvari NTFS-stisnjene varnostne kopije pred brisanjem preostalih ključev in datotek.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Predpomni podatke o aplikacijah</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Pospeši ponovne preglede s predpomnjenjem pridobljenih metapodatkov.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Predpomni digitalna potrdila</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Shrani preverjene podpise Authenticode v CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Predpomnilnik počiščen</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Predpomnilnik preverjanja potrdil je bil počiščen.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Preveri posodobitve ob zagonu</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Obvesti, ko je na GitHubu na voljo novejša izdaja.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Počisti predpomnilnik</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Paleta za barvno slepe</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Uporabi jasno ločljive semantične barve za kazalnike stanja in ploščice TreeMap.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Vzporedno odstranjevanje</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Za prihranek časa hkrati zaženi več neodvisnih odstranjevalnikov.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Po meri</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Izbirnik barve po meri</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Natančno prilagodite odtenek, nasičenost in svetlost s predogledom v živo.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Mape programov po meri (ena na vrstico)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Hex po meri in 7-odtenkovna lestvica</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Vnesite #RRGGBB ali izberite barvo spodaj za izpeljavo odtenkov Osnovna, Svetla 1–3 in Temna 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Temna</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Razvijalski način za razhroščevanje</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Prikaži diagnostično značko v naslovni vrstici in meni Razvijalska orodja za razhroščevanje.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Onemogoči vgrajeno varnostno zaščito</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Dovoli odstranjevanje zaščitenih sistemskih vnosov (uporabljajte z izjemno previdnostjo).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Jezik prikaza</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Izberite med 22 jeziki skupnosti ali sledite sistemskemu jeziku Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Dejanje ob dvokliku na seznamu</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Dejanje, ki se izvede ob dvokliku vrstice aplikacije.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Ne naredi ničesar</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Odpri lastnosti</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Začni odstranjevanje</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Omogoči zunanje ukaze</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Samodejno zaženi ukaze lupine po meri pred in po množičnem odstranjevanju.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Zunanji ukazi pred / po odstranitvi</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Prednastavitve poudarnih barv Fluent</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Kliknite poljuben barvni vzorec za takojšnjo uporabo.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Samodejno zaznaj mape programov</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Samodejno odkrij mape Program Files na lokalnih pogonih.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Preglej izmenljive pogone</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Pri iskanju map vključi USB/izmenljive pogone.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Sledi sistemu</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Sledi sistemski poudarni barvi</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Samodejno sinhroniziraj poudarne žetone z nastavitvami prilagajanja Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Pametno razvrščanje odstranjevalnikov</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Razvrsti čakalne vrste tako, da se odvisni elementi in tihi namestilniki izvedejo čisto.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Jezik vmesnika je bil takoj posodobljen.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Jezik posodobljen</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Svetla</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Največ vzporednih odstranjevalnikov</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Največje število odstranjevalnikov, ki se lahko izvajajo hkrati.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Predpomnilniki in napredno</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Videz</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Vedenje in pozivi</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Zunanji ukazi</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Viri pregledovanja in mape</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Odstranjevanje in vzporednost</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>En interaktivni (vidni) odstranjevalnik naenkrat</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Omeji interaktivne čarovnike odstranjevanja na enega naenkrat, medtem ko se tihi izvajajo vzporedno.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Odpri izbirnik barv</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Ukazi po odstranitvi (eden na vrstico)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Ukazi pred odstranitvijo (eden na vrstico)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Prepreči spanje / izklop</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Ohrani računalnik buden, dokler se aktivno izvaja čakalna vrsta odstranjevanja.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Samodejno končaj zataknjene tihe odstranjevalnike</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Po časovni omejitvi končaj neodzivne tihe odstranjevalnike.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Avtomatiziraj netihe odstranjevalnike</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Uporabi pogon UninstallerAutomatizer UIA3 za samodejno klikanje skozi standardne čarovnike odstranjevanja.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Uporabi ozadnji način Automatizer</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Ohrani ozadnji proces UninstallerAutomatizer aktiven med zaporednimi avtomatiziranimi odstranitvami.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Interaktivno ponovi neuspele tihe odstranjevalnike</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Samodejno ponudi ponovni zagon neuspelih tihih odstranjevalnikov z vidnim vmesnikom.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Ponastavi vse nastavitve</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Obnovi vse nastavitve, filtre in možnosti videza na tovarniško privzete vrednosti.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Ponastavim vse nastavitve Fluent Uninstaller na privzete vrednosti?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Ponastavi nastavitve</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Ponastavi na privzeto</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Obnovitvene točke sistema</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Ustvari obnovitveno točko Windows pred odstranjevanjem aplikacij.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Paketi Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Zaznaj aplikacije, nameščene prek Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Preglej pogone za neregistrirane aplikacije</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Zaznaj prenosne in osirotele mape programov.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Poišči ostanke po odstranitvi</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Samodejno poišči preostale datoteke in registrske vnose.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Aplikacije Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Zaznaj aplikacije v knjižnici Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Odstranjevalniki v registru Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Standardni registrski ključi za odstranjevanje Win32/MSI.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Paketi Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Zaznaj aplikacije, nameščene prek Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Igre in orodja Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Zaznaj namestitve v knjižnici Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Aplikacije Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Nameščeni paketi UWP in Store.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Viri pregledovanja in mape po meri</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Funkcije Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Vključi izbirne funkcije Windows (počasnejši pregled).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Posodobitve Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Vključi nameščene posodobitve Windows (počasnejši pregled).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Anonimna statistika uporabe (izbirno)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Privzeto onemogočeno. Deli anonimno statistiko različic in funkcij.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simuliraj odstranjevanje (suhi zagon)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Preizkusi poteke dela brez odstranjevanja dejanskih programov ali ostankov.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Material ozadja okna</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>V živo preklapljajte med Windows 11 Mica, Mica Alt, Desktop Acrylic in Thin Acrylic v vseh odprtih oknih.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Nastavitve — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Izključi</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Vključi</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Napredno</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Napredni filter (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Osnovno</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Primerjava</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Izbriši priv.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Zaznaj neveljavne vnose</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Izključi ujemajoče se aplikacije</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Filtri</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Združi po stolpcu</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Skrij Microsoftove aplikacije</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Označi posebne vrstice</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Obrni primerjavo</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Seznam in preverjanje</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Besedilo ujemanja</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Odpri</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Ime pravila</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Shrani</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Shrani kot</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Kot privzeto</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Prikaži potrditvena polja</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Prikaži neregistrirane / osirotele</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Prikaži zaščitene elemente</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Prikaži aplikacije Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Prikaži sistemske komponente</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Prikaži skripte prilagoditev</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Prikaži posodobitve Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Prikaži funkcije Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Preklopi na napredni urejevalnik filtrov .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Neshranjen seznam *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Preveri potrdila</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Filtri vidnosti</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Dostop zavrnjen</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Vse</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Dodatki brskalnikov</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Običajni zagon</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Storitve</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Načrtovana opravila</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Kopiraj podatke</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Ustvari varnostno kopijo...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Tega dejanja ni mogoče razveljaviti. Najprej razmislite o onemogočanju ali ustvarjanju varnostne kopije.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Ali ste prepričani, da želite trajno izbrisati izbrane zagonske elemente?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Izbriši zagonske elemente</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Izvozi izbrane...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Upravitelj zagona</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Nalaganje zagonskih elementov...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Premakni v register</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Odpri datoteko</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Odpri lokacijo</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Išči zagonske elemente, ukaze ali poti...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>Prikazanih zagonskih elementov: {0}</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Onemogočeno</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Omogočeno</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Preklopi za vse uporabnike</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Upravitelj zagona — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Počisti filtriranje</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Počisti razvrščanje</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Kopiraj</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Kopiraj z glavami</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Odznači vse</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Izvozi v CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Izvozi izbrane v CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Prilepi</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Izberi vse</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Razdruži vse</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Izberi datoteko...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Izberi mapo...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Povlecite izvršljive datoteke, bližnjice ali namestitvene mape neposredno na to okno (UIPI je omogočen za skrbniški način) ali prebrskajte spodaj.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Izberite ali spustite datoteke / mape</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Poišči ujemajoče se aplikacije</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Poišči aplikacijo po oknu ali datoteki</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Kliknite ciljni gumb, nato pokažite in kliknite poljubno zunanje okno aplikacije (Esc za preklic).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Izberite odprto okno</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Ciljane poti</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Ciljno okno / datoteka — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Barvna legenda</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Stolpci...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Obrni</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Ročno</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Lastnosti</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Tiha odstranitev</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Osveži</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Izberi vse</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Brez</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Nastavitve</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Zagon</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Ciljno okno</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Odstrani</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Izbriši izbrane</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Univerzalni odstranjevalnik</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Izberite datoteke in mape za brisanje</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Univerzalni odstranjevalnik — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Začni odstranjevanje</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Vzporednost in napajanje</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Zaženi več odstranjevalnikov vzporedno</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Čarovnik za začetek odstranjevanja</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Največ vzporednih odstranjevalnikov</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Dodatne povezane aplikacije niso bile zaznane. Nadaljujete lahko neposredno na naslednji korak.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Noben aktiven proces ne zaklepa izbranih aplikacij. Varno lahko nadaljujete.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Dovoli le en interaktivni (vidni) odstranjevalnik naenkrat</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Prepreči spanje / izklop računalnika med odstranjevanjem</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Datoteke v uporabi aktivnih procesov</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Preglejte spodnjo čakalno vrsto odstranjevanja. Aplikacije so razvrščene s pametnim hevrističnim razvrščanjem FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Tihi način in avtomatizacija</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Avtomatiziraj netihe odstranjevalnike (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Enkrat interaktivno ponovi neuspele tihe odstranjevalnike</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Osveži seznam procesov</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Najdene povezane aplikacije</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Povezano z: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Preverjanje aktivnih procesov...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Simuliraj odstranjevanje (varen suhi zagon)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Nobena dejanska aplikacija ali datoteka ne bo spremenjena ali izbrisana.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Način simulacije je omogočen</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Simuliranje</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Po želji vključite povezane aplikacije, zaznane ob vašem izboru.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Povezane aplikacije</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Potrdite elemente za odstranitev in preglejte pametni vrstni red izvajanja.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Potrdi aplikacije</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Pred odstranjevanjem zaprite aplikacije, ki zaklepajo datoteke.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Aktivni procesi</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Prilagodite možnosti vzporednosti, tihega ponavljanja, avtomatizacije in simulacije.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Nastavitve odstranjevanja</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Pred začetkom odstranjevanja še enkrat preverite vse podrobnosti.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Končni pregled</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Korak {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Aplikacije</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Vzporedno odstranjevanje</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Datoteke še v uporabi</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Drugo</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Tihi način</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Obnovitvena točka sistema</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Ocenjena skupna velikost</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Čarovnik za odstranjevanje — Fluent Uninstaller</value></data>
+</root>

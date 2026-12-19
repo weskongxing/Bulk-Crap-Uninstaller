@@ -1,0 +1,643 @@
+<Page
+    x:Class="BulkCrapUninstaller.WinUI.Views.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:tv="using:WinUI.TableView"
+    xmlns:ctk="using:CommunityToolkit.WinUI.Controls"
+    xmlns:controls="using:BulkCrapUninstaller.WinUI.Controls"
+    xmlns:models="using:BulkCrapUninstaller.Application.Models"
+    Background="Transparent">
+
+    <Page.KeyboardAccelerators>
+        <KeyboardAccelerator Key="F5" Invoked="Accel_Refresh" />
+        <KeyboardAccelerator Key="O" Modifiers="Control" Invoked="Accel_OpenList" />
+        <KeyboardAccelerator Key="F" Modifiers="Control" Invoked="Accel_FocusSearch" />
+        <KeyboardAccelerator Key="F3" Invoked="Accel_FocusSearch" />
+        <KeyboardAccelerator Key="Delete" Invoked="Accel_Uninstall" />
+        <KeyboardAccelerator Key="Delete" Modifiers="Shift" Invoked="Accel_QuietUninstall" />
+        <KeyboardAccelerator Key="Delete" Modifiers="Control,Shift" Invoked="Accel_ManualUninstall" />
+        <KeyboardAccelerator Key="C" Modifiers="Control" Invoked="Accel_CopyFullInfo" />
+        <KeyboardAccelerator Key="Enter" Modifiers="Menu" Invoked="Accel_Properties" />
+        <KeyboardAccelerator Key="B" Modifiers="Control" Invoked="Accel_BackupRegistry" />
+        <KeyboardAccelerator Key="R" Modifiers="Control" Invoked="Accel_OpenRegedit" />
+        <KeyboardAccelerator Key="P" Modifiers="Control" Invoked="Accel_Settings" />
+        <KeyboardAccelerator Key="F2" Invoked="Accel_Rename" />
+    </Page.KeyboardAccelerators>
+
+    <Grid UseLayoutRounding="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- 1. Classic Full-Parity Fluent MenuBar (All 7 Menus) -->
+        <MenuBar Grid.Row="0" Margin="4,0">
+            <MenuBarItem Title="File">
+                <MenuFlyoutItem Text="Refresh Applications" KeyboardAcceleratorTextOverride="F5" Click="Refresh_Click" />
+                <MenuFlyoutItem Text="Open .bcul List..." KeyboardAcceleratorTextOverride="Ctrl+O" Click="OpenBcul_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Export Selected (XML / JSON)..." Click="ExportXml_Click" />
+                <MenuFlyoutItem Text="Export Batch Uninstall Script (.bat)..." Click="ExportBat_Click" />
+                <MenuFlyoutItem x:Name="MenuExportStorePs1" Text="Export Store Apps Script (.ps1)..." Click="ExportPs1_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Exit" KeyboardAcceleratorTextOverride="Alt+F4" Click="Exit_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="View">
+                <MenuFlyoutItem Text="Color Legend..." Click="Legend_Click" />
+                <MenuFlyoutSeparator />
+                <ToggleMenuFlyoutItem x:Name="MenuShowToolbar" Text="Show Command Toolbar" IsChecked="True" Click="ToggleToolbar_Click" />
+                <ToggleMenuFlyoutItem x:Name="MenuShowSidebar" Text="Show Filter Sidebar" IsChecked="True" Click="ToggleSidebar_Click" />
+                <ToggleMenuFlyoutItem x:Name="MenuShowTreeMap" Text="Show TreeMap" IsChecked="True" Click="ToggleTreeMap_Click" />
+                <ToggleMenuFlyoutItem x:Name="MenuShowStatusbar" Text="Show Status Bar" IsChecked="True" Click="ToggleStatusbar_Click" />
+                <MenuFlyoutSeparator />
+                <ToggleMenuFlyoutItem x:Name="MenuCheckboxes" Text="Checkbox Selection Mode" Click="ToggleCheckboxes_Click" />
+                <ToggleMenuFlyoutItem x:Name="MenuGroups" Text="Group Items by Column" IsChecked="True" Click="ToggleGroups_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Columns Chooser..." Click="ColumnChooser_Click" />
+                <MenuFlyoutItem Text="Appearance &amp; Theme Settings..." Click="OpenAppearanceSettings_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="Filtering">
+                <MenuFlyoutItem Text="Focus Search Box" KeyboardAcceleratorTextOverride="Ctrl+F" Click="FocusSearch_Click" />
+                <MenuFlyoutItem Text="Switch to Advanced Filtering (.bcul)" Click="SwitchAdvancedFilter_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Preset: Basic Applications" Tag="BasicApplications" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Advanced Applications" Tag="AdvancedApplications" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: System Components" Tag="SystemComponents" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Everything" Tag="Everything" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Automatically Started" Tag="AutomaticallyStarted" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Web Browsers" Tag="WebBrowsers" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Tweaks" Tag="Tweaks" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Unregistered / Orphans" Tag="Unregistered" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Windows Updates" Tag="Updates" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Invalid Entries" Tag="Invalid" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Windows Features" Tag="WindowsFeatures" Click="Preset_Click" />
+                <MenuFlyoutItem Text="Preset: Microsoft Store Apps" Tag="StoreApps" Click="Preset_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="Basic Operations">
+                <MenuFlyoutItem Text="Uninstall" KeyboardAcceleratorTextOverride="Del" Click="Uninstall_Click" />
+                <MenuFlyoutItem Text="Uninstall Quietly" KeyboardAcceleratorTextOverride="Shift+Del" Click="QuietUninstall_Click" />
+                <MenuFlyoutItem x:Name="MenuModify" Text="Modify / Repair" Click="Modify_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Open Install Location" Click="OpenInstallLoc_Click" />
+                <MenuFlyoutItem Text="Open Uninstaller Location" Click="OpenUninstLoc_Click" />
+                <MenuFlyoutItem Text="Open Install Source" Click="OpenInstallSrc_Click" />
+                <MenuFlyoutItem Text="Open Website (About URL)" Click="OpenAboutUrl_Click" />
+                <MenuFlyoutSubItem Text="Search Online">
+                    <MenuFlyoutItem Text="Google" Tag="Google" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="AlternativeTo" Tag="AlternativeTo" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="Slant" Tag="Slant" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="FossHub" Tag="FossHub" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="SourceForge" Tag="SourceForge" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="GitHub" Tag="GitHub" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="FileHippo" Tag="FileHippo" Click="SearchOnline_Click" />
+                </MenuFlyoutSubItem>
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Properties" KeyboardAcceleratorTextOverride="Alt+Enter" Click="Properties_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="Advanced Operations">
+                <MenuFlyoutItem Text="Uninstall Manually (Skip Uninstaller)" KeyboardAcceleratorTextOverride="Ctrl+Shift+Del" Click="ManualUninstall_Click" />
+                <MenuFlyoutSubItem x:Name="MenuMsiSub" Text="MSI Uninstall Modes">
+                    <MenuFlyoutItem Text="MSI Install / Modify" Click="MsiModify_Click" />
+                    <MenuFlyoutItem Text="MSI Uninstall" Click="MsiUninstall_Click" />
+                    <MenuFlyoutItem Text="MSI Quiet Uninstall" Click="MsiQuiet_Click" />
+                </MenuFlyoutSubItem>
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Rename Entry" KeyboardAcceleratorTextOverride="F2" Click="Rename_Click" />
+                <MenuFlyoutItem Text="Edit Custom Note..." Click="EditNote_Click" />
+                <MenuFlyoutItem x:Name="MenuDisableAutostart" Text="Disable Autostart" Click="DisableAutostart_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem x:Name="MenuDeleteRegistry" Text="Delete Registry Entry" Click="DeleteRegistry_Click" />
+                <MenuFlyoutItem Text="Backup Registry Entry..." KeyboardAcceleratorTextOverride="Ctrl+B" Click="BackupRegistry_Click" />
+                <MenuFlyoutItem x:Name="MenuOpenRegedit" Text="Open in Registry Editor" KeyboardAcceleratorTextOverride="Ctrl+R" Click="OpenRegedit_Click" />
+                <MenuFlyoutItem Text="Take Ownership of Install Directory" Click="TakeOwnership_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="Tools">
+                <MenuFlyoutItem Text="Startup Manager..." Click="StartupManager_Click" />
+                <MenuFlyoutItem Text="Clean Up Program Files..." Click="CleanProgramFiles_Click" />
+                <MenuFlyoutItem Text="Find App by Window or File..." Click="TargetWindow_Click" />
+                <MenuFlyoutItem Text="Uninstall From Directory..." Click="UninstallFromDir_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Microsoft Uninstall Troubleshooter" Click="Troubleshooter_Click" />
+                <MenuFlyoutItem Text="Disk Cleanup" Click="DiskCleanup_Click" />
+                <MenuFlyoutItem x:Name="MenuInstallNet35" Text="Install .NET Framework 3.5" Click="InstallNet35_Click" />
+                <MenuFlyoutItem x:Name="MenuCreateRestorePoint" Text="Create System Restore Point" Click="CreateRestorePoint_Click" />
+                <MenuFlyoutItem Text="Open Programs and Features" Click="ProgramsAndFeatures_Click" />
+                <MenuFlyoutItem Text="Open System Restore UI" Click="SystemRestoreUi_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Settings..." KeyboardAcceleratorTextOverride="Ctrl+P" Click="Settings_Click" />
+            </MenuBarItem>
+
+            <MenuBarItem Title="Help">
+                <MenuFlyoutItem Text="Open Manual (BCU_manual.html)" Click="Help_Click" />
+                <MenuFlyoutItem Text="Re-Run First Start Wizard..." Click="FirstStart_Click" />
+                <MenuFlyoutItem Text="Check for Updates" Click="CheckUpdates_Click" />
+                <MenuFlyoutItem Text="Send Feedback..." Click="Feedback_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="Reset All Settings..." Click="ResetSettings_Click" />
+                <MenuFlyoutItem Text="Uninstall Fluent Uninstaller" Click="SelfUninstall_Click" />
+                <MenuFlyoutItem x:Name="MenuDebugTools" Text="Developer Debug Tools..." Visibility="Collapsed" Click="DebugWindow_Click" />
+                <MenuFlyoutSeparator />
+                <MenuFlyoutItem Text="About Fluent Uninstaller" Click="About_Click" />
+            </MenuBarItem>
+        </MenuBar>
+
+        <!-- 2. Fluent Action CommandBar (all actions in PrimaryCommands so nothing folds unnecessarily; transparent open state) -->
+        <Border
+            x:Name="ToolbarHost"
+            Grid.Row="1"
+            Margin="12,2,12,6"
+            Padding="0"
+            Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="1"
+            CornerRadius="8">
+            <CommandBar
+                x:Name="MainCommandBar"
+                DefaultLabelPosition="Right"
+                Background="Transparent"
+                IsDynamicOverflowEnabled="True"
+                OverflowButtonVisibility="Auto"
+                Opening="MainCommandBar_Opening">
+                <AppBarButton x:Name="BtnUninstall" Label="Uninstall" Icon="Delete" IsEnabled="False" Click="Uninstall_Click" />
+                <AppBarButton x:Name="BtnQuietUninstall" Label="Quiet Uninstall" IsEnabled="False" Click="QuietUninstall_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE74D;" />
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton x:Name="BtnManualUninstall" Label="Manual" Icon="Repair" IsEnabled="False" Click="ManualUninstall_Click" />
+                <AppBarSeparator />
+                <AppBarButton Label="Select All" Icon="SelectAll" Click="SelectAll_Click" />
+                <AppBarButton Label="None" Icon="ClearSelection" Click="SelectNone_Click" />
+                <AppBarButton Label="Invert" Click="InvertSelection_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE8AB;" />
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarSeparator />
+                <AppBarButton x:Name="BtnProperties" Label="Properties" Icon="Tag" IsEnabled="False" Click="Properties_Click" />
+                <AppBarButton Label="Target Window" Click="TargetWindow_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE81D;" />
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton Label="Startup" Click="StartupManager_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE7E8;" />
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton Label="Refresh" Icon="Refresh" Click="Refresh_Click" />
+                <AppBarSeparator />
+                <AppBarButton Label="Columns..." Icon="ViewAll" Click="ColumnChooser_Click" />
+                <AppBarButton Label="Color Legend" Click="Legend_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE790;" />
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton Label="Settings" Icon="Setting" Click="Settings_Click" />
+            </CommandBar>
+        </Border>
+
+        <!-- 3. Three-Pane Adaptive Workspace -->
+        <Grid Grid.Row="2" Margin="12,0,12,6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition x:Name="SidebarColumn" Width="272" MinWidth="0" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Left Collapsible Sidebar (Basic Filter Toggles + Advanced .bcul Editor) -->
+            <Border
+                x:Name="SidebarHost"
+                Grid.Column="0"
+                Style="{StaticResource FluentCompactCardBorderStyle}"
+                Padding="0">
+                <Grid>
+                    <!-- Basic Filter Mode -->
+                    <ScrollViewer x:Name="BasicFilterPanel" Padding="12">
+                        <StackPanel Spacing="10">
+                            <Grid>
+                                <TextBlock Text="Filters" Style="{StaticResource SubtitleTextBlockStyle}" VerticalAlignment="Center" />
+                                <Button
+                                    x:Name="BtnSwitchAdvancedFilter"
+                                    HorizontalAlignment="Right"
+                                    ToolTipService.ToolTip="Switch to Advanced .bcul Filter Editor"
+                                    Click="SwitchAdvancedFilter_Click">
+                                    <StackPanel Orientation="Horizontal" Spacing="6">
+                                        <FontIcon Glyph="&#xE71C;" FontSize="12" />
+                                        <TextBlock Text="Advanced" Style="{StaticResource CaptionTextBlockStyle}" />
+                                    </StackPanel>
+                                </Button>
+                            </Grid>
+
+                            <TextBlock Text="Visibility Filters" Style="{StaticResource BodyStrongTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                            <CheckBox x:Name="ChkHideMicrosoft" Content="Hide Microsoft applications" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowStoreApps" Content="Show Microsoft Store apps" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowWinFeatures" Content="Show Windows features" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowOrphans" Content="Show unregistered / orphans" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowProtected" Content="Show protected items" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowSystem" Content="Show system components" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowUpdates" Content="Show Windows updates" Click="FilterCheck_Click" />
+                            <CheckBox x:Name="ChkShowTweaks" Content="Show Tweaks scripts" Click="FilterCheck_Click" />
+
+                            <Border Height="1" Background="{ThemeResource DividerStrokeColorDefaultBrush}" Margin="0,4" />
+                            <TextBlock Text="List &amp; Verification" Style="{StaticResource BodyStrongTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                            <ToggleSwitch x:Name="SwCheckboxes" Header="Show checkboxes" Toggled="SidebarToggle_Toggled" />
+                            <ToggleSwitch x:Name="SwGroups" Header="Group by column" Toggled="SidebarToggle_Toggled" />
+                            <ToggleSwitch x:Name="SwHighlight" Header="Highlight special rows" Toggled="SidebarToggle_Toggled" />
+                            <ToggleSwitch x:Name="SwTestCerts" Header="Verify certificates" Toggled="SidebarToggle_Toggled" />
+                            <ToggleSwitch x:Name="SwTestInvalid" Header="Detect invalid entries" Toggled="SidebarToggle_Toggled" />
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <!-- Advanced .bcul Filter Editor Mode -->
+                    <Grid x:Name="AdvancedFilterPanel" Visibility="Collapsed" Padding="12" RowSpacing="8">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" MinHeight="160" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <Grid>
+                            <StackPanel>
+                                <TextBlock Text="Advanced Filter (.bcul)" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <TextBlock x:Name="BculFileLabel" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="Unsaved list *" />
+                            </StackPanel>
+                            <Button HorizontalAlignment="Right" Content="Basic" Click="CloseAdvancedFilter_Click" />
+                        </Grid>
+
+                        <StackPanel Grid.Row="1" Spacing="6">
+                            <StackPanel Orientation="Horizontal" Spacing="4">
+                                <Button Content="Open" Click="OpenBcul_Click" />
+                                <Button Content="Save" Click="SaveBcul_Click" />
+                                <Button Content="Save As" Click="SaveAsBcul_Click" />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Spacing="4">
+                                <Button Content="Set Default" Click="SetDefaultBcul_Click" />
+                                <Button x:Name="BtnDeleteDefaultBcul" Content="Del Default" Click="DeleteDefaultBcul_Click" />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Spacing="4">
+                                <Button x:Name="BtnAddIncludeRule" Content="+ Include" Click="AddIncludeRule_Click" />
+                                <Button x:Name="BtnAddExcludeRule" Content="+ Exclude" Click="AddExcludeRule_Click" />
+                                <Button x:Name="BtnRemoveRule" Content="Remove" Click="RemoveRule_Click" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <ListView
+                            x:Name="AdvancedRulesList"
+                            Grid.Row="2"
+                            MinHeight="160"
+                            SelectionMode="Single"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            Padding="0,2"
+                            SelectionChanged="AdvancedRulesList_SelectionChanged">
+                            <ListView.ItemContainerStyle>
+                                <Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                    <Setter Property="Padding" Value="8,6" />
+                                    <Setter Property="Margin" Value="0,2" />
+                                    <Setter Property="CornerRadius" Value="6" />
+                                    <Setter Property="MinHeight" Value="48" />
+                                </Style>
+                            </ListView.ItemContainerStyle>
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid ColumnSpacing="10" VerticalAlignment="Center">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border
+                                            Width="28"
+                                            Height="28"
+                                            CornerRadius="14"
+                                            Background="{ThemeResource SubtleFillColorSecondaryBrush}"
+                                            VerticalAlignment="Center">
+                                            <FontIcon Glyph="&#xE71C;" FontSize="12" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Spacing="2" VerticalAlignment="Center">
+                                            <TextBlock Text="{Binding Name}" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                                            <TextBlock Text="{Binding FilterText}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" />
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+
+                        <!-- Selected Rule Editor (scrollable with MaxHeight so AdvancedRulesList always stays generously visible) -->
+                        <Border
+                            x:Name="RuleEditorCard"
+                            Grid.Row="3"
+                            Style="{StaticResource FluentCompactCardBorderStyle}"
+                            Padding="0"
+                            Visibility="Collapsed">
+                            <ScrollViewer MaxHeight="210" VerticalScrollBarVisibility="Auto" Padding="10">
+                                <StackPanel Spacing="6">
+                                    <TextBox x:Name="RuleNameBox" Header="Rule Name" TextChanged="RuleField_Changed" />
+                                    <TextBox x:Name="RuleTextBox" Header="Match Text" TextChanged="RuleField_Changed" />
+                                    <ComboBox x:Name="RuleMethodCombo" Header="Comparison" HorizontalAlignment="Stretch" SelectionChanged="RuleCombo_Changed" />
+                                    <CheckBox x:Name="RuleExcludeCheck" Content="Exclude matching apps" Click="RuleCheck_Click" />
+                                    <CheckBox x:Name="RuleInvertCheck" Content="Invert comparison" Click="RuleCheck_Click" />
+                                </StackPanel>
+                            </ScrollViewer>
+                        </Border>
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <!-- Vertical Fluent GridSplitter -->
+            <ctk:GridSplitter
+                x:Name="SidebarSplitter"
+                Grid.Column="1"
+                Width="8"
+                ResizeBehavior="BasedOnAlignment"
+                ResizeDirection="Columns" />
+
+            <!-- Center Main List + Bottom Collapsible TreeMap -->
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" MinHeight="180" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition x:Name="TreeMapRow" Height="190" MinHeight="0" />
+                </Grid.RowDefinitions>
+
+                <!-- 20-Column Virtualized WinUI.TableView (single crisp outer card border, zero nested corners to avoid dark-mode corner fringes) -->
+                <Border Grid.Row="0" Style="{StaticResource FluentCompactCardBorderStyle}" Padding="0">
+                    <Grid Background="Transparent">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+
+                        <!-- Optional Active Grouping Banner -->
+                        <Border
+                            x:Name="GroupingBanner"
+                            Visibility="Collapsed"
+                            Background="Transparent"
+                            Padding="10,4"
+                            BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}"
+                            BorderThickness="0,0,0,1">
+                            <TextBlock
+                                x:Name="GroupingBannerText"
+                                Style="{StaticResource CaptionTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        </Border>
+
+                        <tv:TableView
+                            x:Name="AppsTableView"
+                            Grid.Row="1"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            CornerRadius="0"
+                            AutoGenerateColumns="False"
+                            IsReadOnly="True"
+                            SelectionMode="Multiple"
+                            CanSortColumns="True"
+                            CanReorderColumns="True"
+                            CanResizeColumns="True"
+                            CanFilterColumns="True"
+                            ShowExportOptions="True"
+                            Loaded="AppsTableView_Loaded"
+                            LayoutUpdated="AppsTableView_LayoutUpdated"
+                            PointerExited="AppsTableView_PointerExited"
+                            ContainerContentChanging="AppsTableView_ContainerContentChanging"
+                            SelectionChanged="AppsTableView_SelectionChanged"
+                            RightTapped="AppsTableView_RightTapped">
+
+                            <tv:TableView.Resources>
+                                <CornerRadius x:Key="ListViewItemCornerRadius">0</CornerRadius>
+                                <Thickness x:Key="ListViewItemContentMargin">0</Thickness>
+                            </tv:TableView.Resources>
+
+                            <tv:TableView.ItemContainerStyle>
+                                <Style TargetType="tv:TableViewRow">
+                                    <Setter Property="CornerRadius" Value="0" />
+                                    <Setter Property="Margin" Value="0" />
+                                    <Setter Property="Padding" Value="0" />
+                                    <Setter Property="Background" Value="Transparent" />
+                                </Style>
+                            </tv:TableView.ItemContainerStyle>
+
+                            <tv:TableView.ContextFlyout>
+                                <MenuFlyout x:Name="AppContextMenu" Opening="AppContextMenu_Opening">
+                                    <MenuFlyoutItem Text="Uninstall" KeyboardAcceleratorTextOverride="Del" Click="Uninstall_Click" />
+                                    <MenuFlyoutItem Text="Uninstall Quietly" KeyboardAcceleratorTextOverride="Shift+Del" Click="QuietUninstall_Click" />
+                                    <MenuFlyoutItem Text="Uninstall Manually" KeyboardAcceleratorTextOverride="Ctrl+Shift+Del" Click="ManualUninstall_Click" />
+                                    <MenuFlyoutItem x:Name="CtxModify" Text="Modify / Repair" Click="Modify_Click" />
+                                    <MenuFlyoutSubItem x:Name="CtxMsiSub" Text="MSI Uninstall">
+                                        <MenuFlyoutItem Text="MSI Install / Modify" Click="MsiModify_Click" />
+                                        <MenuFlyoutItem Text="MSI Uninstall" Click="MsiUninstall_Click" />
+                                        <MenuFlyoutItem Text="MSI Quiet Uninstall" Click="MsiQuiet_Click" />
+                                    </MenuFlyoutSubItem>
+                                    <MenuFlyoutSeparator />
+                                    <MenuFlyoutSubItem x:Name="CtxAddToFilter" Text="Add to Advanced Filter" Visibility="Collapsed">
+                                        <MenuFlyoutItem Text="Include Selected" Click="CtxFilterInclude_Click" />
+                                        <MenuFlyoutItem Text="Exclude Selected" Click="CtxFilterExclude_Click" />
+                                    </MenuFlyoutSubItem>
+                                    <MenuFlyoutSubItem x:Name="CtxRunExeSub" Text="Run Executable" />
+                                    <MenuFlyoutSubItem Text="Copy to Clipboard">
+                                        <MenuFlyoutItem Text="Full Information" KeyboardAcceleratorTextOverride="Ctrl+C" Click="CopyFullInfo_Click" />
+                                        <MenuFlyoutItem Text="Application Names" Click="CopyNames_Click" />
+                                        <MenuFlyoutItem Text="GUIDs" Click="CopyGuids_Click" />
+                                        <MenuFlyoutItem Text="Registry Paths" Click="CopyRegPaths_Click" />
+                                        <MenuFlyoutItem Text="Uninstall Strings" Click="CopyUninstallStrings_Click" />
+                                        <MenuFlyoutSeparator />
+                                        <MenuFlyoutItem Text="Advanced Custom Copy..." Click="AdvancedCopy_Click" />
+                                    </MenuFlyoutSubItem>
+                                    <MenuFlyoutSeparator />
+                                    <MenuFlyoutItem Text="Open Install Location" Click="OpenInstallLoc_Click" />
+                                    <MenuFlyoutItem Text="Open Uninstaller Location" Click="OpenUninstLoc_Click" />
+                                    <MenuFlyoutItem Text="Open Website" Click="OpenAboutUrl_Click" />
+                                    <MenuFlyoutSubItem Text="Search Online">
+                                        <MenuFlyoutItem Text="Google" Tag="Google" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="AlternativeTo" Tag="AlternativeTo" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="Slant" Tag="Slant" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="FossHub" Tag="FossHub" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="SourceForge" Tag="SourceForge" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="GitHub" Tag="GitHub" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="FileHippo" Tag="FileHippo" Click="SearchOnline_Click" />
+                                    </MenuFlyoutSubItem>
+                                    <MenuFlyoutSeparator />
+                                    <MenuFlyoutItem Text="Rename" KeyboardAcceleratorTextOverride="F2" Click="Rename_Click" />
+                                    <MenuFlyoutItem Text="Edit Custom Note..." Click="EditNote_Click" />
+                                    <MenuFlyoutSeparator />
+                                    <MenuFlyoutItem Text="Delete Registry Entry" Click="DeleteRegistry_Click" />
+                                    <MenuFlyoutItem Text="Backup Registry Entry..." Click="BackupRegistry_Click" />
+                                    <MenuFlyoutItem x:Name="CtxRegedit" Text="Open in Registry Editor" Click="OpenRegedit_Click" />
+                                    <MenuFlyoutItem Text="Take Ownership of Directory" Click="TakeOwnership_Click" />
+                                    <MenuFlyoutSeparator />
+                                    <MenuFlyoutItem Text="Properties" KeyboardAcceleratorTextOverride="Alt+Enter" Click="Properties_Click" />
+                                </MenuFlyout>
+                            </tv:TableView.ContextFlyout>
+
+                            <tv:TableView.Columns>
+                                <!-- Column 0: DisplayName with App Icon (full-row flat tint applied on single TableViewRow surface; leftmost column is native Fluent rounded Selection CheckBox) -->
+                                <tv:TableViewTemplateColumn x:Name="ColDisplayName" Header="Name" Width="260" CanSort="True">
+                                    <tv:TableViewTemplateColumn.CellTemplate>
+                                        <DataTemplate x:DataType="models:ApplicationListItem">
+                                            <Grid ColumnSpacing="8" Padding="2,2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="Auto" />
+                                                    <ColumnDefinition Width="*" />
+                                                </Grid.ColumnDefinitions>
+                                                <Image
+                                                    Grid.Column="0"
+                                                    Width="18"
+                                                    Height="18"
+                                                    Tag="{x:Bind}"
+                                                    Loaded="AppIcon_Loaded" />
+                                                <TextBlock
+                                                    Grid.Column="1"
+                                                    Text="{x:Bind DisplayName}"
+                                                    Style="{StaticResource BodyStrongTextBlockStyle}"
+                                                    VerticalAlignment="Center"
+                                                    TextTrimming="CharacterEllipsis" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </tv:TableViewTemplateColumn.CellTemplate>
+                                </tv:TableViewTemplateColumn>
+
+                                <!-- Columns 2..20: Full 20-Column Feature Parity -->
+                                <tv:TableViewTextColumn x:Name="ColPublisher" Header="Publisher" Binding="{Binding Publisher}" Width="170" />
+                                <tv:TableViewTextColumn x:Name="ColCertificate" Header="Certificate" Binding="{Binding CertificateText}" Width="140" />
+                                <tv:TableViewTextColumn x:Name="ColVersion" Header="Version" Binding="{Binding DisplayVersion}" Width="110" />
+                                <tv:TableViewTextColumn x:Name="ColInstallDate" Header="Installed On" Binding="{Binding InstallDateText}" Width="110" />
+                                <tv:TableViewTextColumn x:Name="ColSize" Header="Size" Binding="{Binding SizeText}" Width="100" />
+                                <tv:TableViewTextColumn x:Name="ColStartup" Header="Startup" Binding="{Binding StartupText}" Width="90" />
+                                <tv:TableViewTextColumn x:Name="ColIs64" Header="Architecture" Binding="{Binding Is64Text}" Width="95" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColUninstallString" Header="Uninstall String" Binding="{Binding UninstallString}" Width="240" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColAbout" Header="About URL" Binding="{Binding AboutUrl}" Width="180" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColInstallSource" Header="Install Source" Binding="{Binding InstallSource}" Width="180" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColInstallLocation" Header="Install Location" Binding="{Binding InstallLocation}" Width="220" />
+                                <tv:TableViewTextColumn x:Name="ColKind" Header="Uninstaller Type" Binding="{Binding UninstallerKindText}" Width="130" />
+                                <tv:TableViewTextColumn x:Name="ColSystemComponent" Header="System Component" Binding="{Binding SystemComponentText}" Width="120" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColIntegrity" Header="Integrity" Binding="{Binding IntegrityText}" Width="105" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColProtected" Header="Protected" Binding="{Binding ProtectedText}" Width="90" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColRegKeyName" Header="Registry Key" Binding="{Binding RegistryKeyName}" Width="180" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColGuid" Header="GUID" Binding="{Binding GuidText}" Width="200" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColQuietString" Header="Quiet Uninstall String" Binding="{Binding QuietUninstallString}" Width="220" Visibility="Collapsed" />
+                                <tv:TableViewTextColumn x:Name="ColCustomNote" Header="Custom Note" Binding="{Binding CustomNote}" Width="160" />
+                            </tv:TableView.Columns>
+                        </tv:TableView>
+
+                        <!-- Empty/Loading Overlay -->
+                        <StackPanel
+                            x:Name="LoadingOverlay"
+                            Grid.Row="1"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Spacing="10"
+                            Visibility="Collapsed">
+                            <ProgressRing x:Name="LoadingRing" Width="40" Height="40" IsActive="False" />
+                            <TextBlock Text="Scanning installed applications..." Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Horizontal Fluent GridSplitter -->
+                <ctk:GridSplitter
+                    x:Name="TreeMapSplitter"
+                    Grid.Row="1"
+                    Height="8"
+                    ResizeBehavior="BasedOnAlignment"
+                    ResizeDirection="Rows" />
+
+                <!-- Bottom Collapsible Interactive Fluent TreeMap -->
+                <Border
+                    x:Name="TreeMapHost"
+                    Grid.Row="2"
+                    Style="{StaticResource FluentCompactCardBorderStyle}"
+                    Padding="0">
+                    <controls:TreeMapControl
+                        x:Name="AppTreeMap"
+                        TileClicked="AppTreeMap_TileClicked"
+                        TileRightClicked="AppTreeMap_TileRightClicked"
+                        TileHovered="AppTreeMap_TileHovered" />
+                </Border>
+            </Grid>
+        </Grid>
+
+        <!-- 4. Fluent StatusBar + Legend TeachingTip -->
+        <Border
+            x:Name="StatusBarHost"
+            Grid.Row="3"
+            Padding="14,6"
+            Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="0,1,0,0">
+            <Grid ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <TextBlock
+                    x:Name="StatusTextBlock"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Text="Ready"
+                    VerticalAlignment="Center"
+                    TextTrimming="CharacterEllipsis" />
+
+                <!-- Background Certificate Verification Indicator -->
+                <StackPanel
+                    x:Name="CertVerifyPanel"
+                    Grid.Column="1"
+                    Orientation="Horizontal"
+                    Spacing="6"
+                    Visibility="Collapsed"
+                    VerticalAlignment="Center">
+                    <ProgressRing Width="14" Height="14" IsActive="True" />
+                    <TextBlock
+                        x:Name="CertVerifyText"
+                        Style="{StaticResource CaptionTextBlockStyle}"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                </StackPanel>
+
+                <TextBlock
+                    x:Name="SelectedSummaryText"
+                    Grid.Column="2"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}"
+                    VerticalAlignment="Center" />
+
+                <TextBlock
+                    x:Name="TotalSummaryText"
+                    Grid.Column="3"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    VerticalAlignment="Center" />
+
+                <Button
+                    x:Name="LegendButton"
+                    Grid.Column="4"
+                    Padding="8,2">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE790;" FontSize="12" />
+                        <TextBlock Text="Legend" Style="{StaticResource CaptionTextBlockStyle}" />
+                    </StackPanel>
+                    <Button.Flyout>
+                        <Flyout
+                            x:Name="LegendFlyout"
+                            Placement="TopEdgeAlignedRight"
+                            ShouldConstrainToRootBounds="False"
+                            Opened="LegendFlyout_Opened">
+                            <controls:ListLegendControl x:Name="LegendControl" />
+                        </Flyout>
+                    </Button.Flyout>
+                </Button>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

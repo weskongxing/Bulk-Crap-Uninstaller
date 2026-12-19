@@ -1,0 +1,2263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Over Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Programma versie</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Gebruikte bronnen</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Ontwikkelaar info</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Vertalers</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Architectuur</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Gemaakt door</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Copyright</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller
+(BulkCrap
+Uninstaller)</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Geïnstalleerd:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64bit:</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider von CodeChimp</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Modern UI Icons</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Officiële website</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug von Teoman Soygul</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Task Scheduler Managed Wrapper</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (CLI voor Everything)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Onbeschermd</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Invoegen...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Patroon</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Resultaten</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Kopieer informatie naar het klembord</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Kopieer alles</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Open een de-installeer lijst ...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Een de-installeer lijst opslaan...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Voeg geselecteerde programma's toe als filters</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Standaard verwijderen</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Openen...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Opslaan als...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Als standaard opslaan</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Basis filtering</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Start nieuwe de-installatie taak</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>START DE-INSTALLATIE</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Vorige</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Bevestig dat alles hieronder veilig is om te de-installeren</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Bestanden worden nog gebruikt door lopende processen</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Maak een nieuw herstelpunt</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>De-installatie zal 'stil' verlopen</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Gelijktijdig de-installeren is ingeschakeld</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Anders / Divers</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Sommige programma's moeten mogelijk worden afgesloten voor de-installatie</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Maak een herstelpunt alvorens te de-installeren</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>U kunt een systeem herstelpunt maken voor een back-up van het register, sommige instellingen en bestanden. Het wordt aanbevolen om een herstelpunt te maken voor het verwijderen van stuurprogramma's en belangrijke systeem programma's.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Wijzig de-installatie instellingen</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Wees er van overtuigd dat de volgende informatie juist is, alvorens de de-installatie te starten. Dit is uw laatste kans!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Programma's om te de-installeren</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Waarschuwing: Systeemherstel moet ingeschakeld zijn om dit te laten werken!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Totaal geschatte grootte</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Gerelateerde programma's die u wilt de-installeren</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Gerelateerd</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Bevestiging</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Loopt nog</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Finale</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Wissen caches</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Cache programma certifcaat scan resultaten</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Ontbrekende door cache verzamelde informatie</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Caching</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Caching kan zoektijden aanzienlijk reduceren, maar als een programma is gewijzigd, heeft FU de wijziging(en) mogelijk niet opgemerkt (bijv. de grootte).
+Opm.: voordat deze instellingen effect hebben, moet FU mogelijk herstart worden.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Stuur feedback</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Problemen op GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Feedback sturen</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Feedback sturen</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Aanmelden op GitHub (Acccount vereist)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Vertaal FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Delen op Twitter</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Toon dit venster nooit meer</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Heeft u problemen met FU of suggesties voor nieuwe mogelijkheden, controleer dan deze links:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Problemen of ontbrekende mogelijkheden?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Wilt u ons helpen?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Bedankt dat u Fluent Uninstaller gebruikt!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Als u deze vrije open-source tool handig vindt, overweeg dan even om de helpfunctie te raadplegen! Vertel uw vrienden hierover, deel het op social media, stuur feedback - alle kleine beetjes helpen!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Feedback sturen</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Wordt geladen, even geduld a.u.b...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Link of programma bestand...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Installatie map...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Selecteer de bestanden die behoren tot het programma</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Resultaten omkeren</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Doel eigenschap</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Vergelijkingsmethode</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Filter tekst</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Welkom bij Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Assistent sluiten</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Setup voltooien</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Help tonen</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Toepassen</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Meer instellingen</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Vorige</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Geverifieërde de-installers accentueren</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Keuze met checkboxen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>De beveiliging van "beveiligde" de-installers uitschakelen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Onderdelen groeperen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Beschadigde de-installers accentueren</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>"Beveiligde" de-installers tonen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Als 'systeem componenten' aangeduide de-installers tonen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Niet geregistreerde toepassingen in de lijst tonen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Automatisch anonieme gebruiks statistieken versturen</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Tijdens het starten automatisch naar updates zoeken.</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Kies voor Fluent Uninstaller uw taal.
+Na een herstart wordt de gekozen taal overgenomen.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Als u wilt helpen met de vertaling van Fluent Uninstaller in uw taal, klik dan op de link hieronder om contact met mij op te nemen. Alle hulp is welkom!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Gekozen taal</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Contactformulier openen</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Welkom bij Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Deze assistent geeft u een kort overzicht en helpt u bij het configureren van dit programma.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Geverifieerde de-installers worden groen, niet geverifieerde worden blauw aangeduid.
+Let op: de verificatie kan lang duren.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>De-installers kunnen ondertekend zijn met certificaten van erkende autoriteiten. Werd het certificaat succesvol gevalideerd, dan is het softwarepakket onveranderd en deugdelijk.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Gecertificeerde de-installers</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Alle op uw systeem gevonden de-installers bevinden zich in de hoofdlijst. Enkele mogelijkheden om deze gegevens te doorzoeken:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Filters gebruiken en naar sleutelwoorden zoeken (in alle kolommen)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Sorteer de-installers volgens willekeurige kolommen.
+U kunt alle kolommen opnieuw ordenen.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>Groeperen van soortgelijke uninstallers</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>De-installer lijst</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Hoewel Fluent Uninstaller als standaard de-installer kan worden gebruikt, zijn de meeste functies bedoeld voor ervaren gebruikers. Handel met voorzichtigheid!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Beveiligde onderdelen worden met het "Niet Verwijderen" label aangeduid hetgeen betekent, dat de uitgever niet wil dat u deze verwijderd. Deze aanduiding wordt vaak bij softwarepakketten gebruikt, om te voorkomen dat u daarvan onderdelen de-installeert.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Hierdoor kunt u beveiligde onderdelen de-installeren</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Beveiligde de-installers</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Programma's die als 'systeem component(en)' zijn aangeduid, worden door de meeste de-installers verborgen. Deze aanduiding betekent NIET, dat het programma tot het besturingssysteem behoort. </value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Systeem componenten</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Ervaren gebruikers</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller kan proberen om verbinding te maken met het internet, om de volgende redenen:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Voor het zoeken naar programma updates</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Voor het uploaden van foutrapportages</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Voor het versturen van anonieme gebruikers statistieken.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Wanneer er een fout optreedt vraag ik u, om mij daarvan een foutbericht te sturen.
+U kunt telkens controleren, welke gegevens in fout- en gebruiksrapportages gestuurd moeten worden.
+Controleer daarvoor de betreffende XML-bestanden in de BCUinstaller map.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Netwerk toegang</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>In de menubalk kunt u ook handmatig naar updates zoeken.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Deze statistieken helpen om Fluent Uninstaller te verbeteren.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Contactformulier openen</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Homepagina openen</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>U kunt de Fluent Uninstaller nu starten.
+Als u vragen hebt of een nieuwe functie wilt voorstellen, gelieve onderstaande link te gebruiken.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Gedetailleerde verslagen van programma wijzigingen en mijn andere software vindt u op mijn homepagina.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Setup is voltooid.</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Van tijd tot tijd kan het voorkomen, dat een programma weigert te de-installeren of eenvoudigweg uit de meeste de-installer programma's verdwijnt.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Niet geregistreerde toepassingen worden in het rood weergegeven.
+Ontbreekt de originele de-installer, dan kunt u de optie "Handmatig de-instaleren" gebruiken, om het programma te verwijderen.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Soms kunnen volledige programma's na de-installatie op de harde schijf achterblijven. Dit kan ook gebeuren als de de-installer zelf werd verwijderd.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Niet geregistreerde toepassing</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Beschadigde de-installer</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>In sommige gevallen kunnen de-installers beschadigd zijn, zodat men niet kan de-installeren.
+Fluent Uninstaller kan deze registraties met de optie "Handmatig de-installeren" verwijderen.</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Beschadigde of ontbrekende de-installer(s)</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Beschadigde de-installers worden grijs weergegeven</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Achtergebleven bestanden verwijderen</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Geselecteerde verwijderen</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exporteren...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Verbergen van onderdelen die u niet vertrouwd</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kopieër naar klembord</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Details</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Lijst met restanten exporteren</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Lijst met bestanden en/of registersleutels, die na de-installatie zijn achtergebleven.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Het detecteren van deze restanten is een complex proces dat tot vergissingen kan leiden. Daarom is er voor elk onderdeel een vertrouwens waardering, waarbij de gebruiker de eindbeslissing heeft. Onderdelen met een (zeer) hoge graad van vertrouwen kunnen zonder gevaar worden verwijderd. Desalniettemin moet u alles alvorens te verwijderen zorgvuldig controleren. Waarderings details kunt u na een dubbelklik op het onderdeel weergeven.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Vertrouwens waardering</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>De volgende onderdelen zijn waarschijnlijk door uw de-installer achter gebleven. Sommige de-installers kunnen falen in het verwijderen van programma onderdelen ten koste van opslag capaciteit. Echter de meeste van deze onderdelen zijn waarschijnlijk programma instellingen, die ongevaarlijk zijn en slechts weinig schijfruimte innemen.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Onderdeel pad</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Vertrouwen</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>De-installer naam</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Openen</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>De-installer ontbreekt</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Kleuren legenda</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Niet geregistreerd programma</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windows Store app</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Ongeverifieerd certificaat</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Geverifieerd certificaat</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Windows onderdeel</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Over</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Standaard filters</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Geavanceerd...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Geavanceerde bewerkingen</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alternatief voor...</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alleen automatisch gestart</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alleen &amp;basis toepassingen</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Basis bewerkingen</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Geavanceerde filtering</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Naar updates zoeken</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Opruimen "Programma bestanden" mappen...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Volledige informatie</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kopiëren naar klembord</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Backup van register maken</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Backup van register maken</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Maak een nieuw herstelpunt</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Open venster &amp;foutopsporing</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>Registersleutel &amp;verwijderen</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Verwijder registersleutel</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Autostart uitschakelen</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Instellingen &amp;zijbalk tonen</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Statusbalk &amp;tonen</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Werkbalk tonen</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Alles</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Uitsluiten</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Afsluiten</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Exporteer geselecteerde de-installer eigenschappen</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Exporteren selectie...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Creëer een PowerShell verwijder script voor Store Apps...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Exporteren naar een batch de-installeer script...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Bestand</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Snelle filters</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Volledige informatie</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Volledig register pad</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Productcode / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Help</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Inbegrepen</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Installatie pad</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>De-installatie lijst(en) &amp;openen</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>Online &amp;zoeken</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Handmatig de-installeren</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>De-installeer &amp;handmatig</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Wijzigen</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Installeren of configureren (/l)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>'Stille' &amp;de-installatie (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;De-installeren (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;De-installeren met MsiExec</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Info URL</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Productcode</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Installatie datum</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Installatie pad</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Installatie bron</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Beveiligd</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Uitgever</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>'Stille' de-installatie opdracht</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Registersleutel</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Opstarten</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Systeem component</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>De-installeer opdracht</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>De-installatie methode</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Online &amp;zoeken</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alleen web browsers</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Help openen</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Openen in &amp;verkenner</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Open de sleutel met Regedit</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"&amp;Programma's en onderdelen" openen</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Opstartmanager openen</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Systeemherstel" openen</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Website openen</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Programmanaam</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Eigenschappen</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eigenschappen &amp;tonen</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;De-installeer 'stil'</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>De-installeer &amp;onzichtbaar</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>De-installers &amp;opnieuw laden</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Hernoemen...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Hernoemen...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Instellingen terugzetten</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Uitvoeren...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zoeken...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Instellingen</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kleurenlegenda tonen</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Boomstructuur &amp;map tonen</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Bron locatie</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Start schijfopruiming</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Setup assistent starten</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Feedback sturen</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Alleen systeemcomponenten</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Neem eigenaarschap op</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>De-installeer mbv. venster, map of bestand...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>De-installers opnieuw laden</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>De-installeer 'stil'</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Wijzigen</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Selecteer alles</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Omkeren selectie</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Deselecteer alles</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>De-installeer mbv. venster, map of bestand...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>De-installeer</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Openen in &amp;verkenner...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Programma naam</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Product code / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Volledig register pad</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>De-installatie string</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>&amp;Website oproepen</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>Alternatief voor</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Installeren of configureren (/l)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;De-installeren (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Stille de-installatie (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Installatie locatie</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;De-installatie locatie</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;Bron locatie</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Kopieer naar klembord...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Geavanceerd...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Gereedschappen</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Foutopsporing de-installatie problemen</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>Installeer .NET v3.5 (toevoeg functie)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>De-installeer Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;De-installeer</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>De-installeer uit de map...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>De-installatie string</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;De-installeren</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>De-installeren met &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;De-installatie pad</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Gebruik systeemthema</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Beeld</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bekijk tweaks</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bekijk ongeregistreerd</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bekijk updates</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bekijk Windows onderdelen</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bekijk Windows Store apps</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Toon dit venster nooit meer</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Klik ergens om dit dialoogvenster te sluiten)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Donaties helpen mij om mijn interesse te bewaren in dit project. Evenals betalingen voor code ondertekening van certificaten, hosting en andere benodigdheden.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Bekijk de release notities en het wijzigingen logboek</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Bekijk de broncode of draag daaraan bij</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Lees de licentie</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Lees de privacyverklaring</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Lees het helpbestand</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Stuur feedback / Neem contact op met de ontwikkelaar</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Gecertificeerde de-installers accentueren</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Markeer speciale de-installers </value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Ongeldige de-installers accentueren</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Microsoft componenten verbergen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Beveiligde onderdelen tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Systeem componenten tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Niet geregistreerde programma's tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Windows Store apps tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Updates tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Tweaks tonen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Keuze met checkboxen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Toon onderdelen in groepen</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Windows onderdelen tonen</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Weergave instellingen</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Filteren</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kopieer naar klembord</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Gegevens in een bestand opslaan</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bestand opslaan...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Certificaat</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>De-installer informatie</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Overzicht</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Dit is een lijst met toepassingen die mogelijk verbonden zijn met toepassingen, die u selecteerde om te de-installeren. U kunt deze toepassingen toevoegen aan de de-installer wachtrij door deze aan te vinken.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Overtuig u zelf ervan dat u geen belangrijke software de-installeert, die andere toepassingen nog nodig hebben om goed te werken.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Aan taak toevoegen</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Verbonden de-installer naam</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Verbonden met:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller instellingen</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Proberen aangepaste installatiemappen te detecteren</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Automatisch openen lijst "Default.bcul" tijdens het starten</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Kleurenblind modus</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>DPI-bewuste interface-schaling inschakelen</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Uitvoeren van externe programma's toestaan</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Vragen of normale de-installers uit de lijst
+ met stille de-installers moet worden verwijderd</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Vraag nooit om feedback of hulp</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Gebasseerd op vooraf gedefinieerde regels</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Scan verwijderbare schijven</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Schijven (detecteert niet geregistreerde apps)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Register (aanbevolen om ingeschakeld te laten)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windows Store apps</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Windows onderdelen</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows update</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Anonieme gebruikers statistieken sturen</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Rommel dat u niet vertrouwt altijd weergeven</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Zoeken naar updates tijdens het starten</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Zoeken naar programma's in...</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>Opstart</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Netwerk</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Programma opslaan om te scannen</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Back-up alvorens restanten te verwijderen</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Externe programma's</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Bericht vensters</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Div.</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Programma installatie map</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Na de-installatie zoeken naar programma restanten</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Het programma moet opnieuw worden gestart, om de taal wijziging te gebruiken. </value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Voor de-installatie een herstelpunt maken</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Dubbelklikken in applicatielijst</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Opdrachtregel voordat de de-installatie start</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Opdrachtregel nadat de de-installatie is voltooid</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>U kunt opdrachten opgeven die voor en/of na de de-installatie worden uitgevoerd. Op elke regel één opdracht en deze wordt dan uitgevoerd alsof u de dialoog "Uitvoeren..." zou gebruiken.
+
+FU wacht tot de momenteel uitgevoerde opdracht is voltooid, voordat de volgende wordt uitgevoerd.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Taal:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>U kunt aangepaste mappen opgeven, waarin u uw programma's heeft geïnstalleerd (bijv. D:\Programmas). Deze mappen worden door FU gebruikt om te zoeken naar de-installatie van restanten, ongeregistreerde programma's en andere zaken.
+Ofschoon niet noodzakelijk, laat een lijst met dergelijke mappen FU beter functioneren.
+
+De standaard Windows mappen worden altijd gescand, deze hoeven niet opgenomen te worden in genoemde lijst.
+
+Gebruik volledige map paden, één pad per regel. Ongeldige paden en niet bestaande mappen zullen worden genegeerd.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>De detectie van Windows onderdelen gebruikt WMI en kan traag zijn of zelfs mislukken op sommige systemen (meestal een gevolg van systeem corruptie).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Detectie van Windows updates gebruikt WUA, wat traag verloopt. Dit kan enkele minuten duren tot het is afgerond.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Altijd vragen om te maken</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Maak automatisch in de map:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Nooit vragen om te maken</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Detectie</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Externe gereedschappen</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Mappen</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Interface</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Diversen</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>De-installatie</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Opstartmanager starten</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Verversen</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Programma naam</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Uitgever</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Opslag locatie</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Opdracht</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Ingeschakeld</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Alles weergeven</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Autostart registraties weergeven</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Taken weergeven</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Browser extensies wergeven</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Services weergeven</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kopieer naar klembord</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Back-up van register maken...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Verwijderen</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ingeschakeld</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Opstart registraties exporteren...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Selecteer een lege map voor de back-up</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Opdrachten die automatisch kunnen worden uitgevoerd, zonder gebruikersinterventie</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Verplaatsen naar het register</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>EXE-opslag locatie openen</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Link opslag locatie openen</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Opdracht uitvoeren</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Voor alle gebruikers uitvoeren</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Misleid een programma</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Selecteer door een venster te  gebruiken</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Selecteer door gebruik te maken van de installatie map of programma bestanden
+</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Zoek en de-installeer een programma op basis van een van zijn vensters, snelkoppelingen, of zijn installatie locatie of .exe bestand(en).</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Opm.: overtuig u er van dat de door u geselecteerde bestanden zich bevinden in de installatie map.
+
+U kunt een map selecteren die meerdere programma's bevat om deze te de-installeren.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Intelligent sorteren</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Dit is een lijst met programma's die zullen worden gede-installeerd, volgordelijk van boven naar beneden. Wanneer u het "De-installeer" veld deselecteerd, wordt het programma niet gede-installeerd. Als stille de-installatie niet beschikbaar is voor een onderdeel, kan dit niet worden aangevinkt.</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>De initiële volgorde hangt af van uw de-installatie instellingen, maar dit kan worden gewijzigd door de onderdelen te verslepen. Opm.: FU kan de volgorde wijzigen als gelijktijdige de-installatie is ingeschakeld.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>De-installeer</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Installatie locatie</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>De-installer naam</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Condities</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Filternaam</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Inclusief</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Exclusief</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Conditie editor</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Filter condities</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Filterlijst</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Filter instellingen</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Naam:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Type:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>De-installatie lijst laden...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Toevoegen uit lijst</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>De-installatie voortgang</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>Plaats computer in slaapstand bij voltooiing</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>De-installer lijst</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Status...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>De inhoud van deze lijst wordt van boven naar beneden gede-installeerd.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Geselecteerde de-installers worden achtereen volgens uitgevoerd. 
+Als het proces onverhoopt vastloopt, klikt u op de knop "Overslaan", om te voorkomen dat u bij het afsluiten van de uitvoering moet wachten.
+Dit kan gebeuren als de de-installer 'crasht' of een nieuw proces start en deze niet afsluit.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Manuale de-installatie</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Open installatie map</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>De-installatie nu uitvoeren</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Beëindigen</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Openen installatie locatie</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>De-installeer handmatig</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>De-installer uitvoeren</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Afbreken</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Monitor "stille" de-installers voor pop-ups of andere vertragingen
+ en automatiseer deze (start automatiseer daemon)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Automatisch beëindigen van vastgelopen stille de-installers</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Intelligente de-installer sortering</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Automatisch gelijktijdig uitvoeren van de-installers (indien mogelijk)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Slechts één de-installatie per keer</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Beveiliging deactiveren</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Genereer ontbrekende stille de-installers, indien mogelijk</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Automatisch beëindigen, als een vastgelopen
+ de-installer wacht op gebruikers invoer</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Schakel conflict preventie uit als de-installers handmatig worden uitgevoerd</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Maak een herstelpunt alvorens te de-installeren</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Probeer falende stille de-installers eenmaal opnieuw</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Voorkom afsluiten/herstarten van het systeem</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>De-installatie simuleren</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Onzichtbare de-installatie</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Algemene instellingen</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Gelijktijdige de-installatie</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Max. aantal lopende de-installers</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Niet-opgeslagen lijst</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Verbinding maken met automatiseringsengine...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Verwijderingsautomatisering</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Vensters verbergen</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Vensters tonen</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Geautomatiseerde UI-klikker handelt niet-stille verwijderingsvensters af.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Verwijderingsautomatisering — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>Info-URL</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Certificaat</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Aangepaste notitie</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Naam</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Versie</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Geïnstalleerd op</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Installatielocatie</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Installatiebron</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Integriteit</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Architectuur</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Beveiligd</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Uitgever</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Stille verwijderopdracht</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Registersleutel</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Grootte</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Opstarten</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Systeemonderdeel</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Type verwijderaar</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Verwijderopdracht</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Afbreken</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Alle</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Altijd ja</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Vragen</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Terug</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Bladeren...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Annuleren</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Wissen</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Sluiten</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Doorgaan</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Kopiëren</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Debug</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Uitschakelen</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Inschakelen</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Exporteren</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Voltooien</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Beëindigen</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Nooit</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Volgende</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Nee</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Geen</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Pauzeren</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Even geduld...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Draagbaar</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Eigenschappen</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Gereed</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Vernieuwen</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Hervatten</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Uitvoeren</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Actief</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Opslaan</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Instellingen</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Simuleren</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Overslaan</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Bezig...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Willekeurig (slim)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Bevat</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Eindigt op</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Gelijk aan</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Reguliere expressie</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Begint met</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Gekopieerd!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>U kunt het onderstaande diagnoserapport kopiëren of een probleem op GitHub melden zodat dit kan worden opgelost.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>GC forceren</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Ontwikkelaars-debugtools</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>App-map openen</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Dialoog- &amp; uitzonderingstests</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Runtime-diagnostiek</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Crashdialoog testen</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Foutdialoog testen</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Ontwikkelaars-debugtools — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Verwijder snel grote aantallen ongewenste apps met minimale invoer, grondige restantenopschoning, opstartbeheer en volledige automatisering.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>GitHub-repository</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Projectwebsite</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Licentie &amp; dankwoord</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Licentie openen</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Over Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Naar klembord</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Patroon (klik op een tijdelijke aanduiding hieronder om in te voegen)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Live voorbeeld</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Geavanceerd kopiëren naar klembord</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Beschikbare tokens</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Selecteer een veldtoken om in te voegen...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Escape-reeksen interpreteren (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Toch verwijderen</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Van {0} restant(en) kon geen back-up worden gemaakt. Toch doorgaan met verwijderen?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Sommige back-ups mislukt</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Back-up &amp; verwijderen</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Direct verwijderen</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Wilt u een gecomprimeerde NTFS-back-up van de geselecteerde restanten maken voordat u ze verwijdert?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Back-up maken van restanten?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Fout</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Rapport kopiëren</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Er is een onverwerkte fout opgetreden</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Melden op GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Onverwachte fout</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Sleutels verwijderen</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Hiermee wordt alleen de verwijderingsregistersleutel van {0} item(s) verwijderd zonder de verwijderprogramma's uit te voeren. Doorgaan?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Registervermeldingen verwijderen?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Feedbackformulieren worden direct geopend in uw standaardbrowser. U kunt op GitHub bugs melden, functies aanvragen of bijzondere verwijdergevallen indienen.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Tevreden over Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Herinner mij niet opnieuw aan feedback</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Feedbackformulier openen</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Feedback verzenden</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Negatieve signalen:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(geen)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Positieve signalen:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Ruwe betrouwbaarheidsscore: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Betrouwbaarheidsoverzicht restanten</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Totale betrouwbaarheidsscore: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Verborgen houden</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Items met lage betrouwbaarheid hebben een grotere kans op fout-positieven of horen bij andere geïnstalleerde programma's. Controleer elk item zorgvuldig voordat u verwijdert.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Lage betrouwbaarheid tonen</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Restanten met lage betrouwbaarheid tonen?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Gemoderniseerd met Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Releaseopmerkingen openen</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Nieuw in Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Notitie wissen</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Voer een aangepaste notitie in voor de geselecteerde app(s)...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Aangepaste notitie bewerken</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>{0} map(pen) openen?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Mappen openen</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>{0} locatie(s) openen?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Locaties openen</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} items)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Alles openen</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>{0} webpagina('s) openen in uw browser?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Webpagina's openen</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Alles netjes sluiten</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Alles geforceerd sluiten</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Sluit actieve apps voordat u doorgaat</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Actieve processen gedetecteerd</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Beveiligde uitsluiten</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Beveiligde behouden</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>U hebt {0} beveiligde app(s) geselecteerd. Het verwijderen van beveiligde systeemitems kan instabiliteit veroorzaken.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Beveiligde apps geselecteerd</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Kan sleutel niet openen in de Register-editor.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Register-editor</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Alle instellingen terugzetten naar de standaardwaarden?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Instellingen resetten</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Herstelpunt maken</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Wilt u een Windows-systeemherstelpunt maken voordat u {0} app(s) verwijdert?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Systeemherstelpunt maken?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Toch doorgaan</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Kan geen systeemherstelpunt maken. Wilt u toch doorgaan met verwijderen?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Herstelpunt maken mislukt</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} stille verwijderprogramma('s) zijn mislukt of niet goed afgerond. Wilt u ze interactief (zichtbare modus) opnieuw proberen?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Interactief herhalen</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Mislukte stille verwijderingen herhalen?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Verwijdering voltooid. Wilt u scannen op achtergebleven bestanden, mappen en registersleutels?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Restanten scannen</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Scannen op restanten?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>FU verwijderen</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Weet u zeker dat u Fluent Uninstaller zelf wilt verwijderen?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Fluent Uninstaller verwijderen?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Wachtrij afbreken</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Doorgaan</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Weet u zeker dat u de actieve verwijderwachtrij wilt stoppen? Momenteel actieve installatieprogramma's moeten mogelijk nog worden afgerond.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Verwijderwachtrij afbreken?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Wilt u wijzigingen in de huidige verwijderlijst opslaan voordat u terugkeert naar basisfiltering?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Niet-opgeslagen wijzigingen</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Later</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Er is een nieuwere versie van Fluent Uninstaller (v{0}) beschikbaar. Downloadpagina openen?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Downloadpagina</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Update beschikbaar</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Alle resterende verwijderprogramma's in de wachtrij worden stil of automatisch uitgevoerd. U kunt uw pc veilig onbeheerd laten tot ze klaar zijn.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>U kunt even weglopen</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Uitsluitregel</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Alles opnemen</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Opnameregel</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Verweesde apps</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Beveiligde apps</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Uitgegeven door Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Store-apps</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Systeemonderdelen</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Tweaks</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Updates</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Windows-onderdelen</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Alles is ingesteld!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>U kunt thema's, accentkleuren, Mica/Acrylic-materialen en scanbronnen altijd aanpassen in Instellingen.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Weergavetaal kiezen (22 talen ondersteund)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Wizard voor eerste configuratie</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Help</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Meer instellingen</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Venster Instellingen openen na het sluiten van deze wizard</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Kies uw gewenste weergavetaal om te beginnen.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Welkom bij Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Pas aan hoe geïnstalleerde apps worden weergegeven en geselecteerd.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Weergave van applijst</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Bepaal of gevoelige systeem- en Microsoft-vermeldingen worden getoond.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Veiligheid &amp; beveiligde items</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Configureer achtergrondcertificaatcontroles, detectie van verweesde apps en Store-apps.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Detectie &amp; verificatie</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Alle online functies zijn opt-in en standaard uitgeschakeld.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Privacy &amp; online functies</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>U kunt elke voorkeur op elk moment wijzigen in Instellingen.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Klaar voor gebruik</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Pagina {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Privacy voorop</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Alle onderstaande netwerkfuncties zijn optioneel en standaard uitgeschakeld tenzij u ze inschakelt.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Selectievakjes naast apps tonen voor meervoudige selectie</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Automatisch controleren op nieuwe FU-releases</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Niet-geregistreerde / verweesde appmappen detecteren</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Apps groeperen op de gesorteerde kolom</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Door Microsoft uitgegeven apps verbergen</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Appstatus markeren met semantische kleuren</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Anonieme gebruiksstatistieken verzenden</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Beveiligde apps in de lijst tonen</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Microsoft Store-apps (AppX/MSIX) opnemen</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Verborgen Windows-systeemonderdelen tonen</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Digitale certificaten op de achtergrond verifiëren</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Controleren op beschadigde of ongeldige verwijdervermeldingen</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Interactieve schijfgebruik-TreeMap onderaan tonen</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller helpt u apps in bulk grondig te verwijderen, verweesde restanten op te sporen, opstartvermeldingen te beheren en stille verwijderprogramma's te automatiseren.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Welkom bij Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Alle inclusief slecht</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>U hebt geen toegang tot dit pad; kies een ander pad. Als u gecontroleerde mappen gebruikt, schakel ze dan uit of voeg FU toe aan de uitzonderingen.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Back-uptoegang geweigerd</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Betrouwbaarheidsdetails</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>{0} item(s) succesvol verwijderd.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>{0} item(s) konden niet worden verwijderd:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Overzicht restantenverwijdering</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} vergrendeld(e) item(s) konden niet direct worden verwijderd en zijn gepland voor verwijdering bij de volgende Windows-herstart.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Lijst exporteren...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Goed en hoger (aanbevolen)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Opschoning van restanten</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Items met lage betrouwbaarheid verbergen</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Items met lage betrouwbaarheid verbergen ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Locatie openen</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Twijfelachtig en hoger</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Selectie verwijderen</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Selecteren op betrouwbaarheid</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Overslaan / Annuleren</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} geselecteerd / {1} zichtbaar</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Alles deselecteren</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Alleen zeer goed</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Waarom?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Restanten verwijderen — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Ongeldige / ontbrekende verwijderaar</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Microsoft Store-app</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Kleurenblindvriendelijk semantisch palet</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Standaard Fluent semantisch palet</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Legenda app-markeringen</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Niet-geregistreerde / verweesde app</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Niet-geverifieerd certificaat</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Geverifieerd certificaat</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Windows-onderdeel</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Zichtbare kolommen kiezen</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Geïnstalleerde apps scannen...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Alle eigenschappen</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Vergelijkingsmethode</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Thema wisselen (Systeem / Licht / Donker)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Zoekresultaten omkeren</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Zoekopties</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Zoek- en vergelijkingsopties</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Apps zoeken (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Instellingen (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Doeleigenschap</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Geavanceerde bewerkingen</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Basisbewerkingen</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Bestand</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Batch-verwijderscript exporteren (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Store-apps-script exporteren (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Selectie exporteren (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>.bcul-lijst openen...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Apps vernieuwen</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Filteren</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Zoekvak activeren</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Voorinstelling: Geavanceerde apps</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Voorinstelling: Automatisch gestart</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Voorinstelling: Basis-apps</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Voorinstelling: Webbrowsers</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Voorinstelling: Alles</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Voorinstelling: Ongeldige vermeldingen</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Voorinstelling: Microsoft Store-apps</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Voorinstelling: Systeemonderdelen</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Voorinstelling: Tweaks</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Voorinstelling: Niet-geregistreerd / verweesd</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Voorinstelling: Windows-updates</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Voorinstelling: Windows-onderdelen</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Overschakelen naar geavanceerd filteren (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Help</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Over Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Controleren op updates</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Ontwikkelaars-debugtools...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Feedback verzenden...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Wizard voor eerste start opnieuw uitvoeren...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Handleiding openen (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Alle instellingen resetten...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Fluent Uninstaller verwijderen</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Toevoegen aan geavanceerd filter</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Geavanceerd aangepast kopiëren...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Back-up van registervermelding maken...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Volledige informatie</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID's</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>App-namen</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Registerpaden</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Kopiëren naar klembord</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Verwijderopdrachten</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Registervermelding verwijderen</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Automatisch starten uitschakelen</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Aangepaste notitie bewerken...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Selectie uitsluiten</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Selectie opnemen</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Handmatig verwijderen (verwijderaar overslaan)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Handmatig verwijderen</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Wijzigen / Herstellen</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI installeren / wijzigen</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>MSI-verwijdermodi</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>MSI stil verwijderen</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>MSI verwijderen</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>MSI verwijderen</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Installatielocatie openen</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Installatiebron openen</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Openen in Register-editor</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Locatie van verwijderaar openen</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Website openen (Info-URL)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Website openen</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Eigenschappen</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Stil verwijderen</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Vermelding hernoemen</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Uitvoerbaar bestand starten</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Online zoeken</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Eigendom van installatiemap overnemen</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Hulpmiddelen</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Program Files opschonen...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Systeemherstelpunt maken</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Schijfopruiming</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>.NET Framework 3.5 installeren</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Programma's en onderdelen openen</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Instellingen...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Opstartbeheer...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Systeemherstel openen</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>App zoeken via venster of bestand...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Microsoft-probleemoplosser voor verwijderen</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Verwijderen vanuit map...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Beeld</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Weergave- &amp; thema-instellingen...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Selectiemodus met selectievakjes</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Kleurlegenda...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Kolomkiezer...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Items groeperen op kolom</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Filterzijbalk tonen</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Statusbalk tonen</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Opdrachtwerkbalk tonen</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>TreeMap tonen</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Slaapstand annuleren</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Gelijktijdigheidsinstellingen</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Apps verwijderen</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Handmatig verwijderen</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Map openen</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Slaapstand / afsluiten voorkomen</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Zichtbaar uitvoeren</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Pc gaat binnenkort in slaapstand</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Bulkverwijdering wordt uitgevoerd.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Pc in slaapstand zetten na voltooiing (30s aftellen)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Starten...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Beëindigen</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>U kunt even weglopen</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Apps verwijderen — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Is script-tweak</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>App:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Huidig tabblad kopiëren</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Geen eigenschappen beschikbaar.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Exporteren naar tekst...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>App-eigenschappen</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Standaard)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} geselecteerd</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Certificaat</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Bestandsinfo</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Overzicht</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Register</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Naamloos)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>App-eigenschappen — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Accentkleur</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Volg de Windows-systeemaccentkleur live of kies een eigen Fluent-kleur met directe vernieuwing van het 7-tintenpalet.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Basis)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Map toevoegen...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Caches, privacy &amp; geavanceerd</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>De cache met app-informatie is gewist.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>App-thema</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Kies of Fluent Uninstaller het Windows-thema volgt of de lichte / donkere modus gebruikt.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Standaard .bcul-lijst automatisch laden</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Laad Default.bcul automatisch bij opstarten indien aanwezig.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Standaardmap voor restantenback-up</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Map waarin gecomprimeerde restantenback-ups worden opgeslagen.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Elke keer vragen</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Back-up van restanten maken voor verwijdering</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Maak NTFS-gecomprimeerde back-ups voordat u achtergebleven sleutels en bestanden verwijdert.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>App-informatie cachen</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Versnel nieuwe scans door geëxtraheerde metadata te cachen.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Digitale certificaten cachen</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Sla geverifieerde Authenticode-handtekeningen op in CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Cache gewist</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>De cache voor certificaatverificatie is gewist.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Controleren op updates bij opstarten</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Melding tonen wanneer er een nieuwere release op GitHub beschikbaar is.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Cache wissen</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Kleurenblindveilig palet</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Gebruik goed onderscheidbare semantische kleuren voor statusindicators en TreeMap-tegels.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Gelijktijdig verwijderen</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Voer meerdere onafhankelijke verwijderprogramma's gelijktijdig uit om tijd te besparen.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Aangepast</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Aangepaste kleurkiezer</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Stem tint, verzadiging en helderheid nauwkeurig af met live voorbeeld.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Aangepaste programmamappen (één per regel)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Aangepaste hex &amp; 7-tintenschaal</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Voer #RRGGBB in of kies hieronder een kleur om Basis-, Licht 1–3- en Donker 1–3-tokens af te leiden.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Donker</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Ontwikkelaars-debugmodus</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Toon diagnosebadge in de titelbalk en het menu Ontwikkelaars-debugtools.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Ingebouwde veiligheidsbescherming uitschakelen</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Verwijderen van beveiligde systeemvermeldingen toestaan (met uiterste voorzichtigheid gebruiken).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Weergavetaal</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Kies uit 22 door de community vertaalde talen of volg de Windows-systeemtaal.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Actie bij dubbelklikken in lijst</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Actie die wordt uitgevoerd bij dubbelklikken op een app-rij.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Niets doen</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Eigenschappen openen</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Verwijderen starten</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Externe opdrachten inschakelen</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Voer automatisch aangepaste shell-opdrachten uit vóór en na bulkverwijdering.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Externe voor- / na-opdrachten</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Fluent-accentvoorinstellingen</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Klik op een geselecteerd kleurstaal om direct toe te passen.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Programmamappen automatisch detecteren</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Zoek automatisch Program Files-mappen op lokale schijven.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Verwisselbare schijven scannen</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Neem USB-/verwisselbare schijven mee bij het scannen op mappen.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Systeem volgen</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Systeemaccentkleur volgen</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Synchroniseer accenttokens automatisch met de Windows-personalisatie-instellingen.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Slim sorteren van verwijderprogramma's</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Rangschik verwijderwachtrijen zodat afhankelijke items en stille installaties netjes verlopen.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>De interfacetaal is direct bijgewerkt.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Taal bijgewerkt</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Licht</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Max. gelijktijdige verwijderprogramma's</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Maximaal aantal verwijderprogramma's dat parallel mag draaien.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Caches &amp; geavanceerd</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Weergave</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Gedrag &amp; meldingen</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Externe opdrachten</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Scanbronnen &amp; mappen</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Verwijderen &amp; gelijktijdigheid</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Eén interactieve verwijderaar tegelijk</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Beperk interactieve wizard-verwijderprogramma's tot één tegelijk terwijl stille parallel draaien.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Kleurkiezer openen</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Opdrachten na verwijderen (één per regel)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Opdrachten vóór verwijderen (één per regel)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Slaapstand / afsluiten voorkomen</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Houd de pc wakker zolang een verwijderwachtrij actief is.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Vastgelopen stille verwijderprogramma's automatisch stoppen</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Beëindig niet-reagerende stille verwijderprogramma's na time-out.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Niet-stille verwijderprogramma's automatiseren</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Gebruik de UninstallerAutomatizer UIA3-engine om standaard verwijderwizards door te klikken.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Automatizer-daemonmodus gebruiken</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Houd de UninstallerAutomatizer-daemon actief over opeenvolgende geautomatiseerde verwijderingen.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Mislukte stille verwijderingen interactief herhalen</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Vraag automatisch om mislukte stille verwijderprogramma's met zichtbare UI opnieuw uit te voeren.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Alle instellingen resetten</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Herstel alle voorkeuren, filters en weergave-instellingen naar de fabrieksinstellingen.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Alle instellingen van Fluent Uninstaller terugzetten naar de standaardwaarden?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Instellingen resetten</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Standaard herstellen</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Systeemherstelpunten</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Maak een Windows-herstelpunt voordat apps worden verwijderd.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Chocolatey-pakketten</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Apps detecteren die via Chocolatey zijn geïnstalleerd.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Schijven scannen op niet-geregistreerde apps</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Draagbare en verweesde programmamappen detecteren.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Scannen op restanten na verwijderen</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Automatisch zoeken naar achtergebleven bestanden en registervermeldingen.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Oculus-apps</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Apps uit de Oculus-bibliotheek detecteren.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Windows-registerverwijderprogramma's</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Standaard Win32/MSI-verwijdersleutels in het register.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Scoop-pakketten</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Apps detecteren die via Scoop zijn geïnstalleerd.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Steam-games &amp; hulpprogramma's</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Installaties in de Steam-bibliotheek detecteren.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Microsoft Store-apps (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Geïnstalleerde UWP- en Store-pakketten.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Scanbronnen &amp; aangepaste mappen</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Windows-onderdelen (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Optionele Windows-onderdelen opnemen (tragere scan).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Windows-updates</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Geïnstalleerde Windows-updates opnemen (tragere scan).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Anonieme gebruiksstatistieken (opt-in)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Standaard uitgeschakeld. Deel anonieme versie-/functiestatistieken.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Verwijdering simuleren (proefrun)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Test workflows zonder echte programma's of restanten te verwijderen.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Vensterachtergrondmateriaal</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Schakel live tussen Windows 11 Mica, Mica Alt, Desktop Acrylic en Thin Acrylic in alle open vensters.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Instellingen — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Uitsluiten</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Opnemen</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Geavanceerd</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Geavanceerd filter (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Basis</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Vergelijking</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Stand. verw.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Ongeldige vermeldingen detecteren</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Overeenkomende apps uitsluiten</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Filters</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Groeperen op kolom</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Microsoft-apps verbergen</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Speciale rijen markeren</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Vergelijking omkeren</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Lijst &amp; verificatie</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Zoektekst</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Openen</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Regelnaam</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Opslaan</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Opslaan als</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Als standaard</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Selectievakjes tonen</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Niet-geregistreerd / verweesd tonen</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Beveiligde items tonen</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Microsoft Store-apps tonen</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Systeemonderdelen tonen</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Tweaks-scripts tonen</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Windows-updates tonen</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Windows-onderdelen tonen</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Overschakelen naar geavanceerde .bcul-filtereditor</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Niet-opgeslagen lijst *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Certificaten verifiëren</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Zichtbaarheidsfilters</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Toegang geweigerd</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Alle</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Browserhelpers</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Normaal opstarten</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Services</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Geplande taken</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Info kopiëren</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Back-up maken...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Deze bewerking kan niet ongedaan worden gemaakt. Overweeg eerst uit te schakelen of een back-up te maken.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Weet u zeker dat u de geselecteerde opstartitem(s) permanent wilt verwijderen?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Opstartitems verwijderen</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Selectie exporteren...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Opstartbeheer</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Opstartitems laden...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Naar register verplaatsen</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Bestand openen</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Locatie openen</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Zoek opstartitems, opdrachten of paden...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>{0} opstartitem(s) weergegeven</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Uitgeschakeld</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Ingeschakeld</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Alle gebruikers wisselen</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Opstartbeheer — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Filter wissen</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Sortering wissen</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Kopiëren</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Kopiëren met kopteksten</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Alles deselecteren</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Exporteren naar CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Selectie exporteren naar CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Plakken</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Alles selecteren</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Alle groepen opheffen</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Bestand kiezen...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Map kiezen...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Sleep uitvoerbare bestanden, snelkoppelingen of installatiemappen direct op dit venster (UIPI ingeschakeld voor verhoogde modus), of blader hieronder.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Bestanden / mappen selecteren of slepen</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Overeenkomende apps zoeken</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>App zoeken via venster of bestand</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Klik op de doelknop, beweeg over een extern appvenster en klik erop (Esc om te annuleren).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Open venster kiezen</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Doelpaden</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Doelvenster / bestand — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Kleurlegenda</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Kolommen...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Omkeren</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Handmatig</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Eigenschappen</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Stil verwijderen</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Vernieuwen</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Alles selecteren</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Geen</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Instellingen</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Opstarten</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Doelvenster</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Selectie verwijderen</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Universele verwijderaar</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Selecteer bestanden en mappen om te verwijderen</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Universele verwijderaar — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Verwijdering starten</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Gelijktijdigheid &amp; energie</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Meerdere verwijderprogramma's gelijktijdig uitvoeren</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Wizard verwijderopdracht starten</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Maximaal aantal gelijktijdige verwijderprogramma's</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Geen aanvullende gerelateerde apps gedetecteerd. U kunt direct doorgaan naar de volgende stap.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Geen actieve processen vergrendelen de geselecteerde apps. U kunt veilig doorgaan.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Slechts één interactieve verwijderaar tegelijk toestaan</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Slaapstand / afsluiten van pc voorkomen tijdens verwijderen</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Bestanden in gebruik door actieve processen</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Controleer de onderstaande verwijderwachtrij. Apps zijn geordend met de slimme heuristische sortering van FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Stille modus &amp; automatisering</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Niet-stille verwijderprogramma's automatiseren (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Mislukte stille verwijderprogramma's eenmaal interactief herhalen</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Proceslijst vernieuwen</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Gerelateerde apps gevonden</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Gerelateerd aan: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Controleren op actieve processen...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Verwijdering simuleren (veilige proefrun)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Er worden geen echte apps of bestanden gewijzigd of verwijderd.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Simulatiemodus ingeschakeld</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Simuleren</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Neem optioneel gerelateerde apps op die naast uw selectie zijn gedetecteerd.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Gerelateerde apps</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Controleer te verwijderen items en bekijk de slimme uitvoeringsvolgorde.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Apps bevestigen</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Sluit apps die bestanden vergrendelen voordat u verwijdert.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Actieve processen</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Pas opties voor gelijktijdigheid, stil herhalen, automatisering en simulatie aan.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Verwijderinstellingen</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Controleer alle gegevens nogmaals voordat u met verwijderen begint.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Eindcontrole</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Stap {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Apps</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Gelijktijdig verwijderen</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Bestanden nog in gebruik</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Overig</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Stille modus</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Systeemherstelpunt</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Totale geschatte grootte</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Verwijderwizard — Fluent Uninstaller</value></data>
+</root>

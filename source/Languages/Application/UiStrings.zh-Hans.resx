@@ -1,0 +1,3376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>关于Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>程序版本</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>使用素材</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>开发者信息</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>翻译者</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>架构:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>创作者</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>版权</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>安装版:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>版本:</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64位:</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Modern UI Icons</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>官网</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Task Scheduler Managed Wrapper</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (CLI for Everything)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>反转义</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>插入...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>复制信息到剪贴板</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>复制全部</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>打开卸载列表...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>保存卸载列表...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>添加选中应用程序为筛选器</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>删除预设</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>打开...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>另存为...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>另存为预设</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>基础筛选器</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>开始新的卸载任务</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>开始卸载</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>确认以下所有内容都可以安全卸载</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>文件仍被正在运行的进程使用</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>创建新的还原点</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>卸载将静默</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>同时卸载已启用</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>其他/杂项</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>某些应用程序可能需要在卸载前关闭</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>更改卸载设置</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>开始卸载前，请确保以下信息正确无误。这是最后的机会了！</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>要卸载的应用程序</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>估计总大小</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>你可能想卸载的相关应用程序</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>相关</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>运行应用</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>结束</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>清除缓存</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>缓存应用程序证书扫描结果</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>缓存收集的丢失信息</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>缓存</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>缓存可以大大减少搜索时间，但如果修改了应用程序，FU可能不会注意到更改。 （例如大小）
+注意：要使设置生效，可能需要重启FU。</value>
+  </data>
+  <data name="CustomNoteDialog.Title" xml:space="preserve">
+    <value>自定义备注：</value>
+  </data>
+  <data name="CustomNoteDialog.btnCancel.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CustomNoteDialog.btnOk.Text" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>发送反馈</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Github上的Issue</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>发送反馈</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>发送反馈</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>在GitHub上提交（需要帐户）</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>翻译FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>在Twitter上分享</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>不再显示这个窗口</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>如果你对FU有任何问题，或者你想建议新功能，请查看以下链接:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>有什么问题或功能缺失吗？</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>你想帮忙吗?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>感谢你使用Fluent Uninstaller!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>如果你觉得这个免费的开源工具有用，请考虑花一分钟帮忙！告诉你的朋友，在社交媒体上分享，给予反馈——一切都很重要！</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>提交反馈</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>加载中,请等待...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>链接或应用程序文件...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>安装目录...</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>选择属于应用程序的所有文件</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>反转结果</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>目标属性</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>比较方法</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>筛选器文本</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>欢迎使用Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>退出向导</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>完成设置</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>查看帮助</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>更多设置</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>突出显示已验证卸载程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>使用复选框选择</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>禁用标记为"受保护"的卸载程序的保护</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>分组显示卸载程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>突出显示无效的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>显示标记为"受保护"的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>显示标记为“系统组件”的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>在列表中显示未注册的应用程序</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>自动发送匿名使用情况统计信息</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>在应用程序启动时自动查找更新</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>如果默认语言不正确，可以强制Fluent Uninstaller使用特定的本地化。将重新启动以应用新语言。</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>如果你愿意帮助将Fluent Uninstaller翻译成你的语言，请单击下面的链接与我联系。非常感谢你的帮助！</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>选择语言</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>打开联系窗体</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>欢迎使用Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>此向导将为你提供快速教程并帮助你配置应用程序。</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>已验证的卸载程序以绿色标记，未验证的卸载程序以蓝色标记。
+警告：验证可能需要很长时间。</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>卸载程序可以使用相关机构颁发的证书进行签名。如果证书通过验证，则软件包未被更改，且信誉良好。</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>已验证卸载程序</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>在系统中找到的所有卸载程序都在主列表视图中。以下是浏览这些数据的一些方法:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>●使用筛选器并搜索关键字（在所有列中）</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>●按任意列对卸载程序排序。自由地重新安排列。</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>●将相似卸载程序分组</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>卸载程序列表视图</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>虽然Fluent Uninstaller可以用作基本的卸载程序，但它的大部分功能都是针对高级用户的。小心行事！</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>受保护的项目用"不要删除"标记，这意味着发布者不希望你删除它们。大型软件包经常使用此标记来阻止你卸载其各个部分。</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>这将允许你卸载受保护的项目。</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>受保护的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>标记为"系统组件"的应用程序对大多数基本卸载管理器都是隐藏的。此标记并不意味着应用程序是操作系统的一部分。</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>系统组件</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>高级用户</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller会尝试连接到互联网，原因如下:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● 搜索应用程序更新。</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● 上传错误报告。</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● 发送匿名使用情况统计信息。</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>每次发生错误时，系统都会询问你是否要发送错误。通过检查Fluent Uninstaller目录中相应的XML文件，可以检查错误和使用情况报告中发送的数据。发送的数据不与任何第三方共享。</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>网络访问</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>你可以从菜单栏手动搜索更新。</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>发送这些统计信息将有助于改进Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>打开联系窗体</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>打开主页</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>现在可以开始使用Fluent Uninstaller。如果你有任何问题或想建议一个新功能，请访问下面的链接。</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>你可以查看详细的更新日志，并在主页上查看我的其他软件。</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>设置已完成</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>随着时间推移，你可能会发现一些应用程序会拒绝卸载，或者只是从大多数卸载管理器中消失。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>未注册的应用程序以红色标记。
+如果找不到原始的卸载程序，则必须使用“手动卸载”选项来删除它们。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>有时，即使卸载后，整个应用程序也可能留在驱动器上。如果只删除卸载程序，也可能发生这种情况。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>未注册的应用程序</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>已损坏的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>在某些情况下，卸载程序可能会损坏，导致无法卸载。Fluent Uninstaller可以使用"手动卸载"选项轻松删除这些条目。</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>已损坏或丢失的卸载程序</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>无效的卸载程序标记为灰色。</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>残余卸载</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>删除选中项</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>导出...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>隐藏低置信度项目</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>导出残余列表</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>卸载后留下的文件及注册表项列表</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>检测这些残余是一个复杂的过程，可能会出错。因此，所有项目都会被给予一个置信度等级，最终决定权留给用户。有好和非常好置信度的项目通常可以安全删除，但你仍应仔细检查。</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>置信度等级</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>以下项目似乎是由其卸载程序留下的。某些卸载程序可能无法删除应用程序某些部分，从而导致驱动器容量占用增加。也就是说，这些项目大多是应用程序设置，占用空间小，无害。</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>项目路径</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>置信度</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>卸载程序名称</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>卸载程序丢失</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>颜色图例</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>未注册的应用程序</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windows商店应用</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>未验证的证书</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>已验证的证书</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Windows功能</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>默认筛选器</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>高级选项...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>高级操作</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>仅自动启动</value>
+  </data>
+  <data name="MainWindow.autosizeAllColumnsToolStripMenuItem.Text" xml:space="preserve">
+    <value>自动调整所有列宽</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>仅基本应用</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>基本操作</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>高级筛选器</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>清理"Program Files"文件夹</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>完整信息</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>创建注册表备份</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>创建备份...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>创建新还原点</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开调试窗口</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>删除注册表项</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>删除注册表键</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>禁用自动启动</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示设置侧边栏</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示状态栏</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示工具栏</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>所有</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>排除</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>导出选中的卸载程序属性</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>导出选中卸载程序数据...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>为商店应用创建PowerShell删除脚本...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>导出到批量卸载脚本...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>快速筛选</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>完整信息</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>完整注册表路径</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>产品代码/GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>包括</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>安装位置</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开卸载程序列表...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>联机搜索</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>修改</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>安装或配置(/i)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>静默卸载(/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>卸载(/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>使用MsiExec卸载</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>关于URL</value>
+  </data>
+  <data name="MainWindow.olvColumnCertificate.Text" xml:space="preserve">
+    <value>证书</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>程序名</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>产品代码</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>安装日期</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>安装位置</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>安装源</value>
+  </data>
+  <data name="MainWindow.olvColumnIntegrity.Text" xml:space="preserve">
+    <value>完整性</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64位</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>受保护</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>发布者</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>静默卸载命令</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>注册表项</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>开机启动项</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>系统组件</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>卸载命令</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>卸载程序类型</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>联机搜索</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>仅网页浏览器</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开帮助</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>在&amp;资源管理器中打开...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>在Regedit中打开键</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开"应用和功能"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开开机启动项管理器</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开"系统还原"</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>打开&amp;网页</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>程序名称</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示属性</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>重新加载卸载程序</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>重命名...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>重置设置</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>运行...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>搜索...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示颜色图例</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示树状矩形图</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>源位置</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>启动硬盘清理</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>启动设置向导</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>提交反馈...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>仅系统组件</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>取得所有权</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>通过窗口,目录,或文件卸载...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>重新加载卸载程序</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>修改</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>反向选择</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>取消全选</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>通过窗口,目录,或文件卸载...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>在资源管理器中打开</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>程序名</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>产品代码/GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>完整注册表路径</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>卸载字符串</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>打开网页</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>安装或配置(/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>卸载(/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>静默卸载(/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>安装位置</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>卸载位置</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>源位置</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>高级...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>卸载问题疑难解答...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>安装.Net v3.5(添加功能)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>卸载Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>从目录卸载...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>卸载字符串</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>使用&amp;MsiExec卸载...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>卸载程序位置</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>使用系统主题</value>
+  </data>
+  <data name="MainWindow.viewInvalidToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看无效项</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看调整</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看未注册应用</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看更新</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看Windows功能</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>查看Windows商店应用</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>不再显示此窗口</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(单击任意位置关闭此对话框)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>捐款帮助我保持对这个项目的兴趣，以及支付代码签名证书,托管和其他必需的费用。</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>查看发行说明和更新日志</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>查看源代码或贡献</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>查看许可证</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>查看隐私政策</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>查看帮助文件</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>发送反馈/联系开发者</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>突出显示已认证卸载程序</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>突出显示特殊的卸载程序</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>突出显示丢失的卸载程序</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>隐藏由Microsoft发布的内容</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>显示受保护项目</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>显示系统组件</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>显示未注册的应用程序</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>显示Windows商店应用</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>显示更新</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>显示调整</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>使用复选框选择</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>按组显示项目</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>显示Windows功能</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>列表视图设置</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>筛选器</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>保存数据到文件</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>保存到文件...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>证书</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>卸载程序信息</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>概述</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>注册表</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>这是可能与所选应用程序相关的应用程序列表。你可以通过选中它们将这些应用程序添加到卸载队列。</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>确保不要卸载其他应用程序工作需要的重要软件。</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>添加到任务</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>关联卸载程序名称</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>关联到:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller设置</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>尝试自动检测自定义安装文件夹</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>启动时自动加载名为"Default.bcul"的卸载程序列表</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>色盲模式</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>启用DPI感知界面缩放</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>启用外部应用程序的执行</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>从静默任务中删除交互卸载程序时询问</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>从不询问反馈或帮助</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>基于预定义规则</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>扫描可删除驱动</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>驱动器（检测未注册的应用程序）</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>注册表(推荐启用)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windows商店应用</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Windows功能</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows更新</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>发送匿名使用情况统计信息</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>总是显示低置信度垃圾</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>启动时搜索更新</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>在...中搜索应用程序</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>要扫描的应用程序商店</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>删除前备份</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>外部应用程序</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>消息框</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>杂项</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>程序安装文件夹</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>卸载后搜索垃圾</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>必须重新启动应用程序才能使语言更改生效。</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>卸载前创建还原点</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>在应用程序列表双击</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>卸载程序启动前命令行</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>卸载程序结束后命令行</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>你可以指定将在卸载前后运行的命令。一行一个命令，执行时就像使用"运行..."对话框一样。
+
+FU将等待当前运行的命令完成后再执行下一个命令。</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>应用程序语言:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>你可以指定安装应用程序的自定义文件夹（例如D:\applications）。FU将使用这些文件夹来搜索卸载遗留问题、未注册的应用程序和其他一些内容。虽然没有必要，但列出这些文件夹可以让FU更好地工作。
+
+默认的Windows文件夹总是被扫描的，不需要将它们包含在此列表中。
+
+使用完整的目录路径，每行一个路径。无效路径和不存在的目录将被忽略。</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>使用WMI检测Windows功能，在某些系统上可能会缓慢甚至失败（通常表示系统损坏）。</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>使用WUA检测Windows更新，速度很慢。可能需要几分钟才能完成。</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>创建时总是询问</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>自动在目录中创建:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>创建时从不询问</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>检测</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>外部工具</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>界面</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>开机启动项管理器</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>导出...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>程序名称</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>发布者</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>显示所有</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>显示开机启动项</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>显示任务</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>显示浏览器扩展</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>显示服务</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>创建备份</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>导出开机启动项...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>选择空文件夹用于备份。</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>无需用户干预即可自动执行的命令列表</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>移动到注册表</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开可执行程序位置</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开链接位置</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>运行命令</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>为所有用户运行</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>强制删除应用程序</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>使用窗口选择</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>使用安装文件夹或程序文件选择</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>根据某个应用程序的窗口、快捷方式、安装位置或.exe文件查找并卸载该应用程序。</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>注意:确保你选择的所有文件都在应用程序的安装目录中。
+
+你可以选择一个包含多个应用程序的目录来卸载它们。</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>智能排序</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>这是将卸载的应用程序列表，从上到下。如果取消选择“卸载”字段，则不会卸载应用程序。如果某个项目不能静默卸载，则不能选择</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>初始顺序取决于你的卸载设置，但可以通过拖动项目来更改。注意：如果启用同时卸载，FU可能更改顺序。</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>安装位置</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>卸载程序名称</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>静默</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>筛选器名</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>包括</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>排除</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>筛选器编辑器</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>筛选器条件</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>筛选器列表</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>筛选器设置</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>名称:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>类型:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>加载卸载列表...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>从列表添加...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>卸载进度</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>完成后将电脑置于睡眠状态</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>卸载程序列表</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>状态...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>此列表的内容将自上而下卸载。</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>选中的卸载程序现在将一次执行一个。
+如果进程似乎被卡住了，你可以点击“跳过”按钮，以避免等待它完成。如果卸载程序崩溃或启动新进程但未关闭它，则可能发生这种情况。</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>静默</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>打开安装目录</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>立即运行卸载程序</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>终止</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>打开安装位置</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>运行卸载程序</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>终止</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>监视“静默”卸载程序的弹出窗口或其他停滞并使其自动化（运行自动化程序守护进程）</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>自动终止卡死的静默卸载程序</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>智能卸载程序排序</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>自动同时运行卸载程序（如果可能）</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>一次一个交互卸载程序</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>禁用保护</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>如果可能，生成丢失的静默卸载程序</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>如果在等待用户输入时卡住自动终止</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>手动运行卸载程序时禁用冲突保护</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>卸载前创建还原点</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>重试一次失败的静默卸载程序</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>防止系统关机/重启</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>模拟卸载</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>常规设置</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>同时卸载</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>同时运行的卸载程序最大数量:</value>
+  </data>
+  <data name="UI.Common.AppName" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Common.Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="UI.Common.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="UI.Common.Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="UI.Common.Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="UI.Common.Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="UI.Common.No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="UI.Common.Ask" xml:space="preserve">
+    <value>询问</value>
+  </data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve">
+    <value>始终允许</value>
+  </data>
+  <data name="UI.Common.Never" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="UI.Common.Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="UI.Common.Browse" xml:space="preserve">
+    <value>浏览...</value>
+  </data>
+  <data name="UI.Common.Clear" xml:space="preserve">
+    <value>清空</value>
+  </data>
+  <data name="UI.Common.Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="UI.Common.Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="UI.Common.Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="UI.Common.Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="UI.Common.Back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="UI.Common.Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="UI.Common.Finish" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="UI.Common.Skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="UI.Common.Ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="UI.Common.Working" xml:space="preserve">
+    <value>正在处理...</value>
+  </data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve">
+    <value>请稍候...</value>
+  </data>
+  <data name="UI.Common.Abort" xml:space="preserve">
+    <value>中止</value>
+  </data>
+  <data name="UI.Common.Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="UI.Common.Resume" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="UI.Common.Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="UI.Common.Kill" xml:space="preserve">
+    <value>强制结束</value>
+  </data>
+  <data name="UI.Common.All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="UI.Common.None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="UI.Common.Enable" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="UI.Common.Disable" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="UI.Common.Run" xml:space="preserve">
+    <value>运行</value>
+  </data>
+  <data name="UI.Common.Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="UI.Common.Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="UI.Common.Legend" xml:space="preserve">
+    <value>图例</value>
+  </data>
+  <data name="UI.Common.Portable" xml:space="preserve">
+    <value>便携版</value>
+  </data>
+  <data name="UI.Common.Debug" xml:space="preserve">
+    <value>调试</value>
+  </data>
+  <data name="UI.Common.Simulate" xml:space="preserve">
+    <value>模拟</value>
+  </data>
+  <data name="UI.Common.Running" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve">
+    <value>搜索应用 (Ctrl+F)...</value>
+  </data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve">
+    <value>搜索匹配选项</value>
+  </data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve">
+    <value>搜索选项</value>
+  </data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve">
+    <value>匹配方式</value>
+  </data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve">
+    <value>目标属性</value>
+  </data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve">
+    <value>全部属性</value>
+  </data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve">
+    <value>反转匹配结果</value>
+  </data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve">
+    <value>切换主题（跟随系统 / 浅色 / 深色）</value>
+  </data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve">
+    <value>设置 (Ctrl+P)</value>
+  </data>
+  <data name="UI.Menu.File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="UI.Menu.View" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="UI.Menu.Filtering" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve">
+    <value>基本操作</value>
+  </data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve">
+    <value>高级操作</value>
+  </data>
+  <data name="UI.Menu.Tools" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="UI.Menu.Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve">
+    <value>刷新应用列表</value>
+  </data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve">
+    <value>打开 .bcul 列表...</value>
+  </data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve">
+    <value>导出选中项 (XML / JSON)...</value>
+  </data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve">
+    <value>导出批量卸载脚本 (.bat)...</value>
+  </data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve">
+    <value>导出 Store 应用卸载脚本 (.ps1)...</value>
+  </data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve">
+    <value>颜色图例...</value>
+  </data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve">
+    <value>显示命令工具栏</value>
+  </data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve">
+    <value>显示筛选侧边栏</value>
+  </data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve">
+    <value>显示空间分布图 (TreeMap)</value>
+  </data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve">
+    <value>显示状态栏</value>
+  </data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve">
+    <value>复选框多选模式</value>
+  </data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve">
+    <value>按列分组显示</value>
+  </data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve">
+    <value>列显示管理...</value>
+  </data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve">
+    <value>外观与主题设置...</value>
+  </data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve">
+    <value>聚焦搜索框</value>
+  </data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve">
+    <value>切换至高级筛选 (.bcul)</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve">
+    <value>预设：常规应用</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve">
+    <value>预设：进阶应用</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve">
+    <value>预设：系统组件</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve">
+    <value>预设：显示全部</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve">
+    <value>预设：开机自启应用</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve">
+    <value>预设：网页浏览器</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve">
+    <value>预设：系统微调脚本</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve">
+    <value>预设：未注册 / 孤立应用</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve">
+    <value>预设：Windows 更新</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve">
+    <value>预设：无效卸载项</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve">
+    <value>预设：Windows 功能</value>
+  </data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve">
+    <value>预设：Microsoft Store 应用</value>
+  </data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve">
+    <value>手动卸载（跳过卸载程序）</value>
+  </data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve">
+    <value>修改 / 修复</value>
+  </data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve">
+    <value>打开安装目录</value>
+  </data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve">
+    <value>打开卸载程序位置</value>
+  </data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve">
+    <value>打开安装包源目录</value>
+  </data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve">
+    <value>打开官方网站</value>
+  </data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve">
+    <value>打开网站</value>
+  </data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve">
+    <value>在线搜索</value>
+  </data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve">
+    <value>MSI 卸载模式</value>
+  </data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve">
+    <value>MSI 卸载</value>
+  </data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve">
+    <value>MSI 安装 / 修改</value>
+  </data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve">
+    <value>MSI 卸载</value>
+  </data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve">
+    <value>MSI 静默卸载</value>
+  </data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve">
+    <value>编辑自定义备注...</value>
+  </data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve">
+    <value>禁用自启动</value>
+  </data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve">
+    <value>删除注册表项</value>
+  </data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve">
+    <value>备份注册表项...</value>
+  </data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve">
+    <value>在注册表编辑器中打开</value>
+  </data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve">
+    <value>获取安装目录所有权</value>
+  </data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve">
+    <value>添加到高级筛选</value>
+  </data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve">
+    <value>包含选中项</value>
+  </data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve">
+    <value>排除选中项</value>
+  </data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve">
+    <value>运行关联程序</value>
+  </data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve">
+    <value>完整信息</value>
+  </data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve">
+    <value>应用名称</value>
+  </data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve">
+    <value>GUID / 产品代码</value>
+  </data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve">
+    <value>注册表路径</value>
+  </data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve">
+    <value>卸载命令</value>
+  </data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve">
+    <value>高级自定义复制...</value>
+  </data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve">
+    <value>启动项管理器...</value>
+  </data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve">
+    <value>清理 Program Files 残留...</value>
+  </data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve">
+    <value>按窗口或文件定位应用...</value>
+  </data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve">
+    <value>从目录卸载应用...</value>
+  </data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve">
+    <value>Microsoft 卸载疑难解答</value>
+  </data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve">
+    <value>磁盘清理</value>
+  </data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve">
+    <value>安装 .NET Framework 3.5</value>
+  </data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve">
+    <value>创建系统还原点</value>
+  </data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve">
+    <value>打开“程序和功能”</value>
+  </data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve">
+    <value>打开系统还原</value>
+  </data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve">
+    <value>设置...</value>
+  </data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve">
+    <value>打开使用手册 (FU_manual.html)</value>
+  </data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve">
+    <value>重新运行首次设置向导...</value>
+  </data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve">
+    <value>提交反馈...</value>
+  </data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve">
+    <value>重置全部设置...</value>
+  </data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve">
+    <value>卸载 Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve">
+    <value>开发者调试工具...</value>
+  </data>
+  <data name="UI.Menu.Help.About" xml:space="preserve">
+    <value>关于 Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve">
+    <value>静默卸载</value>
+  </data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve">
+    <value>取消全选</value>
+  </data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve">
+    <value>反选</value>
+  </data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve">
+    <value>定位窗口</value>
+  </data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve">
+    <value>启动项</value>
+  </data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve">
+    <value>列管理...</value>
+  </data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve">
+    <value>颜色图例</value>
+  </data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve">
+    <value>基础</value>
+  </data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve">
+    <value>切换至高级 .bcul 筛选编辑器</value>
+  </data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve">
+    <value>显示筛选</value>
+  </data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve">
+    <value>隐藏 Microsoft 应用</value>
+  </data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve">
+    <value>显示 Microsoft Store 应用</value>
+  </data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve">
+    <value>显示 Windows 功能</value>
+  </data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve">
+    <value>显示未注册 / 孤立应用</value>
+  </data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve">
+    <value>显示受保护项</value>
+  </data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve">
+    <value>显示系统组件</value>
+  </data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve">
+    <value>显示 Windows 更新</value>
+  </data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve">
+    <value>显示微调脚本</value>
+  </data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve">
+    <value>列表与校验</value>
+  </data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve">
+    <value>显示复选框</value>
+  </data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve">
+    <value>按列分组</value>
+  </data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve">
+    <value>高亮特殊条目</value>
+  </data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve">
+    <value>校验数字证书</value>
+  </data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve">
+    <value>检测无效卸载项</value>
+  </data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve">
+    <value>高级筛选 (.bcul)</value>
+  </data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve">
+    <value>未保存列表 *</value>
+  </data>
+  <data name="UI.Sidebar.Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="UI.Sidebar.Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve">
+    <value>另存为</value>
+  </data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve">
+    <value>设为默认</value>
+  </data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve">
+    <value>删除默认</value>
+  </data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve">
+    <value>+ 包含</value>
+  </data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve">
+    <value>+ 排除</value>
+  </data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve">
+    <value>规则名称</value>
+  </data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve">
+    <value>匹配文本</value>
+  </data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve">
+    <value>匹配方式</value>
+  </data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve">
+    <value>排除匹配的应用</value>
+  </data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve">
+    <value>反转匹配条件</value>
+  </data>
+  <data name="UI.Column.DisplayName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="UI.Column.Publisher" xml:space="preserve">
+    <value>发布者</value>
+  </data>
+  <data name="UI.Column.Certificate" xml:space="preserve">
+    <value>数字证书</value>
+  </data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="UI.Column.InstallDate" xml:space="preserve">
+    <value>安装日期</value>
+  </data>
+  <data name="UI.Column.Size" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="UI.Column.Startup" xml:space="preserve">
+    <value>自启动</value>
+  </data>
+  <data name="UI.Column.Is64" xml:space="preserve">
+    <value>架构</value>
+  </data>
+  <data name="UI.Column.UninstallString" xml:space="preserve">
+    <value>卸载命令</value>
+  </data>
+  <data name="UI.Column.About" xml:space="preserve">
+    <value>相关网址</value>
+  </data>
+  <data name="UI.Column.InstallSource" xml:space="preserve">
+    <value>安装源</value>
+  </data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve">
+    <value>安装位置</value>
+  </data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve">
+    <value>卸载程序类型</value>
+  </data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve">
+    <value>系统组件</value>
+  </data>
+  <data name="UI.Column.Integrity" xml:space="preserve">
+    <value>完整性</value>
+  </data>
+  <data name="UI.Column.Protected" xml:space="preserve">
+    <value>受保护</value>
+  </data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve">
+    <value>注册表键名</value>
+  </data>
+  <data name="UI.Column.Guid" xml:space="preserve">
+    <value>GUID</value>
+  </data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve">
+    <value>静默卸载命令</value>
+  </data>
+  <data name="UI.Column.CustomNote" xml:space="preserve">
+    <value>自定义备注</value>
+  </data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve">
+    <value>正在扫描已安装的应用...</value>
+  </data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve">
+    <value>选择显示列</value>
+  </data>
+  <data name="UI.Legend.Title" xml:space="preserve">
+    <value>应用状态颜色图例</value>
+  </data>
+  <data name="UI.Legend.Verified" xml:space="preserve">
+    <value>已验证数字证书</value>
+  </data>
+  <data name="UI.Legend.Unverified" xml:space="preserve">
+    <value>未验证数字证书</value>
+  </data>
+  <data name="UI.Legend.Invalid" xml:space="preserve">
+    <value>无效 / 缺失卸载程序</value>
+  </data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve">
+    <value>未注册 / 孤立应用</value>
+  </data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve">
+    <value>Windows 功能</value>
+  </data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve">
+    <value>Microsoft Store 应用</value>
+  </data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve">
+    <value>设置 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve">
+    <value>行为与提示</value>
+  </data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve">
+    <value>卸载与并发</value>
+  </data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve">
+    <value>扫描来源与目录</value>
+  </data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve">
+    <value>外部前后置命令</value>
+  </data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve">
+    <value>缓存与高级设置</value>
+  </data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve">
+    <value>语言已切换</value>
+  </data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve">
+    <value>界面语言已实时更新生效。</value>
+  </data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve">
+    <value>选择跟随 Windows 系统主题，或固定使用浅色 / 深色模式。</value>
+  </data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="UI.Settings.Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="UI.Settings.Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve">
+    <value>窗口背景材质</value>
+  </data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve">
+    <value>在 Windows 11 Mica、Mica Alt、亚克力与细亚克力四种材质间实时切换，覆盖全部窗口。</value>
+  </data>
+  <data name="UI.Settings.Mica" xml:space="preserve">
+    <value>Mica 云母</value>
+  </data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve">
+    <value>Mica Alt 增强云母</value>
+  </data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve">
+    <value>亚克力 (标准)</value>
+  </data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve">
+    <value>细亚克力 (轻透)</value>
+  </data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve">
+    <value>实时联动 Windows 系统强调色，或自定义任意强调色并即时生成 7 阶色盘（无需重启）。</value>
+  </data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve">
+    <value>跟随系统强调色</value>
+  </data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve">
+    <value>自动与 Windows 个性化强调色保持实时同步。</value>
+  </data>
+  <data name="UI.Settings.Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve">
+    <value>精选 Fluent 预设色板</value>
+  </data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve">
+    <value>点击任意预设色块立即生效。</value>
+  </data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve">
+    <value>自定义 Hex 与 7 阶色盘</value>
+  </data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve">
+    <value>输入 #RRGGBB 或使用下方取色器，自动派生主色及浅/深 3 阶色盘。</value>
+  </data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve">
+    <value>自定义取色器</value>
+  </data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve">
+    <value>精细调整色相、饱和度与明度并实时预览。</value>
+  </data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve">
+    <value>展开取色器</value>
+  </data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve">
+    <value>色盲友好配色模式</value>
+  </data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve">
+    <value>为应用状态指示条与空间分布图使用高区分度语义配色。</value>
+  </data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve">
+    <value>显示语言</value>
+  </data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve">
+    <value>从 22 种社区翻译语言中选择，或跟随 Windows 系统区域语言。</value>
+  </data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve">
+    <value>列表双击操作</value>
+  </data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve">
+    <value>在应用列表中双击某一行时执行的默认操作。</value>
+  </data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve">
+    <value>无操作</value>
+  </data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve">
+    <value>打开属性</value>
+  </data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve">
+    <value>开始卸载</value>
+  </data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve">
+    <value>系统还原点</value>
+  </data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve">
+    <value>在卸载应用前创建 Windows 系统还原点。</value>
+  </data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve">
+    <value>卸载后扫描残留</value>
+  </data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve">
+    <value>卸载完成后自动扫描残留文件与注册表项。</value>
+  </data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve">
+    <value>删除残留前先备份</value>
+  </data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve">
+    <value>删除残留注册表与文件前先创建 NTFS 压缩备份。</value>
+  </data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve">
+    <value>默认残留备份目录</value>
+  </data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve">
+    <value>存放压缩残留备份文件的默认路径。</value>
+  </data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve">
+    <value>每次询问</value>
+  </data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve">
+    <value>智能卸载排序</value>
+  </data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve">
+    <value>自动优化卸载队列顺序，使关联项与静默卸载更顺畅。</value>
+  </data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve">
+    <value>模拟卸载模式（安全演练）</value>
+  </data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve">
+    <value>仅模拟卸载与清理流程，不会真实删除任何程序或文件。</value>
+  </data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve">
+    <value>禁用内置安全保护</value>
+  </data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve">
+    <value>允许卸载受保护的系统关键项（请务必谨慎开启）。</value>
+  </data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve">
+    <value>启动时自动加载默认 .bcul 列表</value>
+  </data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve">
+    <value>若程序目录存在 Default.bcul，启动时自动应用其规则。</value>
+  </data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve">
+    <value>启动时自动检查更新</value>
+  </data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve">
+    <value>当 GitHub 有新版本发布时提醒。</value>
+  </data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve">
+    <value>阻止系统休眠与关机</value>
+  </data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve">
+    <value>卸载队列执行期间保持电脑唤醒状态。</value>
+  </data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve">
+    <value>启用并发卸载</value>
+  </data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve">
+    <value>同时运行多个互不冲突的卸载程序以节省时间。</value>
+  </data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve">
+    <value>最大并发卸载数</value>
+  </data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve">
+    <value>允许同时并行执行的卸载任务数量上限。</value>
+  </data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve">
+    <value>同一时间仅运行一个交互式卸载程序</value>
+  </data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve">
+    <value>带界面向导的卸载程序串行执行，静默任务可并行执行。</value>
+  </data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve">
+    <value>静默卸载失败时询问改为交互重试</value>
+  </data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve">
+    <value>静默卸载失败后自动提示以有界面模式重新运行。</value>
+  </data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve">
+    <value>自动终止卡死的静默卸载程序</value>
+  </data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve">
+    <value>静默卸载超时无响应时自动强杀进程。</value>
+  </data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve">
+    <value>自动操作非静默卸载程序</value>
+  </data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve">
+    <value>使用 UninstallerAutomatizer 自动点击常见卸载向导按钮。</value>
+  </data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve">
+    <value>启用自动点击守护进程模式</value>
+  </data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve">
+    <value>在连续自动卸载期间保持守护进程常驻以提升速度。</value>
+  </data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve">
+    <value>扫描来源与自定义目录</value>
+  </data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve">
+    <value>Windows 注册表卸载项</value>
+  </data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve">
+    <value>标准的 Win32 / MSI 注册表卸载条目。</value>
+  </data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve">
+    <value>Microsoft Store 应用 (AppX/MSIX)</value>
+  </data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve">
+    <value>已安装的 UWP 与应用商店程序包。</value>
+  </data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve">
+    <value>Steam 游戏与工具</value>
+  </data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve">
+    <value>检测本地 Steam 游戏库中的应用。</value>
+  </data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve">
+    <value>Chocolatey 软件包</value>
+  </data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve">
+    <value>检测通过 Chocolatey 安装的程序。</value>
+  </data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve">
+    <value>Scoop 软件包</value>
+  </data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve">
+    <value>检测通过 Scoop 安装的程序。</value>
+  </data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve">
+    <value>Oculus 应用</value>
+  </data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve">
+    <value>检测 Oculus 应用库中的程序。</value>
+  </data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve">
+    <value>Windows 可选功能 (DISM)</value>
+  </data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve">
+    <value>包含 Windows 可选功能（会增加扫描耗时）。</value>
+  </data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve">
+    <value>Windows 更新</value>
+  </data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve">
+    <value>包含已安装的 Windows 更新（会增加扫描耗时）。</value>
+  </data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve">
+    <value>扫描磁盘中的未注册应用</value>
+  </data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve">
+    <value>检测绿色便携版与孤立的程序安装目录。</value>
+  </data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve">
+    <value>自动识别程序目录</value>
+  </data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve">
+    <value>自动发现各本地磁盘中的 Program Files 等安装目录。</value>
+  </data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve">
+    <value>扫描可移动磁盘</value>
+  </data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve">
+    <value>扫描安装目录时包含 U 盘等可移动驱动器。</value>
+  </data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve">
+    <value>自定义程序目录（每行一个路径）</value>
+  </data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve">
+    <value>添加文件夹...</value>
+  </data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve">
+    <value>外部前后置命令</value>
+  </data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve">
+    <value>启用外部命令</value>
+  </data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve">
+    <value>在批量卸载开始前与结束后自动执行自定义命令。</value>
+  </data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve">
+    <value>卸载前执行命令（每行一条）</value>
+  </data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve">
+    <value>卸载后执行命令（每行一条）</value>
+  </data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve">
+    <value>缓存、隐私与高级设置</value>
+  </data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve">
+    <value>缓存应用信息</value>
+  </data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve">
+    <value>缓存已提取的应用元数据以加快下次扫描速度。</value>
+  </data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve">
+    <value>清除缓存</value>
+  </data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve">
+    <value>缓存数字证书校验结果</value>
+  </data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve">
+    <value>将已校验的代码签名缓存到 CertCache.xml。</value>
+  </data>
+  <data name="UI.Settings.SendStats" xml:space="preserve">
+    <value>匿名使用统计（默认关闭）</value>
+  </data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve">
+    <value>默认关闭。开启后将匿名共享版本与功能使用统计。</value>
+  </data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve">
+    <value>开发者调试模式</value>
+  </data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve">
+    <value>在标题栏显示调试徽章并开启开发者调试工具菜单。</value>
+  </data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve">
+    <value>重置所有设置</value>
+  </data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve">
+    <value>将全部偏好、筛选及外观设置恢复为初始默认值。</value>
+  </data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve">
+    <value>恢复默认设置</value>
+  </data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve">
+    <value>启动项管理器 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Startup.Header" xml:space="preserve">
+    <value>启动项管理器</value>
+  </data>
+  <data name="UI.Startup.CatAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve">
+    <value>常规启动项</value>
+  </data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve">
+    <value>计划任务</value>
+  </data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve">
+    <value>浏览器扩展</value>
+  </data>
+  <data name="UI.Startup.CatServices" xml:space="preserve">
+    <value>系统服务</value>
+  </data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve">
+    <value>搜索启动项名称、命令或路径...</value>
+  </data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve">
+    <value>切换所有用户</value>
+  </data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve">
+    <value>移至注册表</value>
+  </data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve">
+    <value>打开文件位置</value>
+  </data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve">
+    <value>打开启动项位置</value>
+  </data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve">
+    <value>创建备份...</value>
+  </data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve">
+    <value>复制信息</value>
+  </data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve">
+    <value>导出选中项...</value>
+  </data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve">
+    <value>清理残留项 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Junk.Header" xml:space="preserve">
+    <value>卸载残留清理</value>
+  </data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve">
+    <value>按置信度勾选</value>
+  </data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve">
+    <value>仅勾选极高置信度</value>
+  </data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve">
+    <value>高置信度及以上（推荐）</value>
+  </data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve">
+    <value>可疑及以上</value>
+  </data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve">
+    <value>全部（含低置信度）</value>
+  </data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve">
+    <value>全部取消勾选</value>
+  </data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve">
+    <value>隐藏低置信度项</value>
+  </data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve">
+    <value>置信度得分详情</value>
+  </data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve">
+    <value>打开位置</value>
+  </data>
+  <data name="UI.Junk.ExportList" xml:space="preserve">
+    <value>导出清单...</value>
+  </data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve">
+    <value>删除选中残留</value>
+  </data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve">
+    <value>卸载向导 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Wizard.Header" xml:space="preserve">
+    <value>卸载任务准备向导</value>
+  </data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve">
+    <value>关联应用</value>
+  </data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve">
+    <value>确认卸载队列</value>
+  </data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve">
+    <value>正在运行的占用进程</value>
+  </data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve">
+    <value>卸载与并发设置</value>
+  </data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve">
+    <value>最终确认</value>
+  </data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve">
+    <value>发现关联应用</value>
+  </data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve">
+    <value> — 关联于：</value>
+  </data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve">
+    <value>请确认以下卸载队列，应用已按智能启发式规则排好执行顺序。</value>
+  </data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve">
+    <value>检测到占用文件的运行中进程</value>
+  </data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve">
+    <value>刷新进程列表</value>
+  </data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve">
+    <value>开始卸载</value>
+  </data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve">
+    <value>正在卸载应用 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Progress.Header" xml:space="preserve">
+    <value>正在卸载应用</value>
+  </data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve">
+    <value>强制有界面运行</value>
+  </data>
+  <data name="UI.Progress.Terminate" xml:space="preserve">
+    <value>终止进程</value>
+  </data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve">
+    <value>手动卸载</value>
+  </data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve">
+    <value>打开目录</value>
+  </data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve">
+    <value>并发设置</value>
+  </data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve">
+    <value>现在可以离开电脑</value>
+  </data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve">
+    <value>即将使电脑进入休眠</value>
+  </data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve">
+    <value>取消休眠</value>
+  </data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve">
+    <value>阻止休眠 / 关机</value>
+  </data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve">
+    <value>全部完成后自动休眠（30 秒倒计时）</value>
+  </data>
+  <data name="UI.Progress.Starting" xml:space="preserve">
+    <value>正在启动...</value>
+  </data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve">
+    <value>应用属性 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve">
+    <value>概览</value>
+  </data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve">
+    <value>文件信息</value>
+  </data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve">
+    <value>注册表</value>
+  </data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve">
+    <value>数字证书</value>
+  </data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve">
+    <value>复制当前页</value>
+  </data>
+  <data name="UI.Properties.ExportText" xml:space="preserve">
+    <value>导出为文本...</value>
+  </data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve">
+    <value>欢迎使用 Fluent Uninstaller</value>
+  </data>
+  <data name="UI.FirstStart.Header" xml:space="preserve">
+    <value>首次启动设置向导</value>
+  </data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve">
+    <value>Fluent Uninstaller 可帮助您高效批量卸载应用、深度清理孤立残留、管理开机启动项并自动完成卸载操作。</value>
+  </data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve">
+    <value>选择界面显示语言（支持 22 种语言）</value>
+  </data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve">
+    <value>隐私优先</value>
+  </data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve">
+    <value>准备就绪！</value>
+  </data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve">
+    <value>关闭向导后打开设置窗口</value>
+  </data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve">
+    <value>按窗口或文件定位 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Target.Header" xml:space="preserve">
+    <value>按窗口或文件查找应用</value>
+  </data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve">
+    <value>选取正在运行的窗口</value>
+  </data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve">
+    <value>点击准星按钮后，将鼠标指向并点击任意目标应用窗口（按 Esc 取消）。</value>
+  </data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve">
+    <value>选择或拖放文件 / 文件夹</value>
+  </data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve">
+    <value>将可执行文件、快捷方式或安装目录直接拖放到此窗口，或点击下方按钮浏览选择。</value>
+  </data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve">
+    <value>浏览文件...</value>
+  </data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve">
+    <value>浏览文件夹...</value>
+  </data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve">
+    <value>已选目标路径</value>
+  </data>
+  <data name="UI.Target.FindMatching" xml:space="preserve">
+    <value>查找匹配应用</value>
+  </data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve">
+    <value>通用目录卸载器 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Universal.Header" xml:space="preserve">
+    <value>通用目录卸载器</value>
+  </data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve">
+    <value>勾选要删除的文件和文件夹</value>
+  </data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve">
+    <value>删除选中项</value>
+  </data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve">
+    <value>卸载自动化助手 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Automatizer.Header" xml:space="preserve">
+    <value>卸载自动化助手</value>
+  </data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve">
+    <value>正在连接自动化引擎...</value>
+  </data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve">
+    <value>正在自动操作非静默卸载向导窗口。</value>
+  </data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve">
+    <value>隐藏卸载窗口</value>
+  </data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve">
+    <value>显示卸载窗口</value>
+  </data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve">
+    <value>开发者调试工具 — Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Debug.Header" xml:space="preserve">
+    <value>开发者调试工具</value>
+  </data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve">
+    <value>运行时诊断</value>
+  </data>
+  <data name="UI.Debug.Probes" xml:space="preserve">
+    <value>弹窗与异常探针</value>
+  </data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve">
+    <value>测试崩溃报告窗</value>
+  </data>
+  <data name="UI.Debug.TestError" xml:space="preserve">
+    <value>测试错误弹窗</value>
+  </data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve">
+    <value>强制垃圾回收</value>
+  </data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve">
+    <value>打开程序目录</value>
+  </data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve">
+    <value>关于 Fluent Uninstaller</value>
+  </data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve">
+    <value>快速批量卸载多余应用，提供极简交互、深度残留清理、启动项管理与全流程自动化卸载能力。</value>
+  </data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve">
+    <value>许可证与致谢</value>
+  </data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve">
+    <value>项目主页</value>
+  </data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve">
+    <value>GitHub 仓库</value>
+  </data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve">
+    <value>查看许可证</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve">
+    <value>高级自定义复制</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve">
+    <value>模板格式（可在下方插入字段占位符）</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve">
+    <value>解析转义字符 (\t, \n)</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve">
+    <value>可用字段占位符</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve">
+    <value>选择要插入的字段...</value>
+  </data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve">
+    <value>实时预览</value>
+  </data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve">
+    <value>发生未预期的错误</value>
+  </data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve">
+    <value>复制诊断报告</value>
+  </data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve">
+    <value>前往 GitHub 反馈</value>
+  </data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve">
+    <value>程序遇到了未处理的异常</value>
+  </data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve">
+    <value>编辑自定义备注</value>
+  </data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve">
+    <value>清除备注</value>
+  </data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve">
+    <value>输入选中应用的自定义备注...</value>
+  </data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve">
+    <value>提交反馈</value>
+  </data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve">
+    <value>打开反馈页面</value>
+  </data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve">
+    <value>GitHub Issues</value>
+  </data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve">
+    <value>喜欢 Fluent Uninstaller 吗？</value>
+  </data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve">
+    <value>反馈页面将在系统默认浏览器中打开。您可以在 GitHub 上报告 Bug、提出功能建议或反馈特殊卸载案例。</value>
+  </data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve">
+    <value>不再提醒我提交反馈</value>
+  </data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve">
+    <value>Fluent Uninstaller 新特性</value>
+  </data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve">
+    <value>查看发行说明</value>
+  </data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve">
+    <value>全新 Windows 11 Fluent Design (WinUI 3) 界面</value>
+  </data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve">
+    <value>检测到正在运行的进程</value>
+  </data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve">
+    <value>全部温和关闭</value>
+  </data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve">
+    <value>请先关闭占用文件的运行中程序后再继续</value>
+  </data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve">
+    <value>全部强制结束</value>
+  </data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve">
+    <value>完全匹配</value>
+  </data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve">
+    <value>任意（智能匹配）</value>
+  </data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve">
+    <value>开头为</value>
+  </data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve">
+    <value>结尾为</value>
+  </data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve">
+    <value>正则表达式</value>
+  </data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve">
+    <value>标准 Fluent 语义配色方案</value>
+  </data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve">
+    <value>色盲友好高对比语义配色方案</value>
+  </data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve">
+    <value>第 {0} / {1} 步</value>
+  </data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve">
+    <value>可选择一并卸载与当前选中项关联的其他应用。</value>
+  </data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve">
+    <value>确认待卸载应用清单，并核对智能排序后的执行顺序。</value>
+  </data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve">
+    <value>卸载前请先关闭正在占用相关文件的运行中程序。</value>
+  </data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve">
+    <value>按需调整并发卸载、静默重试、自动化及模拟演练参数。</value>
+  </data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve">
+    <value>开始卸载前请最后确认以下摘要信息。</value>
+  </data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve">
+    <value>正在检测占用的运行中进程...</value>
+  </data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve">
+    <value>待卸载应用</value>
+  </data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve">
+    <value>预计释放总空间</value>
+  </data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve">
+    <value>静默模式</value>
+  </data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve">
+    <value>并发卸载</value>
+  </data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve">
+    <value>仍有文件被占用</value>
+  </data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve">
+    <value>系统还原点</value>
+  </data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve">
+    <value>模拟演练模式</value>
+  </data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve">
+    <value>已开启模拟卸载模式</value>
+  </data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve">
+    <value>当前为安全模拟演练，不会真实卸载或删除任何程序与文件。</value>
+  </data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve">
+    <value>并发与电源管理</value>
+  </data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve">
+    <value>同时并发运行多个卸载程序</value>
+  </data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve">
+    <value>最大并发卸载数量</value>
+  </data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve">
+    <value>同一时间仅允许一个交互式卸载程序</value>
+  </data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve">
+    <value>卸载期间阻止电脑休眠或关机</value>
+  </data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve">
+    <value>静默模式与自动化</value>
+  </data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve">
+    <value>静默卸载失败时询问改为有界面重试</value>
+  </data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve">
+    <value>自动操作非静默卸载程序 (UIA3)</value>
+  </data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve">
+    <value>模拟卸载（安全演练，不真实删除）</value>
+  </data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve">
+    <value>当前显示 {0} 个启动项</value>
+  </data>
+  <data name="UI.Startup.Loading" xml:space="preserve">
+    <value>正在扫描启动项...</value>
+  </data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve">
+    <value>删除启动项</value>
+  </data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve">
+    <value>确定要永久删除所选的启动项吗？</value>
+  </data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve">
+    <value>此操作无法撤销，建议先尝试禁用或创建备份。</value>
+  </data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve">
+    <value>拒绝访问</value>
+  </data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve">
+    <value>已选 {0} 项 / 共 {1} 项可见</value>
+  </data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve">
+    <value>备份目录拒绝访问</value>
+  </data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve">
+    <value>没有该目录的写入权限，请选择其他路径。如果开启了受控文件夹访问，请将其关闭或将 FU 加入白名单。</value>
+  </data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve">
+    <value>正在执行批量卸载任务。</value>
+  </data>
+  <data name="UI.Properties.Empty" xml:space="preserve">
+    <value>暂无可用属性。</value>
+  </data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve">
+    <value>缓存已清除</value>
+  </data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve">
+    <value>应用信息缓存已清除。</value>
+  </data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve">
+    <value>数字证书缓存已清除。</value>
+  </data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve">
+    <value>重置设置</value>
+  </data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve">
+    <value>确定要将 Fluent Uninstaller 的全部设置恢复为默认值吗？</value>
+  </data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve">
+    <value>第 {0} / {1} 页</value>
+  </data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve">
+    <value>欢迎使用 Fluent Uninstaller</value>
+  </data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve">
+    <value>请选择您偏好的界面显示语言以开始配置。</value>
+  </data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve">
+    <value>应用列表视图习惯</value>
+  </data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve">
+    <value>自定义已安装应用的显示方式与多选交互。</value>
+  </data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve">
+    <value>安全与受保护项</value>
+  </data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve">
+    <value>控制是否显示系统组件、受保护项与 Microsoft 应用。</value>
+  </data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve">
+    <value>检测与数字证书校验</value>
+  </data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve">
+    <value>配置后台数字证书校验、无效项/孤立应用检测与 Store 应用扫描。</value>
+  </data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve">
+    <value>隐私与在线功能</value>
+  </data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve">
+    <value>所有网络功能均为可选，默认全部关闭。</value>
+  </data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve">
+    <value>配置完成</value>
+  </data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve">
+    <value>您可以随时在“设置”中调整任意偏好。</value>
+  </data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve">
+    <value>在应用列表左侧显示多选复选框</value>
+  </data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve">
+    <value>按当前排序列对应用进行分组显示</value>
+  </data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve">
+    <value>在底部显示交互式磁盘占用空间分布图 (TreeMap)</value>
+  </data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve">
+    <value>使用语义颜色高亮显示应用状态</value>
+  </data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve">
+    <value>在列表中显示受保护的应用</value>
+  </data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve">
+    <value>显示隐藏的 Windows 系统组件</value>
+  </data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve">
+    <value>隐藏由 Microsoft 发布的应用</value>
+  </data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve">
+    <value>在后台自动校验数字证书签名</value>
+  </data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve">
+    <value>检测损坏或无效的卸载程序条目</value>
+  </data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve">
+    <value>检测未注册 / 孤立的绿色应用目录</value>
+  </data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve">
+    <value>包含 Microsoft Store (AppX/MSIX) 应用</value>
+  </data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve">
+    <value>以下所有联网功能均为可选，除非您主动开启，否则默认完全关闭。</value>
+  </data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve">
+    <value>启动时自动检查 FU 新版本</value>
+  </data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve">
+    <value>发送匿名使用统计数据</value>
+  </data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve">
+    <value>您可以随时在“设置”中自定义主题、强调色、Mica/亚克力材质与扫描来源。</value>
+  </data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve">
+    <value>更多设置</value>
+  </data>
+  <data name="UI.FirstStart.Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve">
+    <value>未检测到其他关联应用，可直接进入下一步。</value>
+  </data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve">
+    <value>未检测到占用进程，可安全卸载。</value>
+  </data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve">
+    <value>选择全部内容</value>
+  </data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve">
+    <value>取消全选</value>
+  </data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve">
+    <value>带标题复制</value>
+  </data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve">
+    <value>清除排序</value>
+  </data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve">
+    <value>清除过滤</value>
+  </data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve">
+    <value>取消所有分组</value>
+  </data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve">
+    <value>导出为 CSV</value>
+  </data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve">
+    <value>将所选内容导出为 CSV</value>
+  </data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>错误</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>已选择受保护的应用</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>您选择了 {0} 个受保护的应用。卸载受保护的系统项可能导致系统不稳定。</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>排除受保护项</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>保留受保护项</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>显示低置信度残留项？</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>低置信度项误判概率较高，可能属于其他已安装程序。删除前请仔细逐项核对。</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>显示低置信度项</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>保持隐藏</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>重试失败的静默卸载？</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>有 {0} 个静默卸载程序失败或未正常完成。是否以交互模式重试？</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>交互模式重试</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>扫描卸载残留？</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>卸载已完成。是否扫描残留文件、文件夹和注册表项？</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>扫描残留</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>删除注册表项？</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>此操作仅删除 {0} 个应用的卸载注册表项，不会运行卸载程序。是否继续？</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>删除注册表项</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>删除前备份残留项？</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>是否在删除前为选中的残留项创建压缩备份？</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>备份并删除</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>直接删除</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>部分残留项备份失败</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>有 {0} 个残留项未能备份。是否仍然继续删除？</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>继续删除</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>创建系统还原点？</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>是否在卸载 {0} 个应用之前创建 Windows 系统还原点？</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>创建还原点</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>创建系统还原点失败</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>无法创建系统还原点。是否仍然继续卸载？</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>仍然继续</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>中止卸载队列？</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>确定要停止当前正在运行的卸载队列吗？正在执行中的卸载程序可能仍需等待完成。</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>中止队列</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>继续运行</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>卸载 Fluent Uninstaller？</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>确定要卸载 Fluent Uninstaller 自身吗？</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>卸载 FU</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0}（共 {1} 项）</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>全部打开</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>打开文件夹</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>确定要打开 {0} 个文件夹吗？</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>打开位置</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>确定要打开 {0} 个位置吗？</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>打开网页</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>确定要在浏览器中打开 {0} 个网页吗？</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>发现新版本</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>发现 Fluent Uninstaller 新版本 (v{0})。是否打开下载页面？</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>打开下载页</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>稍后</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>现在可以离开电脑</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>队列中剩余的所有卸载程序均在静默或自动运行。您可以安全离开电脑，等待其自动完成。</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>残留项置信度得分详情</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>综合置信度得分：{0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>原始置信度分数：{0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>加分项（支持清理）：</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>减分项（风险提示）：</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>（无）</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>重置设置</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>确定要将所有设置恢复为默认值吗？</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>未保存的更改</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>返回基础筛选前，是否保存对当前卸载列表的更改？</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>注册表编辑器</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>无法在注册表编辑器中打开该键。</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>隐藏低置信度项 ({0})</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>原因</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>跳过 / 取消</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>残留项清理结果</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>已成功删除 {0} 个残留项。</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>有 {0} 个被系统占用的残留项无法立即删除，已安排在下次重启 Windows 时自动删除。</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>有 {0} 个残留项无法删除：</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>应用程序属性</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>应用程序：</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>已选择 {0} 项</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>（默认）</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>（未命名）</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>是否为微调脚本</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>包含全部</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>由 Microsoft 发布</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>商店应用</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Windows 功能</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>孤立应用</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>受保护应用</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>系统组件</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>系统更新</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>系统微调</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>包含规则</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>排除规则</value></data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>未保存列表</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>您可以复制下方的诊断报告，或前往 GitHub 提交反馈以帮助修复此问题。</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>已复制！</value></data>
+</root>

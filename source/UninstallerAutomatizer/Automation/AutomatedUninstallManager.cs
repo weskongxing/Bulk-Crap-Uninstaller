@@ -6,12 +6,13 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Drawing;
 using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Resources;
+using System.Runtime.InteropServices;
 using System.Threading;
-using System.Windows.Forms;
 using FlaUI.Adapter.White;
 using FlaUI.Core.AutomationElements;
 using FlaUI.Core.Definitions;
@@ -212,9 +213,23 @@ namespace UninstallerAutomatizer
             }
         }
 
+        [DllImport("user32.dll")]
+        private static extern int GetSystemMetrics(int nIndex);
+
+        private static Rectangle GetPrimaryScreenBounds()
+        {
+            const int smCxScreen = 0;
+            const int smCyScreen = 1;
+            var width = GetSystemMetrics(smCxScreen);
+            var height = GetSystemMetrics(smCyScreen);
+            if (width <= 0) width = 1920;
+            if (height <= 0) height = 1080;
+            return new Rectangle(0, 0, width, height);
+        }
+
         private static void SetWindowVisibility(IEnumerable<Window> windows, bool hide)
         {
-            var primaryScreenBounds = Screen.PrimaryScreen.Bounds;
+            var primaryScreenBounds = GetPrimaryScreenBounds();
             foreach (var window in windows)
             {
                 try

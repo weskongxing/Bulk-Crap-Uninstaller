@@ -13,7 +13,6 @@ using System.Runtime.InteropServices;
 using System.Security.Principal;
 using System.Text;
 using System.Text.RegularExpressions;
-using System.Windows.Forms;
 using Klocman.Extensions;
 using Klocman.Native;
 using Microsoft.Win32;
@@ -501,14 +500,15 @@ namespace Klocman.Tools
         /// <summary>
         /// Flash a window to indicate a need of attention
         /// </summary>
-        public static bool FlashWindowEx(Form form)
+        public static bool FlashWindowEx(IntPtr hWnd)
         {
-            var hWnd = form.Handle;
+            if (hWnd == IntPtr.Zero) return false;
+
             var fInfo = new NativeMethods.FLASHWINFO();
 
             fInfo.cbSize = Convert.ToUInt32(Marshal.SizeOf(fInfo));
             fInfo.hwnd = hWnd;
-            if (!form.Focused)
+            if (NativeMethods.GetForegroundWindow() != hWnd)
             {
                 fInfo.dwFlags = NativeMethods.FLASHW_ALL | NativeMethods.FLASHW_TIMERNOFG;
                 fInfo.uCount = uint.MaxValue;
@@ -526,6 +526,9 @@ namespace Klocman.Tools
 
         private static class NativeMethods
         {
+            [DllImport("user32.dll")]
+            internal static extern IntPtr GetForegroundWindow();
+
             [DllImport("user32.dll")]
             [return: MarshalAs(UnmanagedType.Bool)]
             internal static extern bool FlashWindowEx(ref FLASHWINFO pwfi);

@@ -1,0 +1,104 @@
+<Project>
+	<!-- Automatically relocate .NET satellite assemblies (<OutDir>\<culture>\*.resources.dll) into <OutDir>\Languages\<culture>\ -->
+	<UsingTask TaskName="RelocateSatelliteAssembliesTask"
+	           TaskFactory="RoslynCodeTaskFactory"
+	           AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+		<ParameterGroup>
+			<TargetDirectory ParameterType="System.String" Required="true" />
+		</ParameterGroup>
+		<Task>
+			<Using Namespace="System" />
+			<Using Namespace="System.IO" />
+			<Using Namespace="System.Linq" />
+			<Code Type="Fragment" Language="cs"><![CDATA[
+				if (string.IsNullOrWhiteSpace(TargetDirectory) || !Directory.Exists(TargetDirectory))
+					return true;
+
+				var root = Path.GetFullPath(TargetDirectory).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+				var languagesRoot = Path.Combine(root, "Languages");
+
+				foreach (var subDir in Directory.GetDirectories(root))
+				{
+					var folderName = Path.GetFileName(subDir);
+					if (string.Equals(folderName, "Languages", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "runtimes", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "Assets", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "Resources", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "Controls", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "Styles", StringComparison.OrdinalIgnoreCase) ||
+						string.Equals(folderName, "Views", StringComparison.OrdinalIgnoreCase))
+					{
+						continue;
+					}
+
+					var resourceDlls = Directory.GetFiles(subDir, "*.resources.dll", SearchOption.TopDirectoryOnly);
+					if (resourceDlls.Length == 0)
+						continue;
+
+					var destDir = Path.Combine(languagesRoot, folderName);
+					Directory.CreateDirectory(destDir);
+
+					foreach (var srcFile in resourceDlls)
+					{
+						var destFile = Path.Combine(destDir, Path.GetFileName(srcFile));
+						try
+						{
+							File.Copy(srcFile, destFile, overwrite: true);
+							File.Delete(srcFile);
+						}
+						catch (IOException)
+						{
+							// Another parallel build project may have concurrently moved the same shared satellite DLL.
+						}
+						catch (UnauthorizedAccessException)
+						{
+						}
+					}
+
+					// Only remove the original culture directory if it is now completely empty
+					// (preserves any native .mui/.pri files if present in self-contained publish).
+					try
+					{
+						if (Directory.Exists(subDir) && !Directory.EnumerateFileSystemEntries(subDir).Any())
+							Directory.Delete(subDir, recursive: false);
+					}
+					catch (IOException)
+					{
+					}
+					catch (UnauthorizedAccessException)
+					{
+					}
+				}
+			]]></Code>
+		</Task>
+	</UsingTask>
+
+	<Target Name="RelocateSatelliteAssembliesAfterBuild"
+	        AfterTargets="Build"
+	        Condition="'$(MSBuildProjectName)' != 'BulkCrapUninstallerTests' and '$(TargetDir)' != '' and Exists('$(TargetDir)')">
+		<RelocateSatelliteAssembliesTask TargetDirectory="$(TargetDir)" />
+	</Target>
+
+	<Target Name="RelocateSatelliteAssembliesAfterPublish"
+	        AfterTargets="Publish"
+	        Condition="'$(MSBuildProjectName)' != 'BulkCrapUninstallerTests' and '$(PublishDir)' != '' and Exists('$(PublishDir)')">
+		<RelocateSatelliteAssembliesTask TargetDirectory="$(PublishDir)" />
+	</Target>
+
+	<!-- Ensure test project output receives relocated satellite assemblies under $(TargetDir)Languages\ -->
+	<Target Name="CopyRelocatedLanguagesForTestProject"
+	        AfterTargets="Build"
+	        Condition="'$(MSBuildProjectName)' == 'BulkCrapUninstallerTests' and '$(TargetDir)' != '' and Exists('$(TargetDir)')">
+		<RelocateSatelliteAssembliesTask TargetDirectory="$(TargetDir)" />
+		<PropertyGroup>
+			<_SharedLanguagesDir>$(MSBuildThisFileDirectory)..\bin\$(Configuration)\$(Platform)\Languages\</_SharedLanguagesDir>
+		</PropertyGroup>
+		<ItemGroup Condition="Exists('$(_SharedLanguagesDir)')">
+			<_SharedLanguageDlls Include="$(_SharedLanguagesDir)**\*.resources.dll" />
+		</ItemGroup>
+		<Copy SourceFiles="@(_SharedLanguageDlls)"
+		      DestinationFiles="@(_SharedLanguageDlls->'$(TargetDir)Languages\%(RecursiveDir)%(Filename)%(Extension)')"
+		      SkipUnchangedFiles="true"
+		      Condition="'@(_SharedLanguageDlls)' != ''" />
+	</Target>
+</Project>

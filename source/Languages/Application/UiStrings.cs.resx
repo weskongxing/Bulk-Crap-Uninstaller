@@ -1,0 +1,2124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>O Programu Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Zavřit</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Verze programu</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Použité položky</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Vývojář info</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Překlad</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Architektura:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Tvůrce</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Autorská práva</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Je nainstalován:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Verze: </value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>Je 64bit: </value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsPoskytovatel CodeChimp</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Windows Ikony</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Oficiální webové stránky</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug od Teoman Soygul</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Task Scheduler Managed Wrapper</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Pomoc</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Vybrat</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Vzor</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Výsledek</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Kopírování informací do schránky</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Kopírovat vše</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Otevřít seznam Odinstalací ...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Uložení seznamu odinstalaci ...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Přidat vybrané aplikace jako filtry</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Odstranit výchozí</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Otevřené...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Uložit cíl jako ...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Uložit jako výchozí</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Základní filtrování</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Zahájit novou odinstalační úlohu</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>ZAHÁJENÍ ODINSTALACE</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Potvrďte že všechno níže chcete bezpečně odinstalovat</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Soubory jsou stále používány spuštěnými procesy.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Vytvořit nový bod obnovení</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Tichá odinstalace</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Souběžná odinstalace je povolena.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Ostatní / Různé</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Před odinstalací může být nutné některé aplikace zavřít</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Před odinstalováním vytvořte bod obnovení</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>Můžete vytvořit bod obnovení systému, zálohu registru, některá nastavení a soubory. Doporučujeme vytvořit bod obnovení před odebráním ovladačů a důležitých systémových aplikací.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Změnit nastavení odinstalace</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Před zahájením odinstalace se přesvědčte, zda jsou správné následující informace. Tohle je poslední šance!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Aplikace k odinstalování</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Upozornění: obnovení systému musí být povoleno, aby to fungovalo!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Celková odhadovaná velikost</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Související aplikace, které budete chtít odinstalovat</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Související</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Potvrdit</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Závěr</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Vymazání mezipamětí</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Výsledky prohledávání certifikátů aplikací v mezipaměti</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Ve vyrovnávací paměti byly shromážděny chybějící informace</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Mezipamět</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Ukládání do mezipaměti může výrazně zkrátit dobu vyhledávání, ale jen pokud je aplikace upraveny, FU nemusí zaznamenat změny. (např. velikost)
+Poznámka: Chcete-li aby se projevilo tato nastavení může být požadován restart  FU.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Poslat zpětnou vazbu</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Problémy na GitHub</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Poslat zpětnou vazbu</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Poslat zpětnou vazbu</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>Předložení návrhu na GitHub (Potřebujete účet)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Přeložit FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Podělte se na Twitteru</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Nikdy nezobrazovat toto okno znovu</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Pokud byste měli nějaké problémy s FU, nebo chcete-li navrhnout novou funkci, viz tento odkaz:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Jakékoli problémy nebo chybějící funkce?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Chcete pomoci?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Děkujeme vám za použití Fluent Uninstaller!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Pokud je tento bezplatný open-source nástroj pro Vás užitečný, prosím zvažte svoji pomoc! Řekněte svým přátelům, sdílet na sociálních sítích, poskytněte zpětnou vazbu - vše se počítá!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Odeslat zpětnou vazbu</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Načítání prosím počkejte ...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Odkaz nebo soubor aplikace...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Adresář instalace</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Vyberte všechny soubory, které patří k aplikaci</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Otočení výsledků</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Vlastnost cíle</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Srovnávací metoda</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Filtr textu</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Vítejte v Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Ukončit průvodce</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Ukončete průvodce</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Zobrazit nápovědu</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Použít</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Další nastavení</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Zvýraznit certifikované odinstalátory</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Vyberte pomocí zaškrtávacích políček</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Zakázat ochranu odinstalátorů označených jako "chráněné"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Zobrazit odinstalátory ve skupinách</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Zvýraznit neplatné odinstalátory</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Zobrazit odinstalátory označené jako "chráněné"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Zobrazit odinstalátory označené jako "součástí systému"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Zobrazit neregistrované aplikace v seznamu</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Automaticky posílat anonymní statistiku používání programu</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Automaticky hledat aktualizace při startu aplikace</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap
+uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Můžete vynutit Fluent Uninstaller použít konkrétní lokalizaci, pokud výchozí jazyk je nesprávný. Po restartu bude aplikován nový jazyk.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Pokud jste ochotni pomoci s překladem Fluent Uninstaller do Vašeho jazyka, klikněte na odkaz níže, aby jste mě kontaktovali. Veškerou pomoc velmi ocenim!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Výběr jazyka</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Otevřete kontaktní formulář</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Vítejte v Fluent Uninstaller!</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Tento průvodce umožní rychlou prohlídku a pomůže s konfiguraci aplikace.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Ověřené odinstalátory jsou označeny zeleně, neověřené jsou v modré barvě.
+Upozornění: Ověření může trvat delší dobu.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Odinstalátory mohou být podepsána certifikáty vydanými příslušnými orgány. Pokud certifikát projde validace, softwarový balík nebyl změněn a je seriózní.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Certifikované odinstalátory</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Všechny odinstalátory nalezené ve vašem systému jsou v hlavním zobrazení seznamu. Zde jsou některé způsoby, jak procházet tyto údaje:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Pomocí filtrů a hledání klíčových slov (ve všech sloupcích)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Řadit odinstalátory podle libovolného sloupce. Volně uspořádání sloupců.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Seskupení podobných odinstalátorů</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Odinstalátor zobrazení seznamu</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Zatímco Fluent Uninstaller může být použit jako základní odinstalátor, většina z jeho funkcí jsou zaměřeny pro zkušené uživatele. Postupujte opatrně!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Chráněné položky jsou označeny "NoRemove" značka, což znamená, že vydavatel nechce jejich odstranění. Tato značka je často používána u velkých softwarových balíčků, aby vám zabránila odinstalování jejich jednotlivých částí.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>To vám umožní odinstalovat chráněné položky.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Chráněné odinstalátory</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Aplikace označené jako "součásti systému", jsou skryty pro většinu základních manažerů pro odinstalování. Tato značka Neznamená, že aplikace je součástí operačního systému.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Systémové součásti</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Zkušení uživatelé</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller se může připojit k internetu z následujících důvodů:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Chcete-li hledat aktualizací programu.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Chcete-li nahrát chybové hlášení.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Chcete-li poslat anonymní statistiku používání.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Pokaždé, když dojde k chybě, budete dotázáni, zda ji chcete odeslat. Můžete zkontrolovat, jaké údaje jsou odesílány ve zprávách o chybách a používání programu, kontrolou XML soubory v adresáři Fluent Uninstaller .Odeslaná data nejsou poskytována třetími stranám.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Přístup k síti</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Můžete vyhledávat aktualizace ručně  na liště nabídky.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Odesláním této statistiky pomůže zlepšit Fluent Uninstaller.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Otevřete kontaktní formulář</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Otevřete domovskou stránku</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Nyní můžete začít používat Fluent Uninstaller. Máte-li jakékoli dotazy nebo chcete-li navrhnout novou funkci navštivte odkaz níže.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Můžete si přečíst podrobné protokoly změn a podívejte se na více mého softwaru na domovské stránce.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Instalační program byl dokončen</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Časem možná zjistíte, že některé aplikace se odmítnou odinstalovat, nebo si jen tak zmizí  z většiny manažerů pro odinstalování.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Neregistrované aplikace jsou označeny červeně.
+Pokud původní odinstalátor není nalezen, budete muset použít volbu "Odinstalovat ručně", k jejich odstranění.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Někdy celé aplikace mohou být ponechána na disku, i poté, co byl odinstalovány. To se také může stát, když se pouze program na odinstalaci odstraní.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Neregistrované aplikace</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Poškozený odinstalátor</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>V některých případech odinstalátor může být poškozen, a není nemožná odinstalace. Fluent Uninstaller umožňuje odebrat tyto položky snadno pomocí volby "Odinstalovat ručně".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Poškozený nebo chybějící odinstalátor</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Neplatné odinstalátory jsou označeny šedě.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Odstranit zbylé soubory</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Smazat vybrané</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Export...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Skrýt neduvěryhodné položky</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Zkopírovat do schránky</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Detaily</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Export seznamu pozůstatků</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seznam souborů, které zůstaly po odinstalování</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Detekce těchto zbytků je složitý proces, který může udělat chybu. Z tohoto důvodu jsou všechny položky uvedeny mírou spolehlivosti a konečné rozhodnutí je ponecháno na uživateli. Položky s dobrou a velmi dobrou důvěry jsou obvykle bezpečné odstraněny, ale stále by se měli zkontrolovat.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Hodnocení důvěry</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Následující položky po sobě zanechal jejich odinstalátor. Některé odinstalátory můžou selhat odstraní části aplikace, což má za následek obsazení kapacity disku. Jak již bylo řečeno, většina z těchto položek které by mohly být nastavením aplikace, zabírají málo místa a jsou neškodné.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>cesta k položce</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Důveryhodné</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Název odinstalátoru</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Otevřít</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Neplatný odinstalátor</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Barevná legenda</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Neregistrované aplikace</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Aplikace Windows Store</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Neověřené certifikáty</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Ověřený certifikát</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Funkce systém Windows</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;O Programu</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Upřesnit...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Pokročilé operace</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativaTo</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Základní operace</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Pokročilé filtrování</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kontrola aktualizací</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vyčistit "Program Files" složky ...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kompletní informace</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Zkopírovat do schránky ...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Vytvořit zálohu registru</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Vytvořit &amp;zálohu...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Vytvořit nový bod obnovení</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřít &amp;ladicí okno</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Smazat položku registru</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odstranění klíče registru</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zakázat autostart</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit &amp;nastavení postranního panelu</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ukázat stavový řá&amp;dek</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ukázat &amp;Panel nástrojů</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Vyloučit</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ko&amp;nec</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Export vybraných vlastností odinstalátoru</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Exportovat výběr ...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Soubor</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kompletní informace</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Celá cesta registru</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Kód produktu / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Vyhledávání</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Pomoc</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Patřící</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Umístění instalace</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Otevřít seznam odinstalátorů</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vyhledávání na řádku</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odinstalace &amp;ručně</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Odinstalovat &amp;ručně</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Instalovat nebo konfigurovat (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Tichý odinstalace (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Odinstalovat (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>Odinstalovat za použití &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Adresa informací </value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Jméno</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Kód produktu</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Datum instalace</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Umístění instalace</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Zdroj instalace</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Chráněné</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Vydavatel</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Příkaz tiché odinstalace</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Klíč registru</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Spuštění</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Systémové součástí</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Příkaz pro odinstalaci</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Typ odinstalátoru</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vyhledávání na řádku</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřít &amp;Pomoc</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>Otevřít v &amp;průzkumníku ...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Otevřít klíč v REGEDITU</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřít "&amp;Programy a funkce"</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřít Manažera po spuštění </value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřete "Obnovení systému"</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>Otevřít &amp;Webové stránky</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Název programu</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Vlastnosti</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit &amp;vlastnosti</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odinstalovat &amp;potichu</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odinstalovat &amp;potichu</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Obnovit odinstalátory</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Přejmenovat ...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Přejmenovat...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Původní nastavení</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Spustit...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hledání ...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Nastavení</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ukázat barvy legendy</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit strom&amp;mapu</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Umístění zdroje</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Spustit průvodce nastavením</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odeslat zpětnou vazbu ...</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Odinstalovat z windows adresáře nebo souboru...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Obnova odinstalace</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Odinstalovat potichu</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Seznam otevřených odinstalaci ...</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Pomoc</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Upravit
+</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Vlastnosti</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Vybrat vše</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Obrátit výběr</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Zrušit výběr všech</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Odinstalovat z windows adresáře nebo souboru...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Odinstalace</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>Otevřít v &amp;průzkumníku ...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Název programu</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Kód produktu / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Celá cesta registru</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Řetězec odinstalace</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>Otevřít &amp;Webovou stránku</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativaTo</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Instalovat nebo konfigurovat (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;Odinstalovat (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Tichý odinstalace (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Umístění instalace</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;Umístění odinstalátoru</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;Umístění zdroje</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Zkopírovat do schránky ...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Upřesnit...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Nástroje</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Odinstalovat Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Odinstalovat</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Odebrat z adresáře ...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odinstalovat řetězce</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odinstalovat</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Odinstalovat za použití &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Umístění odinstalátoru</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Po&amp;užití systémového motivu</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Náhled</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit neregistrovaných</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit aktualizace</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazení funkce systému Windows</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zobrazit Windows Store aplikace</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Nikdy nezobrazovat toto okno znovu</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Zvýraznit ověřené odinstalátory</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Zvýraznit neplatné odinstalátory</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Skrýt publikováné společností Microsoft</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Zobrazit chráněné položky</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Zobrazit systémové součásti</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Zobrazení neregistrovaných aplikací</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Zobrazit Windows Store aplikace</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Zobrazit aktualizace</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Vyberte pomocí zaškrtávacích políček</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Zobrazit položky ve skupinách</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Zobrazit funkce systému Windows </value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Nastavení zobrazení seznamu</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Filtrování</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Vlastnosti</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Zkopírovat do schránky</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Uložit data do souboru</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Uložit do souboru ...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Certifikát</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Informace o odinstalátoru</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Přehled</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Registry</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Toto je seznam aplikací, které mohou být odinstalovány. Aplikace můžete přidat do fronty odinstalace a zkontrolovat je.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Ujistěte se, že nechcete odinstalovat důležitý software, nebo že je nepoužívají jiné aplikace pro svoji práci.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Přidat do úkolu</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Související název odinstalátoru</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Související s:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller Nastavení</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Zavřít</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Pokusit se automaticky rozpoznat vlastní instalační složky</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Automaticky otevřený seznam "Default.bcul" na startu</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Povolit spuštení externích aplikací</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Zeptat se, zda chcete odebrat hlasité odinstalace z tichého zadání</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Nepožadovat zpětnou vazbu, nebo pomoc</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Na základě předem definovaných pravidel</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Jednotky (detekuje neregistrované aplikace)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Registry (doporučeno ponechat povolené)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Aplikace Windows Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Funkce systému Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows aktualizace</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Poslat anonymní statistiky používání</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Vždy zobrazovat nepotřebné s nízkou důvěrou</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Vyhledat aktualizace po spuštění</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Hledání aplikací v ...</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Úložiště aplikací pro skenování</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Zálohování před odebráním zbytku</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Externí aplikace</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Okno zpráv</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Různé</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Složky instalačních programů </value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Hledání pozůstatky odinstalování</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Aplikace bude muset být restartována. Aby se změna jazyka projevíla.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Vytvoření bodu obnovení</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Příkazový řádek před spuštěním odinstalace</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Příkazový řádek po odinstalaci ukončit</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Můžete zadat příkazy, které mají být provedeny před a po odinstalaci. Jeden řádek obsahuje jeden příkaz, který bude proveden jako okno "Spustit ...".
+
+FU bude čekat na dokončení příkazu před zahájením dalšího.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Jazyk aplikace:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Můžete určit vlastní instalaci aplikace do složky (např D: \ Applications). Tento seznam bude používán FU k hledání zbytků po odinstalaci, neregistrované aplikací a pár dalších věcí. I když to není nutné, seznam složek pro zlepšení operací FU.
+
+Výchozí složky systému Windows jsou vždy zahrnuty do vyhledávání, nemusíte je přidávat.
+
+Použít celou cestu ke složce, jedna cesta na řádek. Neplatné cesty a neexistující složky budou ignorovány.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Detekce funkcí systému Windows používá službu WMI a v některých systémech může být pomalá nebo dokonce selhávat (obvykle indikuje poškození systému).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Zjišťování aktualizací systému Windows agentem WUA, což je pomalé. A může trvat několik minut do dokončení.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Vždy požádat o vytvoření</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Vytvořit automaticky v adresáři:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Nikdy se neptat</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Detekce</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Externí nástroje</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Složky</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Rozhraní</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Různé</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Odinstalace</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Manager po spuštění</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Zavřit</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Export...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Název programu</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Vydavatel</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Umístění</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Příkaz</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Povolen</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Zobrazit vše</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Zobrazit položky po spustění</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Zobrazit úlohy</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Zobrazit rozšíření prohlížeče</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Zobrazit služby</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Zkopírovat do schránky</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Vytvořit &amp; zálohu ...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Odstranit</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Vybrán</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Export položek po spuštění...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Vyberte prázdný adresář pro zálohování.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Příkazy spuštěné při startu systému nebo přihlášení</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Přesnuout do registrů</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Otevřete umístění aplikace</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otevřená umístění odkazu</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Spustit příkaz</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Pro všechny uživatele</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Target aplikace</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Vybrat okno</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Vyberte pomocí instalační složky nebo program files</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Najít a odstranit aplikace prostřednictvím údaj o jejich umístění, zástupci nebo jejím umístění nebo .exe soubory instalace.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Poznámka: Ujistěte se, že vybrané soubory jsou uvnitř instalačního adresáře aplikace.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Inteligentní třídění</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Seznam aplikací, které budou odinstalovány, a to shora dolů. Pokud zrušíte výběr "Odinstalovat", aplikace nebude odinstalována. Není-li k dispozici tichá odinstalace pro položku, nelze ji zkontrolovat</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>Pořadí závisí na Vašem nastavení odinstalace, ale lze jej změnit přetažením položky. Poznámka: FU můžete změnit pořadí, pokud je povolena souběžná odinstalace.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Odinstalovat</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Místo instalace</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Název odinstalátoru</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Potichu</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Podmínky</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Název filtru</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Zahrnout</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Vyloučit</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Editor podmínek</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Podmínky filtru</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Filtr seznamu</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Nastavení filtru</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Název:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Typ:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Načíst seznam odinstalace...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Přidat ze seznamu ...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Odstranit</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Odstranit</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Postup odinstalace</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Seznam odinstalátorů
+</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Status...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Obsah tohoto seznamu bude odinstalován postupně od shora dolů.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Vybrané odinstalace budou nyní provedeny jedna po druhé.
+Pokud se zdá, že se proces zasekl, můžete kliknout na tlačítko "Přeskočit", aby se zabránilo čekání na dokončení. Tato situace může nastat, pokud odinstalace havaruje nebo zahájí nový proces, a není zavřen.</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Quiet</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Otevřít umístění instalace</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Pomoc</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Ručně odinstalovat</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Vlastnosti</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Spustit odinstalaci</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Přeskočit</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Automaticky ukončit zablokované tiché odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Inteligentní třídění odinstalace </value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Automaticky spustit souběžné odinstalace (pokud je to možné)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Pouze jedno spuštění odinstalace </value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Zakázat ochranu</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Pokud je to možné vytvořit tiché odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Automaticky ukončit pokud zablokované čekání vyžaduje příkaz uživatele</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Zakázat prevenci kolizí, při spuštění
+Odinstalovat ručně</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Před odinstalováním vytvořte bod obnovení</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Opakovat ještě jednou selhané tiché odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Zabránit vypnutí/restartu systému</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Simulace odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Tichá odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Obecná nastavení</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Souběžná odinstalace</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Maximální počet spuštění odinstalačních programů:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Neuložený seznam</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Připojování k enginu automatizace...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Automatizace odinstalace</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Skrýt okna</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Zobrazit okna</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Automatický klikač obsluhuje dialogy netichých odinstalačních programů.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Automatizace odinstalace — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL o aplikaci</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Certifikát</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Poznámka</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Název</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Verze</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Datum instalace</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Umístění instalace</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Zdroj instalace</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Integrita</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Architektura</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Chráněno</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Vydavatel</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Příkaz tiché odinstalace</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Klíč registru</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Velikost</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Po spuštění</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Systémová součást</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Typ odinstalátoru</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Příkaz odinstalace</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Přerušit</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Vše</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Vždy ano</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Zeptat se</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Zpět</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Procházet...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Zrušit</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Vymazat</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Zavřít</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Pokračovat</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Kopírovat</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Ladění</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Odstranit</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Zakázat</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Povolit</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Exportovat</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Dokončit</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Ukončit</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Nikdy</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Další</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Ne</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Žádný</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Pozastavit</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Čekejte prosím...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Přenosná</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Vlastnosti</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Připraveno</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Obnovit</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Odebrat</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Pokračovat</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Spustit</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Probíhá</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Uložit</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Nastavení</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Simulovat</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Přeskočit</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Pracuji...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Ano</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Jakákoli (chytrá)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Obsahuje</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Končí na</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Rovná se</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Regulární výraz</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Začíná na</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Zkopírováno!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Diagnostickou zprávu níže můžete zkopírovat nebo nahlásit problém na GitHub, abychom ho mohli opravit.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Vynutit GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Vývojářské ladicí nástroje</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Otevřít složku aplikace</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Testy dialogů a výjimek</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Diagnostika běhového prostředí</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Test dialogu pádu</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Test dialogu chyby</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Vývojářské ladicí nástroje — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Rychle a hromadně odstraňujte nechtěné aplikace s minimem zásahů, hloubkovým čištěním zbytků, správou položek po spuštění a plnou automatizací.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Repozitář GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Web projektu</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Licence a poděkování</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Otevřít licenci</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>O aplikaci Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Kopírovat</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Vzor (kliknutím na token níže jej vložíte)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Živý náhled</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Pokročilé kopírování</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Dostupné tokeny</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Vyberte token pole k vložení...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Interpretovat řídicí sekvence (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Přesto odstranit</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Nepodařilo se zálohovat {0} zbytkových položek. Přesto pokračovat v odstranění?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Některé zálohy selhaly</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Zálohovat a smazat</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Smazat rovnou</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Chcete před odstraněním vybraných zbytků vytvořit jejich komprimovanou NTFS zálohu?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Zálohovat zbytky před smazáním?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Chyba</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Kopírovat zprávu</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Došlo k neošetřené chybě</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Nahlásit na GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Neočekávaná chyba</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Smazat klíče</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Odstraní se pouze záznamy odinstalátoru v registru pro {0} položek bez spuštění samotných odinstalátorů. Pokračovat?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Odstranit položky registru?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Formuláře zpětné vazby se otevřou ve výchozím prohlížeči. Na GitHub můžete hlásit chyby, navrhovat funkce nebo sdílet neobvyklé případy odinstalace.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Líbí se vám Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Znovu nepřipomínat zpětnou vazbu</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Otevřít formulář</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Odeslat zpětnou vazbu</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Negativní signály:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(žádné)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Pozitivní signály:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Hrubé skóre jistoty: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Rozbor jistoty zbytku</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Celkové skóre jistoty: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Nechat skryté</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Položky s nízkou jistotou mají vyšší riziko falešného nálezu nebo mohou patřit jiným nainstalovaným programům. Před smazáním každou položku pečlivě zkontrolujte.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Zobrazit vše</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Zobrazit nejisté zbytky?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Modernizováno ve stylu Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Poznámky k vydání</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Novinky ve Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Vymazat</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Zadejte vlastní poznámku pro vybrané aplikace...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Upravit poznámku</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Otevřít {0} složek?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Otevřít složky</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Otevřít {0} umístění?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Otevřít umístění</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} (položek: {1})</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Otevřít vše</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Otevřít {0} webových stránek v prohlížeči?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Otevřít webové stránky</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Zavřít šetrně</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Vynutit ukončení</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Před pokračováním zavřete spuštěné aplikace</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Zjištěny spuštěné procesy</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Vyloučit chráněné</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Ponechat</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Vybrali jste {0} chráněných aplikací. Odebrání chráněných systémových položek může způsobit nestabilitu.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Vybrány chráněné aplikace</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Nepodařilo se otevřít klíč v Editoru registru.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Editor registru</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Obnovit všechna nastavení na výchozí hodnoty?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Obnovit nastavení</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Vytvořit bod</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Chcete před odinstalací {0} aplikací vytvořit bod obnovení systému Windows?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Vytvořit bod obnovení?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Přesto pokračovat</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Nepodařilo se vytvořit bod obnovení systému. Chcete přesto pokračovat v odinstalaci?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Vytvoření bodu obnovení selhalo</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>Počet tichých odinstalátorů, které selhaly nebo nedoběhly čistě: {0}. Zkusit je znovu interaktivně (s oknem)?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Zkusit ručně</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Opakovat neúspěšné tiché odinstalace?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Odinstalace dokončena. Chcete vyhledat zbývající soubory, složky a klíče registru?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Hledat zbytky</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Vyhledat zbytky?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Odinstalovat FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Opravdu chcete odinstalovat samotný Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Odinstalovat Fluent Uninstaller?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Přerušit frontu</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Nechat běžet</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Opravdu chcete zastavit běžící frontu odinstalace? Již spuštěné instalátory se možná budou muset dokončit.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Přerušit frontu odinstalace?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Chcete před návratem k základnímu filtrování uložit změny aktuálního seznamu odinstalace?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Neuložené změny</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Později</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Je dostupná novější verze Fluent Uninstaller (v{0}). Otevřít stránku ke stažení?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Stáhnout</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Dostupná aktualizace</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Všechny zbývající odinstalátory ve frontě běží tiše nebo automaticky. Můžete od počítače klidně odejít, než se dokončí.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Můžete odejít od PC</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Pravidlo vyloučení</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Zahrnout vše</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Pravidlo zahrnutí</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Osiřelé aplikace</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Chráněné aplikace</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Vydavatel: Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Aplikace ze Storu</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Systémové součásti</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Skripty Tweaks</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Aktualizace</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Funkce Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Vše je připraveno!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Motivy, barvy zvýraznění, materiály Mica/Acrylic i zdroje skenování můžete kdykoli upravit v Nastavení.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Vyberte jazyk rozhraní (podporováno 22 jazyků)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Ukončit</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Průvodce prvním spuštěním</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Nápověda</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Další nastavení</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Po zavření průvodce otevřít okno Nastavení</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Začněte výběrem preferovaného jazyka rozhraní.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Vítejte ve Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Přizpůsobte si zobrazení a výběr nainstalovaných aplikací.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Vzhled seznamu aplikací</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Určete, zda se mají zobrazovat citlivé systémové položky a aplikace Microsoft.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Bezpečnost a chráněné položky</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Nastavte ověřování certifikátů na pozadí, hledání osiřelých složek a aplikací ze Storu.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Detekce a ověřování</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Všechny síťové funkce jsou volitelné a ve výchozím nastavení vypnuté.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Soukromí a online funkce</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Jakoukoli předvolbu můžete kdykoli změnit v Nastavení.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Připraveno k použití</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Strana {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Soukromí na prvním místě</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Všechny níže uvedené síťové funkce jsou volitelné a zůstávají vypnuté, dokud je sami nepovolíte.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Zobrazit zaškrtávací pole u aplikací pro vícenásobný výběr</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Automaticky kontrolovat nové verze FU</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Vyhledávat neregistrované / osiřelé složky aplikací</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Seskupovat aplikace podle seřazeného sloupce</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Skrýt aplikace vydané společností Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Zvýrazňovat stav aplikací sémantickými barvami</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Odesílat anonymní statistiky používání</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Zobrazovat chráněné aplikace v seznamu</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Zahrnout aplikace z Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Zobrazovat skryté systémové součásti Windows</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Ověřovat digitální certifikáty na pozadí</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Kontrolovat poškozené nebo neplatné záznamy odinstalace</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Zobrazit dole interaktivní mapu využití disku (TreeMap)</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller pomáhá čistě hromadně odinstalovat aplikace, odhalovat zbytky, spravovat položky po spuštění a automatizovat tiché odinstalátory.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Vítejte ve Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Vše včetně špatných</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>K této cestě nemáte přístup, vyberte prosím jinou. Pokud používáte řízený přístup ke složkám, vypněte jej nebo přidejte FU mezi výjimky.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Přístup k záloze odepřen</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Podrobnosti jistoty</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>Úspěšně odstraněno položek: {0}.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Nepodařilo se odstranit položek: {0}:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Souhrn odstranění zbytků</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>Uzamčených položek: {0}. Nebylo možné je smazat hned, proto bylo jejich smazání naplánováno při příštím restartu Windows.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Exportovat seznam...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Dobré a vyšší (doporučeno)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Čištění zbytkových dat</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Skrýt položky s nízkou jistotou</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Skrýt s nízkou jistotou ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Otevřít umístění</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Sporné a vyšší</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Odstranit vybrané</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Vybrat dle jistoty</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Přeskočit / Zrušit</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>Vybráno: {0} / zobrazeno: {1}</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Odznačit vše</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Pouze velmi dobré</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Proč?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Odstranění zbytků — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Neplatný / chybějící odinstalátor</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Aplikace Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Paleta pro barvoslepé uživatele</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Standardní sémantická paleta Fluent</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Legenda zvýraznění aplikací</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Neregistrovaná / osiřelá aplikace</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Neověřený certifikát</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Ověřený certifikát</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Funkce Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Výběr viditelných sloupců</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Vyhledávání nainstalovaných aplikací...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Všechny vlastnosti</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Metoda porovnání</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Přepnout motiv (Systémový / Světlý / Tmavý)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Invertovat výsledky shody</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Možnosti hledání</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Možnosti porovnání při hledání</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Hledat aplikace (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Nastavení (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Cílová vlastnost</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Pokročilé operace</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Základní operace</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Soubor</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Ukončit</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Exportovat dávkový skript odinstalace (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Exportovat skript aplikací Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Exportovat vybrané (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Otevřít seznam .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Obnovit aplikace</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Filtrování</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Přejít do vyhledávání</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Předvolba: Pokročilé aplikace</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Předvolba: Automaticky spouštěné</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Předvolba: Základní aplikace</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Předvolba: Webové prohlížeče</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Předvolba: Vše</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Předvolba: Neplatné záznamy</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Předvolba: Aplikace Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Předvolba: Systémové součásti</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Předvolba: Tweaks</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Předvolba: Neregistrované / osiřelé</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Předvolba: Aktualizace Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Předvolba: Funkce Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Přepnout na pokročilé filtrování (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Nápověda</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>O aplikaci Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Zkontrolovat aktualizace</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Vývojářské ladicí nástroje...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Odeslat zpětnou vazbu...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Znovu spustit průvodce prvním spuštěním...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Otevřít příručku (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Obnovit všechna nastavení...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Odinstalovat Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Přidat do pokročilého filtru</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Pokročilé kopírování...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Zálohovat položku registru...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Úplné informace</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Názvy aplikací</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Cesty v registru</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Kopírovat do schránky</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Příkazy odinstalace</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Odstranit položku registru</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Zakázat automatické spouštění</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Upravit poznámku...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Vyloučit vybrané</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Zahrnout vybrané</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Odinstalovat ručně (přeskočit odinstalátor)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Odinstalovat ručně</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Změnit / Opravit</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI: Nainstalovat / Změnit</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Režimy odinstalace MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>Tichá odinstalace MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>Odinstalace MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>Odinstalace MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Otevřít umístění instalace</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Otevřít zdroj instalace</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Otevřít v Editoru registru</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Otevřít umístění odinstalátoru</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Otevřít web (URL o aplikaci)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Otevřít web</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Vlastnosti</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Odinstalovat tiše</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Přejmenovat položku</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Spustit soubor</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Vyhledat online</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Převzít vlastnictví složky instalace</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Odinstalovat</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Nástroje</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Vyčistit Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Vytvořit bod obnovení systému</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Vyčištění disku</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Nainstalovat .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Otevřít Programy a funkce</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Nastavení...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Správce spouštění...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Otevřít Obnovení systému</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Najít aplikaci podle okna nebo souboru...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Poradce při potížích s odinstalací Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Odinstalovat ze složky...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Zobrazení</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Vzhled a motivy...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Režim zaškrtávacích polí</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Legenda barev...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Výběr sloupců...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Seskupit podle sloupce</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Zobrazit boční panel filtrů</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Zobrazit stavový řádek</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Zobrazit panel příkazů</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Zobrazit TreeMap</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Zrušit spánek</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Nastavení souběžnosti</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Odinstalace aplikací</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Ruční odinstalace</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Otevřít složku</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Zabránit spánku / vypnutí</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Spustit s oknem</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Počítač bude brzy uspán</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Probíhá hromadná odinstalace aplikací.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Po dokončení uspat PC (odpočet 30 s)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Spouštění...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Ukončit</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Můžete odejít od PC</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Odinstalace aplikací — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Skript Tweak</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Aplikace:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Kopírovat aktuální kartu</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Nejsou k dispozici žádné vlastnosti.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Exportovat do textu...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Vlastnosti aplikace</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Výchozí)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>Vybráno: {0}</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Certifikát</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Informace o souboru</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Přehled</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Registr</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Bez názvu)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Vlastnosti aplikace — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Barva zvýraznění</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Sledujte živě systémovou barvu Windows nebo zvolte vlastní barvu Fluent s okamžitým obnovením 7odstínové palety.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (základní)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Přidat složku...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Mezipaměť, soukromí a pokročilé</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Mezipaměť informací o aplikacích byla vymazána.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Motiv aplikace</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Zvolte, zda Fluent Uninstaller přebírá motiv Windows nebo používá světlý / tmavý režim.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Automaticky načíst výchozí seznam .bcul</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Automaticky načíst Default.bcul při spuštění, pokud existuje.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Výchozí složka záloh zbytků</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Složka pro ukládání komprimovaných záloh zbytkových dat.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Zeptat se pokaždé</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Zálohovat zbytky před smazáním</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Vytvářet NTFS komprimované zálohy před smazáním zbytkových klíčů a souborů.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Ukládat informace o aplikacích do mezipaměti</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Zrychlí opakované skenování díky mezipaměti metadat.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Ukládat digitální certifikáty do mezipaměti</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Ukládat ověřené podpisy Authenticode do CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Mezipaměť vymazána</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Mezipaměť ověřování certifikátů byla vymazána.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Kontrolovat aktualizace při spuštění</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Upozornit, když je na GitHub dostupná novější verze.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Vymazat mezipaměť</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Paleta pro barvoslepé</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Používat vysoce odlišitelné sémantické barvy pro stavové indikátory a dlaždice TreeMap.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Souběžná odinstalace</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Spouštět více nezávislých odinstalátorů najednou pro úsporu času.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Vlastní</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Výběr vlastní barvy</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Dolaďte odstín, sytost a jas s živým náhledem.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Vlastní adresáře programů (jeden na řádek)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Vlastní Hex kód a 7odstínová paleta</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Zadejte #RRGGBB nebo vyberte barvu níže pro odvození základní barvy a odstínů Světlý 1–3 a Tmavý 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Tmavý</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Vývojářský režim ladění</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Zobrazovat diagnostický štítek v záhlaví okna a nabídku ladicích nástrojů.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Zakázat vestavěnou ochranu</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Umožnit odinstalaci chráněných systémových položek (používejte s nejvyšší opatrností).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Jazyk rozhraní</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Vyberte z 22 komunitně přeložených jazyků nebo použijte jazyk systému Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Akce při dvojkliku v seznamu</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Akce provedená při dvojkliku na řádek aplikace.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Nedělat nic</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Otevřít vlastnosti</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Spustit odinstalaci</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Povolit externí příkazy</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Automaticky spouštět vlastní příkazy prostředí před a po hromadné odinstalaci.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Externí příkazy před / po</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Předvolby barev Fluent</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Kliknutím na libovolný vzorek jej ihned použijete.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Automaticky hledat složky programů</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Automaticky vyhledávat složky Program Files na místních discích.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Skenovat vyměnitelné disky</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Zahrnout USB a vyměnitelné jednotky při skenování složek.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Podle systému</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Sledovat barvu zvýraznění systému</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Automaticky synchronizovat barvu zvýraznění s nastavením přizpůsobení Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Chytré řazení odinstalátorů</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Seřadit frontu odinstalace tak, aby závislé a tiché instalátory proběhly čistě.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Jazyk rozhraní byl okamžitě aktualizován.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Jazyk aktualizován</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Světlý</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Max. souběžných odinstalátorů</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Maximální počet odinstalátorů spuštěných paralelně.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Mezipaměť a pokročilé</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Vzhled</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Chování a výzvy</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Externí příkazy</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Zdroje skenování a složky</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Odinstalace a souběžnost</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Pouze jeden interaktivní odinstalátor najednou</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Omezit interaktivní průvodce na jednoho v daný okamžik, zatímco tiché běží souběžně.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Otevřít výběr barvy</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Příkazy po odinstalaci (jeden na řádek)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Příkazy před odinstalací (jeden na řádek)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Zabránit spánku / vypnutí</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Udržovat počítač probuzený, dokud běží fronta odinstalace.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Automaticky ukončit zaseknuté tiché odinstalátory</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Ukončit neodpovídající tiché odinstalátory po vypršení časového limitu.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Automatizovat netiché odinstalátory</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Používat engine UninstallerAutomatizer UIA3 k proklikání běžných průvodců odinstalací.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Použít režim démona automatizace</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Udržovat proces UninstallerAutomatizer aktivní mezi po sobě jdoucími automatickými odinstalacemi.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Opakovat selhané tiché odinstalátory ručně</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Automaticky nabídnout opakování neúspěšných tichých odinstalátorů s viditelným rozhraním.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Obnovit všechna nastavení</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Obnovit všechny předvolby, filtry a nastavení vzhledu na výchozí hodnoty.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Obnovit všechna nastavení Fluent Uninstaller na výchozí hodnoty?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Obnovit nastavení</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Obnovit výchozí</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Body obnovení systému</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Vytvářet bod obnovení Windows před odinstalací aplikací.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Balíčky Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Vyhledávat aplikace nainstalované přes Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Skenovat disky pro neregistrované aplikace</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Vyhledávat přenosné a osiřelé složky programů.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Hledat zbytky po odinstalaci</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Automaticky vyhledávat zbývající soubory a položky registru.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Aplikace Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Vyhledávat aplikace z knihovny Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Odinstalátory z registru Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Standardní odinstalační klíče Win32/MSI v registru.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Balíčky Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Vyhledávat aplikace nainstalované přes Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Hry a nástroje Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Vyhledávat instalace z knihoven Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Aplikace Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Nainstalované balíčky UWP a Store.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Zdroje skenování a vlastní složky</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Funkce Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Zahrnout volitelné funkce Windows (pomalejší skenování).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Aktualizace Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Zahrnout nainstalované aktualizace Windows (pomalejší skenování).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Anonymní statistiky používání (volitelné)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Ve výchozím nastavení vypnuto. Sdílí anonymní statistiky verzí a funkcí.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simulace odinstalace (zkušební běh)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Testovat postupy bez odstraňování skutečných programů nebo zbytků.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Materiál pozadí okna</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Přepínejte živě mezi Mica, Mica Alt, Acrylic a Thin Acrylic ve Windows 11 napříč všemi okny.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Nastavení — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Vyloučit</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Zahrnout</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Pokročilé</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Pokročilý filtr (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Základní</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Porovnání</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Smazat výchozí</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Hledat neplatné záznamy</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Vyloučit odpovídající</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Filtry</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Seskupit dle sloupce</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Skrýt aplikace Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Zvýraznit speciální řádky</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Invertovat porovnání</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Seznam a ověřování</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Hledaný text</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Otevřít</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Název pravidla</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Uložit</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Uložit jako</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Jako výchozí</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Zobrazit zaškrtávací pole</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Neregistrované / osiřelé</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Chráněné položky</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Aplikace Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Systémové součásti</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Skripty Tweaks</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Aktualizace Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Funkce Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Přepnout do pokročilého editoru filtrů .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Neuložený seznam *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Ověřovat certifikáty</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Filtry zobrazení</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Přístup odepřen</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Vše</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Doplňky prohlížečů</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Běžné spouštění</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Služby</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Naplánované úlohy</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Kopírovat info</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Vytvořit zálohu...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Tuto operaci nelze vrátit zpět. Zvažte nejprve zakázání položky nebo vytvoření zálohy.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Opravdu chcete trvale odstranit vybrané položky po spuštění?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Odstranit položky po spuštění</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Exportovat vybrané...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Správce spouštění</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Načítání položek po spuštění...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Přesunout do registru</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Otevřít soubor</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Otevřít umístění</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Hledat položky po spuštění, příkazy nebo cesty...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>Zobrazeno položek po spuštění: {0}</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Zakázáno</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Povoleno</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Všichni uživatelé</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Správce spouštění — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Zrušit filtrování</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Zrušit řazení</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Kopírovat</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Kopírovat se záhlavím</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Zrušit výběr</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Exportovat do CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Exportovat vybrané do CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Vložit</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Vybrat vše</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Zrušit seskupení</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Vybrat soubor...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Vybrat složku...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Přetáhněte spustitelné soubory, zástupce nebo složky instalace přímo na toto okno (podpora UIPI pro režim správce) nebo je vyberte níže.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Vyberte nebo přetáhněte soubory / složky</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Najít aplikace</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Najít aplikaci podle okna nebo souboru</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Klikněte na tlačítko zaměřovače, poté najeďte a klikněte na libovolné otevřené okno aplikace (Esc zruší).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Vybrat otevřené okno</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Vybrané cesty</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Cílové okno / soubor — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Sloupce...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Invertovat</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Ručně</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Vlastnosti</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Odinstalovat tiše</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Obnovit</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Vybrat vše</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Nic</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Nastavení</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Po spuštění</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Vybrat okno</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Odinstalovat</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Odstranit vybrané</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Univerzální odinstalátor</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Vyberte soubory a složky k odstranění</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Univerzální odinstalátor — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Zahájit odinstalaci</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Souběžnost a napájení</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Spouštět více odinstalátorů souběžně</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Průvodce úlohou odinstalace</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Maximální počet souběžných odinstalátorů</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Nebyly zjištěny žádné další související aplikace. Můžete přejít přímo na další krok.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Žádné běžící procesy neblokují vybrané aplikace. Můžete bezpečně pokračovat.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Povolit vždy jen jeden interaktivní odinstalátor</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Zabránit spánku / vypnutí PC během odinstalace</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Soubory používané běžícími procesy</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Zkontrolujte frontu odinstalace níže. Aplikace jsou seřazeny pomocí chytré heuristiky FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Tichý režim a automatizace</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Automatizovat netiché odinstalátory (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Jednou zopakovat neúspěšné tiché odinstalátory interaktivně</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Obnovit seznam procesů</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Nalezeny související aplikace</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Souvisí s: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Kontrola běžících procesů...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Simulovat odinstalaci (bezpečný zkušební běh)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Žádné skutečné aplikace ani soubory nebudou upraveny ani odstraněny.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Režim simulace je zapnutý</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Simulace</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Volitelně přidejte související aplikace zjištěné vedle vašeho výběru.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Související aplikace</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Zkontrolujte položky k odinstalaci a chytré pořadí spuštění.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Potvrzení aplikací</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Před odinstalací zavřete aplikace, které uzamykají soubory.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Běžící procesy</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Upravte souběžnost, opakování tichých úloh, automatizaci a simulaci.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Nastavení odinstalace</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Před zahájením odinstalace zkontrolujte všechny podrobnosti.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Závěrečná kontrola</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Krok {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Aplikace</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Souběžná odinstalace</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Používané soubory</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Ostatní</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Tichý režim</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Bod obnovení systému</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Odhadovaná celková velikost</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Průvodce odinstalací — Fluent Uninstaller</value></data>
+</root>

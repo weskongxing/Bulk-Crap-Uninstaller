@@ -1,0 +1,118 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.TargetWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Target Window / File — Fluent Uninstaller">
+
+    <Grid Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="18" Height="18" />
+            <TextBlock Grid.Column="1" Text="Find Application by Window or File" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        </Grid>
+
+        <ScrollViewer Grid.Row="1" Padding="16,4,16,8">
+            <StackPanel Spacing="12">
+                <!-- Crosshair Window Targeter Card -->
+                <Border Style="{StaticResource FluentCardBorderStyle}">
+                    <Grid ColumnSpacing="16">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Button
+                            x:Name="CrosshairButton"
+                            Width="64"
+                            Height="64"
+                            Style="{StaticResource AccentButtonStyle}"
+                            Click="CrosshairButton_Click"
+                            ToolTipService.ToolTip="Click or drag to pick any open application window">
+                            <FontIcon Glyph="&#xE81D;" FontSize="28" />
+                        </Button>
+
+                        <StackPanel Grid.Column="1" Spacing="4" VerticalAlignment="Center">
+                            <TextBlock Text="Pick an Open Window" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                            <TextBlock
+                                x:Name="CrosshairStatusText"
+                                Text="Click the target button, then hover and click any external application window (Esc to cancel)."
+                                Style="{StaticResource CaptionTextBlockStyle}"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- File / Folder Drop Zone & Browse Card -->
+                <Border Style="{StaticResource FluentCardBorderStyle}">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="Select or Drop Files / Folders" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        <TextBlock
+                            Text="Drop executables, shortcuts, or installation folders directly onto this window (UIPI-enabled for elevated mode), or browse below."
+                            Style="{StaticResource CaptionTextBlockStyle}"
+                            Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                            TextWrapping="Wrap" />
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Click="BrowseFile_Click">
+                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                    <FontIcon Glyph="&#xE8E5;" FontSize="14" />
+                                    <TextBlock Text="Browse File..." />
+                                </StackPanel>
+                            </Button>
+                            <Button Click="BrowseFolder_Click">
+                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                    <FontIcon Glyph="&#xE838;" FontSize="14" />
+                                    <TextBlock Text="Browse Folder..." />
+                                </StackPanel>
+                            </Button>
+                            <Button Content="Clear" Click="ClearTargets_Click" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- Collected Targets -->
+                <Border Style="{StaticResource FluentCompactCardBorderStyle}">
+                    <StackPanel Spacing="6">
+                        <TextBlock Text="Targeted Paths" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        <ListView
+                            x:Name="TargetsListView"
+                            Height="130"
+                            SelectionMode="Single">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding}" Style="{StaticResource CaptionTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Grid Grid.Row="2" Margin="16,4,16,16" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Button Grid.Column="1" Content="Cancel" Click="Cancel_Click" />
+            <Button
+                x:Name="FindButton"
+                Grid.Column="2"
+                Content="Find Matching Apps"
+                Style="{StaticResource AccentButtonStyle}"
+                IsEnabled="False"
+                Click="Find_Click" />
+        </Grid>
+    </Grid>
+</Window>

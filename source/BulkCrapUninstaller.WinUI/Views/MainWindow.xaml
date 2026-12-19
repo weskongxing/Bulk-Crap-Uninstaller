@@ -1,0 +1,142 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Fluent Uninstaller">
+
+    <Grid x:Name="WindowRoot" Background="Transparent" UseLayoutRounding="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Windows 11 Fluent Tall (48px) Custom Fusion TitleBar -->
+        <Grid x:Name="TitleBarContainer" Grid.Row="0" Height="48" Background="Transparent" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition x:Name="LeftInsetColumn" Width="0" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition x:Name="RightInsetColumn" Width="138" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Left: Brand Icon + Title + Version/Arch/Portable/Debug Badges (Draggable) -->
+            <StackPanel
+                Grid.Column="1"
+                Margin="14,0,4,0"
+                Orientation="Horizontal"
+                Spacing="8"
+                VerticalAlignment="Center">
+                <Image Source="ms-appx:///Assets/AppIcon.png" Width="20" Height="20" VerticalAlignment="Center" />
+                <TextBlock
+                    x:Name="TitleText"
+                    Text="Fluent Uninstaller"
+                    Style="{StaticResource BodyStrongTextBlockStyle}"
+                    VerticalAlignment="Center" />
+
+                <Border Style="{StaticResource FluentPillBadgeStyle}">
+                    <TextBlock x:Name="VersionBadge" Style="{StaticResource CaptionTextBlockStyle}" />
+                </Border>
+                <Border Style="{StaticResource FluentPillBadgeStyle}">
+                    <TextBlock x:Name="ArchBadge" Style="{StaticResource CaptionTextBlockStyle}" />
+                </Border>
+                <Border x:Name="PortableBadgeHost" Style="{StaticResource FluentPillBadgeStyle}" Visibility="Collapsed">
+                    <TextBlock x:Name="PortableBadgeText" Text="Portable" Style="{StaticResource CaptionTextBlockStyle}" />
+                </Border>
+                <Border x:Name="DebugBadgeHost" Style="{StaticResource FluentPillBadgeStyle}" Visibility="Collapsed">
+                    <TextBlock Text="Debug" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource SystemFillColorCautionBrush}" />
+                </Border>
+                <Border x:Name="SimulateBadgeHost" Style="{StaticResource FluentPillBadgeStyle}" Visibility="Collapsed">
+                    <TextBlock Text="Simulate" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                </Border>
+            </StackPanel>
+
+            <!-- Center: Global Search AutoSuggestBox + Filter Flyout (Passthrough only on interactive controls) -->
+            <Grid Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" ColumnSpacing="6" MaxWidth="420" Margin="8,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <AutoSuggestBox
+                    x:Name="GlobalSearchBox"
+                    Width="280"
+                    MinWidth="160"
+                    VerticalAlignment="Center"
+                    QueryIcon="Find"
+                    PlaceholderText="Search applications (Ctrl+F)..."
+                    TextChanged="GlobalSearchBox_TextChanged" />
+
+                <DropDownButton
+                    x:Name="SearchFilterButton"
+                    Grid.Column="1"
+                    Height="32"
+                    VerticalAlignment="Center"
+                    ToolTipService.ToolTip="Search comparison options">
+                    <FontIcon Glyph="&#xE71C;" FontSize="13" />
+                    <DropDownButton.Flyout>
+                        <Flyout x:Name="SearchFilterFlyout" Placement="BottomEdgeAlignedRight" ShouldConstrainToRootBounds="False">
+                            <StackPanel Spacing="10" MinWidth="240">
+                                <TextBlock x:Name="SearchOptionsHeader" Text="Search Options" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <ComboBox
+                                    x:Name="SearchMethodCombo"
+                                    Header="Comparison Method"
+                                    HorizontalAlignment="Stretch"
+                                    SelectionChanged="SearchOptions_Changed" />
+                                <ComboBox
+                                    x:Name="SearchColumnCombo"
+                                    Header="Target Property"
+                                    HorizontalAlignment="Stretch"
+                                    SelectionChanged="SearchOptions_Changed">
+                                    <ComboBoxItem x:Name="SearchColAll" Content="All Properties" Tag="" IsSelected="True" />
+                                    <ComboBoxItem x:Name="SearchColName" Content="Display Name" Tag="DisplayName" />
+                                    <ComboBoxItem x:Name="SearchColPub" Content="Publisher" Tag="Publisher" />
+                                    <ComboBoxItem x:Name="SearchColVer" Content="Version" Tag="DisplayVersion" />
+                                    <ComboBoxItem x:Name="SearchColLoc" Content="Install Location" Tag="InstallLocation" />
+                                    <ComboBoxItem x:Name="SearchColUninst" Content="Uninstall String" Tag="UninstallString" />
+                                    <ComboBoxItem x:Name="SearchColReg" Content="Registry Key" Tag="RegistryKeyName" />
+                                    <ComboBoxItem x:Name="SearchColNote" Content="Custom Note" Tag="CustomNote" />
+                                </ComboBox>
+                                <CheckBox
+                                    x:Name="SearchInvertCheck"
+                                    Content="Invert match results"
+                                    Click="SearchInvert_Click" />
+                            </StackPanel>
+                        </Flyout>
+                    </DropDownButton.Flyout>
+                </DropDownButton>
+            </Grid>
+
+            <!-- Right: Quick Theme Cycle + Settings Button (aligned pixel-perfectly with 48px caption buttons) -->
+            <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="2" VerticalAlignment="Center" Margin="0,0,4,0">
+                <Button
+                    x:Name="ThemeToggleButton"
+                    Width="40"
+                    Height="36"
+                    Padding="0"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    VerticalAlignment="Center"
+                    ToolTipService.ToolTip="Cycle Theme (System / Light / Dark)"
+                    Click="CycleTheme_Click">
+                    <FontIcon x:Name="ThemeIcon" Glyph="&#xE793;" FontSize="15" />
+                </Button>
+                <Button
+                    x:Name="SettingsButton"
+                    Width="40"
+                    Height="36"
+                    Padding="0"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    VerticalAlignment="Center"
+                    ToolTipService.ToolTip="Settings (Ctrl+P)"
+                    Click="OpenSettings_Click">
+                    <FontIcon Glyph="&#xE713;" FontSize="15" />
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- Main Workspace Page Container -->
+        <ContentPresenter x:Name="PageHost" Grid.Row="1" />
+    </Grid>
+</Window>

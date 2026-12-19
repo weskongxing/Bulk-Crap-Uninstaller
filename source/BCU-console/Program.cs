@@ -27,7 +27,10 @@ namespace BCU_console
     {
         private static void ShowHelp()
         {
-            Console.WriteLine(@"BCU-console [help | /?] - Show help (this screen)
+            Console.WriteLine(@"Fluent Uninstaller (FU) v0.6.0 - Command Line Interface
+https://github.com/weskongxing/Bulk-Crap-Uninstaller
+
+BCU-console [help | /?] - Show help (this screen)
 
 BCU-console uninstall [drive:][path]filename [/Q] [/U] [/V] [/N] [/J=<Level>] - Uninstall applications.
  [drive:][path]	– Specifies drive and directory of the uninstall list.
@@ -109,6 +112,8 @@ Return codes:
       
         private static int Main(string[] args)
         {
+            Klocman.Tools.SatelliteAssemblyResolver.Install();
+
             Thread.CurrentThread.CurrentCulture = CultureInfo.InvariantCulture;
             Thread.CurrentThread.CurrentUICulture = CultureInfo.InvariantCulture;
 
@@ -122,7 +127,9 @@ Return codes:
                 Console.SetOut(Console.Error);
 
             var info = Assembly.GetExecutingAssembly();
-            Console.WriteLine(info.FullName);
+            var asmName = info.GetName();
+            var ver = asmName.Version != null ? $"{asmName.Version.Major}.{asmName.Version.Minor}.{asmName.Version.Build}" : "0.6.0";
+            Console.WriteLine($"Fluent Uninstaller (FU) v{ver} ({asmName.Name})");
             Console.WriteLine();
 
             if (args.Length == 0 || args.Any(x =>

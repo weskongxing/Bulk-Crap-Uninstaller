@@ -1,0 +1,140 @@
+<Window
+    x:Class="BulkCrapUninstaller.WinUI.Views.Windows.JunkRemoveWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:models="using:BulkCrapUninstaller.Application.Models"
+    Title="Remove Leftovers — Fluent Uninstaller">
+
+    <Grid Background="Transparent" UseLayoutRounding="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Height="32" Background="Transparent" Padding="12,0,138,0" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Source="ms-appx:///Assets/AppIcon.png" Width="18" Height="18" />
+            <TextBlock Grid.Column="1" Text="Leftover Junk Cleanup" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        </Grid>
+
+        <!-- Toolbar & Confidence Controls -->
+        <Border Grid.Row="1" Margin="16,4,16,8" Style="{StaticResource FluentCompactCardBorderStyle}">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <DropDownButton Content="Select by Confidence">
+                    <DropDownButton.Flyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem Text="Very Good only" Tag="VeryGood" Click="SelectConfidence_Click" />
+                            <MenuFlyoutItem Text="Good and above (Recommended)" Tag="Good" Click="SelectConfidence_Click" />
+                            <MenuFlyoutItem Text="Questionable and above" Tag="Questionable" Click="SelectConfidence_Click" />
+                            <MenuFlyoutItem Text="All including Bad" Tag="Bad" Click="SelectConfidence_Click" />
+                            <MenuFlyoutSeparator />
+                            <MenuFlyoutItem Text="Uncheck All" Click="UncheckAll_Click" />
+                        </MenuFlyout>
+                    </DropDownButton.Flyout>
+                </DropDownButton>
+
+                <CheckBox
+                    x:Name="HideLowConfidenceCheckBox"
+                    Grid.Column="1"
+                    Content="Hide low-confidence items"
+                    IsChecked="True"
+                    Click="HideLowConfidence_Click" />
+
+                <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="6">
+                    <Button Content="Confidence Details" Click="Details_Click" />
+                    <Button Content="Open Location" Click="Open_Click" />
+                    <Button Content="Copy" Click="Copy_Click" />
+                    <Button Content="Export..." Click="Export_Click" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Leftovers List -->
+        <Border Grid.Row="2" Margin="16,0,16,8" Style="{StaticResource FluentCompactCardBorderStyle}" Padding="0">
+            <ListView
+                x:Name="JunkListView"
+                SelectionMode="Single"
+                SelectionChanged="JunkListView_SelectionChanged">
+                <ListView.ItemTemplate>
+                    <DataTemplate x:DataType="models:JunkItemModel">
+                        <Grid ColumnSpacing="12" Padding="10,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="120" />
+                                <ColumnDefinition Width="170" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+
+                            <CheckBox IsChecked="{x:Bind IsSelected, Mode=TwoWay}" MinWidth="0" />
+
+                            <!-- Confidence Semantic Pill -->
+                            <Border
+                                Grid.Column="1"
+                                CornerRadius="4"
+                                Padding="8,2"
+                                VerticalAlignment="Center"
+                                HorizontalAlignment="Left"
+                                Background="{Binding ConfidenceLevel, Converter={StaticResource ConfidenceLevelToBrushConverter}}">
+                                <TextBlock
+                                    Text="{x:Bind SafetyText}"
+                                    Style="{StaticResource CaptionTextBlockStyle}"
+                                    Foreground="White" />
+                            </Border>
+
+                            <StackPanel Grid.Column="2" VerticalAlignment="Center" Spacing="1">
+                                <TextBlock Text="{x:Bind ApplicationName}" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                                <TextBlock Text="{x:Bind CategoryName}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" />
+                            </StackPanel>
+
+                            <TextBlock
+                                Grid.Column="3"
+                                Text="{x:Bind DisplayPath}"
+                                Style="{StaticResource BodyTextBlockStyle}"
+                                VerticalAlignment="Center"
+                                TextTrimming="CharacterEllipsis"
+                                ToolTipService.ToolTip="{x:Bind LongDescription}" />
+
+                            <Button Grid.Column="4" Content="Why?" Tag="{x:Bind}" Loaded="WhyButton_Loaded" Click="ItemWhy_Click" />
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Border>
+
+        <!-- Bottom Action Bar -->
+        <Grid Grid.Row="3" Margin="16,4,16,16" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <TextBlock
+                x:Name="CountSummaryText"
+                Style="{StaticResource CaptionTextBlockStyle}"
+                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                VerticalAlignment="Center" />
+
+            <Button Grid.Column="1" Content="Skip / Cancel" Click="Cancel_Click" />
+            <Button
+                x:Name="RemoveButton"
+                Grid.Column="2"
+                Content="Delete Selected Leftovers"
+                Style="{StaticResource AccentButtonStyle}"
+                Click="Remove_Click" />
+        </Grid>
+    </Grid>
+</Window>

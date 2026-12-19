@@ -2,8 +2,9 @@
 	<PropertyGroup>
 		<OutputType>Exe</OutputType>
 
-		<AssemblyTitle>Provides various registry tweaks and scripts to BCU</AssemblyTitle>
+		<AssemblyTitle>Provides various registry tweaks and scripts to Fluent Uninstaller (FU)</AssemblyTitle>
 
+		<ApplicationIcon>..\BulkCrapUninstaller.Application\Assets\logo.ico</ApplicationIcon>
 		<StartupObject>ScriptHelper.Program</StartupObject>
 	</PropertyGroup>
 

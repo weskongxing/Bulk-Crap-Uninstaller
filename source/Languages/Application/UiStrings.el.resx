@@ -1,0 +1,1942 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Σχετικά με το Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Έκδοση προγράμματος</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Πόροι που χρησιμοποιήθηκαν</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Πληροφορίες προγραμματιστή</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Μεταφραστές</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Αρχιτεκτονική</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Δημιουργός</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Copyright</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Είναι εγκατεστημένο:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Έκδοση:</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>Είναι 64bit:</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>PortableSettingsProvider</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Μοντέρνα εικονίδια UI</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Επίσημο site</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Managed Wrapper για την Διαχείριση Εργασιών</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (CLI for Everything)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Βοήθεια</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Αφαίρεση χαρακτήρων διαφυγής</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Εισαγωγή</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Μοτίβο</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Αποτελέσματα</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Αντιγραφή πληροφοριών στο πρόχειρο</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Κλείσιμο όλων</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Άνοιγμα μίας λίστας απεγκατάστασης...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Αποθήκευση μίας λίστας απεγκατάστασης...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Προσθήκη των επιλεγμένων εφαρμογών ως φίλτρα</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Διαγραφή προεπιλογής</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Άνοιγμα...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Αποθήκευση ως...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Αποθήκευση ως προεπιλογή</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Βασικό φιλτράρισμα</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Έναρξη εργασίας νέας απεγκατάστασης</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>ΕΝΑΡΞΗ ΑΠΕΓΚΑΤΑΣΤΑΣΗΣ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Πίσω</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Επιβεβαιώστε ότι όλα τα παρακάτω είναι ασφαλές να απεγκατασταθούν</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Αρχεία χρησιμοποιούνται ακόμη από εκτελούμενες εφαρμογές</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Δημιουργία ενός σημείου επαναφοράς</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Η απεγκατάσταση θα είναι σιωπηρή</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Η ταυτόχρονη απεγκατάσταση είναι ενεργοποιημένη</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Άλλα / Διάφορα</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Κάποιες εφαρμογές μπορεί να απαιτείται να κλείσουν πριν την απεγκατάσταση</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Αλλαγή των ρυθμίσεων απεγκατάστασης</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Παρακαλώ βεβαιωθείτε ότι οι παρακάτω πληροφορίες είναι σωστές πριν ξεκινήσει η απεγκατάσταση. Αυτή είναι η τελευταία ευκαιρία !</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Εφαρμογές για απεγκατάσταση</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Συνολικό εκτιμώμενο μέγεθος</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Σχετικές εφαρμογές που μπορεί να θέλετε να απεγκαταστήσετε</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>Σχετικά</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Επιβεβαίωση</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Εκτελούμενες εφαρμογές</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Τελικό</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Διαγραφή προσωρινών αποθηκεύσεων</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Προσωρινή αποθήκευση αποτελεσμάτων σάρωσης πιστοποιητικών εφαρμογών</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Προσωρινή αποθήκευση ελλειπόντων πληροφοριών που συλλέχθηκαν</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Προσωρινή αποθήκευση</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Η χρήση προσωρινής μνήμης μπορεί να μειώσει σημαντικά τον χρόνο αναζήτησης, αλλά αν μια εφαρμογή τροποποιηθεί, το FU ενδέχεται να μην εντοπίσει τις αλλαγές (π.χ. το μέγεθος).
+ΣΗΜΕΙΩΣΗ: Για να εφαρμοστούν αυτές οι ρυθμίσεις, ενδέχεται να απαιτείται επανεκκίνηση του FU.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Αποστολή σχολίων</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>Προβλήματα στο GitHub </value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Αποστολή σχολίων</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Στείλτε σχόλια</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>ποβολή στο GitHub (Απαιτείται λογαριασμός)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>Μετάφραση του FU</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Κοινοποίηση στο Twitter</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Να μην ξαναεμφανιστεί ποτέ αυτό το παράθυρο, ποτέ</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>Αν έχετε οποιοδήποτε πρόβλημα με το FU, ή αν θέλετε να προτείνετε μία δυνατότητα, ελέγξτε αυτούς τους συνδέσμους:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Προβλήματα ή έλλειψη δυνατοτήτων ?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Θέλετε να βοηθήσετε ? </value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Ευχαριστούμε που χρησιμοποιείτε το Fluent Uninstaller !</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Αν θεωρείτε αυτό το εργαλείο ανοιχτού κώδικα χρήσιμο, παρακαλούμε εξετάστε να αφιερώσετε 1 λεπτό για να βοηθήσετε ! Πείτε στους φίλους σας σχετικά μ' αυτό, μοιραστείτε το στα social media, κάνετε σχόλια - οτιδήποτε μετράει ! </value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Υποβολή σχολίων</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Φορτώνει, παρακαλώ περιμένετε</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Σύνδεσμος ή αρχείο εφαρμογής</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Κατάλογος εγκατάστασης</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Επιλέξτε τα αρχεία που ανήκουν στην εφαρμογή</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Αντιστροφή των αποτελεσμάτων</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Χαρακτηριστικό στόχος</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Μέθοδος Σύγκρισης</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Φιλτράρισμα με κείμενο</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Καλωσήρθατε στο Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Έξοδος από τον οδηγό</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Ολοκλήρωση ρυθμίσεων</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Εμφάνιση βοήθειας</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Περισσότερες ρυθμίσεις</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Πίσω</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Επισήμανση των πιστοποιημένων απεγκαταστατών</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Επιλογή με χρήση πλαισίων επιλογής</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Απενεργοποίηση της προστασίας απεγκαταστατών επισημασμένων ως "προστατευόμενο"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Εμφάνιση των απεγκαταστατών σε ομάδες</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Επισήμανση με χρώμα των μη έγκυρων προγραμμάτων απεγκατάστασης</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Εμφάνιση απεγκαταστατών επισημασμένων ως "προστατευόμενα"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Εμφάνιση απεγκαταστατών επισημασμένων ως "στοιχεία συστήματος"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Εμφάνιση στη λίστα των ακαταχώρητων εφαρμογών</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Αυτόματη αποστολή ανώνυμων στατιστικών χρήσης</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Αυτόματος έλεγχος για ενημερώσεις κατά την έναρξη της εφαρμογής</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Μπορείτε να αναγκάσετε το Fluent Uninstaller να χρησιμοποιήσει συγκεκριμένη τοπική προσαρμογή εάν η προεπιλεγμένη γλώσσα είναι λανθασμένη. Θα πραγματοποιηθεί επανεκκίνηση για να εφαρμοστεί η νέα γλώσσα.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Αν θέλετε να βοηθήσετε στη μετάφραση του Fluent Uninstaller στη γλώσσα σας, κάντε κλικ στον παρακάτω σύνδεσμο για να έρθετε σε επαφή μαζί μου. Κάθε βοήθεια εκτιμάται ιδιαίτερα !</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Επιλεγμένη γλώσσα</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>Άνοιγμα της φόρμας επαφής</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Καλωσήρθατε στο Fluent Uninstaller !</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Αυτός ο οδηγός θα σας κάνει μία γρήγορη επίδειξη και θα βοηθήσει να ρυθμιστεί η εφαρμογή.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Οι επαληθευμένοι απεγκαταστάτες είναι επισημασμένοι με πράσινο, οι μη επαληθευμένοι με μπλε.
+Προσοχή: Η επαλήθευση μπορεί να πάρει αρκετό χρόνο.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Τα προγράμματα απεγκατάστασης μπορούν να υπογραφούν με πιστοποιητικά που εκδίδονται από αρμόδιες αρχές. Εάν το πιστοποιητικό περάσει την επικύρωση, το πακέτο λογισμικού δεν έχει αλλοιωθεί και είναι αξιόπιστο.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Πιστοποιημένοι απεγκαταστάτες</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Όλοι οι απεγκαταστάτες που βρέθηκαν στο σύστημα σας είναι στη γενική λίστα. Εδώ είναι κάποιοι τρόποι να εξετάσετε αυτά τα δεδομένα:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Χρήση φίλτρων και αναζήτηση για λέξεις κλειδιά (σε όλες τις στήλες)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Ταξινόμηση των απεγκαταστατών ως ανά στήλη. Ελεύθερη αναδιάταξη στηλών.</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Ομαδοποίηση παρόμοιων απεγκαταστατών</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Εμφάνιση λίστας απεγκαταστάτη</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Ενώ το Fluent Uninstaller μπορεί να χρησιμοποιηθεί σαν βασικός απεγκαταστάτης, οι περισσότερες από τις λειτουργίες του απευθύνονται σε έμπειρους χρήστες.
+Συνεχίστε με προσοχή !</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Τα προστατευόμενα στοιχεία είναι επισημασμένα με την ετικέτα "ΌχιΑφαίρεση", που σημαίνει ότι ο εκδότης δεν θέλει να τα αφαιρέσετε. Αυτή η ετικέτα χρησιμοποιείται συνήθως από μεγάλα πακέτα προγραμμάτων για να σας αποτρέψει από την απεγκατάσταση μεμονωμένων στοιχείων του.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Αυτό θα σας επιτρέψει να απεγκαταστήσετε προστατευόμενα στοιχεία.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Προστατευόμενοι απεγκαταστάτες</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>Οι εφαρμογές που έχουν επισημανθεί ως "στοιχεία συστήματος" είναι κρυφές από τους περισσότερους βασικούς διαχεριστές απεγκαταστάσεων. Αυτή η ετικέτα δε σημαίνει ότι η εφαρμογή είναι μέρος του λειτουργικού συστήματος.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Στοιχεία συστήματος</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Προχωρημένοι χρήστες</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Το Fluent Uninstaller μπορεί να προσπαθήσει να συνδεθεί στο internet για αυτούς τους λόγους:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Για αναζήτηση ενημερώσεων προγραμμάτων.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Για ανέβασμα αναφορών σφαλμάτων.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Για αποστολή ανώνυμων στατιστικών χρήσης.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Κάθε φορά που συμβαίνει ένα σφάλμα θα ερωτάστε αν θέλετε να το αποστείλετε. Μπορείτε να ελέγξετε τι δεδομένα στέλνονται στις αναφορές σφαλμάτων και χρήσης εξετάζοντας τα αντίστοιχα αρχεία XML στον φάκελο του Fluent Uninstaller. Τα δεδομένα που αποστέλλονται δεν κοινοποιούνται σε τρίτους.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Πρόσβαση στο δίκτυο</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Μπορείτε να ψάξετε για ενημερώσεις χειροκίνητα από την μπάρα μενού.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Στέλνοντας αυτά τα στατιστικά θα βοηθηθεί η βελτίωση του Fluent Uninstaller.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>Άνοιγμα της φόρμας επαφής</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Άνοιγμα της αρχικής σελίδας</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Μπορείτε τώρα να αρχίσετε να χρησιμοποιείτε το Fluent Uninstaller. Αν έχετε οποιαδήποτε ερώτηση ή θέλετε να προτείνετε μία νέα δυνατότητα επισκεφθείτε τον παρακάτω σύνδεσμο.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Μπορείτε να διαβάσετε αναλυτικά αρχεία καταγραφής αλλαγών και να ανακαλύψετε περισσότερο λογισμικό μου στην αρχική σελίδα.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Οι ρυθμίσεις ολοκληρώθηκαν</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Με την πάροδο του χρόνου, ίσως διαπιστώσετε ότι ορισμένες εφαρμογές αρνούνται να απεγκατασταθούν ή απλώς εξαφανίζονται από τα περισσότερα προγράμματα διαχείρισης απεγκατάστασης.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Οι ακαταχώρητες εφαρμογές είναι επισημασμένες με κόκκινο. Αν ο κανονικός απεγκαταστάτης δε βρεθεί θα πρέπει να χρησιμοποιήσετε την "Χειροκίμητη απεγκατάσταση" για να τις αφαιρέσετε.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Κάποιες φορές ολόκληρες εφαρμογές μπορεί να μείνουν στον δίσκο σας ακόμη και μετά την απεγκατάσταση. Αυτό επίσης μπορεί να συμβεί αν διαγραφεί μόνο ο απεγκαταστάτης.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Ακαταχώρητες εφαρμογές</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Κατεστραμμένοι απεγκαταστάτες</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>Σε κάποιες περιπτώσεις οι απεγκαταστάτες μπορεί να καταστραφούν, κάνοντάς τους μη απεγκαταστάσημους. Το Fluent Uninstaller μπορεί να αφαιρέσει αυτές τις καταχωρήσεις εύκολα με την επιλογή "Χειροκίνητη απεγκατάσταση".</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Κατεστραμμένοι ή ελλιπείς απεγκαταστάτες</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Οι λανθασμένοι απεγκαταστάτες είναι επισημασμένοι με γκρι.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Διαγραφή υπολειμμάτων</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Διαγραφή των επιλεγμένων</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Εξαγωγή...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Απόκρυψη των στοιχείων με χαμηλή αξιοπιστία</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Αντιγραφή στο πρόχειρο</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Λεπτομέρειες</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Εξαγωγή λίστας υπολειμμάτων</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Λίστα αρχείων ή/και κλειδιών μητρώου που απέμειναν μετά την απεγκατάσταση</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Ο εντοπισμός αυτών των υπολειμμάτων είναι μια σύνθετη διαδικασία που μπορεί να κάνει λάθη. Για το λόγο αυτό, σε όλα τα στοιχεία δίνεται μια αξιολόγηση αξιοπιστίας και η τελική απόφαση αφήνεται στον χρήστη. Τα στοιχεία με καλή και πολύ καλή αξιοπιστία είναι συνήθως ασφαλή προς αφαίρεση, αλλά θα πρέπει παρόλα αυτά να τα επανελέγξετε.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Βαθμολογία αξιοπιστίας</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Τα ακόλουθα στοιχεία φαίνεται να έχουν απομείνει από τα προγράμματα απεγκατάστασης. Ορισμένα προγράμματα απεγκατάστασης ενδέχεται να αποτύχουν να αφαιρέσουν τμήματα της εφαρμογής, καταλαμβάνωντας χώρο στον δίσκο. Παρόλα αυτά, τα περισσότερα από αυτά τα στοιχεία είναι πιθανότατα ρυθμίσεις εφαρμογών, οι οποίες καταλαμβάνουν ελάχιστο χώρο και είναι ακίνδυνες.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Διαδρομή στοιχείου</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Αξιοπιστία</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Όνομα Απεγκαταστάτη</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Άνοιγμα</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Δεν βρέθηκε πρόγραμμα απεγκατάστασης</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Επεξήγηση χρωμάτων</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Μη καταχωρημένη εφαρμογή</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Εφαρμογή του Windows Store</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Το πιστοποιητικό δεν έχει επαληθευτεί</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Επαληθευμένο πιστοποιητικό</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Δυνατότητα των Windows</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Προχωρημένο φιλτράρισμα</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Αντιγραφή στο πρόχειρο</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Διαγραφή καταχώρησης μητρώου</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Εξαίρεση</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Πλήρεις πληροφορίες</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Πλήρης διαδρομή μητρώου</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Κωδικός προγράμματος / GUID</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Εύρεση</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Συμπερίληψη</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Τοποθεσία εγκατάστασης</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Απεγκατάσταση &amp;χειροκίνητα</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Εγκατάσταση ή ρύθμιση (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Σιωπηρή απεγκατάσταση (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Απεγκατάσταση (/Χ)</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>Ιστότοπος</value>
+  </data>
+  <data name="MainWindow.olvColumnCertificate.Text" xml:space="preserve">
+    <value>Πιστοποιητικό</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Έκδοση</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Κωδικός προϊόντος</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Ημερομηνία εγκατάστασης</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Τοποθεσία εγκατάστασης</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Πηγή εγκατάστασης</value>
+  </data>
+  <data name="MainWindow.olvColumnIntegrity.Text" xml:space="preserve">
+    <value>Αξιοπιστία</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Προστατευμένο</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Εκδότης</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Εντολή σιωπηρής απεγκατάστασης</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Κλειδί μητρώου</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Μέγεθος</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Εκκινήσιμο</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Στοιχείο συστήματος</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Εντολή απεγκατάστασης</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Είδος απεγκαταστάτη</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Όνομα προγράμματος</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>Απεγκατάσταση &amp;σιωπηρά</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Μετονομασία</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Εκτέλεση...</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Τοποθεσία πηγής</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Επαναφόρτωση απεγκαταστατών</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Σιωπηρή απεγκατάσταση</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Βοήθεια</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Τροποποίηση</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Ιδιότητες</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Επιλογή όλων</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Αντιστροφή επιλογής</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Αποεπιλογή όλων</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Απεγκατάσταση με παράθυρο, κατάλογο, ή αρχείο...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Απεγκατάσταση</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Προχωρημένα...</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Απεγκατάσταση</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Αλφαριθμητικό απεγκατάστασης</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>Απεγκατάσταση με χρήση &amp;MsiExec...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Τοποθεσία απεγκατάστασης</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Μην εμφανιστεί ποτέ ξανά αυτό το παράθυρο</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Κάντε κλικ οπυδήποτε για κλείσιμο αυτού του διαλόγου)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Οι δωρεές με βοηθούν να διατηρώ το ενδιαφέρον μου για αυτό το έργο, καθώς και να καλύπτω τα έξοδα για πιστοποιητικά υπογραφής κώδικα, φιλοξενία και άλλες ανάγκες.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Εμφάνιση σημειώσεων έκδοσης και ιστορικού αλλαγών</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Προβολή κώδικα ή συνεισφορά</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Διαβάστε την άδεια</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Διαβάστε την πολιτική σπορρήτου</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Διαβάστε το αρχείο βοήθειας</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Στείλτε σχόλια / Επικοινωνία με τον δημιουργό</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Επισήμανση των πιστοποιημένων απεγκαταστατών</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Επισήμανση ειδικών απεγκαταστατών</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Επισήμανση απεγκαταστατών που λείπουν</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Απόκρυψη εκδόσεων της Microsoft</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Εμφάνιση των προστατευόμενων στοιχείων</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Εμφάνιση στοιχείων συστήματος</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Εμφάνιση των ακαταχώρητων εφαρμογών</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Εμφάνιση εφαρμογών του Windows Store</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Εμφάνιση ενημερώσεων</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>Εμφάνιση βελτιώσεων</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Επιλογή με χρήση κουτιών επιλογής</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Εμφάνιση των στοιχείων σε ομάδες</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Εμφάνιση δυνατοτήτων των Windows</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Ρυθμίσεις λίστας εμφάνισης</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Φιλτράρισμα</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Ιδιότητες</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Αντιγραφή στο πρόχειρο</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Αποθήκευση των δεδομένων σε αρχείο</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Αποθήκευση σε αρχείο</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Πιστοποιητικό</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Πληροφορίες απεγκαταστάτη</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Επισκόπηση</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Μητρώο</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Αυτή είναι μία λίστα των εφαρμογών που επιλέξατε να απεγκαταστήσετε. Μπορείτε να προσθέσετε αυτές τις εφαρμογές στην ουρά απεγκατάστασης τσεκάροντάς τες.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Σιγουρευτείτε ότι δεν απεγκαθιστάτε σημαντικό λογισμικό που άλλες εφαρμογές χρειάζονται για να δουλέψουν σωστά.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Προσθήκη στην εργασία</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>Όνομα σχετικού απεγκαταστάτη</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>Σχετικό με:</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Ρυθμίσεις του Fluent Uninstaller</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Κλείσιμο</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Προσπαθεί να εντοπίσει φακέλους εγκατάστασης αυτόματα</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Αυτόματη φόρτωση λίστας Απεγκατάστασης με όνομα "Default.bcul" κατά την εκκίνηση</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Λειτουργία αχρωματοψίας χρωμάτων</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>Ενεργοποίηση κλιμάκωσης DPI</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Ενεργοποίηση της εκτέλεσης των εξωτερικών εφαρμογών</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Ερώτηση για διαγραφή υπολειμμάτων από μία σιωπηρή εργασία</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Ποτέ ερώτηση για σχόλια ή βοήθεια</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Βασίζεται σε προκαθορισμένους κανόνες</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Σάρωση αφαιρούμενων δίσκων</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Δίσκοι (ανιχνεύει μη καταχωρημένες εφαρμογές)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Μητρώο (προτείνεται να είναι ενεργό)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Εφαρμογές του Windows Store</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Δυνατότητες των Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Ενημέρωση των Windows</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Αποστολή ανώνυμων στατιστικών χρήσης</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Πάντα εμφάνιση υπολειμμάτων χαμηλής αξιοπιστίας</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις κατά την εκκίνηση</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Αναζήτηση για εφαρμογές σε...</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>Εκκίνηση</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Δίκτυο</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Καταστήματα εφαρμογών προς σάρωση</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Αντίγραφο ασφαλείας πριν την διαγραφή υπολειμμάτων</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Εξωτερικές εφαρμογές</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Μηνύματα</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Διάφορα</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Φάκελοι εγκατάστασης προγραμμάτων</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Αναζήτηση για υπολείμματα μετά την απεγκατάσταση</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Η εφαρμογή πρέπει να επανεκκινηθεί για να γίνει η αλλαγή γλώσσας</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Δημιουργία σημείου επαναφοράς πριν την απεγκατάσταση</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Διπλό κλικ στην λίστα εφαρμογών</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Γραμμή εντολής πριν ξεκινήσει η απεγκατάσταση</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Γραμμή εντολής όταν τελειώσει η απεγκατάσταση</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Μπορείτε να ορίσετε εντολές που θα εκτελούνται πριν ή μετά την απεγκατάσταση. Μία γραμμή ισοδυναμεί με μία εντολή και θα εκτελεστεί όπως όταν χρησιμοποιείτε το πλαίσιο "Εκτέλεση...".
+
+Το FU θα περιμένει μέχρι να ολοκληρωθεί η τρέχουσα εντολή πριν εκτελέσει την επόμενη.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Γλώσσα εφαρμογής</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Μπορείτε να ορίσετε τους φακέλους μέσα στους οποίους θα εγκαθίστανται οι εφαρμογές σας (π.χ D:\Εφαρμογές). Αυτοί οι φάκελοι θα χρησιμοποιούνται από το FU για αναζήτηση υπολειμμάτων , μη καταχωρημένων εφαρμογών και κάποια άλλα λίγα στοιχεία. Ενόσω δεν είναι απαραίτητο, μία λίστα αυτών των φακέλων θα κάνει το FU να δουλεύει καλύτερα.
+
+Οι προκαθορισμένοι φάκελοι των Windows σαρώνονται πάντα, δεν χρειάζεται να τους προσθέσετε σε αυτή τη λίστα.
+
+Χρησιμοποιήστε τις πλήρεις διαδρομές, μία διαδρομή ανά γραμμή. Οι λανθασμένες διαδρομές και οι ανύπαρκτοι κατάλογοι θα αγνοούνται.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Ο εντοπισμός των Δυνατοτήτων των Windows χρησιμοποιεί το WMI, και μπορεί να είναι αργό ή να αποτύχει σε κάποια συστήματα (συνήθως υποδεικνύει αλλοίωση του συστήματος).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Ο εντοπισμός των Ενημερώσεων των Windows χρησιμοποιεί το WUA, που είναι αργό. Μπορεί να πάρει αρκετά λεπτά για να ολοκληρωθεί.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Πάντα ερώτηση για δημιουργία</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Αυτόματη δημιουργία στον κατάλογο:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Ποτέ ερώτηση για δημιουργία</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Εντοπισμός</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Εξωτερικά εργαλεία</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Φάκελοι</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Γενικά</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Διεπαφή</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Διάφορα</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Απεγκατάσταση</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Διαχειριστή Εκκίνησης</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Εξαγωγή...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Ανανέωση</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Όνομα προγράμματος</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Εκδότης</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Τοποθεσία</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Εντολή</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Ενεργοποιημένο</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Εμφάνιση όλων</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Εμφάνιση των καταχωρήσεων εκκίνησης</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Εμφάνιση εργασιών</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Εμφάνιση των επεκτάσεων περιηγητή</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Εμφάνιση των υπηρεσιών</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Αντιγραφή στο πρόχειρο</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Δημιουργία &amp;Αντιγράφουυασφαλείας</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Διαγραφή</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ενεργοποιημένο</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Εξαγωγή των καταχωρήσεων εκκίνησης...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Επιλέξετε έναν άδειο κατάλογο για το αντίγραφο ασφαλείας.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Λίστα των εντολών που μπορούν να εκτελεστούν αυτόματα χωρίς παρέμβαση του χρήστη</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Μετάβαση στο μητρώο</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Άνοιγμα τοποθεσίας εκτελέσιμου</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Άνοιγμα τοποθεσίας συνδέσμου</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Εκτέλεση εντολή</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Εκτέλεση για όλους τους χρήστες</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Επιλογή εφαρμογής</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Επιλογή με χρήση ενός παραθύρου</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Επιλογή με χρήση του φακέλου εγκατάστασης ή αρχείων προγράμματος</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Εύρεση και απεγκατάσταση μίας εφαρμογής βάσει ενός παραθύρου της, συντομεύσεων της, ή της τοποθεσίας εγκατάστασης ή αρχείων .exe.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Σημείωση: Βεβαιωθείτε ότι όποια αρχεία επιλέξατε είναι μέσα στον φάκελο εγκατάστασης της εφαρμογής.
+
+Μπορείτε να επιλέξετε έναν φάκελο που να περιέχει πολλές εφαρμογές για να τις απεγκαταστήσετε όλες.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Έξυπνη ταξινόμηση</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Αυτή είναι η λίστα των εφαρμογών που θα απεγκατασταθούν , με τη σειρά από πάνω προς τα κάτω. Αν αποεπιλέξετε το πεδίο "Απεγκατάσταση" , η εφαρμογή δεν θα απεγκατασταθεί. Αν η αθόρυβη απεγκατάσταση δεν είναι διαθέσιμη  για ένα στοιχείο , δε μπορεί να τσεκαριστεί</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>Η αρχική σειρά εξαρτάται από τις ρυθμίσεις απεγκατάστασή σας , αλλά αυτό μπορεί να αλλάξει με τη μεταφορά των στοιχείων. Σημείωση: Το FU μπορεί να αλλάξει τη σειρά  αν είναι ενεργοποιημένη η ταυτόχρονη απεγκατάσταση.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Απεγκατάσταση</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Τοποθεσία εγκατάστασης</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Όνομα απεγκαταστάτη</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Αθόρυβα</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Συνθήκες</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Όνομα φίλτρου</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Τύπος</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Συμπερίληψη</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Εξαίρεση</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Επεξεργαστής συνθήκης</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Συνθήκες φίλτρου</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Φίλτρο λίστας</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Ρυθμίσεις φίλτρου</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Όνομα:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Τύπος:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Φόρτωση Λίστας Απεγκατάστασης...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Προσθήκη</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Προσθήκη</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Προσθήκη από τη λίστα...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Αφαίρεση</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Αφαίρεση</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Λίστα απεγκαταστατών</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Κατάσταση...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Τα περιεχόμενα αυτής της λίστας θα απεγκατασταθούν με σειρά από πάνω προς τα κάτω.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Κάθε φορά θα εκτελείται ένας από τους επιλεγμένους απεγκαταστάτες.
+Αν η διαδικασία φαίενται να έχει κολλήσει μπορείτε να κλικάρετε το κουμπί "Αγνόηση" για να μην περιμένετε να ολοκληρωθεί. Αυτό μπορεί να συμβεί αν ο απεγκαταστάτης κρασάρει ή ξεκινάει μία νέα διεργασία χωρίς να κλειστεί αυτή.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Χειροκίνητη απεγκατάσταση</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Σιωπηρά</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Άνοιγμα του φακέλου εγκατάστασης</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ιδιότητες</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>Εκτέλεση απεγκαταστάτη τώρα</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Αγνόηση</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Τερματισμός</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Άνοιγμα τοποθεσίας εγκατάστασης</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Βοήθεια</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Χειροκίνητη απεγκατάσταση</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Ιδιότητες</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Εκτέλεση απεγκαταστάτη</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Αγνόηση</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Τερματισμός</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Παρακολούθηση σιωπηρών απεγκαταστατών για αναδυόμενα παράθυρα ή κολλήματα και αυτοματοποίησή τους (εκτέλεση υπηρεσίας αυτοματοποίησης)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Αυτόματος τερματισμός κολλημένων σιωπηρών απεγκαταστατών</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Έξυπνη ταξινόμηση απεγκαταστατών</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Αυτόματη ταυτόχρονη απεγκατάσταση (αν είναι εφικτό)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Εκτέλεση μόνο ενός μη σιωπηρού απεγκαταστάτη τη φορά</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Απενεργοποίηση προστασίας</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Δημιουργία σιωπηρών απεγκαταστατών που λείπουν αν είναι δυνατό</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Αυτόματος τερματισμός σε περίπτωση κόλληματος για απόκριση χρήστη</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Απενεργοποίηση αποτροπής διενέξεων κατά την χειροκίνητη εκτέλεση απεγκαταστατών</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Δημιουργία ενός σημείου επαναφοράς πριν την απεγκατάσταση</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Επανάληψη αποτυχημένων σιωπηρών απεγκαταστατών 1 φορά</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Αποτροπή τερματισμού/επανεκκίνησης του συστήματος</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Προσομοίωση απεγκατάστασης</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Σιωπηρή απεγκατάσταση</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Γενικές ρυθμίσεις</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Ταυτόχρονη απεγκατάσταση</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Μέγιστος αριθμός εκτελούμενων απεγκαταστατών:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Μη αποθηκευμένη λίστα</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Σύνδεση με τη μηχανή αυτοματισμού...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Αυτοματοποίηση απεγκατάστασης</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Απόκρυψη παραθύρων</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Εμφάνιση παραθύρων</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Το αυτόματο κλικ διεπαφής χειρίζεται μη αθόρυβα παράθυρα απεγκατάστασης.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Αυτοματοποίηση απεγκατάστασης — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>URL πληροφοριών</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Πιστοποιητικό</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Προσαρμοσμένη σημείωση</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Όνομα</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Έκδοση</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Ημερομηνία εγκατάστασης</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Θέση εγκατάστασης</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Πηγή εγκατάστασης</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Ακεραιότητα</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Αρχιτεκτονική</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Προστατευμένη</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Εκδότης</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Εντολή αθόρυβης απεγκατάστασης</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Κλειδί μητρώου</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Μέγεθος</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Εκκίνηση</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Στοιχείο συστήματος</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Τύπος απεγκατάστασης</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Εντολή απεγκατάστασης</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Ματαίωση</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Όλα</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Πάντα ναι</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Ερώτηση</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Πίσω</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Αναζήτηση...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>Άκυρο</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Εκκαθάριση</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Συνέχεια</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Εντοπισμός σφαλμάτων</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Απενεργοποίηση</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Ενεργοποίηση</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Εξαγωγή</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Τέλος</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Τερματισμός</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Υπόμνημα</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Ποτέ</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>Επόμενο</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Όχι</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Κανένα</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Παύση</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Παρακαλώ περιμένετε...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Φορητή</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Ιδιότητες</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Έτοιμο</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Ανανέωση</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Κατάργηση</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Συνέχιση</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Εκτέλεση</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Σε εκτέλεση</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Ρυθμίσεις</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Προσομοίωση</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Παράλειψη</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>Επεξεργασία...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Ναι</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Οποιοδήποτε (έξυπνο)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>Περιέχει</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>Τελειώνει σε</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Ίσο με</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Κανονική έκφραση</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>Αρχίζει με</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Αντιγράφηκε!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Μπορείτε να αντιγράψετε τη διαγνωστική αναφορά παρακάτω ή να ανοίξετε ένα ζήτημα στο GitHub ώστε να διορθωθεί το πρόβλημα.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>Επιβολή GC</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Εργαλεία εντοπισμού σφαλμάτων</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Άνοιγμα φακέλου εφαρμογής</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>Δοκιμές διαλόγων και εξαιρέσεων</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Διαγνωστικά χρόνου εκτέλεσης</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Δοκιμή διαλόγου σφάλματος</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Δοκιμή μηνύματος σφάλματος</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Εργαλεία εντοπισμού σφαλμάτων — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>Καταργήστε γρήγορα μεγάλο αριθμό ανεπιθύμητων εφαρμογών με ελάχιστη παρέμβαση, βαθύ καθαρισμό υπολειμμάτων, διαχείριση εκκίνησης και πλήρη αυτοματοποίηση.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>Αποθετήριο GitHub</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Ιστοσελίδα έργου</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Άδεια χρήσης και αναφορές</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Άνοιγμα άδειας</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Σχετικά με το Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Μοτίβο (κάντε κλικ σε σύμβολο παρακάτω για εισαγωγή)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Ζωντανή προεπισκόπηση</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Προηγμένη αντιγραφή στο πρόχειρο</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Διαθέσιμα σύμβολα</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Επιλέξτε ένα σύμβολο πεδίου για εισαγωγή...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Ερμηνεία ακολουθιών διαφυγής (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Συνέχεια</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>Δεν ήταν δυνατή η δημιουργία αντιγράφου ασφαλείας για {0} υπολείμματα. Συνέχεια διαγραφής;</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Αποτυχία ορισμένων αντιγράφων</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Αντίγραφο και διαγραφή</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Άμεση διαγραφή</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Θέλετε να δημιουργήσετε συμπιεσμένο αντίγραφο ασφαλείας NTFS των επιλεγμένων υπολειμμάτων πριν από τη διαγραφή;</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Αντίγραφο ασφαλείας υπολειμμάτων;</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Σφάλμα</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Αντιγραφή αναφοράς</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>Παρουσιάστηκε μη διαχειρίσιμο σφάλμα</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>Αναφορά στο GitHub</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Μη αναμενόμενο σφάλμα</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Διαγραφή κλειδιών</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Αυτό καταργεί μόνο την καταχώρηση μητρώου απεγκατάστασης για {0} στοιχείο(α) χωρίς εκτέλεση των προγραμμάτων απεγκατάστασης. Συνέχεια;</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Διαγραφή καταχωρήσεων μητρώου;</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Οι φόρμες σχολίων ανοίγουν απευθείας στο προεπιλεγμένο πρόγραμμα περιήγησης. Μπορείτε να αναφέρετε σφάλματα, να ζητήσετε λειτουργίες ή να υποβάλετε ειδικές περιπτώσεις στο GitHub.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Σας αρέσει το Fluent Uninstaller;</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Να μην εμφανιστεί ξανά υπενθύμιση</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Άνοιγμα φόρμας</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Αποστολή σχολίων</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Αρνητικές ενδείξεις:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(καμία)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Θετικές ενδείξεις:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Αρχική βαθμολογία εμπιστοσύνης: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Ανάλυση εμπιστοσύνης υπολειμμάτων</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Συνολική βαθμολογία εμπιστοσύνης: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Παραμονή κρυφών</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Τα στοιχεία χαμηλής εμπιστοσύνης έχουν μεγαλύτερη πιθανότητα να είναι ψευδώς θετικά ή να ανήκουν σε άλλα εγκατεστημένα προγράμματα. Ελέγξτε κάθε στοιχείο προσεκτικά πριν τη διαγραφή.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Εμφάνιση στοιχείων</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Εμφάνιση υπολειμμάτων χαμηλής εμπιστοσύνης;</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Εκσυγχρονισμένο με Windows 11 Fluent Design (WinUI 3)</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Σημειώσεις έκδοσης</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Τι νέο υπάρχει στο Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Εκκαθάριση</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Εισαγάγετε προσαρμοσμένη σημείωση για τις επιλεγμένες εφαρμογές...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Επεξεργασία προσαρμοσμένης σημείωσης</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>Άνοιγμα {0} φακέλων;</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Άνοιγμα φακέλων</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>Άνοιγμα {0} θέσεων;</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Άνοιγμα θέσεων</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} στοιχεία)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Άνοιγμα όλων</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Άνοιγμα {0} ιστοσελίδων στο πρόγραμμα περιήγησης;</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Άνοιγμα ιστοσελίδων</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Ομαλό κλείσιμο όλων</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Βίαιος τερματισμός</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Κλείστε τις εκτελούμενες εφαρμογές πριν συνεχίσετε</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Εντοπίστηκαν εκτελούμενες διεργασίες</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Εξαίρεση προστατευμένων</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Διατήρηση προστατευμένων</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>Επιλέξατε {0} προστατευμένη(ες) εφαρμογή(ές). Η κατάργηση προστατευμένων στοιχείων συστήματος μπορεί να προκαλέσει αστάθεια.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Επιλέχθηκαν προστατευμένες εφαρμογές</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Αποτυχία ανοίγματος κλειδιού στον Επεξεργαστή Μητρώου.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Επεξεργαστής Μητρώου</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων στις προεπιλεγμένες τιμές;</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Επαναφορά ρυθμίσεων</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Δημιουργία</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>Θέλετε να δημιουργήσετε Σημείο επαναφοράς συστήματος Windows πριν από την απεγκατάσταση {0} εφαρμογής(ών);</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Δημιουργία σημείου επαναφοράς;</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Συνέχεια</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Αποτυχία δημιουργίας Σημείου επαναφοράς συστήματος. Θέλετε να συνεχίσετε την απεγκατάσταση ούτως ή άλλως;</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Αποτυχία σημείου επαναφοράς</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} αθόρυβη(ες) απεγκατάσταση(εις) απέτυχε/αν ή δεν ολοκληρώθηκε/αν σωστά. Θέλετε επανάληψη σε διαδραστική λειτουργία;</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Διαδραστική επανάληψη</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Επανάληψη αποτυχημένων αθόρυβων απεγκαταστάσεων;</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Η απεγκατάσταση ολοκληρώθηκε. Θέλετε σάρωση για υπολείμματα αρχείων, φακέλων και κλειδιών μητρώου;</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Σάρωση υπολειμμάτων</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Σάρωση για υπολείμματα;</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>Απεγκατάσταση FU</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Είστε βέβαιοι ότι θέλετε να απεγκαταστήσετε το ίδιο το Fluent Uninstaller;</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Απεγκατάσταση Fluent Uninstaller;</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Ματαίωση ουράς</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Συνέχιση</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Είστε βέβαιοι ότι θέλετε να διακόψετε την τρέχουσα ουρά απεγκατάστασης; Τα προγράμματα εγκατάστασης που εκτελούνται ήδη ίσως χρειαστεί να ολοκληρωθούν.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Ματαίωση ουράς απεγκατάστασης;</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Θέλετε να αποθηκεύσετε τις αλλαγές στην τρέχουσα λίστα απεγκατάστασης πριν επιστρέψετε στο βασικό φιλτράρισμα;</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Μη αποθηκευμένες αλλαγές</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Αργότερα</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Είναι διαθέσιμη μια νεότερη έκδοση του Fluent Uninstaller (v{0}). Άνοιγμα της σελίδας λήψης;</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>Σελίδα λήψης</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Διαθέσιμη ενημέρωση</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Όλες οι υπόλοιπες απεγκαταστάσεις στην ουρά εκτελούνται αθόρυβα ή αυτόματα. Μπορείτε να αφήσετε τον υπολογιστή με ασφάλεια μέχρι να ολοκληρωθούν.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Μπορείτε να απομακρυνθείτε</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Κανόνας εξαίρεσης</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Συμπερίληψη όλων</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Κανόνας συμπερίληψης</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Ορφανές εφαρμογές</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Προστατευμένες εφαρμογές</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Εκδότης: Microsoft</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Εφαρμογές Store</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Στοιχεία συστήματος</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Βελτιστοποιήσεις</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Ενημερώσεις</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Δυνατότητες Windows</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Όλα είναι έτοιμα!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Μπορείτε να προσαρμόσετε θέματα, χρώματα έμφασης, υλικά Mica/Acrylic και πηγές σάρωσης ανά πάσα στιγμή στις Ρυθμίσεις.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Επιλογή γλώσσας εμφάνισης (22 υποστηριζόμενες γλώσσες)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>Οδηγός πρώτης ρύθμισης</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Βοήθεια</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Περισσότερες ρυθμίσεις</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Άνοιγμα παραθύρου Ρυθμίσεων μετά το κλείσιμο αυτού του οδηγού</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Επιλέξτε την προτιμώμενη γλώσσα εμφάνισης για να ξεκινήσετε.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Καλώς ήρθατε στο Fluent Uninstaller</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Προσαρμόστε τον τρόπο εμφάνισης και επιλογής των εγκατεστημένων εφαρμογών.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Εμφάνιση λίστας εφαρμογών</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Ελέγξτε αν θα εμφανίζονται ευαίσθητες καταχωρήσεις συστήματος και Microsoft.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Ασφάλεια και προστατευμένα στοιχεία</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Ρυθμίστε τον έλεγχο πιστοποιητικών στο παρασκήνιο, τον εντοπισμό ορφανών και τις εφαρμογές Store.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Εντοπισμός και επαλήθευση</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Όλες οι διαδικτυακές λειτουργίες είναι προαιρετικές και απενεργοποιημένες από προεπιλογή.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Απόρρητο και διαδικτυακές λειτουργίες</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>Μπορείτε να αλλάξετε οποιαδήποτε προτίμηση ανά πάσα στιγμή στις Ρυθμίσεις.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Έτοιμο για χρήση</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Σελίδα {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Πρώτα το απόρρητο</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Όλες οι παρακάτω δικτυακές λειτουργίες είναι προαιρετικές και απενεργοποιημένες από προεπιλογή, εκτός αν τις ενεργοποιήσετε.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Εμφάνιση πλαισίων ελέγχου δίπλα στις εφαρμογές για πολλαπλή επιλογή</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Αυτόματος έλεγχος για νέες εκδόσεις του FU</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Εντοπισμός μη καταχωρημένων / ορφανών φακέλων εφαρμογών</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Ομαδοποίηση εφαρμογών κατά τη στήλη ταξινόμησης</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Απόκρυψη εφαρμογών από τη Microsoft</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Επισήμανση κατάστασης εφαρμογών με σημασιολογικά χρώματα</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Αποστολή ανώνυμων στατιστικών χρήσης</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Εμφάνιση προστατευμένων εφαρμογών στη λίστα</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Συμπερίληψη εφαρμογών Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Εμφάνιση κρυφών στοιχείων συστήματος Windows</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Επαλήθευση ψηφιακών πιστοποιητικών στο παρασκήνιο</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Έλεγχος για κατεστραμμένες ή μη έγκυρες καταχωρήσεις απεγκατάστασης</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Εμφάνιση διαδραστικού χάρτη δέντρου χρήσης δίσκου στο κάτω μέρος</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Το Fluent Uninstaller σάς βοηθά να καταργείτε μαζικά εφαρμογές καθαρά, να εντοπίζετε ορφανά υπολείμματα, να διαχειρίζεστε στοιχεία εκκίνησης και να αυτοματοποιείτε αθόρυβες απεγκαταστάσεις.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Καλώς ήρθατε στο Fluent Uninstaller</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Όλα, συμπεριλαμβανομένων των κακών</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Δεν έχετε πρόσβαση σε αυτήν τη διαδρομή· επιλέξτε διαφορετική διαδρομή. Αν χρησιμοποιείτε ελεγχόμενους φακέλους, δοκιμάστε να τους απενεργοποιήσετε ή να προσθέσετε το FU στις εξαιρέσεις.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Άρνηση πρόσβασης αντιγράφου</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Λεπτομέρειες εμπιστοσύνης</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>Καταργήθηκαν με επιτυχία {0} στοιχείο(α).</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>Δεν ήταν δυνατή η κατάργηση {0} στοιχείου(ων):</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Σύνοψη κατάργησης υπολειμμάτων</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} κλειδωμένο(α) στοιχείο(α) δεν μπόρεσε/αν να καταργηθεί/ούν άμεσα και προγραμματίστηκε/αν για διαγραφή στην επόμενη επανεκκίνηση των Windows.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Εξαγωγή λίστας...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>Καλό και άνω (Συνιστάται)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Καθαρισμός υπολειμμάτων</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Απόκρυψη στοιχείων χαμηλής εμπιστοσύνης</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Απόκρυψη στοιχείων χαμηλής εμπιστοσύνης ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Άνοιγμα θέσης</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Αμφίβολο και άνω</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Κατάργηση επιλεγμένων</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Επιλογή κατά εμπιστοσύνη</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Παράλειψη / Άκυρο</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} επιλεγμένα / {1} ορατά</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Αποεπιλογή όλων</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Μόνο πολύ καλό</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Γιατί;</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Κατάργηση υπολειμμάτων — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Μη έγκυρο / ελλιπές πρόγραμμα απεγκατάστασης</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Εφαρμογή Microsoft Store</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Σημασιολογική παλέτα φιλική σε αχρωματοψία</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Τυπική σημασιολογική παλέτα Fluent</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Υπόμνημα επισήμανσης εφαρμογών</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Μη καταχωρημένη / ορφανή εφαρμογή</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Μη επαληθευμένο πιστοποιητικό</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Επαληθευμένο πιστοποιητικό</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Δυνατότητα Windows</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Επιλογή ορατών στηλών</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Σάρωση εγκατεστημένων εφαρμογών...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Όλες οι ιδιότητες</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Μέθοδος σύγκρισης</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Εναλλαγή θέματος (Σύστημα / Ανοιχτό / Σκούρο)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Αντιστροφή αποτελεσμάτων</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Επιλογές αναζήτησης</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Επιλογές σύγκρισης αναζήτησης</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Αναζήτηση εφαρμογών (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Ρυθμίσεις (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Ιδιότητα προορισμού</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Προηγμένες λειτουργίες</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Βασικές λειτουργίες</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Αρχείο</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Εξαγωγή δέσμης απεγκατάστασης (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Εξαγωγή σεναρίου εφαρμογών Store (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Εξαγωγή επιλεγμένων (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>Άνοιγμα λίστας .bcul...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Ανανέωση εφαρμογών</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Φιλτράρισμα</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Εστίαση πεδίου αναζήτησης</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Προεπιλογή: Προηγμένες εφαρμογές</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Προεπιλογή: Αυτόματη εκκίνηση</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Προεπιλογή: Βασικές εφαρμογές</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Προεπιλογή: Προγράμματα περιήγησης</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Προεπιλογή: Όλα</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Προεπιλογή: Μη έγκυρες καταχωρήσεις</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Προεπιλογή: Εφαρμογές Microsoft Store</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Προεπιλογή: Στοιχεία συστήματος</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Προεπιλογή: Βελτιστοποιήσεις</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Προεπιλογή: Μη καταχωρημένες / Ορφανές</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Προεπιλογή: Ενημερώσεις Windows</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Προεπιλογή: Δυνατότητες Windows</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Εναλλαγή σε προηγμένο φιλτράρισμα (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Βοήθεια</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Σχετικά με το Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Έλεγχος για ενημερώσεις</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Εργαλεία εντοπισμού σφαλμάτων...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Αποστολή σχολίων...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>Εκτέλεση οδηγού πρώτης ρύθμισης ξανά...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Άνοιγμα εγχειριδίου (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Απεγκατάσταση Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Προσθήκη στο προηγμένο φίλτρο</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Προηγμένη προσαρμοσμένη αντιγραφή...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Αντίγραφο ασφαλείας καταχώρησης μητρώου...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Πλήρεις πληροφορίες</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUIDs</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Ονόματα εφαρμογών</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Διαδρομές μητρώου</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Αντιγραφή στο πρόχειρο</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Εντολές απεγκατάστασης</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Διαγραφή καταχώρησης μητρώου</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Απενεργοποίηση αυτόματης εκκίνησης</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Επεξεργασία προσαρμοσμένης σημείωσης...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Εξαίρεση επιλεγμένων</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Συμπερίληψη επιλεγμένων</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Χειροκίνητη απεγκατάσταση (παράλειψη προγράμματος)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Χειροκίνητη απεγκατάσταση</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Τροποποίηση / Επιδιόρθωση</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>Εγκατάσταση / Τροποποίηση MSI</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>Λειτουργίες απεγκατάστασης MSI</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>Αθόρυβη απεγκατάσταση MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>Απεγκατάσταση MSI</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>Απεγκατάσταση MSI</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Άνοιγμα θέσης εγκατάστασης</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Άνοιγμα πηγής εγκατάστασης</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Άνοιγμα στον Επεξεργαστή Μητρώου</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Άνοιγμα θέσης απεγκατάστασης</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Άνοιγμα ιστοσελίδας (URL πληροφοριών)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Άνοιγμα ιστοσελίδας</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Ιδιότητες</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Αθόρυβη απεγκατάσταση</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Μετονομασία καταχώρησης</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Εκτέλεση εκτελέσιμου</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Αναζήτηση στο διαδίκτυο</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Ανάληψη κυριότητας φακέλου εγκατάστασης</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Απεγκατάσταση</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Εργαλεία</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Καθαρισμός Program Files...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Δημιουργία σημείου επαναφοράς συστήματος</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Εκκαθάριση δίσκου</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>Εγκατάσταση .NET Framework 3.5</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Άνοιγμα Προγραμμάτων και Δυνατοτήτων</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Ρυθμίσεις...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Διαχείριση εκκίνησης...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Άνοιγμα διεπαφής Επαναφοράς Συστήματος</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Εύρεση εφαρμογής από παράθυρο ή αρχείο...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Εργαλείο επίλυσης προβλημάτων απεγκατάστασης Microsoft</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Απεγκατάσταση από φάκελο...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Προβολή</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Ρυθμίσεις εμφάνισης και θέματος...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Λειτουργία επιλογής με πλαίσια ελέγχου</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Υπόμνημα χρωμάτων...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Επιλογέας στηλών...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Ομαδοποίηση στοιχείων κατά στήλη</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Εμφάνιση πλαϊνής γραμμής φίλτρων</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Εμφάνιση γραμμής κατάστασης</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Εμφάνιση γραμμής εντολών</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>Εμφάνιση χάρτη δέντρου</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Ακύρωση αναστολής</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Ρυθμίσεις ταυτόχρονης εκτέλεσης</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Απεγκατάσταση εφαρμογών</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Χειροκίνητη απεγκατάσταση</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Άνοιγμα φακέλου</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Αποτροπή αναστολής / τερματισμού</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Διαδραστική εκτέλεση</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Αναστολή λειτουργίας υπολογιστή σύντομα</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Η μαζική απεγκατάσταση βρίσκεται σε εξέλιξη.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Αναστολή υπολογιστή μετά την ολοκλήρωση (30 δευτ.)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Εκκίνηση...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Τερματισμός</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Μπορείτε να απομακρυνθείτε</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Απεγκατάσταση εφαρμογών — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>Είναι σενάριο βελτιστοποίησης</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Εφαρμογή:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Αντιγραφή τρέχουσας καρτέλας</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Δεν υπάρχουν διαθέσιμες ιδιότητες.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Εξαγωγή σε κείμενο...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Ιδιότητες εφαρμογής</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Προεπιλογή)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} επιλεγμένα</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Πιστοποιητικό</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Πληροφορίες αρχείου</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Επισκόπηση</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Μητρώο</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Χωρίς όνομα)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Ιδιότητες εφαρμογής — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Χρώμα έμφασης</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Ακολουθήστε το χρώμα έμφασης των Windows ζωντανά ή επιλέξτε προσαρμοσμένο χρώμα Fluent με άμεση ανανέωση παλέτας 7 αποχρώσεων.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Βασικό)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Προσθήκη φακέλου...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Κρυφές μνήμες, απόρρητο και προηγμένα</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Η κρυφή μνήμη πληροφοριών εφαρμογών εκκαθαρίστηκε.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Θέμα εφαρμογής</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Επιλέξτε αν το Fluent Uninstaller ακολουθεί το θέμα των Windows ή χρησιμοποιεί Ανοιχτό / Σκούρο.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Αυτόματη φόρτωση προεπιλεγμένης λίστας .bcul</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Φορτώνει αυτόματα το Default.bcul κατά την εκκίνηση αν υπάρχει.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Προεπιλεγμένος φάκελος αντιγράφων υπολειμμάτων</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Φάκελος αποθήκευσης των συμπιεσμένων αντιγράφων ασφαλείας υπολειμμάτων.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Ερώτηση κάθε φορά</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Αντίγραφο ασφαλείας υπολειμμάτων πριν τη διαγραφή</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Δημιουργεί αντίγραφα ασφαλείας με συμπίεση NTFS πριν από τη διαγραφή υπολειμμάτων.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Αποθήκευση πληροφοριών εφαρμογών στην κρυφή μνήμη</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Επιταχύνει τις επαναληπτικές σαρώσεις αποθηκεύοντας τα εξαγόμενα μεταδεδομένα.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Αποθήκευση ψηφιακών πιστοποιητικών στην κρυφή μνήμη</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Αποθηκεύει επαληθευμένες υπογραφές Authenticode στο CertCache.xml.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Εκκαθάριση κρυφής μνήμης</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Η κρυφή μνήμη επαλήθευσης πιστοποιητικών εκκαθαρίστηκε.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Έλεγχος για ενημερώσεις κατά την εκκίνηση</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>Ειδοποιεί όταν υπάρχει διαθέσιμη νεότερη έκδοση στο GitHub.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Εκκαθάριση</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Παλέτα φιλική σε αχρωματοψία</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Χρησιμοποιεί ευδιάκριτα σημασιολογικά χρώματα για δείκτες κατάστασης και πλακίδια χάρτη δέντρου.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Ταυτόχρονη απεγκατάσταση</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Εκτελεί πολλαπλά ανεξάρτητα προγράμματα απεγκατάστασης ταυτόχρονα για εξοικονόμηση χρόνου.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Προσαρμοσμένο</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Προσαρμοσμένος επιλογέας χρώματος</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Ρυθμίστε απόχρωση, κορεσμό και φωτεινότητα με ζωντανή προεπισκόπηση.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Προσαρμοσμένοι φάκελοι προγραμμάτων (ένας ανά γραμμή)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Προσαρμοσμένο Hex και κλίμακα 7 αποχρώσεων</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Εισαγάγετε #RRGGBB ή επιλέξτε χρώμα παρακάτω για δημιουργία τόνων Base, Light 1–3 και Dark 1–3.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Σκούρο</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Λειτουργία εντοπισμού σφαλμάτων προγραμματιστή</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Εμφανίζει σήμα διαγνωστικών στη γραμμή τίτλου και το μενού Εργαλεία εντοπισμού σφαλμάτων.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Απενεργοποίηση ενσωματωμένης προστασίας ασφαλείας</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Επιτρέπει την απεγκατάσταση προστατευμένων στοιχείων συστήματος (χρήση με εξαιρετική προσοχή).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Γλώσσα εμφάνισης</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Επιλέξτε από 22 γλώσσες μεταφρασμένες από την κοινότητα ή ακολουθήστε τη γλώσσα των Windows.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Ενέργεια διπλού κλικ στη λίστα</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Ενέργεια που εκτελείται με διπλό κλικ σε μια γραμμή εφαρμογής.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Καμία ενέργεια</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Άνοιγμα ιδιοτήτων</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Έναρξη απεγκατάστασης</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Ενεργοποίηση εξωτερικών εντολών</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Εκτελεί αυτόματα προσαρμοσμένες εντολές κελύφους πριν και μετά τη μαζική απεγκατάσταση.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Εξωτερικές εντολές πριν / μετά</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Προεπιλογές έμφασης Fluent</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Κάντε κλικ σε οποιοδήποτε δείγμα για άμεση εφαρμογή.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Αυτόματος εντοπισμός φακέλων προγραμμάτων</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Εντοπίζει αυτόματα φακέλους Program Files σε τοπικές μονάδες δίσκου.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Σάρωση αφαιρούμενων μονάδων</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Συμπεριλαμβάνει μονάδες USB/αφαιρούμενες κατά τη σάρωση φακέλων.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Ακολούθηση συστήματος</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Ακολούθηση χρώματος έμφασης συστήματος</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Συγχρονίζει αυτόματα τα χρώματα έμφασης με την εξατομίκευση των Windows.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Έξυπνη ταξινόμηση απεγκατάστασης</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Ταξινομεί τις ουρές απεγκατάστασης ώστε εξαρτημένα στοιχεία και αθόρυβες εγκαταστάσεις να εκτελούνται ομαλά.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Η γλώσσα διεπαφής ενημερώθηκε άμεσα.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Η γλώσσα ενημερώθηκε</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Ανοιχτό</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>Μέγιστες ταυτόχρονες απεγκαταστάσεις</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Μέγιστος αριθμός προγραμμάτων απεγκατάστασης που επιτρέπεται να εκτελούνται παράλληλα.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Κρυφές μνήμες και προηγμένα</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Εμφάνιση</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Συμπεριφορά και προτροπές</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Εξωτερικές εντολές</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Πηγές σάρωσης και φάκελοι</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Απεγκατάσταση και παραλληλισμός</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Ένα διαδραστικό πρόγραμμα απεγκατάστασης τη φορά</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Περιορίζει τους διαδραστικούς οδηγούς σε έναν τη φορά ενώ οι αθόρυβοι εκτελούνται παράλληλα.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Άνοιγμα επιλογέα χρώματος</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Εντολές μετά την απεγκατάσταση (μία ανά γραμμή)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Εντολές πριν την απεγκατάσταση (μία ανά γραμμή)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Αποτροπή αναστολής / τερματισμού</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Διατηρεί τον υπολογιστή ενεργό όσο εκτελείται μια ουρά απεγκατάστασης.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Αυτόματος τερματισμός κολλημένων αθόρυβων απεγκαταστάσεων</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Τερματίζει αθόρυβα προγράμματα απεγκατάστασης που δεν ανταποκρίνονται μετά το χρονικό όριο.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Αυτοματοποίηση μη αθόρυβων απεγκαταστάσεων</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Χρησιμοποιεί τη μηχανή UninstallerAutomatizer UIA3 για αυτόματα κλικ σε τυπικούς οδηγούς.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Χρήση λειτουργίας daemon του Automatizer</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Διατηρεί ενεργό το daemon UninstallerAutomatizer μεταξύ διαδοχικών αυτοματοποιημένων απεγκαταστάσεων.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Διαδραστική επανάληψη αποτυχημένων αθόρυβων απεγκαταστάσεων</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Ζητά αυτόματα την επανεκτέλεση αποτυχημένων αθόρυβων απεγκαταστάσεων με ορατή διεπαφή.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Επαναφέρει όλες τις προτιμήσεις, τα φίλτρα και τις ρυθμίσεις εμφάνισης στις εργοστασιακές τιμές.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων του Fluent Uninstaller στις προεπιλεγμένες τιμές;</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Επαναφορά ρυθμίσεων</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Επαναφορά προεπιλογών</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Σημεία επαναφοράς συστήματος</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Δημιουργεί σημείο επαναφοράς Windows πριν την απεγκατάσταση εφαρμογών.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Πακέτα Chocolatey</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Εντοπίζει εφαρμογές εγκατεστημένες μέσω Chocolatey.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Σάρωση δίσκων για μη καταχωρημένες εφαρμογές</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Εντοπίζει φακέλους φορητών και ορφανών προγραμμάτων.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Σάρωση για υπολείμματα μετά την απεγκατάσταση</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Αναζητά αυτόματα υπολείμματα αρχείων και καταχωρήσεων μητρώου.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Εφαρμογές Oculus</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Εντοπίζει εφαρμογές από τη βιβλιοθήκη Oculus.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Απεγκαταστάσεις Μητρώου Windows</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Τυπικά κλειδιά απεγκατάστασης Win32/MSI στο μητρώο.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Πακέτα Scoop</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Εντοπίζει εφαρμογές εγκατεστημένες μέσω Scoop.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Παιχνίδια και εργαλεία Steam</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Εντοπίζει εγκαταστάσεις βιβλιοθήκης Steam.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Εφαρμογές Microsoft Store (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Εγκατεστημένα πακέτα UWP και Microsoft Store.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Πηγές σάρωσης και προσαρμοσμένοι φάκελοι</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Δυνατότητες Windows (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Συμπεριλαμβάνει προαιρετικές δυνατότητες Windows (πιο αργή σάρωση).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Ενημερώσεις Windows</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Συμπεριλαμβάνει εγκατεστημένες ενημερώσεις Windows (πιο αργή σάρωση).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Ανώνυμα στατιστικά χρήσης (Προαιρετικά)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Απενεργοποιημένο από προεπιλογή. Κοινοποιεί ανώνυμα στατιστικά έκδοσης/δυνατοτήτων.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Προσομοίωση απεγκατάστασης (Δοκιμαστικά)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Δοκιμάζει ροές εργασίας χωρίς κατάργηση πραγματικών προγραμμάτων ή υπολειμμάτων.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Υλικό φόντου παραθύρου</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Εναλλαγή ζωντανά μεταξύ Windows 11 Mica, Mica Alt, Desktop Acrylic και Thin Acrylic σε όλα τα ανοιχτά παράθυρα.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Ρυθμίσεις — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Εξαίρεση</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Συμπερίληψη</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Προηγμένα</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Προηγμένο φίλτρο (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Βασικά</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Σύγκριση</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Διαγρ. προεπ.</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Εντοπισμός μη έγκυρων καταχωρήσεων</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Εξαίρεση εφαρμογών που ταιριάζουν</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Φίλτρα</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Ομαδοποίηση κατά στήλη</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Απόκρυψη εφαρμογών Microsoft</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Επισήμανση ειδικών γραμμών</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Αντιστροφή σύγκρισης</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Λίστα και επαλήθευση</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Κείμενο αντιστοίχισης</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Άνοιγμα</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Όνομα κανόνα</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Αποθήκευση ως</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Ορισμός προεπ.</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Εμφάνιση πλαισίων ελέγχου</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Εμφάνιση μη καταχωρημένων / ορφανών</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Εμφάνιση προστατευμένων στοιχείων</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Εμφάνιση εφαρμογών Microsoft Store</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Εμφάνιση στοιχείων συστήματος</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Εμφάνιση σεναρίων βελτιστοποίησης</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Εμφάνιση ενημερώσεων Windows</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Εμφάνιση δυνατοτήτων Windows</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Εναλλαγή στον προηγμένο επεξεργαστή φίλτρων .bcul</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Μη αποθηκευμένη λίστα *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Επαλήθευση πιστοποιητικών</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Φίλτρα ορατότητας</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Άρνηση πρόσβασης</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Όλα</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Βοηθοί περιηγητή</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Κανονική εκκίνηση</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Υπηρεσίες</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Προγραμματισμένες εργασίες</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Αντιγραφή πληροφοριών</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Δημιουργία αντιγράφου...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Εξετάστε το ενδεχόμενο απενεργοποίησης ή δημιουργίας αντιγράφου πρώτα.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Είστε βέβαιοι ότι θέλετε να διαγράψετε οριστικά τα επιλεγμένα στοιχεία εκκίνησης;</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Διαγραφή στοιχείων εκκίνησης</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Εξαγωγή επιλεγμένων...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Διαχείριση εκκίνησης</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Φόρτωση στοιχείων εκκίνησης...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Μετακίνηση στο μητρώο</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Άνοιγμα αρχείου</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Άνοιγμα θέσης</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Αναζήτηση στοιχείων εκκίνησης, εντολών ή διαδρομών...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>Εμφανίζονται {0} στοιχείο(α) εκκίνησης</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Απενεργοποιημένο</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Ενεργοποιημένο</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Εναλλαγή όλων των χρηστών</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Διαχείριση εκκίνησης — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Εκκαθάριση φιλτραρίσματος</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Εκκαθάριση ταξινόμησης</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Αντιγραφή με κεφαλίδες</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Αποεπιλογή όλων</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>Εξαγωγή σε CSV</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Εξαγωγή επιλεγμένων σε CSV</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Επικόλληση</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Επιλογή όλων</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Κατάργηση ομαδοποίησης</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Αναζήτηση αρχείου...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Αναζήτηση φακέλου...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Σύρετε εκτελέσιμα, συντομεύσεις ή φακέλους εγκατάστασης απευθείας σε αυτό το παράθυρο (με ενεργό UIPI σε λειτουργία διαχειριστή) ή αναζητήστε παρακάτω.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Επιλογή ή απόθεση αρχείων / φακέλων</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Εύρεση αντίστοιχων εφαρμογών</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Εύρεση εφαρμογής από παράθυρο ή αρχείο</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Κάντε κλικ στο κουμπί στόχου, έπειτα δείξτε και κάντε κλικ σε οποιοδήποτε εξωτερικό παράθυρο εφαρμογής (Esc για ακύρωση).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Επιλογή ανοιχτού παραθύρου</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Επιλεγμένες διαδρομές</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Στόχος παραθύρου / αρχείου — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Υπόμνημα χρωμάτων</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Στήλες...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Αντιστροφή</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Χειροκίνητα</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Ιδιότητες</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Αθόρυβη απεγκ.</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Ανανέωση</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Επιλογή όλων</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Κανένα</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Ρυθμίσεις</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Εκκίνηση</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Στόχος παραθύρου</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Απεγκατάσταση</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Διαγραφή επιλεγμένων</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Καθολική απεγκατάσταση</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Επιλέξτε αρχεία και φακέλους προς διαγραφή</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Καθολική απεγκατάσταση — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Έναρξη απεγκατάστασης</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Παραλληλισμός και ενέργεια</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Εκτέλεση πολλών απεγκαταστάσεων ταυτόχρονα</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Οδηγός έναρξης απεγκατάστασης</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>Μέγιστες ταυτόχρονες απεγκαταστάσεις</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Δεν εντοπίστηκαν επιπλέον σχετικές εφαρμογές. Μπορείτε να προχωρήσετε απευθείας στο επόμενο βήμα.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Καμία εκτελούμενη διεργασία δεν κλειδώνει τις επιλεγμένες εφαρμογές. Είναι ασφαλές να συνεχίσετε.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Να επιτρέπεται μόνο μία διαδραστική απεγκατάσταση τη φορά</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Αποτροπή αναστολής / τερματισμού υπολογιστή κατά την απεγκατάσταση</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Αρχεία σε χρήση από εκτελούμενες διεργασίες</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Ελέγξτε την ουρά απεγκατάστασης παρακάτω. Οι εφαρμογές ταξινομούνται με την έξυπνη ευρετική ταξινόμηση του FU.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Αθόρυβη λειτουργία και αυτοματοποίηση</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Αυτοματοποίηση μη αθόρυβων απεγκαταστάσεων (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Επανάληψη αποτυχημένων αθόρυβων απεγκαταστάσεων μία φορά διαδραστικά</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>Ανανέωση λίστας διεργασιών</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>Βρέθηκαν σχετικές εφαρμογές</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — Σχετίζεται με: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Έλεγχος εκτελούμενων διεργασιών...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Προσομοίωση απεγκατάστασης (ασφαλής δοκιμή)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Καμία πραγματική εφαρμογή ή αρχείο δεν θα τροποποιηθεί ή διαγραφεί.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Ενεργή λειτουργία προσομοίωσης</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Προσομοίωση</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Συμπεριλάβετε προαιρετικά σχετικές εφαρμογές που εντοπίστηκαν μαζί με την επιλογή σας.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>Σχετικές εφαρμογές</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Επαληθεύστε τα στοιχεία προς απεγκατάσταση και ελέγξτε την έξυπνη σειρά εκτέλεσης.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Επιβεβαίωση εφαρμογών</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Κλείστε εφαρμογές που κλειδώνουν αρχεία πριν από την απεγκατάσταση.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Εκτελούμενες διεργασίες</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Ρυθμίστε παραλληλισμό, αθόρυβη επανάληψη, αυτοματοποίηση και προσομοίωση.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Ρυθμίσεις απεγκατάστασης</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Ελέγξτε ξανά όλες τις λεπτομέρειες πριν ξεκινήσετε την απεγκατάσταση.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Τελικός έλεγχος</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Βήμα {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Εφαρμογές</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Ταυτόχρονη απεγκατάσταση</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Αρχεία ακόμη σε χρήση</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Άλλα</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Αθόρυβη λειτουργία</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Σημείο επαναφοράς συστήματος</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Συνολικό εκτιμώμενο μέγεθος</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Οδηγός απεγκατάστασης — Fluent Uninstaller</value></data>
+</root>

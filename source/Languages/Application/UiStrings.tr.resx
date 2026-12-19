@@ -1,0 +1,2240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Fluent Uninstaller Hakkında (Toplu Düzeltme Kaldırıcı)</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>Yazılım Versiyonu</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>Varlıklar kullanıldı</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>Geliştirici bilgisi</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>Çevirmenler</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>Mimari:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>Üreticisi</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>Telif Hakkı</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller (Toplu Düzeltme Kaldırıcı)</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>Yüklü:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>Versiyon:</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64 Bit</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>ObjectListView</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>Taşınabilir Ayarlar Sağlayıcısı</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>Modern UI ikonları</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>Resmi web sayfası</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>NBug</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>Görev Zamanlayıcı Yönetim Kabuğu</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (Her şey için komut satırı)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>Çıkmaktan vazgeç</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>Ekle...</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>Desen</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>Sonuçlar</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>Bilgileri panoya kopyala</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>Tümünü kopyala</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>Bir Kaldırma Listesi Açın ...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>Bir Kaldırma Listesini Kaydet ...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>Seçilen uygulamaları filtre olarak ekle</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>Varsayılanı sil</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>Aç...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>Farklı kaydet...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>Varsayılan olarak kaydet</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>Kolay filtreleme</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>Yeni kaldırma görevine başla</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>KALDIRMA İŞLEMİNE BAŞLA</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>Vazgeç</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>Devam</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>Aşağıdaki her şeyin kaldırılmasının güvenli olduğunu doğrulayın</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>Dosyalar hala çalışan işlemler tarafından kullanılıyor</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>Yeni bir geri yükleme noktası oluştur</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>Kaldırma işlemi sessiz olacak</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>Eşzamanlı kaldırma etkinleştirildi</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>Diğer / Çeşitli</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>Bazı uygulamaların kaldırılmadan önce kapatılması gerekebilir</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label3.Text" xml:space="preserve">
+    <value>Kaldırmadan önce bir geri yükleme noktası oluşturun</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label4.Text" xml:space="preserve">
+    <value>Kayıt defterini, bazı ayarları ve dosyaları yedeklemek için bir sistem geri yükleme noktası oluşturabilirsiniz. Sürücüleri ve önemli sistem uygulamalarını kaldırmadan önce bir geri yükleme noktası oluşturmanız önerilir.</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>Kaldırma ayarlarının değiştirilmesi</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>Kaldırma işlemine başlamadan önce aşağıdaki bilgilerin doğru olduğundan emin olun. Bu son şans!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>Kaldırılacak uygulamalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label8.Text" xml:space="preserve">
+    <value>Uyarı: Bunun çalışması için sistem geri yüklemesi etkinleştirilmelidir!</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>Toplam tahmini boyut</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>Kaldırmak isteyebileceğiniz ilgili uygulamalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>İlgili</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>Çalışan uygulamalar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>Tamamlandı</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>Önbelleği temizle</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>Önbellek uygulama sertifikası tarama sonuçları</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>Önbellek eksik bilgi topladı</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>Önbelleğe alınıyor</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>Önbelleğe alma, arama sürelerini büyük ölçüde azaltabilir, ancak bir uygulama değiştirilirse FU, değişiklikleri fark etmeyebilir. (ör. boyut) NOT: Bu ayarların yürürlüğe girmesi için FU'nun yeniden başlatılması gerekebilir.</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>Geribildirim yolla</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>GitHub ile ilgili sorunlar</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>Geribildirim yolla</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>Geribildirim yolla</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>GitHub'da Gönder (Bir hesaba ihtiyacınız var)</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>FU'yu Çevir</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Twitter'da paylaş</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Bu pencereyi bir daha asla gösterme</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>FU ile ilgili herhangi bir sorun yaşarsanız veya yeni bir özellik önermek istiyorsanız, lütfen şu bağlantıları kontrol edin:</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>Herhangi bir sorun veya eksik özellik var mı?</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>Yardım ister misiniz?</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Fluent Uninstaller'ı kullandığınız için teşekkür ederiz!</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Bu ücretsiz açık kaynak aracını yararlı bulduysanız, lütfen yardım için bir dakikanızı ayırmayı düşünün! Arkadaşlarınıza bunu anlatın, sosyal medyada paylaşın, geri bildirim verin - her şey küçük sayılır!</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>Geri bildirim gönder</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>Yükleniyor lütfen bekleyin...</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>Bağlantı veya uygulamanın dosyası ...</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>Kurulum dizini</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>Uygulamaya ait tüm dosyaları seçin</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>Sonuçları ters çevir</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>Hedef özelliği</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>Karşılaştırma yöntemi</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>Metni filtrele</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Fluent Uninstaller'e hoş geldiniz</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>Sihirbazdan çık</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>Kurulumu bitir</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>Yardımı görüntüle</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>Uygula</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>Diğer ayarlar</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>Devam</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Sertifikalı kaldırıcıları vurgulayın</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>Onay kutularını kullanarak seçin</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>"Korumalı" olarak işaretlenmiş kaldırıcıların korumasını devre dışı bırak</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>Gruplardaki kaldırıcıları göster</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Geçersiz kaldırıcıları vurgula</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>"Korumalı" olarak işaretlenmiş kaldırıcıları göster</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Show uninstallers marked as "system components"</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Kayıtlı olmayan uygulamaları listede göster</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Anonim kullanım istatistiklerini otomatik olarak gönder</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Uygulama başlangıcında güncellemeleri otomatik olarak arayın</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>ulk crap uninstaller</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>Varsayılan dil yanlışsa Fluent Uninstaller'ı belirli bir yerelleştirmeyi kullanmaya zorlayabilirsiniz. Yeni dili uygulamak için bir yeniden başlatma yapılacaktır.</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Fluent Uninstaller'ı kendi dilinize çevirmeye yardımcı olmak istiyorsanız, bana ulaşmak için aşağıdaki bağlantıya tıklayın. Tüm yardımlar büyük beğeni topluyor!</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>Seçilen dil</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>İletişim formunu aç</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Uyarı: Doğrulama uzun sürebilir.</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>Bu sihirbaz size hızlı bir tur verir ve uygulamayı yapılandırmaya yardımcı olur.</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>Doğrulanmış kaldırıcılar yeşil olarak işaretlenmiş, doğrulanmamış mavi renktedir.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>Kaldırma yetkilileri ilgili yetkililer tarafından verilen sertifikalarla imzalanabilir. Sertifika geçerliliğini geçerse, yazılım paketi değiştirilmemiştir ve saygındır.</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>Sertifikalı kaldırıcılar</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>Sisteminizde bulunan tüm kaldırma programları ana liste görünümündedir. Bu verilere göz atmanın bazı yolları:</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● Filtreleri kullanın ve anahtar kelimeleri arayın (tüm sütunlarda)</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● Filtreleri kullanın ve anahtar kelimeleri arayın (tüm sütunlarda)...</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● Benzer kaldırıcılar gruplandır</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>Kaldırıcı listesi görünümü</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller temel bir kaldırıcı olarak kullanılabilirken, işlevlerinin çoğu deneyimli kullanıcılara yöneliktir. Dikkatli ilerle!</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>Korunan öğeler "NoRemove" etiketi ile işaretlenir, yani yayıncı bunları kaldırmanızı istemez. Bu etiket genellikle bireysel parçalarını kaldırmanızı önlemek için büyük yazılım paketleri tarafından kullanılır.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>Bu korumalı öğeleri kaldırmanıza izin verecektir.</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>Korumalı kaldırıcılar</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>"Sistem bileşenleri" olarak işaretlenmiş uygulamalar, temel kaldırma yöneticilerinin çoğundan gizlenmiştir. Bu etiket, uygulamanın işletim sisteminin bir parçası olduğu anlamına gelmez.</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>Sistem bileşenleri</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>Ileri düzey kullanıcılar</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstaller aşağıdaki nedenlerle internete bağlanmayı deneyebilir:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● Program güncellemelerini ara.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● Hata raporlarını yükle.</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● Anonim kullanım istatistiklerini gönder.</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>Bir hata oluştuğunda, göndermek istediğiniz zaman size sorulur. Fluent Uninstaller dizinindeki ilgili XML dosyalarını inceleyerek hata ve kullanım raporlarında hangi verilerin gönderildiğini kontrol edebilirsiniz. Gönderilen veriler üçüncü taraflarla paylaşılmaz.</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>Ağ Girişi</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>Güncellemeleri menü çubuğundan elle arayabilirsiniz.</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>Bu istatistikleri göndermek Fluent Uninstaller'ı iyileştirmeye yardımcı olacaktır.</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>İletişim formunu aç</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>Ana sayfayı aç</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>Artık Fluent Uninstaller'ı kullanmaya başlayabilirsiniz. Herhangi bir sorunuz varsa veya yeni bir özellik önermek istiyorsanız, aşağıdaki bağlantıyı ziyaret edin.</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>Ayrıntılı değişiklik kayıtlarını okuyabilir ve ana sayfamdaki yazılımımdan daha fazlasını kontrol edebilirsiniz.</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>Kurulum bitti</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>Zamanla bazı uygulamaların kaldırmayı reddedeceğini veya yalnızca kaldırılan yöneticilerin çoğundan kaybolduğunu görebilirsiniz.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>Kayıtlı olmayan uygulamalar kırmızı olarak işaretlenmiştir. Orijinal kaldırıcı bulunamadıysa, kaldırmak için "El ile kaldır" seçeneğini kullanmanız gerekecektir.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>Bazen tüm uygulamalar kaldırıldıktan sonra bile sürücünüzde bırakılabilir. Bu, yalnızca kaldırıcı kaldırılırsa da gerçekleşebilir.</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>Kayıtsız başvurular</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>Bozulmuş kaldırıcılar</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>Bazı durumlarda, kaldırma araçları bozulabilir ve bunları kaldırmak imkansız hale getirir. Fluent Uninstaller bu girdileri "Manuel kaldır" seçeneğini kullanarak kolayca kaldırabilir.</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>Bozuk veya eksik kaldırıcılar</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>Geçersiz kaldırıcılar gri ile işaretlenmiştir.</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>Arta kalan kaldırma</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>Seçileni sil</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Vazgeç</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>Dışa aktar</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>Güvenilmeyen öğeleri gizle</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Panoya kopyala</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Detaylar</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>Arta kalan listesini dışa aktar</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>Kaldırma işleminden sonra kalan dosya ve / veya kayıt defteri listesi</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>Bu arta kaların tespiti, hata yapabilen karmaşık bir süreçtir. Bu nedenle, tüm öğelere bir güven derecesi verilir ve nihai karar kullanıcıya bırakılır. İyi ve çok iyi güveni olan öğelerin genellikle kaldırılması güvenlidir, ancak yine de bunları iki kez kontrol etmelisiniz.</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>Güven derecesi</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>Aşağıdaki öğeler kaldırıcıları tarafından geride bırakılar artıklar gibi görünüyor. Bazı kaldırıcılar, uygulama bölümlerini kaldırarak sürücü kapasitesi maliyetine neden olabilir. Bununla birlikte, bu öğelerin çoğunun uygulama alanı olması muhtemeldir, bu da az yer kaplar ve zararsızdır.</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>Öğe yolu</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>Güvenli</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>Kaldırıcı Adı</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Aç</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>Eksik kaldırıcı</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>Renk açıklaması</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>Kayıtsız uygulama</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windows Mağazası Uygulaması</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>Doğrulanmamış sertifika</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>Doğrulanmış Sertifika</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Pencere özelliği</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Hakkında</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Varsayılan filtreler</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Gelişmiş...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Gelişmiş operasyonlar</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sadece otomatik olarak başlat</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sade&amp;ce basit uygulamalar</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Basit operasyonlar</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>Gelişmiş filtreleme</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Güncellemeleri kontrol et</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Program Dosyaları" klasörlerini temiz&amp;le ...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Tam bilgi</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Panoya kopyala</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>Kayıt defteri yedeği oluştur</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yedekleme &amp;oluştur</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yeni bir geri yükleme noktası oluştur</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ha&amp;ta ayıklama penceresini aç</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kayıt girdilerini sil</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kayıt defteri anahtarını silin</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>Otomatik başlangıcı devre dışı bırak</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ayarları k&amp;enar çubuğunda göster</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>D&amp;urum çubuğunu göster</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Araç &amp;çubuğunu göster</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Herşey</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Hariç tut</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ç&amp;ıkış</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>Seçilen kaldırıcı özelliklerini dışa aktar</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Seçilen kaldırıcıların verilerini dışa aktar...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Mağaza Uygulamaları için PowerShell kaldır komut dosyası oluştur ...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>Toplu kaldırma komut dosyasına aktar ...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Dosya</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Hızlı filtreler</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Tam bilgi</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Tam kayıt defteri yolu</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Ürün kodu / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Yardım</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Dahil et</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kurulum yeri</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kaldırılacak listesi aç</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Çevrimiçi ara</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Manuel Kaldır</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>&amp;Manuel kaldır</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Yükle veya yapılandır</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Sessiz kaldırma (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kaldır (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;MsiExec kullanarak kaldır</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>URL Hakkında</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>Adı</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>Versiyon</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>Ürün kodu</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>Kurulum Tarihi</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Kurulum Yeri</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>Kurulum kaynağı</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64 Bit</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>Korumalı</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>Yayıncı</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>Sessiz kaldırma komutu</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>Kayıt defteri anahtarı</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>Sistem Bileşeni</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>Kaldırma komutu</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>Kaldırıcı Türü</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Çevrimiçi ara</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sadece web tarayıcıları</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ya&amp;rdım'ı aç</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Dosya yöneticisinde aç</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>Anahtarı kayı&amp;t defterinde aç</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Programlar ve Özellikler" i açın</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Başlangıç yöneticisini aç</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>"Sistem Kurtarma" yı açın</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Web sayfasını aç</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Program adı</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Özellikler</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Özellikleri göster</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Sessizce kaldır</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Sessizce kaldır</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kaldırıcıları yenile</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Adını değiştir</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Adını değiştir</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ayarları Sıfırla</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>Çalıştır...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ara...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ayarlar</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>Renk göstergesini göster</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Ağaç yapısını ve haritayı göster</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kaynak yeri</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Disk Temizleme'yi Başlat</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kurulum sihirbazını başlat</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>Geri bildirim gönder ...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sadece sistem bileşenleri</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sahipliği alın</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>Pencere, dizin veya dosyaya göre kaldır ...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>Kaldırıcıları yeniden yükle</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>Sessizce kaldır</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>Seçimi ters çevir</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>Tüm seçilenleri temizle</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>Pencere, dizin veya dosyaya göre kaldır ...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>&amp;Dosya yöneticisinde aç</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>Program adı</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>Ürün kodu / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>Tam kayıt defteri yolu</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>Dizgeyi kaldır</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>&amp;İnternet sayfasını aç</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;Yükle veya yapılandır</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;Kaldır (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;Sessiz kaldırma (/ X / qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;Kurulum yeri</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;Kaldırma yeri</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;Kaynak yeri</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;Panoya kopyala</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>Gelişmiş...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>A&amp;raçlar</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kaldırma sorunlarını giderme ...</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>.NET v3.5'i yükleyin (özellik ekleyin)</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Fluent Uninstaller öğesini kaldır</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kaldır</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Dizinden kaldır ...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>Dizgeyi kaldır</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Kaldır</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;MsiExec kullanarak kaldır...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;Kaldırma yeri</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Sistem temasını kullan</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Görünüm</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Düzenlemeleri görüntüle</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kayıtsız olanları görüntüle</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Güncellemeleri görüntüle</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Windows Özelliklerini Görüntüle</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Windows Mağazası Uygulamalarını Görüntüle</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>Bu pencereyi bir daha asla gösterme</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>(Bu iletişim kutusunu kapatmak için herhangi bir yere tıklayın)</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>Bağışlar, bu projeyle ilgilenmeme yardımcı olurken, kod imzalama sertifikaları, barındırma ve diğer gereksinimler için de ödeme yapmanıza yardımcı olur.</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>Sürüm notlarını ve changelog'u görüntüle</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>Kaynak kodunu görüntüleyin veya katkıda bulunun</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>Lisansı oku</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>Gizlilik politikasını okuyun</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>Yardım dosyasını okuyun</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>Geri bildirim gönder / Geliştiriciye başvurun</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>Sertifikalı kaldırıcıları vurgulayın</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>Özel kaldırıcıları vurgulayın</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>Eksik kaldırıcıları vurgula</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Yayıncısı Microsoft olanları gizle</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>Korunan öğeleri göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>Sistem bileşenlerini göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>Kayıtsız uygulamaları göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Windows Mağazası uygulamalarını göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>Güncellemeleri göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>İnce ayarları göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>Onay kutularını kullanarak seçin</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>Öğeleri gruplarda göster</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Pencere özelliklerini göster</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>Liste görünümü ayarları</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>Süz</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>Panoya kopyala</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>Verileri dosyaya kaydet</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Dosya olarak kaydet...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>Sertifika</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>Kaldırıcı bilgisi</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>Genel bakış</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>Kayıt defteri</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>Bu, kaldırmak için seçtiğiniz uygulamalar ile ilgili olabilecek uygulamaların bir listesidir. Bu uygulamaları, kontrol ederek sırasına ekleyebilirsiniz.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>Diğer uygulamaların düzgün çalışması için gerekli olabilecek önemli yazılımları kaldırdığınızdan emin olun.</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Görev ekle</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>İlgili kaldırıcı adı</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>İlişkili;</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Toplu Düzeltme Kaldırıcı Ayarları</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;Kapat</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>Özel yükleme klasörlerini otomatik olarak algılamaya çalışın</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>Başlangıçta "Default.bcul" adlı Kaldırma Listesini otomatik olarak yükle</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>Renk körü modu</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>DPI farkındalı arayüz ölçeklendirmeyi etkinleştirin</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>Harici uygulamaların yürütülmesini etkinleştir</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>Kaldırmak için sessiz modu veya normal modu seçin</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>Geribildirim veya yardım için asla sorma</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculus Mağazası</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>Önceden belirlenmiş kurallara göre</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>Çıkarılabilir sürücüleri tara</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>Sürücüler (kayıtsız uygulamaları algılar)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>Kayıt defteri (izinli kalması önerilir)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Akış</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windows Mağazası Uygulamaları</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Pencere özellikleri</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windows güncelleme</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Kazıma</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>Anonim kullanım istatistikleri gönder</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>Önemsiz olanları her zaman düşük güvenli olarak göster</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>Başlangıçta güncellemeleri denetle</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>Uygulamalarda ara ...</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>Ağ</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>Tarama için uygulama depoları</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>Arta kalan kaldırma işleminden önce yedekleme</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>Harici uygulamalar</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>Mesaj kutusu</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>Çeşitli</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>Program yükleme klasörleri</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>Kaldırdıktan sonra kalıntıları tara</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>Dil değişikliğinin etkili olması için uygulamanın yeniden başlatılması gerekir.</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>Kaldırmadan önce geri yükleme noktası oluştur</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>Uygulama listesinde çift tıklama</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>Kaldırma işleminden önce komut satırı</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>Kaldırma sona erdikten sonra komut satırı</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>Kaldırma işleminden önce ve sonra çalışacak komutları belirtebilirsiniz. Bir satır bir komuta eşittir ve "Çalıştır ..." iletişim kutusunu kullanmış gibi yürütülür.
+
+FU, o sırada çalışan komutun bir sonraki çalıştırılmadan önce tamamlanmasını bekleyecektir.</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>Uygulama dili:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>Uygulamalarınızı yüklediğiniz özel klasörleri belirtebilirsiniz (ör. D: \ Uygulamalar). Bu klasörler FU tarafından kaldırım artıkları, kayıt dışı uygulamalar ve birkaç başka şey aramak için kullanılacaktır. Gerekli olmasa da, bu klasörlerin bir listesi FU'nun daha iyi çalışmasına izin verecektir.</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Windows Özelliklerinin Algılanması WMI'yi kullanır ve bazı sistemlerde yavaş ve hatta başarısız olabilir (genellikle sistem bozulmasını gösterir).</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Windows Güncellemelerinin Saptanması, yavaş olan WUA kullanır. Tamamlanması birkaç dakika sürebilir.</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>Oluşturmak için her zaman sor</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>Dizinde otomatik olarak oluştur:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>Oluşturmak için asla sorma</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>Tespit</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>Harici araçlar</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>Arabirim</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>Çeşitli</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>Kaldırma</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>Başlangıç Yöneticisi</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>Dışarıya aktar...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>Program adı</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>Yayıncı</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>Yer</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>Komut</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>Her şeyi göster</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>Başlangıç girişlerini göster</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>Görevleri göster</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>Tarayıcı eklentilerini göster</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>Servisleri göster</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Panoya kopyala</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>Oluştur ve &amp;yedekle ...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Sil</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Etkin</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>Başlangıç girişlerini dışa aktar ...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>Yedekleme için boş bir dizin seçin.</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>Kullanıcı müdahalesi olmadan otomatik olarak çalıştırılabilen komutların listesi</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kayıt defterine taşı</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Çalıştırılabilir konumu aç</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bağlantı konumunu aç</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Çalıştır komutu</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tüm kullanıcılar için çalıştır</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>Uygulamayı yok et</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>Bir pencere seç</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>Yükleme klasörünü veya program dosyalarını kullanarak seçin</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>Bir uygulamayı pencere, kısayol, yükleme konumu veya .exe dosyasının biriyle bulun ve kaldırın.</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>Not: Seçtiğiniz dosyaların uygulamanın kurulum dizininde olduğundan emin olun. 
+Hepsini kaldırmak için birden çok uygulama içeren bir dizin seçebilirsiniz.</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>Akıllı sıralama</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>Bu, yukarıdan aşağıya doğru sırayla kaldırılacak uygulamaların bir listesidir. "Kaldır" alanının seçimini kaldırırsanız, uygulama kaldırılmayacaktır. Bir öğe için sessiz kaldırma mevcut değilse, kontrol edilemez</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>İlk işlem, kaldırma ayarlarınıza bağlıdır, ancak öğeleri sürükleyerek değiştirilebilir. Not: Eşzamanlı kaldırma etkinse FU işlemi değiştirebilir.</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>Kurulum yeri</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>Kaldırıcı adı</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>Sessiz</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>Koşullar</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>Filtreleme adı</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>Tip</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>Dahil et</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>Hariç tut</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>Koşul düzenleyici</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>Filtreleme koşulları</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>Listeyi filtrele</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>Filtreleme ayarları</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>Adı:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>Tip:</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>Kaldırma listesini yükle</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>Listeden ekle...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>Kaldırma ilerlemesi</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>Vazgeç</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>Bittiğinde bilgisayar uyku moduna geçsin</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>Kaldırılacaklar listesi</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>Durum...</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>Bu listenin içeriği yukarıdan aşağıya doğru kaldırılacaktır.</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>Seçilen kaldırıcılar artık tek seferde gerçekleştirilecek.
+İşlem sıkışmış gibi görünüyorsa, tamamlanmasını beklememek için "Atla" düğmesine tıklayabilirsiniz. Bu, kaldırıcı, yeni bir işlem başlatırsa veya yeni bir işlem başlatırsa ve kapatmazsa gerçekleşebilir.</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>Manuel kaldırma</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>Id</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>Sessiz</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>Adı</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yükleme dizinini açın</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kaldırıcıyı şimdi çalıştırın</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sonlandır</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>Kurulum konumunu aç</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>Manuel kaldır</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>Kaldırıcıyı çalıştır</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>Sonlandır</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>Pop-up veya diğer tezgahlar için "sessiz" kaldırıcılar izleyin ve onları otomatikleştirin (otomatikleştirici daemon çalıştır)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>Kilitlenmiş sessiz kaldırıcıları otomatik olarak sonlandır</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>Akıllı kaldırıcı sıralama</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>Kaldırıcıları otomatik olarak eşzamanlı olarak çalıştırın (eğer mümkünse)</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>Tek seferde sadece bir kaldırma</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>Korumayı devre dışı bırak</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>Mümkünse sessiz kaldırma oluştur</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>Kullanıcı girişi için beklemede kaldığında otomatik olarak sonlandır</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>Kaldırıcıları el ile çalıştırırken çakışma önleme özelliğini devre dışı bırak</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>Kaldırmadan önce bir geri yükleme noktası oluşturun</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>Sessiz kaldırma girişimini bir kez daha tekrarlayın</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>Sistem kapatmayı / yeniden başlatmayı engelle</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>Kaldırma simülasyonu</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>Sessiz kaldırma</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>Genel ayarlar</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>Eşzamanlı kaldırma</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>Maksimum sayıda çalışan kaldırıcı:</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>Kaydedilmemiş liste</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>Otomasyon motoruna bağlanılıyor...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>Kaldırma Otomasyonu</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>Pencereleri Gizle</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>Pencereleri Göster</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>Otomatik arayüz tıklayıcı, sessiz olmayan kaldırma pencerelerini yönetiyor.</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>Kaldırma Otomasyonu — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>Hakkında URL</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>Sertifika</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>Özel Not</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>Ad</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>Sürüm</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>Yükleme Tarihi</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>Yükleme Konumu</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>Yükleme Kaynağı</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>Bütünlük</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>Mimari</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>Korumalı</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>Yayımcı</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>Sessiz Kaldırma Komutu</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>Kayıt Defteri Anahtarı</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>Boyut</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>Başlangıç</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>Sistem Bileşeni</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>Kaldırıcı Türü</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>Kaldırma Komutu</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>Durdur</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>Tümü</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>Her Zaman Evet</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>Sor</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>Geri</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>Gözat...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>Temizle</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>Devam</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>Kopyala</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>Hata Ayıkla</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>Devre Dışı Bırak</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>Etkinleştir</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>Dışa Aktar</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>Bitir</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>Sonlandır</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>Açıklama</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>Asla</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>İleri</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>Hayır</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>Hiçbiri</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>Tamam</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>Duraklat</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>Lütfen bekleyin...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>Taşınabilir</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>Özellikler</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>Hazır</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>Yenile</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>Sürdür</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>Çalıştır</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>Çalışıyor</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>Simüle Et</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>Atla</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>İşleniyor...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>Evet</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>Herhangi (Akıllı)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>İçerir</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>İle Biter</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>Eşittir</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>Düzenli İfade</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>İle Başlar</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>Kopyalandı!</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>Aşağıdaki tanılama raporunu kopyalayabilir veya bu sorunun düzeltilmesi için GitHub üzerinden bir bildirim açabilirsiniz.</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>GC Zorla</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>Geliştirici Hata Ayıklama Araçları</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>Uygulama Klasörünü Aç</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>İletişim Kutusu ve İstisna Testleri</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>Çalışma Zamanı Tanılama</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>Çökme Penceresini Test Et</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>Hata Penceresini Test Et</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>Geliştirici Hata Ayıklama Araçları — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>En az kullanıcı müdahalesiyle çok sayıda istenmeyen uygulamayı hızla kaldırın; derin artık temizliği, başlangıç yönetimi ve tam otomasyon sağlar.</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>GitHub Deposu</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>Proje Ana Sayfası</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>Lisans ve Teşekkürler</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>Lisansı Aç</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Fluent Uninstaller Hakkında</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>Panoya Kopyala</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>Desen (eklemek için aşağıdaki bir yer tutucuya tıklayın)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>Canlı Önizleme</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>Gelişmiş Panoya Kopyalama</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>Kullanılabilir Simgeler</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>Eklemek için bir alan simgesi seçin...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>Kaçış dizilerini yorumla (\t, \n)</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>Silmeye Devam Et</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>{0} artık öğe yedeklenemedi. Yine de silmeye devam edilsin mi?</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>Bazı Yedeklemeler Başarısız Oldu</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>Yedekle ve Sil</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>Doğrudan Sil</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>Seçili artıkları silmeden önce sıkıştırılmış NTFS yedeği oluşturmak ister misiniz?</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>Silmeden Önce Artıklar Yedeklensin mi?</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>Hata</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>Raporu Kopyala</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>İşlenmeyen bir hata oluştu</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>GitHub'da Bildir</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>Beklenmeyen Hata</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>Anahtarları Sil</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>Bu işlem kaldırıcıları çalıştırmadan yalnızca {0} öğenin kayıt defteri girdisini siler. Devam edilsin mi?</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>Kayıt Defteri Girdileri Silinsin mi?</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>Geri bildirim formları doğrudan varsayılan tarayıcınızda açılır. GitHub üzerinden hata bildirebilir, özellik isteyebilir veya özel kaldırıcı durumlarını paylaşabilirsiniz.</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Fluent Uninstaller'ı beğendiniz mi?</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>Geri bildirim hakkında bir daha hatırlatma</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>Formu Aç</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>Geri Bildirim Gönder</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>Olumsuz Sinyaller:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(yok)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>Olumlu Sinyaller:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>Ham Güven Puanı: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>Artık Güven Dökümü</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>Toplam güven puanı: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>Gizli Tut</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>Düşük güvenli öğelerin yanlış pozitif olma veya başka yüklü programlara ait olma olasılığı daha yüksektir. Silmeden önce her öğeyi dikkatlice inceleyin.</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>Düşük Güvenliyi Göster</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>Düşük Güvenli Artıklar Gösterilsin mi?</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Windows 11 Fluent Design (WinUI 3) ile yenilendi</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>Sürüm Notları</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Fluent Uninstaller'daki Yenilikler</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>Notu Temizle</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>Seçili uygulama(lar) için özel bir not girin...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>Özel Notu Düzenle</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>{0} klasör açılsın mı?</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>Klasörleri Aç</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>{0} konum açılsın mı?</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>Konumları Aç</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} öğe)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>Tümünü Aç</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>Tarayıcınızda {0} web sayfası açılsın mı?</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Web Sayfalarını Aç</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>Tümünü Normal Kapat</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>Tümünü Zorla Kapat</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>Devam etmeden önce çalışan uygulamaları kapatın</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>Çalışan İşlemler Algılandı</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>Korumalıları Hariç Tut</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>Korumalıları Tut</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>{0} korumalı uygulama seçtiniz. Korumalı sistem öğelerini kaldırmak kararsızlığa yol açabilir.</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>Korumalı Uygulamalar Seçildi</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>Anahtar Kayıt Defteri Düzenleyicisi'nde açılamadı.</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>Kayıt Defteri Düzenleyicisi</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>Tüm ayarlar varsayılan değerlere sıfırlansın mı?</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>Ayarları Sıfırla</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>Nokta Oluştur</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>{0} uygulamayı kaldırmadan önce bir Windows Sistem Geri Yükleme Noktası oluşturmak ister misiniz?</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>Sistem Geri Yükleme Noktası Oluşturulsun mu?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>Yine de Devam Et</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>Sistem Geri Yükleme Noktası oluşturulamadı. Kaldırma işlemine yine de devam etmek istiyor musunuz?</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>Geri Yükleme Noktası Oluşturulamadı</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} sessiz kaldırıcı başarısız oldu veya temiz biçimde bitmedi. Etkileşimli (sesli) modda yeniden denemek ister misiniz?</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>Etkileşimli Dene</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>Başarısız Sessiz Kaldırmalar Yeniden Denensin mi?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>Kaldırma tamamlandı. Artık dosya, klasör ve kayıt defteri anahtarları taransın mı?</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>Artıkları Tara</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>Artıklar Taransın mı?</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>FU'yu Kaldır</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Fluent Uninstaller'ın kendisini kaldırmak istediğinizden emin misiniz?</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Fluent Uninstaller Kaldırılsın mı?</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>Kuyruğu Durdur</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>Devam Et</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>Çalışan kaldırma kuyruğunu durdurmak istediğinizden emin misiniz? Şu anda çalışan yükleyicilerin tamamlanması gerekebilir.</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>Kaldırma Kuyruğu Durdurulsun mu?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>Temel filtrelemeye dönmeden önce geçerli kaldırma listesindeki değişiklikleri kaydetmek istiyor musunuz?</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>Kaydedilmemiş Değişiklikler</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>Sonra</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Fluent Uninstaller'ın yeni bir sürümü (v{0}) mevcut. İndirme sayfası açılsın mı?</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>İndirme Sayfası</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>Güncelleme Mevcut</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>Kuyruktaki kalan tüm kaldırıcılar sessiz veya otomatik çalışıyor. İşlem bitene kadar bilgisayarın başından güvenle ayrılabilirsiniz.</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>Bilgisayarın Başından Ayrılabilirsiniz</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>Hariç tutma kuralı</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>Tümünü dahil et</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>Dahil etme kuralı</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>Sahipsiz uygulamalar</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>Korumalı uygulamalar</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Microsoft tarafından yayımlananlar</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Store Uygulamaları</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>Sistem Bileşenleri</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>İnce Ayarlar</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>Güncellemeler</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Windows Özellikleri</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>Her şey hazır!</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>Temaları, vurgu renklerini, Mica/Acrylic malzemelerini ve tarama kaynaklarını istediğiniz zaman Ayarlar'dan özelleştirebilirsiniz.</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>Görüntüleme Dilini Seçin (22 dil desteklenir)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>Çıkış</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>İlk Kurulum Sihirbazı</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>Yardım</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>Diğer Ayarlar</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>Bu sihirbazı kapattıktan sonra Ayarlar penceresini aç</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>Başlamak için tercih ettiğiniz görüntüleme dilini seçin.</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Fluent Uninstaller'a Hoş Geldiniz</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>Yüklü uygulamaların nasıl görüntüleneceğini ve seçileceğini özelleştirin.</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>Uygulama Listesi Görünümü</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>Hassas sistem ve Microsoft girdilerinin gösterilip gösterilmeyeceğini belirleyin.</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>Güvenlik ve Korumalı Öğeler</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>Arka plan sertifika doğrulamasını, sahipsiz klasör algılamayı ve Store uygulamalarını yapılandırın.</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>Algılama ve Doğrulama</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>Tüm çevrimiçi özellikler isteğe bağlıdır ve varsayılan olarak kapalıdır.</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>Gizlilik ve Çevrimiçi Özellikler</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>İstediğiniz tercihi dilediğiniz zaman Ayarlar'dan değiştirebilirsiniz.</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>Başlamaya Hazır</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>Sayfa {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>Önce Gizlilik</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>Aşağıdaki tüm ağ özellikleri isteğe bağlıdır ve siz açmadıkça varsayılan olarak devre dışıdır.</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>Çoklu seçim için uygulamaların yanında onay kutularını göster</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>Yeni FU sürümlerini otomatik denetle</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>Kayıtsız / sahipsiz uygulama klasörlerini algıla</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>Uygulamaları sıralanan sütuna göre gruplandır</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Microsoft tarafından yayımlanan uygulamaları gizle</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>Uygulama durumunu anlamsal renklerle vurgula</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>Anonim kullanım istatistikleri gönder</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>Korumalı uygulamaları listede göster</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Microsoft Store (AppX/MSIX) uygulamalarını dahil et</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>Gizli Windows sistem bileşenlerini göster</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>Dijital sertifikaları arka planda doğrula</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>Bozuk veya geçersiz kaldırıcı girdilerini denetle</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>Altta etkileşimli disk kullanımı TreeMap grafiğini göster</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller, uygulamaları toplu ve temiz biçimde kaldırmanıza, sahipsiz artıkları bulmanıza, başlangıç öğelerini yönetmenize ve sessiz kaldırıcıları otomatikleştirmenize yardımcı olur.</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Fluent Uninstaller'a Hoş Geldiniz</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>Kötüler dahil tümü</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>Bu yola erişiminiz yok, farklı bir yol seçin. Denetimli klasör erişimi kullanıyorsanız kapatmayı veya FU'yu dışlamalara eklemeyi deneyin.</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>Yedekleme Erişimi Reddedildi</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>Güven Ayrıntıları</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>{0} öğe başarıyla kaldırıldı.</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>{0} öğe kaldırılamadı:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>Artık Kaldırma Özeti</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>{0} kilitli öğe hemen kaldırılamadı ve bir sonraki Windows yeniden başlatmasında silinmek üzere zamanlandı.</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>Listeyi Dışa Aktar...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>İyi ve üzeri (Önerilen)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>Artık Temizliği</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>Düşük güvenli öğeleri gizle</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>Düşük güvenli öğeleri gizle ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>Konumu Aç</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>Şüpheli ve üzeri</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>Seçilileri Kaldır</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>Güvene Göre Seç</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>Atla / İptal</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} seçili / {1} görünür</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>Tüm Seçimleri Kaldır</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>Yalnızca çok iyi</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>Neden?</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>Artıkları Kaldır — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>Geçersiz / Eksik Kaldırıcı</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Microsoft Store Uygulaması</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>Renk körlüğüne uygun anlamsal palet</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>Standart Fluent anlamsal paleti</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>Uygulama Vurgulama Açıklaması</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>Kayıtsız / Sahipsiz Uygulama</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>Doğrulanmamış Sertifika</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>Doğrulanmış Sertifika</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Windows Özelliği</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>Görünür Sütunları Seç</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>Yüklü uygulamalar taranıyor...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>Tüm Özellikler</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>Karşılaştırma Yöntemi</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>Tema Değiştir (Sistem / Açık / Koyu)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>Eşleşme sonuçlarını ters çevir</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>Arama Seçenekleri</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>Arama karşılaştırma seçenekleri</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>Uygulamalarda ara (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>Ayarlar (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>Hedef Özellik</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>Gelişmiş İşlemler</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>Temel İşlemler</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>Dosya</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>Çıkış</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>Toplu Kaldırma Betiği Dışa Aktar (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Store Uygulamaları Betiği Dışa Aktar (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>Seçilileri Dışa Aktar (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>.bcul Listesi Aç...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>Uygulamaları Yenile</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>Filtreleme</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>Arama Kutusuna Odaklan</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>Hazır Ayar: Gelişmiş Uygulamalar</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>Hazır Ayar: Otomatik Başlatılanlar</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>Hazır Ayar: Temel Uygulamalar</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>Hazır Ayar: Web Tarayıcıları</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>Hazır Ayar: Her Şey</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>Hazır Ayar: Geçersiz Girdiler</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>Hazır Ayar: Microsoft Store Uygulamaları</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>Hazır Ayar: Sistem Bileşenleri</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>Hazır Ayar: İnce Ayarlar</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>Hazır Ayar: Kayıtsız / Sahipsizler</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>Hazır Ayar: Windows Güncellemeleri</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>Hazır Ayar: Windows Özellikleri</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>Gelişmiş Filtrelemeye Geç (.bcul)</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>Yardım</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Fluent Uninstaller Hakkında</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>Güncellemeleri Denetle</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>Geliştirici Hata Ayıklama Araçları...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>Geri Bildirim Gönder...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>İlk Kurulum Sihirbazını Yeniden Çalıştır...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>Kılavuzu Aç (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>Tüm Ayarları Sıfırla...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Fluent Uninstaller'ı Kaldır</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>Gelişmiş Filtreye Ekle</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>Gelişmiş Özel Kopyalama...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>Kayıt Defteri Girdisini Yedekle...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>Tam Bilgi</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID'ler</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>Uygulama Adları</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>Kayıt Defteri Yolları</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>Panoya Kopyala</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>Kaldırma Komutları</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>Kayıt Defteri Girdisini Sil</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>Otomatik Başlatmayı Devre Dışı Bırak</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>Özel Notu Düzenle...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>Seçilileri Hariç Tut</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>Seçilileri Dahil Et</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>Elle Kaldır (Kaldırıcıyı Atla)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>Elle Kaldır</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>Değiştir / Onar</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI Yükle / Değiştir</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>MSI Kaldırma Modları</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>MSI Sessiz Kaldırma</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>MSI Kaldırma</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>MSI Kaldırma</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>Yükleme Konumunu Aç</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>Yükleme Kaynağını Aç</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>Kayıt Defteri Düzenleyicisi'nde Aç</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>Kaldırıcı Konumunu Aç</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Web Sitesini Aç (Hakkında URL)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Web Sitesini Aç</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>Özellikler</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>Sessiz Kaldır</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>Girdiyi Yeniden Adlandır</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>Yürütülebilir Dosyayı Çalıştır</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>Çevrimiçi Ara</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>Yükleme Klasörünün Sahipliğini Al</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>Araçlar</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Program Files Temizle...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>Sistem Geri Yükleme Noktası Oluştur</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>Disk Temizleme</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>.NET Framework 3.5 Yükle</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>Programlar ve Özellikler'i Aç</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>Ayarlar...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>Başlangıç Yöneticisi...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>Sistem Geri Yükleme Arayüzünü Aç</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>Pencere veya Dosya ile Uygulama Bul...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Microsoft Kaldırma Sorun Gidericisi</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>Klasörden Kaldır...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>Görünüm</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>Görünüm ve Tema Ayarları...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>Onay Kutusu Seçim Modu</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>Renk Açıklaması...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>Sütun Seçici...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>Öğeleri Sütuna Göre Gruplandır</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>Filtre Kenar Çubuğunu Göster</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>Durum Çubuğunu Göster</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>Komut Araç Çubuğunu Göster</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>TreeMap'i Göster</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>Uykuyu İptal Et</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>Eşzamanlılık Ayarları</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>Uygulamalar Kaldırılıyor</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>Elle Kaldır</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>Klasörü Aç</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>Uyku / kapatmayı engelle</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>Etkileşimli Çalıştır</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>Bilgisayar yakında uyku moduna geçecek</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>Toplu kaldırma işlemi devam ediyor.</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>Bitince bilgisayarı uyut (30 sn geri sayım)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>Başlatılıyor...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>Sonlandır</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>Bilgisayarın başından ayrılabilirsiniz</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>Uygulamalar Kaldırılıyor — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>İnce Ayar Betiği</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>Uygulama:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>Geçerli Sekmeyi Kopyala</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>Kullanılabilir özellik yok.</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>Metne Dışa Aktar...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>Uygulama Özellikleri</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(Varsayılan)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} seçili</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>Sertifika</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>Dosya Bilgisi</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>Genel Bakış</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>Kayıt Defteri</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(Adsız)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Uygulama Özellikleri — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Vurgu Rengi</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Windows sistem vurgu rengini canlı takip edin veya 7 tonlu palet yenilemesiyle özel bir Fluent rengi seçin.</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Temel)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Klasör Ekle...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Önbellekler, Gizlilik ve Gelişmiş</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Uygulama bilgileri önbelleği temizlendi.</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>Uygulama Teması</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Fluent Uninstaller'ın Windows temasını mı izleyeceğini yoksa Açık / Koyu modu mu kullanacağını seçin.</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>Varsayılan .bcul Listesini Otomatik Yükle</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>Varsa başlangıçta Default.bcul dosyasını otomatik yükler.</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>Varsayılan Artık Yedekleme Klasörü</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>Sıkıştırılmış artık yedeklerinin saklanacağı klasör.</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>Her seferinde sor</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>Silmeden Önce Artıkları Yedekle</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>Artık anahtarları ve dosyaları silmeden önce NTFS sıkıştırmalı yedekler oluşturur.</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>Uygulama Bilgilerini Önbelleğe Al</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>Çıkarılan meta verileri önbelleğe alarak yeniden taramaları hızlandırır.</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>Dijital Sertifikaları Önbelleğe Al</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>Doğrulanmış Authenticode imzalarını CertCache.xml içinde saklar.</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>Önbellek Temizlendi</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>Sertifika doğrulama önbelleği temizlendi.</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>Başlangıçta Güncellemeleri Denetle</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>GitHub'da daha yeni bir sürüm olduğunda bildirir.</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>Önbelleği Temizle</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>Renk Körlüğüne Uygun Palet</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>Uygulama durum göstergeleri ve TreeMap kutucukları için yüksek ayırt ediciliğe sahip anlamsal renkler kullanır.</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>Eşzamanlı Kaldırma</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>Zaman kazanmak için birden fazla bağımsız kaldırıcıyı aynı anda çalıştırır.</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>Özel</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>Özel Renk Seçici</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>Canlı önizleme ile ton, doygunluk ve parlaklığı hassas biçimde ayarlayın.</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>Özel Program Dizinleri (her satırda bir tane)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>Özel Hex ve 7 Tonlu Skala</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>Base, Light 1–3 ve Dark 1–3 belirteçlerini türetmek için #RRGGBB girin veya aşağıdan bir renk seçin.</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>Geliştirici Hata Ayıklama Modu</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>Başlık çubuğunda tanılama rozetini ve Geliştirici Hata Ayıklama Araçları menüsünü gösterir.</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>Yerleşik Güvenlik Korumasını Devre Dışı Bırak</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>Korumalı sistem girdilerinin kaldırılmasına izin verir (çok dikkatli kullanın).</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>Görüntüleme Dili</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>Topluluk tarafından çevrilmiş 22 dilden birini seçin veya Windows sistem dilini takip edin.</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>Liste Çift Tıklama Eylemi</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>Bir uygulama satırına çift tıklandığında gerçekleştirilecek eylem.</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>Hiçbir Şey Yapma</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>Özellikleri Aç</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>Kaldırmayı Başlat</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>Harici Komutları Etkinleştir</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>Toplu kaldırma öncesinde ve sonrasında özel kabuk komutlarını otomatik çalıştırır.</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>Harici Ön / Son Komutlar</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Fluent Vurgu Ön Ayarları</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>Anında uygulamak için seçili herhangi bir renk örneğine tıklayın.</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>Program Klasörlerini Otomatik Algıla</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>Yerel sürücülerdeki Program Files klasörlerini otomatik bulur.</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>Çıkarılabilir Sürücüleri Tara</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>Klasör taramasına USB ve çıkarılabilir sürücüleri dahil eder.</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>Sistemi İzle</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>Sistem vurgu rengini izle</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>Vurgu renklerini Windows kişiselleştirme ayarlarıyla otomatik eşitler.</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>Akıllı Kaldırıcı Sıralaması</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>Bağımlı öğelerin ve sessiz yükleyicilerin sorunsuz çalışması için kaldırma kuyruğunu sıralar.</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>Arayüz dili anında güncellendi.</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>Dil Güncellendi</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>Açık</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>En Fazla Eşzamanlı Kaldırıcı</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>Aynı anda çalışmasına izin verilen en fazla kaldırıcı sayısı.</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>Önbellek ve Gelişmiş</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>Görünüm</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>Davranış ve Uyarılar</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>Harici Komutlar</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>Tarama Kaynakları ve Klasörler</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>Kaldırma ve Eşzamanlılık</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>Aynı Anda Tek Etkileşimli Kaldırıcı</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>Sessiz kaldırıcılar paralel çalışırken etkileşimli sihirbazları aynı anda bir adetle sınırlar.</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>Renk Seçiciyi Aç</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>Kaldırma Sonrası Komutlar (her satırda bir tane)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>Kaldırma Öncesi Komutlar (her satırda bir tane)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>Uyku / Kapatmayı Engelle</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>Kaldırma kuyruğu çalışırken bilgisayarı uyanık tutar.</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>Takılan Sessiz Kaldırıcıları Otomatik Sonlandır</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>Zaman aşımından sonra yanıt vermeyen sessiz kaldırıcıları sonlandırır.</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>Sessiz Olmayan Kaldırıcıları Otomatikleştir</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>Standart kaldırma sihirbazlarında otomatik ilerlemek için UninstallerAutomatizer UIA3 motorunu kullanır.</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>Automatizer Daemon Modunu Kullan</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>Art arda gelen otomatik kaldırmalar arasında UninstallerAutomatizer daemon'ını açık tutar.</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>Başarısız Sessiz Kaldırıcıları Etkileşimli Yeniden Dene</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>Başarısız sessiz kaldırıcıları arayüzleri görünür biçimde yeniden çalıştırmayı otomatik sorar.</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>Tüm Ayarları Sıfırla</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>Tüm tercihleri, filtreleri ve görünüm ayarlarını fabrika varsayılanlarına döndürür.</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Tüm Fluent Uninstaller ayarları varsayılan değerlere sıfırlansın mı?</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>Ayarları Sıfırla</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>Varsayılanlara Sıfırla</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>Sistem Geri Yükleme Noktaları</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>Uygulamaları kaldırmadan önce bir Windows geri yükleme noktası oluşturur.</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Chocolatey Paketleri</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Chocolatey ile yüklenen uygulamaları algılar.</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>Kayıtsız Uygulamalar İçin Sürücüleri Tara</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>Taşınabilir ve sahipsiz program dizinlerini algılar.</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>Kaldırma Sonrası Artıkları Tara</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>Artık dosya ve kayıt defteri girdilerini otomatik arar.</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Oculus Uygulamaları</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Oculus kitaplığındaki uygulamaları algılar.</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Windows Kayıt Defteri Kaldırıcıları</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>Standart Win32/MSI kayıt defteri kaldırma anahtarları.</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Scoop Paketleri</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Scoop ile yüklenen uygulamaları algılar.</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Steam Oyunları ve Araçları</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Steam kitaplığı kurulumlarını algılar.</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Microsoft Store Uygulamaları (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>Yüklü UWP ve Microsoft Store paketleri.</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>Tarama Kaynakları ve Özel Klasörler</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Windows Özellikleri (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>İsteğe bağlı Windows özelliklerini dahil eder (daha yavaş tarama).</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Windows Güncellemeleri</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>Yüklü Windows güncellemelerini dahil eder (daha yavaş tarama).</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>Anonim Kullanım İstatistikleri (İsteğe Bağlı)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Varsayılan olarak kapalıdır. Anonim sürüm/özellik istatistiklerini paylaşır.</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Kaldırmayı Simüle Et (Güvenli Deneme)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Gerçek programları veya artıkları silmeden iş akışlarını test eder.</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Pencere Arka Plan Malzemesi</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Tüm açık pencerelerde Windows 11 Mica, Mica Alt, Desktop Acrylic ve Thin Acrylic arasında canlı geçiş yapın.</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Ayarlar — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ Hariç Tut</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ Dahil Et</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>Gelişmiş</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>Gelişmiş Filtre (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>Temel</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>Karşılaştırma</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>Varsayılanı Sil</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>Geçersiz girdileri algıla</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>Eşleşen uygulamaları hariç tut</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>Filtreler</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>Sütuna göre gruplandır</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Microsoft uygulamalarını gizle</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>Özel satırları vurgula</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>Karşılaştırmayı ters çevir</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>Liste ve Doğrulama</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>Eşleşecek Metin</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>Aç</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>Kural Adı</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>Farklı Kaydet</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>Varsayılan Yap</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>Onay kutularını göster</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>Kayıtsız / sahipsizleri göster</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>Korumalı öğeleri göster</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Microsoft Store uygulamalarını göster</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>Sistem bileşenlerini göster</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>İnce ayar betiklerini göster</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Windows güncellemelerini göster</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Windows özelliklerini göster</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>Gelişmiş .bcul Filtre Düzenleyicisi'ne geç</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>Kaydedilmemiş liste *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>Sertifikaları doğrula</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>Görünürlük Filtreleri</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>Erişim Reddedildi</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>Tümü</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>Tarayıcı Yardımcıları</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>Normal Başlangıç</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>Hizmetler</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>Zamanlanmış Görevler</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>Bilgiyi Kopyala</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>Yedek Oluştur...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>Bu işlem geri alınamaz. Önce devre dışı bırakmayı veya yedek oluşturmayı düşünün.</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>Seçili başlangıç öğelerini kalıcı olarak silmek istediğinizden emin misiniz?</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>Başlangıç Öğelerini Sil</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>Seçilileri Dışa Aktar...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>Başlangıç Yöneticisi</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>Başlangıç öğeleri yükleniyor...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>Kayıt Defterine Taşı</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>Dosyayı Aç</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>Konumu Aç</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>Başlangıç öğelerinde, komutlarda veya yollarda ara...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>{0} başlangıç öğesi görüntüleniyor</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>Devre Dışı</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>Etkin</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>Tüm Kullanıcıları Değiştir</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>Başlangıç Yöneticisi — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>Filtrelemeyi Temizle</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>Sıralamayı Temizle</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>Kopyala</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>Başlıklarla Kopyala</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>Tüm Seçimleri Kaldır</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>CSV Olarak Dışa Aktar</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>Seçilileri CSV Olarak Dışa Aktar</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>Yapıştır</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>Tümünü Seç</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>Tüm Grupları Çöz</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>Dosya Seç...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>Klasör Seç...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>Yürütülebilir dosyaları, kısayolları veya kurulum klasörlerini doğrudan bu pencereye bırakın (yönetici modu için UIPI etkin) ya da aşağıdan gözatın.</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>Dosya / Klasör Seçin veya Bırakın</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>Eşleşen Uygulamaları Bul</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>Pencere veya Dosya ile Uygulama Bul</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>Hedef düğmesine tıklayın, ardından herhangi bir harici uygulama penceresinin üzerine gelip tıklayın (iptal için Esc).</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>Açık Bir Pencere Seçin</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>Hedeflenen Yollar</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>Hedef Pencere / Dosya — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>Renk Açıklaması</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>Sütunlar...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>Ters Çevir</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>Elle</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>Özellikler</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>Sessiz Kaldır</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>Yenile</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>Tümünü Seç</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>Hiçbiri</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>Başlangıç</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>Hedef Pencere</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>Seçilileri Sil</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>Evrensel Kaldırıcı</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>Silinecek dosya ve klasörleri seçin</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>Evrensel Kaldırıcı — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>Kaldırmayı Başlat</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>Eşzamanlılık ve Güç</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>Birden fazla kaldırıcıyı aynı anda çalıştır</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>Kaldırma Görevi Başlatma Sihirbazı</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>En fazla eşzamanlı kaldırıcı</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>Ek ilişkili uygulama algılanmadı. Doğrudan sonraki adıma geçebilirsiniz.</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>Seçili uygulamaları kilitleyen çalışan işlem yok. Devam etmek güvenli.</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>Aynı anda yalnızca bir etkileşimli kaldırıcıya izin ver</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>Kaldırırken bilgisayarın uyku / kapatma moduna geçmesini engelle</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>Çalışan işlemler tarafından kullanılan dosyalar</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>Aşağıdaki kaldırma kuyruğunu inceleyin. Uygulamalar FU'nun akıllı sezgisel sıralamasıyla düzenlenmiştir.</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>Sessiz Mod ve Otomasyon</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>Sessiz olmayan kaldırıcıları otomatikleştir (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>Başarısız sessiz kaldırıcıları bir kez etkileşimli yeniden dene</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>İşlem Listesini Yenile</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>İlişkili uygulamalar bulundu</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — İlişkili olduğu: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>Çalışan işlemler denetleniyor...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>Kaldırmayı simüle et (güvenli deneme)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>Hiçbir gerçek uygulama veya dosya değiştirilmeyecek ya da silinmeyecek.</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>Simülasyon Modu Etkin</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>Simüle ediliyor</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>Seçiminizle birlikte algılanan ilişkili uygulamaları isteğe bağlı olarak dahil edin.</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>İlişkili Uygulamalar</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>Kaldırılacak öğeleri doğrulayın ve akıllı yürütme sırasını inceleyin.</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>Uygulamaları Onayla</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>Kaldırmadan önce dosyaları kilitleyen uygulamaları kapatın.</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>Çalışan İşlemler</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>Eşzamanlılık, sessiz yeniden deneme, otomasyon ve simülasyon seçeneklerini ayarlayın.</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>Kaldırma Ayarları</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>Kaldırmayı başlatmadan önce tüm ayrıntıları son kez kontrol edin.</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>Son İnceleme</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>Adım {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>Uygulamalar</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>Eşzamanlı Kaldırma</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>Hâlâ Kullanımdaki Dosyalar</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>Diğer</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>Sessiz Mod</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Sistem Geri Yükleme Noktası</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tahmini Toplam Boyut</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Kaldırma Sihirbazı — Fluent Uninstaller</value></data>
+</root>

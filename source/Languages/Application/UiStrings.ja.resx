@@ -1,0 +1,2248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutBox.Title" xml:space="preserve">
+    <value>Fluent Uninstaller（バルク クラップ アンインストーラー）について</value>
+  </data>
+  <data name="AboutBox.button1.Text" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="AboutBox.groupBox1.Text" xml:space="preserve">
+    <value>プログラムバージョン</value>
+  </data>
+  <data name="AboutBox.groupBox2.Text" xml:space="preserve">
+    <value>使用されているアセット</value>
+  </data>
+  <data name="AboutBox.groupBox3.Text" xml:space="preserve">
+    <value>開発者情報</value>
+  </data>
+  <data name="AboutBox.groupBox4.Text" xml:space="preserve">
+    <value>翻訳者</value>
+  </data>
+  <data name="AboutBox.labelArchitecture.Text" xml:space="preserve">
+    <value>構成:</value>
+  </data>
+  <data name="AboutBox.labelCompanyName.Text" xml:space="preserve">
+    <value>作成者</value>
+  </data>
+  <data name="AboutBox.labelCopyright.Text" xml:space="preserve">
+    <value>著作権</value>
+  </data>
+  <data name="AboutBox.labelName.Text" xml:space="preserve">
+    <value>Fluent Uninstaller（バルク クラップ アンインストーラー）</value>
+  </data>
+  <data name="AboutBox.labelPortable.Text" xml:space="preserve">
+    <value>インストール済みかどうか:</value>
+  </data>
+  <data name="AboutBox.labelVersion.Text" xml:space="preserve">
+    <value>バージョン:</value>
+  </data>
+  <data name="AboutBox.labelis64.Text" xml:space="preserve">
+    <value>64ビットかどうか:</value>
+  </data>
+  <data name="AboutBox.linkLabel1.Text" xml:space="preserve">
+    <value>オブジェクトリストビュー</value>
+  </data>
+  <data name="AboutBox.linkLabel2.Text" xml:space="preserve">
+    <value>ポータブル設定プロバイダー</value>
+  </data>
+  <data name="AboutBox.linkLabel3.Text" xml:space="preserve">
+    <value>モダンUIアイコン</value>
+  </data>
+  <data name="AboutBox.linkLabel4.Text" xml:space="preserve">
+    <value>公式ウェブページ</value>
+  </data>
+  <data name="AboutBox.linkLabel5.Text" xml:space="preserve">
+    <value>Nバグ</value>
+  </data>
+  <data name="AboutBox.linkLabel6.Text" xml:space="preserve">
+    <value>DotNetZip</value>
+  </data>
+  <data name="AboutBox.linkLabel7.Text" xml:space="preserve">
+    <value>タスクスケジュールマネージャー</value>
+  </data>
+  <data name="AboutBox.linkLabel8.Text" xml:space="preserve">
+    <value>TestStack.White</value>
+  </data>
+  <data name="AboutBox.linkLabel9.Text" xml:space="preserve">
+    <value>es.exe (Everything用CLI)</value>
+  </data>
+  <data name="AdvancedClipboardCopy.buttonHelp.Text" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="AdvancedClipboardCopy.checkBoxUnescape.Text" xml:space="preserve">
+    <value>アンエスケープ</value>
+  </data>
+  <data name="AdvancedClipboardCopy.comboBoxInsert.Items" xml:space="preserve">
+    <value>挿入</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox1.Text" xml:space="preserve">
+    <value>パターン</value>
+  </data>
+  <data name="AdvancedClipboardCopy.groupBox2.Text" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.Title" xml:space="preserve">
+    <value>情報をクリップボードにコピー</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonClose.Text" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="AdvancedClipboardCopyWindow.buttonCopyAll.Text" xml:space="preserve">
+    <value>全てコピー</value>
+  </data>
+  <data name="AdvancedFilters.openUlDialog.Title" xml:space="preserve">
+    <value>アンインストールリストを保存...</value>
+  </data>
+  <data name="AdvancedFilters.saveUlDialog.Title" xml:space="preserve">
+    <value>アンインストールリスト</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonAddSelectedAsFilters.Text" xml:space="preserve">
+    <value>選択したアプリケーションをフィルタとして追加</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonDelete.Text" xml:space="preserve">
+    <value>デフォルトを削除</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonOpenUl.Text" xml:space="preserve">
+    <value>開く...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUl.Text" xml:space="preserve">
+    <value>名前を付けて保存...</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonSaveUlDef.Text" xml:space="preserve">
+    <value>デフォルトとして保存</value>
+  </data>
+  <data name="AdvancedFilters.toolStripButtonToBasicFilters.Text" xml:space="preserve">
+    <value>基本フィルタ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.Title" xml:space="preserve">
+    <value>新しいアンインストールタスクを開始</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.button2.Text" xml:space="preserve">
+    <value>アンインストールを開始</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonExit.Text" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonNext.Text" xml:space="preserve">
+    <value>続ける</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.buttonPrev.Text" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label1.Text" xml:space="preserve">
+    <value>以下のすべてが安全にアンインストールできることを確認してください</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label11.Text" xml:space="preserve">
+    <value>ファイルが実行中のプロセスによってまだ使用されています</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label13.Text" xml:space="preserve">
+    <value>新しい復元ポイントを作成</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label15.Text" xml:space="preserve">
+    <value>アンインストールはサイレントで行われます</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label17.Text" xml:space="preserve">
+    <value>同時アンインストールが有効になっています</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label19.Text" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label2.Text" xml:space="preserve">
+    <value>一部のアプリケーションはアンインストール前に閉じる必要があります</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label5.Text" xml:space="preserve">
+    <value>アンインストール設定を変更</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label6.Text" xml:space="preserve">
+    <value>アンインストールを開始する前に、以下の情報が正しいことを確認してください。これが最後のチャンスです！</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label7.Text" xml:space="preserve">
+    <value>アンインストールするアプリケーション</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.label9.Text" xml:space="preserve">
+    <value>推定合計サイズ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelApps.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelConcurrentEnabled.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelFilesStillUsed.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelOther.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelProgress.Text" xml:space="preserve">
+    <value>1 / 6</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelRestorePointCreated.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelTotalSize.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.labelWillBeSilent.Text" xml:space="preserve">
+    <value>l</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.p1Heading.Text" xml:space="preserve">
+    <value>アンインストールしたい関連アプリケーション</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage1.Text" xml:space="preserve">
+    <value>関連</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage2.Text" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage3.Text" xml:space="preserve">
+    <value>実行中のアプリ</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage4.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="BeginUninstallTaskWizard.tabPage5.Text" xml:space="preserve">
+    <value>最終確認</value>
+  </data>
+  <data name="CacheSettings.button1.Text" xml:space="preserve">
+    <value>キャッシュをクリア</value>
+  </data>
+  <data name="CacheSettings.checkBoxCerts.Text" xml:space="preserve">
+    <value>アプリケーション証明書のスキャン結果をキャッシュする</value>
+  </data>
+  <data name="CacheSettings.checkBoxInfo.Text" xml:space="preserve">
+    <value>収集された不足情報をキャッシュする</value>
+  </data>
+  <data name="CacheSettings.groupBox1.Text" xml:space="preserve">
+    <value>キャッシュ</value>
+  </data>
+  <data name="CacheSettings.label1.Text" xml:space="preserve">
+    <value>キャッシュは検索時間を大幅に短縮できますが、アプリケーションが変更された場合、FUが変更に気づかないことがあります。（例: サイズ）
+注：これらの設定を反映するには、FUの再起動が必要な場合があります。</value>
+  </data>
+  <data name="FeedbackBox.Title" xml:space="preserve">
+    <value>フィードバックを送信</value>
+  </data>
+  <data name="FeedbackBox.buttonClose.Text" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="FeedbackBox.buttonIssues.Text" xml:space="preserve">
+    <value>GitHubの問題</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback.Text" xml:space="preserve">
+    <value>フィードバックを送信</value>
+  </data>
+  <data name="FeedbackBox.buttonSendFeedback2.Text" xml:space="preserve">
+    <value>フィードバックを送る</value>
+  </data>
+  <data name="FeedbackBox.buttonSubmitGithub.Text" xml:space="preserve">
+    <value>GitHubで提出する（アカウントが必要です）</value>
+  </data>
+  <data name="FeedbackBox.buttonTranslate.Text" xml:space="preserve">
+    <value>FUを翻訳</value>
+  </data>
+  <data name="FeedbackBox.buttonTwitter.Text" xml:space="preserve">
+    <value>Twitterで共有</value>
+  </data>
+  <data name="FeedbackBox.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>このウィンドウを二度と表示しない</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackDesc.Text" xml:space="preserve">
+    <value>FUに関して問題があった場合や、新しい機能を提案したい場合は、これらのリンクをご確認ください：</value>
+  </data>
+  <data name="FeedbackBox.p1FeedbackHeading.Text" xml:space="preserve">
+    <value>問題や不足している機能はありますか？</value>
+  </data>
+  <data name="FeedbackBox.p1HelpHeading.Text" xml:space="preserve">
+    <value>お手伝いをしていただけますか？</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Fluent Uninstallerをご利用いただきありがとうございます！</value>
+  </data>
+  <data name="FeedbackBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>この無料のオープンソースツールが役立った場合は、ぜひ1分だけお手伝いをお願いいたします！友人に教えたり、SNSで共有したり、フィードバックを送ったり、どんな小さなことでも大歓迎です！</value>
+  </data>
+  <data name="FeedbackWindow.Title" xml:space="preserve">
+    <value>フィードバックを送信</value>
+  </data>
+  <data name="FeedbackWindow.loadingLabel.Text" xml:space="preserve">
+    <value>読み込み中です。しばらくお待ちください…</value>
+  </data>
+  <data name="FileTargeter.button1.Text" xml:space="preserve">
+    <value>リンクまたはアプリケーションのファイル</value>
+  </data>
+  <data name="FileTargeter.button2.Text" xml:space="preserve">
+    <value>インストールディレクトリ</value>
+  </data>
+  <data name="FileTargeter.openFileDialog1.Title" xml:space="preserve">
+    <value>アプリケーションに属するファイルを選択する</value>
+  </data>
+  <data name="FilterEditor.checkBoxInvert.Text" xml:space="preserve">
+    <value>結果を反転させる</value>
+  </data>
+  <data name="FilterEditor.label1.Text" xml:space="preserve">
+    <value>対象プロパティ</value>
+  </data>
+  <data name="FilterEditor.label2.Text" xml:space="preserve">
+    <value>比較方法</value>
+  </data>
+  <data name="FilterEditor.labelText.Text" xml:space="preserve">
+    <value>テキストをフィルタリング</value>
+  </data>
+  <data name="FirstStartBox.Title" xml:space="preserve">
+    <value>Fluent Uninstallerへようこそ</value>
+  </data>
+  <data name="FirstStartBox.buttonExit.Text" xml:space="preserve">
+    <value>ウィザードを終了</value>
+  </data>
+  <data name="FirstStartBox.buttonFinish.Text" xml:space="preserve">
+    <value>セットアップを完了</value>
+  </data>
+  <data name="FirstStartBox.buttonHelp.Text" xml:space="preserve">
+    <value>ヘルプを見る</value>
+  </data>
+  <data name="FirstStartBox.buttonLanguageApply.Text" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="FirstStartBox.buttonMore.Text" xml:space="preserve">
+    <value>さらなる設定</value>
+  </data>
+  <data name="FirstStartBox.buttonNext.Text" xml:space="preserve">
+    <value>続ける</value>
+  </data>
+  <data name="FirstStartBox.buttonPrev.Text" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCertTest.Text" xml:space="preserve">
+    <value>認定アンインストーラーを強調表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxCheckboxes.Text" xml:space="preserve">
+    <value>チェックボックスを使用して選択</value>
+  </data>
+  <data name="FirstStartBox.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>「保護された」とマークされたアンインストーラーの保護を無効にする</value>
+  </data>
+  <data name="FirstStartBox.checkBoxGroups.Text" xml:space="preserve">
+    <value>グループ内にアンインストーラーを表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>無効なアンインストーラーを強調表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListProtected.Text" xml:space="preserve">
+    <value>「保護された」とマークされたアンインストーラーを表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>「システムコンポーネント」としてマークされたアンインストーラーを表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxOrphans.Text" xml:space="preserve">
+    <value>リストに登録されていないアプリケーションを表示</value>
+  </data>
+  <data name="FirstStartBox.checkBoxSendStats.Text" xml:space="preserve">
+    <value>匿名の使用統計を自動的に送信する</value>
+  </data>
+  <data name="FirstStartBox.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>アプリケーション起動時に自動的に更新を探す</value>
+  </data>
+  <data name="FirstStartBox.label2.Text" xml:space="preserve">
+    <value>バルク･クラップ･アンインストーラー</value>
+  </data>
+  <data name="FirstStartBox.labelProgress.Text" xml:space="preserve">
+    <value>1月6日</value>
+  </data>
+  <data name="FirstStartBox.p1languageDesc.Text" xml:space="preserve">
+    <value>デフォルトの言語が正しくない場合、Fluent Uninstallerに特定のローカリゼーションを強制することができます。新しい言語を適用するために再起動が行われます。</value>
+  </data>
+  <data name="FirstStartBox.p1languageExtradetails.Text" xml:space="preserve">
+    <value>Fluent Uninstallerをあなたの言語に翻訳するのを手伝っていただける場合は、以下のリンクをクリックして私に連絡してください。
+どんな助けでも歓迎します！</value>
+  </data>
+  <data name="FirstStartBox.p1languageHeading.Text" xml:space="preserve">
+    <value>選択された言語</value>
+  </data>
+  <data name="FirstStartBox.p1linkLabelContact.Text" xml:space="preserve">
+    <value>お問い合わせフォームを開く</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeHeading.Text" xml:space="preserve">
+    <value>Fluent Uninstallerへようこそ！</value>
+  </data>
+  <data name="FirstStartBox.p1welcomeSubheading.Text" xml:space="preserve">
+    <value>このウィザードでは、簡単なツアーを行い、アプリケーションの設定を手伝います。</value>
+  </data>
+  <data name="FirstStartBox.p2viewAdd.Text" xml:space="preserve">
+    <value>検証済みのアンインストーラーはグリーンで、未検証のものはブルーで表示されます。
+警告：検証には時間がかかることがあります。</value>
+  </data>
+  <data name="FirstStartBox.p2viewCerts.Text" xml:space="preserve">
+    <value>アンインストーラーは、関連当局から発行された証明書で署名されることがあります。
+証明書が検証に合格した場合、そのソフトウェアパッケージは変更されておらず、信頼性があります。</value>
+  </data>
+  <data name="FirstStartBox.p2viewCertsTitle.Text" xml:space="preserve">
+    <value>認定アンインストーラー</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail.Text" xml:space="preserve">
+    <value>システム内で見つかったすべてのアンインストーラーは、メインリストビューにあります。以下はこのデータをブラウズする方法です：</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail1.Text" xml:space="preserve">
+    <value>● フィルターを使用し、キーワードを検索（すべての列で）</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail2.Text" xml:space="preserve">
+    <value>● 任意の列でアンインストーラーをソートします。列を自由に並べ替えます。</value>
+  </data>
+  <data name="FirstStartBox.p2viewDetail3.Text" xml:space="preserve">
+    <value>● 類似のアンインストーラーをグループ化</value>
+  </data>
+  <data name="FirstStartBox.p2viewTitle.Text" xml:space="preserve">
+    <value>アンインストーラーリストビュー</value>
+  </data>
+  <data name="FirstStartBox.p3advDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstallerは基本的なアンインストーラーとして使用できますが、そのほとんどの機能は上級ユーザー向けです。慎重に進めてください！</value>
+  </data>
+  <data name="FirstStartBox.p3advProtect.Text" xml:space="preserve">
+    <value>保護されたアイテムは「NoRemove」タグでマークされており、発行者がそれらを削除させたくないことを意味します。
+このタグは、大規模なソフトウェアパッケージによって、個々の部分をアンインストールさせないように使用されることがよくあります。</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectAdd.Text" xml:space="preserve">
+    <value>これにより、保護されたアイテムをアンインストールできるようになります。</value>
+  </data>
+  <data name="FirstStartBox.p3advProtectTitle.Text" xml:space="preserve">
+    <value>保護されたアンインストーラー</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscomp.Text" xml:space="preserve">
+    <value>「システムコンポーネント」としてマークされたアプリケーションは、ほとんどの基本的なアンインストールマネージャーから隠されています。
+このタグは、アプリケーションがオペレーティングシステムの一部であることを意味するものではありません。</value>
+  </data>
+  <data name="FirstStartBox.p3advSyscompTitle.Text" xml:space="preserve">
+    <value>システムコンポーネント</value>
+  </data>
+  <data name="FirstStartBox.p3advTitle.Text" xml:space="preserve">
+    <value>上級者</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc.Text" xml:space="preserve">
+    <value>Fluent Uninstallerは以下の理由でインターネットに接続を試みることがあります:</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc1.Text" xml:space="preserve">
+    <value>● プログラムの更新を検索するため。</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc2.Text" xml:space="preserve">
+    <value>● エラーレポートをアップロードするため。</value>
+  </data>
+  <data name="FirstStartBox.p4netDesc3.Text" xml:space="preserve">
+    <value>● 匿名の使用統計を送信するため。</value>
+  </data>
+  <data name="FirstStartBox.p4netErrors.Text" xml:space="preserve">
+    <value>エラーが発生するたびに送信するかどうか尋ねられます。
+Fluent Uninstallerのディレクトリ内のそれぞれのXMLファイルを調べることで、エラーと使用報告に送信されるデータを確認できます。
+
+送信されたデータは第三者と共有されることはありません。</value>
+  </data>
+  <data name="FirstStartBox.p4netTitle.Text" xml:space="preserve">
+    <value>ネットワークアクセス</value>
+  </data>
+  <data name="FirstStartBox.p4netUpdateAdd.Text" xml:space="preserve">
+    <value>メニューバーから手動で更新を検索できます。</value>
+  </data>
+  <data name="FirstStartBox.p4netUsageAdd.Text" xml:space="preserve">
+    <value>これらの統計を送信することで、Fluent Uninstallerの改善に役立ちます。</value>
+  </data>
+  <data name="FirstStartBox.p5LinkContact.Text" xml:space="preserve">
+    <value>お問い合わせフォームを開く</value>
+  </data>
+  <data name="FirstStartBox.p5LinkHomepage.Text" xml:space="preserve">
+    <value>ホームページを開く</value>
+  </data>
+  <data name="FirstStartBox.p5finishContact.Text" xml:space="preserve">
+    <value>これでFluent Uninstallerを使用開始できます。質問がある場合や新機能を提案したい場合は、以下のリンクを参照ください。</value>
+  </data>
+  <data name="FirstStartBox.p5finishHomepage.Text" xml:space="preserve">
+    <value>詳細な変更履歴を読み、ホームページで他のソフトウェアを確認できます。</value>
+  </data>
+  <data name="FirstStartBox.p5finishTitle.Text" xml:space="preserve">
+    <value>セットアップが完了しました</value>
+  </data>
+  <data name="FirstStartBox.pCorDesc.Text" xml:space="preserve">
+    <value>時間が経つにつれ、いくつかのアプリケーションがアンインストールを拒否したり、ほとんどのアンインストールマネージャーから消えてしまうことがあります。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansComment.Text" xml:space="preserve">
+    <value>登録されていないアプリケーションは赤で表示されます。
+元のアンインストーラーが見つからない場合は、「手動でアンインストール」オプションを使用して削除する必要があります。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansMessage.Text" xml:space="preserve">
+    <value>時には、アンインストールされた後でも、ドライブにアプリケーション全体が残ることがあります。これは、アンインストーラーだけが削除された場合にも起こります。</value>
+  </data>
+  <data name="FirstStartBox.pCorOrphansTitle.Text" xml:space="preserve">
+    <value>登録されていないアプリケーション</value>
+  </data>
+  <data name="FirstStartBox.pCorTitle.Text" xml:space="preserve">
+    <value>壊れたアンインストーラー</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalid.Text" xml:space="preserve">
+    <value>場合によっては、アンインストーラーが壊れ、アンインストールできなくなることがあります。
+Fluent Uninstallerは「手動でアンインストール」オプションを使用してこれらのエントリを簡単に削除できます。</value>
+  </data>
+  <data name="FirstStartBox.pCorViewInvalidTitle.Text" xml:space="preserve">
+    <value>壊れたまたは存在しないアンインストーラー</value>
+  </data>
+  <data name="FirstStartBox.pCorViewinvalidComment.Text" xml:space="preserve">
+    <value>無効なアンインストーラーは灰色で表示されます。</value>
+  </data>
+  <data name="JunkRemoveWindow.Title" xml:space="preserve">
+    <value>残存物の削除</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonAccept.Text" xml:space="preserve">
+    <value>選択した項目を削除</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonCancel.Text" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="JunkRemoveWindow.buttonExport.Text" xml:space="preserve">
+    <value>エクスポート...</value>
+  </data>
+  <data name="JunkRemoveWindow.checkBoxHideLowConfidence.Text" xml:space="preserve">
+    <value>信頼度が低い項目を非表示にする</value>
+  </data>
+  <data name="JunkRemoveWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;クリップボードにコピー</value>
+  </data>
+  <data name="JunkRemoveWindow.detailsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;詳細</value>
+  </data>
+  <data name="JunkRemoveWindow.exportDialog.Title" xml:space="preserve">
+    <value>残存物リストのエクスポート</value>
+  </data>
+  <data name="JunkRemoveWindow.groupBox1.Text" xml:space="preserve">
+    <value>アンインストール後に残ったファイルおよび/またはレジストリキーのリスト</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfInfo.Text" xml:space="preserve">
+    <value>これらの残存物の検出は複雑なプロセスであり、誤りが生じることがあります。そのため、すべての項目に信頼度評価が付けられ、最終的な判断はユーザーに委ねられます。信頼度が良好または非常に良好な項目は通常、安全に削除できますが、再度確認することをお勧めします。</value>
+  </data>
+  <data name="JunkRemoveWindow.headerConfTitle.Text" xml:space="preserve">
+    <value>信頼度評価</value>
+  </data>
+  <data name="JunkRemoveWindow.headerIntro.Text" xml:space="preserve">
+    <value>以下の項目は、アンインストーラーによって残された可能性があります。一部のアンインストーラーはアプリケーションの一部を削除できないことがあり、これによりドライブの容量が無駄になる可能性があります。ただし、これらの項目のほとんどはアプリケーションの設定であり、容量をほとんど消費せず、無害です。</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnPath.Text" xml:space="preserve">
+    <value>項目パス</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnSafety.Text" xml:space="preserve">
+    <value>信頼性</value>
+  </data>
+  <data name="JunkRemoveWindow.olvColumnUninstallerName.Text" xml:space="preserve">
+    <value>アンインストーラー名</value>
+  </data>
+  <data name="JunkRemoveWindow.openToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;開く</value>
+  </data>
+  <data name="ListLegend.labelInvalid.Text" xml:space="preserve">
+    <value>アンインストーラーが見つかりません</value>
+  </data>
+  <data name="ListLegend.labelLegend.Text" xml:space="preserve">
+    <value>色の説明</value>
+  </data>
+  <data name="ListLegend.labelOrphaned.Text" xml:space="preserve">
+    <value>未登録のアプリケーション</value>
+  </data>
+  <data name="ListLegend.labelStoreApp.Text" xml:space="preserve">
+    <value>Windowsストアアプリ</value>
+  </data>
+  <data name="ListLegend.labelUnverified.Text" xml:space="preserve">
+    <value>未認証の証明書</value>
+  </data>
+  <data name="ListLegend.labelVerified.Text" xml:space="preserve">
+    <value>検証済み証明書</value>
+  </data>
+  <data name="ListLegend.labelWinFeature.Text" xml:space="preserve">
+    <value>Windowsの機能</value>
+  </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;詳細</value>
+  </data>
+  <data name="MainWindow.advancedApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;デフォルトフィルター</value>
+  </data>
+  <data name="MainWindow.advancedClipCopyToolStripMenuItem.Text" xml:space="preserve">
+    <value>詳細...</value>
+  </data>
+  <data name="MainWindow.advancedOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;高度な操作</value>
+  </data>
+  <data name="MainWindow.alternativeToToolStripMenuItem.Text" xml:space="preserve">
+    <value>AlternativeTo</value>
+  </data>
+  <data name="MainWindow.automaticallyStartedToolStripMenuItem.Text" xml:space="preserve">
+    <value>自動的に開始されたもののみ</value>
+  </data>
+  <data name="MainWindow.basicApplicationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>基本的なアプリケーションのみ</value>
+  </data>
+  <data name="MainWindow.basicOperationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;基本操作</value>
+  </data>
+  <data name="MainWindow.buttonAdvFiltering.Text" xml:space="preserve">
+    <value>高度なフィルタリング</value>
+  </data>
+  <data name="MainWindow.checkForUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="MainWindow.cleanUpProgramFilesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;「プログラムフォルダ」をクリーンアップ...</value>
+  </data>
+  <data name="MainWindow.copyFullInformationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;すべての情報</value>
+  </data>
+  <data name="MainWindow.copyToClipboardContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;クリップボードにコピー...</value>
+  </data>
+  <data name="MainWindow.createBackupFileDialog.Title" xml:space="preserve">
+    <value>レジストリバックアップを作成</value>
+  </data>
+  <data name="MainWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;バックアップを作成...</value>
+  </data>
+  <data name="MainWindow.createRestorePointToolStripMenuItem.Text" xml:space="preserve">
+    <value>新しい復元ポイントを作成</value>
+  </data>
+  <data name="MainWindow.debugToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;デバッグウィンドウを開く</value>
+  </data>
+  <data name="MainWindow.deleteRegistryEntryContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;レジストリエントリを削除</value>
+  </data>
+  <data name="MainWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;レジストリキーを削除</value>
+  </data>
+  <data name="MainWindow.disableAutostartToolStripMenuItem.Text" xml:space="preserve">
+    <value>自動起動を無効にする</value>
+  </data>
+  <data name="MainWindow.displaySettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>設定サイドバーを表示</value>
+  </data>
+  <data name="MainWindow.displayStatusbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>ステータスバーを表示</value>
+  </data>
+  <data name="MainWindow.displayToolbarToolStripMenuItem.Text" xml:space="preserve">
+    <value>ツールバーを表示</value>
+  </data>
+  <data name="MainWindow.everythingToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;すべて</value>
+  </data>
+  <data name="MainWindow.excludeToolStripMenuItem.Text" xml:space="preserve">
+    <value>除外</value>
+  </data>
+  <data name="MainWindow.exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;終了</value>
+  </data>
+  <data name="MainWindow.exportDialog.Title" xml:space="preserve">
+    <value>選択したアンインストーラーのプロパティをエクスポート</value>
+  </data>
+  <data name="MainWindow.exportSelectedToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;選択したアンインストーラーのデータをエクスポート...</value>
+  </data>
+  <data name="MainWindow.exportStoreAppsToPowerShellRemoveScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>ストアアプリ用のPowerShell削除スクリプトを作成...</value>
+  </data>
+  <data name="MainWindow.exportToABatchUninstallScriptToolStripMenuItem.Text" xml:space="preserve">
+    <value>バッチアンインストールスクリプトにエクスポート...</value>
+  </data>
+  <data name="MainWindow.fileHippocomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ファイル</value>
+  </data>
+  <data name="MainWindow.filteringToolStripMenuItem.Text" xml:space="preserve">
+    <value>クイックフィルター</value>
+  </data>
+  <data name="MainWindow.fossHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.fullInformationCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;すべての情報</value>
+  </data>
+  <data name="MainWindow.fullRegistryPathCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>完全なレジストリパス</value>
+  </data>
+  <data name="MainWindow.gUIDProductCodeCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>製品コード / GUID</value>
+  </data>
+  <data name="MainWindow.gitHubcomToolStripMenuItem.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.googleToolStripMenuItem.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.groupBox1.Text" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="MainWindow.helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ヘルプ</value>
+  </data>
+  <data name="MainWindow.includeToolStripMenuItem.Text" xml:space="preserve">
+    <value>含める</value>
+  </data>
+  <data name="MainWindow.installLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;インストール場所</value>
+  </data>
+  <data name="MainWindow.label1.Text" xml:space="preserve">
+    <value>Fluent Uninstaller</value>
+  </data>
+  <data name="MainWindow.loadUninstallerListToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;アンインストールリストを開く...</value>
+  </data>
+  <data name="MainWindow.lookUpOnlineToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;オンラインで検索</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;手動でアンインストール</value>
+  </data>
+  <data name="MainWindow.manualUninstallToolStripMenuItem1.Text" xml:space="preserve">
+    <value>手動でアンインストールする</value>
+  </data>
+  <data name="MainWindow.modifyToolStripMenuItem.Text" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="MainWindow.msiInstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;インストールまたは設定する (/I)</value>
+  </data>
+  <data name="MainWindow.msiQuietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;静かなアンインストール (/X /qb)</value>
+  </data>
+  <data name="MainWindow.msiUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;アンインストールする (/X)</value>
+  </data>
+  <data name="MainWindow.msiUninstalltoolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;MsiExecを使ってアンインストール</value>
+  </data>
+  <data name="MainWindow.olvColumnAbout.Text" xml:space="preserve">
+    <value>詳細URL</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayName.Text" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="MainWindow.olvColumnDisplayVersion.Text" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="MainWindow.olvColumnGuid.Text" xml:space="preserve">
+    <value>製品コード</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallDate.Text" xml:space="preserve">
+    <value>インストール日</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>インストール場所</value>
+  </data>
+  <data name="MainWindow.olvColumnInstallSource.Text" xml:space="preserve">
+    <value>インストール元</value>
+  </data>
+  <data name="MainWindow.olvColumnIs64.Text" xml:space="preserve">
+    <value>64ビット</value>
+  </data>
+  <data name="MainWindow.olvColumnProtected.Text" xml:space="preserve">
+    <value>保護されている</value>
+  </data>
+  <data name="MainWindow.olvColumnPublisher.Text" xml:space="preserve">
+    <value>発行元</value>
+  </data>
+  <data name="MainWindow.olvColumnQuietUninstallString.Text" xml:space="preserve">
+    <value>静かなアンインストールコマンド</value>
+  </data>
+  <data name="MainWindow.olvColumnRegistryKeyName.Text" xml:space="preserve">
+    <value>レジストリキー</value>
+  </data>
+  <data name="MainWindow.olvColumnSize.Text" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="MainWindow.olvColumnStartup.Text" xml:space="preserve">
+    <value>スタートアップ</value>
+  </data>
+  <data name="MainWindow.olvColumnSystemComponent.Text" xml:space="preserve">
+    <value>システムコンポーネント</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallString.Text" xml:space="preserve">
+    <value>アンインストールコマンド</value>
+  </data>
+  <data name="MainWindow.olvColumnUninstallerKind.Text" xml:space="preserve">
+    <value>アンインストーラーの種類</value>
+  </data>
+  <data name="MainWindow.onlineSearchToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;オンラインで検索</value>
+  </data>
+  <data name="MainWindow.onlyWebBrowsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>自動的に開始されたもののみ</value>
+  </data>
+  <data name="MainWindow.openHelpToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ヘルプを開く</value>
+  </data>
+  <data name="MainWindow.openInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>エクスプローラーで開く...</value>
+  </data>
+  <data name="MainWindow.openKeyInRegeditToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;Regeditでキーを開く</value>
+  </data>
+  <data name="MainWindow.openProgramsAndFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;「プログラムと機能」を開く</value>
+  </data>
+  <data name="MainWindow.openStartupManagerToolStripMenuItem.Text" xml:space="preserve">
+    <value>スタートアップマネージャを開く</value>
+  </data>
+  <data name="MainWindow.openSystemRestoreToolStripMenuItem.Text" xml:space="preserve">
+    <value>「システム回復」を開く</value>
+  </data>
+  <data name="MainWindow.openWebPageContextMenuStripItem.Text" xml:space="preserve">
+    <value>ウェブページを開く</value>
+  </data>
+  <data name="MainWindow.programNameCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>プログラム名</value>
+  </data>
+  <data name="MainWindow.propertiesContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;プロパティ</value>
+  </data>
+  <data name="MainWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;プロパティを表示</value>
+  </data>
+  <data name="MainWindow.quietUninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>静かにアンインストール</value>
+  </data>
+  <data name="MainWindow.quietUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>静かにアンインストール</value>
+  </data>
+  <data name="MainWindow.reloadUninstallersToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;アンインストーラーを再読み込み</value>
+  </data>
+  <data name="MainWindow.renameContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;名前を変更...</value>
+  </data>
+  <data name="MainWindow.renameToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;名前を変更...</value>
+  </data>
+  <data name="MainWindow.resetSettingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>設定をリセット</value>
+  </data>
+  <data name="MainWindow.runToolStripMenuItem.Text" xml:space="preserve">
+    <value>実行...</value>
+  </data>
+  <data name="MainWindow.searchToolStripMenuItem.Text" xml:space="preserve">
+    <value>検索...</value>
+  </data>
+  <data name="MainWindow.settingsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;設定</value>
+  </data>
+  <data name="MainWindow.showColorLegendToolStripMenuItem.Text" xml:space="preserve">
+    <value>色の説明を表示</value>
+  </data>
+  <data name="MainWindow.showTreemapToolStripMenuItem.Text" xml:space="preserve">
+    <value>ツリーマップを表示</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.slantcoToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Slant.co</value>
+  </data>
+  <data name="MainWindow.sourceForgecomToolStripMenuItem.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.sourceLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;ソースの場所</value>
+  </data>
+  <data name="MainWindow.startDiskCleanupToolStripMenuItem.Text" xml:space="preserve">
+    <value>ディスククリーンアップを開始</value>
+  </data>
+  <data name="MainWindow.startSetupWizardToolStripMenuItem.Text" xml:space="preserve">
+    <value>セットアップウィザードを開始</value>
+  </data>
+  <data name="MainWindow.submitFeedbackToolStripMenuItem.Text" xml:space="preserve">
+    <value>フィードバックを送信...</value>
+  </data>
+  <data name="MainWindow.systemComponentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>システムコンポーネントのみ</value>
+  </data>
+  <data name="MainWindow.takeOwnershipToolStripMenuItem.Text" xml:space="preserve">
+    <value>所有権を得る</value>
+  </data>
+  <data name="MainWindow.targetMenuItem.Text" xml:space="preserve">
+    <value>ウィンドウ、ディレクトリ、またはファイルからアンインストール...</value>
+  </data>
+  <data name="MainWindow.toolStripButton1.Text" xml:space="preserve">
+    <value>アンインストーラーを再読み込み</value>
+  </data>
+  <data name="MainWindow.toolStripButton2.Text" xml:space="preserve">
+    <value>静かにアンインストール</value>
+  </data>
+  <data name="MainWindow.toolStripButton7.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="MainWindow.toolStripButton8.Text" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="MainWindow.toolStripButtonModify.Text" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="MainWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelAll.Text" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelInv.Text" xml:space="preserve">
+    <value>選択を反転</value>
+  </data>
+  <data name="MainWindow.toolStripButtonSelNone.Text" xml:space="preserve">
+    <value>すべて選択解除</value>
+  </data>
+  <data name="MainWindow.toolStripButtonTarget.Text" xml:space="preserve">
+    <value>ウィンドウ、ディレクトリ、またはファイルによるアンインストール...</value>
+  </data>
+  <data name="MainWindow.toolStripButtonUninstall.Text" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem1.Text" xml:space="preserve">
+    <value>&amp;エクスプローラーで開く...</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem10.Text" xml:space="preserve">
+    <value>プログラム名</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem11.Text" xml:space="preserve">
+    <value>製品コード / GUID</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem12.Text" xml:space="preserve">
+    <value>完全なレジストリパス</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem13.Text" xml:space="preserve">
+    <value>アンインストール文字列</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem14.Text" xml:space="preserve">
+    <value>&amp;ウェブページを開く</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem15.Text" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem16.Text" xml:space="preserve">
+    <value>AlternativeTo.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem17.Text" xml:space="preserve">
+    <value>FossHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem18.Text" xml:space="preserve">
+    <value>SourceForge.net</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem19.Text" xml:space="preserve">
+    <value>FileHippo.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem2.Text" xml:space="preserve">
+    <value>&amp;インストールまたは設定 (/I)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem20.Text" xml:space="preserve">
+    <value>GitHub.com</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem3.Text" xml:space="preserve">
+    <value>&amp;アンインストール (/X)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem4.Text" xml:space="preserve">
+    <value>&amp;静かにアンインストール (/X /qb)</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem5.Text" xml:space="preserve">
+    <value>&amp;インストール場所</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem6.Text" xml:space="preserve">
+    <value>&amp;アンインストーラーの場所</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem7.Text" xml:space="preserve">
+    <value>&amp;ソースの場所</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem8.Text" xml:space="preserve">
+    <value>&amp;クリップボードにコピー</value>
+  </data>
+  <data name="MainWindow.toolStripMenuItem9.Text" xml:space="preserve">
+    <value>詳細...</value>
+  </data>
+  <data name="MainWindow.toolsToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;ツール</value>
+  </data>
+  <data name="MainWindow.troubleshootUninstallProblemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>アンインストールの問題をトラブルシューティング</value>
+  </data>
+  <data name="MainWindow.tryToInstallNETV35ToolStripMenuItem.Text" xml:space="preserve">
+    <value>.NET v3.5をインストール（機能を追加）</value>
+  </data>
+  <data name="MainWindow.uninstallBCUninstallToolstripMenuItem.Text" xml:space="preserve">
+    <value>Fluent Uninstallerをアンインストール</value>
+  </data>
+  <data name="MainWindow.uninstallContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;アンインストール</value>
+  </data>
+  <data name="MainWindow.uninstallFromDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>ディレクトリからアンインストール...</value>
+  </data>
+  <data name="MainWindow.uninstallStringCopyContextMenuStripItem.Text" xml:space="preserve">
+    <value>アンインストール文字列</value>
+  </data>
+  <data name="MainWindow.uninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;アンインストール</value>
+  </data>
+  <data name="MainWindow.uninstallUsingMsiExecContextMenuStripItem.Text" xml:space="preserve">
+    <value>MsiExecを使ってアンインストール...</value>
+  </data>
+  <data name="MainWindow.uninstallerLocationOpenInExplorerContextMenuStripItem.Text" xml:space="preserve">
+    <value>&amp;アンインストーラーの場所</value>
+  </data>
+  <data name="MainWindow.useSystemThemeToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;システムテーマを使用</value>
+  </data>
+  <data name="MainWindow.viewToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;表示</value>
+  </data>
+  <data name="MainWindow.viewTweaksToolStripMenuItem.Text" xml:space="preserve">
+    <value>Tweaksを表示</value>
+  </data>
+  <data name="MainWindow.viewUnregisteredToolStripMenuItem.Text" xml:space="preserve">
+    <value>未登録のものを表示</value>
+  </data>
+  <data name="MainWindow.viewUpdatesToolStripMenuItem.Text" xml:space="preserve">
+    <value>更新を表示</value>
+  </data>
+  <data name="MainWindow.viewWindowsFeaturesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Windows機能を表示</value>
+  </data>
+  <data name="MainWindow.viewWindowsStoreAppsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Windowsストアアプリを表示</value>
+  </data>
+  <data name="NewsPopup.checkBoxNeverShow.Text" xml:space="preserve">
+    <value>このウィンドウを二度と表示しない</value>
+  </data>
+  <data name="NewsPopup.label1.Text" xml:space="preserve">
+    <value>（このダイアログを閉じるには、画面のどこかをクリックしてください）</value>
+  </data>
+  <data name="NewsPopup.label3.Text" xml:space="preserve">
+    <value>寄付はこのプロジェクトへの関心を保ち、コード署名証明書、ホスティング、その他の必要経費を賄うのに役立ちます。</value>
+  </data>
+  <data name="NewsPopup.linkLabel1.Text" xml:space="preserve">
+    <value>リリースノートと変更履歴を見る</value>
+  </data>
+  <data name="NewsPopup.linkLabel2.Text" xml:space="preserve">
+    <value>ソースコードを閲覧または貢献する</value>
+  </data>
+  <data name="NewsPopup.linkLabel3.Text" xml:space="preserve">
+    <value>ライセンスを読む</value>
+  </data>
+  <data name="NewsPopup.linkLabel4.Text" xml:space="preserve">
+    <value>プライバシーポリシーを読む</value>
+  </data>
+  <data name="NewsPopup.linkLabel5.Text" xml:space="preserve">
+    <value>ヘルプファイルを読む</value>
+  </data>
+  <data name="NewsPopup.linkLabel6.Text" xml:space="preserve">
+    <value>フィードバックを送信 / 開発者に連絡</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxCertTest.Text" xml:space="preserve">
+    <value>認証済みのアンインストーラーを強調表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxHighlightSpecial.Text" xml:space="preserve">
+    <value>特別なアンインストーラーを強調表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxInvalidTest.Text" xml:space="preserve">
+    <value>欠落しているアンインストーラーを強調表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListHideMicrosoft.Text" xml:space="preserve">
+    <value>Microsoft社製のものを非表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListProtected.Text" xml:space="preserve">
+    <value>保護されたアイテムを表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxListSysComp.Text" xml:space="preserve">
+    <value>システムコンポーネントを表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxOrphans.Text" xml:space="preserve">
+    <value>未登録のアプリを表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowStoreApps.Text" xml:space="preserve">
+    <value>Windowsストアアプリを表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxShowUpdates.Text" xml:space="preserve">
+    <value>アップデートを表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxTweaks.Text" xml:space="preserve">
+    <value>tweaksを表示する</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewCheckboxes.Text" xml:space="preserve">
+    <value>チェックボックスで選択</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxViewGroups.Text" xml:space="preserve">
+    <value>アイテムをグループで表示</value>
+  </data>
+  <data name="PropertiesSidebar.checkBoxWinFeature.Text" xml:space="preserve">
+    <value>Windows機能を表示</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox1.Text" xml:space="preserve">
+    <value>リストビューの設定</value>
+  </data>
+  <data name="PropertiesSidebar.groupBox2.Text" xml:space="preserve">
+    <value>フィルタリング</value>
+  </data>
+  <data name="PropertiesWindow.Title" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="PropertiesWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>クリップボードにコピー</value>
+  </data>
+  <data name="PropertiesWindow.saveFileDialog1.Title" xml:space="preserve">
+    <value>データをファイルに保存</value>
+  </data>
+  <data name="PropertiesWindow.saveToFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>ファイルに保存...</value>
+  </data>
+  <data name="PropertiesWindow.tabPageCertificate.Text" xml:space="preserve">
+    <value>証明書</value>
+  </data>
+  <data name="PropertiesWindow.tabPageFileInfo.Text" xml:space="preserve">
+    <value>アンインストーラー情報</value>
+  </data>
+  <data name="PropertiesWindow.tabPageOverview.Text" xml:space="preserve">
+    <value>概要</value>
+  </data>
+  <data name="PropertiesWindow.tabPageRegistry.Text" xml:space="preserve">
+    <value>レジストリ</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo.Text" xml:space="preserve">
+    <value>これは、アンインストールすることに選択したアプリケーションに関連している可能性があるアプリケーションのリストです。これらのアプリケーションをアンインストールキューに追加するには、チェックを入れてください。</value>
+  </data>
+  <data name="RelatedUninstallerAdder.labelInfo2.Text" xml:space="preserve">
+    <value>他のアプリケーションが正常に動作するために必要な重要なソフトウェアをアンインストールしないようにしてください。</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnEnabled.Text" xml:space="preserve">
+    <value>タスクに追加</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnName.Text" xml:space="preserve">
+    <value>関連するアンインストーラー名</value>
+  </data>
+  <data name="RelatedUninstallerAdder.olvColumnRelatedApps.Text" xml:space="preserve">
+    <value>関連アプリ：</value>
+  </data>
+  <data name="SettingsWindow.Title" xml:space="preserve">
+    <value>Fluent Uninstaller 設定</value>
+  </data>
+  <data name="SettingsWindow.button2.Text" xml:space="preserve">
+    <value>&amp;閉じる</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoInstallFolderDetect.Text" xml:space="preserve">
+    <value>カスタムインストールフォルダーを自動的に検出しようとします。</value>
+  </data>
+  <data name="SettingsWindow.checkBoxAutoLoad.Text" xml:space="preserve">
+    <value>起動時に「Default.bcul」という名前のアンインストールリストを自動的に読み込む</value>
+  </data>
+  <data name="SettingsWindow.checkBoxChoco.Text" xml:space="preserve">
+    <value>Chocolatey</value>
+  </data>
+  <data name="SettingsWindow.checkBoxColorblind.Text" xml:space="preserve">
+    <value>バリアフリーカラーモード
+(色盲の方に配慮した色に切り替えます)</value>
+  </data>
+  <data name="SettingsWindow.checkBoxDpiaware.Text" xml:space="preserve">
+    <value>DPI対応インターフェーススケーリングを有効にする</value>
+  </data>
+  <data name="SettingsWindow.checkBoxEnableExternal.Text" xml:space="preserve">
+    <value>外部アプリケーションの実行を有効にする</value>
+  </data>
+  <data name="SettingsWindow.checkBoxLoud.Text" xml:space="preserve">
+    <value>静かなタスクから騒音アンインストーラーを削除するか確認</value>
+  </data>
+  <data name="SettingsWindow.checkBoxNeverFeedback.Text" xml:space="preserve">
+    <value>フィードバックやヘルプを求めない</value>
+  </data>
+  <data name="SettingsWindow.checkBoxOculus.Text" xml:space="preserve">
+    <value>Oculusストア</value>
+  </data>
+  <data name="SettingsWindow.checkBoxPreDefined.Text" xml:space="preserve">
+    <value>定義済みのルールに基づく</value>
+  </data>
+  <data name="SettingsWindow.checkBoxRemovable.Text" xml:space="preserve">
+    <value>リムーバブルドライブをスキャン</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanDrives.Text" xml:space="preserve">
+    <value>ドライブ（登録されていないアプリを検出）</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanRegistry.Text" xml:space="preserve">
+    <value>レジストリ（有効のままにすることを推奨）</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanSteam.Text" xml:space="preserve">
+    <value>Steam</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanStoreApps.Text" xml:space="preserve">
+    <value>Windowsストアアプリ</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinFeatures.Text" xml:space="preserve">
+    <value>Windowsの機能</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScanWinUpdates.Text" xml:space="preserve">
+    <value>Windowsアップデート</value>
+  </data>
+  <data name="SettingsWindow.checkBoxScoop.Text" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="SettingsWindow.checkBoxSendStats.Text" xml:space="preserve">
+    <value>匿名の使用統計を送信</value>
+  </data>
+  <data name="SettingsWindow.checkBoxShowAllBadJunk.Text" xml:space="preserve">
+    <value>信頼度の低いジャンクを常に表示</value>
+  </data>
+  <data name="SettingsWindow.checkBoxUpdateSearch.Text" xml:space="preserve">
+    <value>起動時にアップデートを確認</value>
+  </data>
+  <data name="SettingsWindow.groupBox1.Text" xml:space="preserve">
+    <value>...でアプリケーションを検索</value>
+  </data>
+  <data name="SettingsWindow.groupBox2.Text" xml:space="preserve">
+    <value>スタートアップ</value>
+  </data>
+  <data name="SettingsWindow.groupBox3.Text" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="SettingsWindow.groupBoxAppStores.Text" xml:space="preserve">
+    <value>スキャンするアプリケーションストア</value>
+  </data>
+  <data name="SettingsWindow.groupBoxBackup.Text" xml:space="preserve">
+    <value>残留物を削除する前にバックアップ</value>
+  </data>
+  <data name="SettingsWindow.groupBoxExternal.Text" xml:space="preserve">
+    <value>外部アプリケーション</value>
+  </data>
+  <data name="SettingsWindow.groupBoxLanguage.Text" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMessages.Text" xml:space="preserve">
+    <value>メッセージボックス</value>
+  </data>
+  <data name="SettingsWindow.groupBoxMisc.Text" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="SettingsWindow.groupBoxProgramFolders.Text" xml:space="preserve">
+    <value>プログラムインストールフォルダー</value>
+  </data>
+  <data name="SettingsWindow.label1.Text" xml:space="preserve">
+    <value>アンインストール後にジャンクを検索</value>
+  </data>
+  <data name="SettingsWindow.label10.Text" xml:space="preserve">
+    <value>言語変更を反映させるには、アプリケーションを再起動する必要があります。</value>
+  </data>
+  <data name="SettingsWindow.label2.Text" xml:space="preserve">
+    <value>アンインストール前に復元ポイントを作成</value>
+  </data>
+  <data name="SettingsWindow.label3.Text" xml:space="preserve">
+    <value>アプリケーションリストでのダブルクリック</value>
+  </data>
+  <data name="SettingsWindow.label5.Text" xml:space="preserve">
+    <value>アンインストール開始前のコマンドライン</value>
+  </data>
+  <data name="SettingsWindow.label6.Text" xml:space="preserve">
+    <value>アンインストール終了後のコマンドライン</value>
+  </data>
+  <data name="SettingsWindow.label7.Text" xml:space="preserve">
+    <value>アンインストールの前後に実行するコマンドを指定できます。1行が1コマンドに相当し、「実行...」ダイアログを使用したかのように実行されます。
+
+現在実行中のコマンドが完了するまでFUは次のコマンドの実行を待ちます。</value>
+  </data>
+  <data name="SettingsWindow.label9.Text" xml:space="preserve">
+    <value>アプリケーション言語:</value>
+  </data>
+  <data name="SettingsWindow.labelProgramFolders.Text" xml:space="preserve">
+    <value>アプリケーションをインストールするカスタムフォルダー（例：D:\Applications）を指定できます。これらのフォルダーは、FUがアンインストールの残骸や未登録アプリケーション、その他のいくつかの項目を検索する際に使用されます。必須ではありませんが、これらのフォルダーのリストを提供することで、FUの機能が向上します。
+
+デフォルトのWindowsフォルダーは常にスキャンされるため、このリストに含める必要はありません。
+
+完全なディレクトリパスを使用し、1行につき1つのパスを指定してください。無効なパスや存在しないディレクトリは無視されます。</value>
+  </data>
+  <data name="SettingsWindow.labelWinFeatureInfo.Text" xml:space="preserve">
+    <value>Windows機能の検出にはWMIを使用しており、一部のシステムでは遅くなったり、失敗したりすることがあります（通常はシステムの破損を示しています）。</value>
+  </data>
+  <data name="SettingsWindow.labelWinUpdateInfo.Text" xml:space="preserve">
+    <value>Windowsアップデートの検出にはWUAを使用しており、これが遅い場合があります。完了するまでに数分かかることがあります。</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAsk.Text" xml:space="preserve">
+    <value>作成時、常に確認</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupAuto.Text" xml:space="preserve">
+    <value>自動的にディレクトリに作成:</value>
+  </data>
+  <data name="SettingsWindow.radioButtonBackupNever.Text" xml:space="preserve">
+    <value>作成時、確認しない</value>
+  </data>
+  <data name="SettingsWindow.tabPageDetection.Text" xml:space="preserve">
+    <value>検出</value>
+  </data>
+  <data name="SettingsWindow.tabPageExternal.Text" xml:space="preserve">
+    <value>外部ツール</value>
+  </data>
+  <data name="SettingsWindow.tabPageFolders.Text" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="SettingsWindow.tabPageGeneral.Text" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="SettingsWindow.tabPageInterface.Text" xml:space="preserve">
+    <value>インターフェース</value>
+  </data>
+  <data name="SettingsWindow.tabPageMisc.Text" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="SettingsWindow.tabPageUninstallation.Text" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="StartupManagerWindow.Title" xml:space="preserve">
+    <value>スタートアップマネージャー</value>
+  </data>
+  <data name="StartupManagerWindow.buttonCancel.Text" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="StartupManagerWindow.buttonExport.Text" xml:space="preserve">
+    <value>エクスポート...</value>
+  </data>
+  <data name="StartupManagerWindow.buttonRefresh.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader1.Text" xml:space="preserve">
+    <value>プログラム名</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader2.Text" xml:space="preserve">
+    <value>発行者</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader3.Text" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader4.Text" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="StartupManagerWindow.columnHeader5.Text" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items" xml:space="preserve">
+    <value>すべてを表示</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items1" xml:space="preserve">
+    <value>スタートアップエントリーを表示</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items2" xml:space="preserve">
+    <value>タスクの表示</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items3" xml:space="preserve">
+    <value>ブラウザ拡張機能を表示</value>
+  </data>
+  <data name="StartupManagerWindow.comboBoxFilter.Items4" xml:space="preserve">
+    <value>サービスを表示</value>
+  </data>
+  <data name="StartupManagerWindow.copyToClipboardToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;クリップボードにコピー</value>
+  </data>
+  <data name="StartupManagerWindow.createBackupToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;バックアップを作成...</value>
+  </data>
+  <data name="StartupManagerWindow.deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;削除</value>
+  </data>
+  <data name="StartupManagerWindow.enableToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;有効</value>
+  </data>
+  <data name="StartupManagerWindow.exportDialog.Title" xml:space="preserve">
+    <value>スタートアップエントリをエクスポート...</value>
+  </data>
+  <data name="StartupManagerWindow.folderBrowserDialog.Description" xml:space="preserve">
+    <value>バックアップ用の空のディレクトリを選択してください。</value>
+  </data>
+  <data name="StartupManagerWindow.groupBox1.Text" xml:space="preserve">
+    <value>ユーザーの介入なしに自動的に実行できるコマンドのリスト</value>
+  </data>
+  <data name="StartupManagerWindow.moveToRegistryToolStripMenuItem.Text" xml:space="preserve">
+    <value>レジストリに移動</value>
+  </data>
+  <data name="StartupManagerWindow.openFileLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;実行可能ファイルの場所を開く</value>
+  </data>
+  <data name="StartupManagerWindow.openLinkLocationToolStripMenuItem.Text" xml:space="preserve">
+    <value>リンクの場所を開く</value>
+  </data>
+  <data name="StartupManagerWindow.runCommandToolStripMenuItem.Text" xml:space="preserve">
+    <value>&amp;コマンドを実行</value>
+  </data>
+  <data name="StartupManagerWindow.runForAllUsersToolStripMenuItem.Text" xml:space="preserve">
+    <value>すべてのユーザーのために実行</value>
+  </data>
+  <data name="TargetWindow.Title" xml:space="preserve">
+    <value>アプリケーションを対象にする</value>
+  </data>
+  <data name="TargetWindow.groupBox1.Text" xml:space="preserve">
+    <value>ウィンドウを使って選択</value>
+  </data>
+  <data name="TargetWindow.groupBox2.Text" xml:space="preserve">
+    <value>インストールフォルダーまたはプログラムファイルを使って選択</value>
+  </data>
+  <data name="TargetWindow.label1.Text" xml:space="preserve">
+    <value>ウィンドウ、ショートカット、またはインストール場所や.exeファイルのいずれかに基づいてアプリケーションを見つけてアンインストールします。</value>
+  </data>
+  <data name="TargetWindow.label2.Text" xml:space="preserve">
+    <value>注意: 選択するファイルがアプリケーションのインストールディレクトリ内にあることを確認してください。
+
+複数のアプリケーションをアンインストールするために、複数のアプリケーションを含むディレクトリを選択することができます。</value>
+  </data>
+  <data name="UninstallConfirmation.buttonSmartSort.Text" xml:space="preserve">
+    <value>インテリジェント選択</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo.Text" xml:space="preserve">
+    <value>これは、上から下に向かってアンインストールされるアプリケーションのリストです。「アンインストール」フィールドの選択を外すと、そのアプリケーションはアンインストールされません。アイテムに対して静かなアンインストールが利用できない場合、そのチェックは入れられません。</value>
+  </data>
+  <data name="UninstallConfirmation.labelInfo2.Text" xml:space="preserve">
+    <value>初期の順序はアンインストール設定に依存しますが、項目をドラッグすることで変更できます。注意：同時アンインストールが有効な場合、FUが順序を変更することがあります。</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnEnabled.Text" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnInstallLocation.Text" xml:space="preserve">
+    <value>インストール場所</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnName.Text" xml:space="preserve">
+    <value>アンインストーラー名</value>
+  </data>
+  <data name="UninstallConfirmation.olvColumnQuiet.Text" xml:space="preserve">
+    <value>静かなアンインストール</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderConditions.Text" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderName.Text" xml:space="preserve">
+    <value>フィルター名</value>
+  </data>
+  <data name="UninstallListEditor.columnHeaderType.Text" xml:space="preserve">
+    <value>タイプ</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items" xml:space="preserve">
+    <value>含む</value>
+  </data>
+  <data name="UninstallListEditor.comboBoxFilterType.Items1" xml:space="preserve">
+    <value>除外する</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditionEditor.Text" xml:space="preserve">
+    <value>条件エディタ</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxConditions.Text" xml:space="preserve">
+    <value>フィルター条件</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterList.Text" xml:space="preserve">
+    <value>フィルターリスト</value>
+  </data>
+  <data name="UninstallListEditor.groupBoxFilterSettings.Text" xml:space="preserve">
+    <value>フィルター設定</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterName.Text" xml:space="preserve">
+    <value>名前:</value>
+  </data>
+  <data name="UninstallListEditor.labelFilterType.Text" xml:space="preserve">
+    <value>タイプ：</value>
+  </data>
+  <data name="UninstallListEditor.openFileDialog.Title" xml:space="preserve">
+    <value>アンインストールリストを読み込む...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddCondition.Text" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFilter.Text" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonAddFiltersFromList.Text" xml:space="preserve">
+    <value>リストから追加...</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveCondition.Text" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="UninstallListEditor.toolStripButtonRemoveFilter.Text" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="UninstallProgressWindow.Title" xml:space="preserve">
+    <value>アンインストール進行状況</value>
+  </data>
+  <data name="UninstallProgressWindow.buttonClose.Text" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="UninstallProgressWindow.checkBoxFinishSleep.Text" xml:space="preserve">
+    <value>完了後にPCをスリープ状態にする</value>
+  </data>
+  <data name="UninstallProgressWindow.groupBox1.Text" xml:space="preserve">
+    <value>アンインストーラーリスト</value>
+  </data>
+  <data name="UninstallProgressWindow.label1.Text" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="UninstallProgressWindow.label2.Text" xml:space="preserve">
+    <value>このリストの内容は、上から下へ順にアンインストールされます。</value>
+  </data>
+  <data name="UninstallProgressWindow.label3.Text" xml:space="preserve">
+    <value>選択したアンインストーラーは、1つずつ実行されます。
+プロセスがハングしているように見える場合は、「スキップ」ボタンをクリックして完了を待たずに進むことができます。これは、アンインストーラーがクラッシュしたり、新しいプロセスを開始して閉じない場合に発生することがあります。</value>
+  </data>
+  <data name="UninstallProgressWindow.manualUninstallToolStripMenuItem.Text" xml:space="preserve">
+    <value>手動アンインストール</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnId.Text" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnIsSilent.Text" xml:space="preserve">
+    <value>サイレント</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnName.Text" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="UninstallProgressWindow.olvColumnStatus.Text" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="UninstallProgressWindow.openInstallDirectoryToolStripMenuItem.Text" xml:space="preserve">
+    <value>インストールディレクトリを開く</value>
+  </data>
+  <data name="UninstallProgressWindow.propertiesToolStripMenuItem.Text" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="UninstallProgressWindow.runNowToolStripMenuItem.Text" xml:space="preserve">
+    <value>今すぐアンインストーラーを実行</value>
+  </data>
+  <data name="UninstallProgressWindow.skipToolStripMenuItem.Text" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="UninstallProgressWindow.terminateToolStripMenuItem.Text" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonFolderOpen.Text" xml:space="preserve">
+    <value>インストール場所を開く</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonHelp.Text" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonManualUninstall.Text" xml:space="preserve">
+    <value>手動でアンインストール</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonProperties.Text" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonRun.Text" xml:space="preserve">
+    <value>アンインストーラーを実行</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSettings.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonSkip.Text" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="UninstallProgressWindow.toolStripButtonTerminate.Text" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoDaemon.Text" xml:space="preserve">
+    <value>ポップアップやその他の停止状態を監視し、それらを自動化する（自動化デーモンを実行）</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxAutoKillQuiet.Text" xml:space="preserve">
+    <value>フリーズした無音アンインストーラーを自動的に強制終了</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxBatchSortQuiet.Text" xml:space="preserve">
+    <value>アンインストーラーを賢く並べ替え</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrent.Text" xml:space="preserve">
+    <value>可能であればアンインストーラーを自動的に並行実行</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxConcurrentOneLoud.Text" xml:space="preserve">
+    <value>騒音アンインストーラーは1度に1つだけ</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxDiisableProtection.Text" xml:space="preserve">
+    <value>保護を無効化</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerate.Text" xml:space="preserve">
+    <value>可能であれば不足している無音アンインストーラーを生成</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxGenerateStuck.Text" xml:space="preserve">
+    <value>ユーザー入力待機でフリーズした場合、自動的に強制終了</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxManualNoCollisionProtection.Text" xml:space="preserve">
+    <value>手動でアンインストーラーを実行する際の衝突防止を無効化</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRestorePoint.Text" xml:space="preserve">
+    <value>アンインストール前に復元ポイントを作成</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxRetryQuiet.Text" xml:space="preserve">
+    <value>失敗した無音アンインストーラーを1度再試行</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxShutdown.Text" xml:space="preserve">
+    <value>システムのシャットダウン/再起動を防止</value>
+  </data>
+  <data name="UninstallationSettings.checkBoxSimulate.Text" xml:space="preserve">
+    <value>アンインストールをシミュレーション</value>
+  </data>
+  <data name="UninstallationSettings.groupBox1.Text" xml:space="preserve">
+    <value>無音アンインストール</value>
+  </data>
+  <data name="UninstallationSettings.groupBox2.Text" xml:space="preserve">
+    <value>一般設定</value>
+  </data>
+  <data name="UninstallationSettings.groupBox3.Text" xml:space="preserve">
+    <value>並行アンインストール</value>
+  </data>
+  <data name="UninstallationSettings.label2.Text" xml:space="preserve">
+    <value>同時に実行できるアンインストーラーの最大数：</value>
+  </data>
+  <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>未保存のリスト</value></data>
+  <data name="UI.Automatizer.Connecting" xml:space="preserve"><value>自動化エンジンに接続しています...</value></data>
+  <data name="UI.Automatizer.Header" xml:space="preserve"><value>アンインストーラー自動化ツール</value></data>
+  <data name="UI.Automatizer.HideWindows" xml:space="preserve"><value>ウィンドウを非表示</value></data>
+  <data name="UI.Automatizer.ShowWindows" xml:space="preserve"><value>ウィンドウを表示</value></data>
+  <data name="UI.Automatizer.Subtitle" xml:space="preserve"><value>自動UIクリッカーが非サイレント アンインストーラーのダイアログを操作しています。</value></data>
+  <data name="UI.Automatizer.WindowTitle" xml:space="preserve"><value>アンインストーラー自動化ツール — Fluent Uninstaller</value></data>
+  <data name="UI.Column.About" xml:space="preserve"><value>関連URL</value></data>
+  <data name="UI.Column.Certificate" xml:space="preserve"><value>証明書</value></data>
+  <data name="UI.Column.CustomNote" xml:space="preserve"><value>カスタムメモ</value></data>
+  <data name="UI.Column.DisplayName" xml:space="preserve"><value>名前</value></data>
+  <data name="UI.Column.DisplayVersion" xml:space="preserve"><value>バージョン</value></data>
+  <data name="UI.Column.Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Column.InstallDate" xml:space="preserve"><value>インストール日</value></data>
+  <data name="UI.Column.InstallLocation" xml:space="preserve"><value>インストール先</value></data>
+  <data name="UI.Column.InstallSource" xml:space="preserve"><value>インストール元</value></data>
+  <data name="UI.Column.Integrity" xml:space="preserve"><value>整合性</value></data>
+  <data name="UI.Column.Is64" xml:space="preserve"><value>アーキテクチャ</value></data>
+  <data name="UI.Column.Protected" xml:space="preserve"><value>保護済み</value></data>
+  <data name="UI.Column.Publisher" xml:space="preserve"><value>発行元</value></data>
+  <data name="UI.Column.QuietUninstallString" xml:space="preserve"><value>サイレントアンインストール文字列</value></data>
+  <data name="UI.Column.RegistryKeyName" xml:space="preserve"><value>レジストリ キー</value></data>
+  <data name="UI.Column.Size" xml:space="preserve"><value>サイズ</value></data>
+  <data name="UI.Column.Startup" xml:space="preserve"><value>スタートアップ</value></data>
+  <data name="UI.Column.SystemComponent" xml:space="preserve"><value>システム コンポーネント</value></data>
+  <data name="UI.Column.UninstallerKind" xml:space="preserve"><value>アンインストーラーの種類</value></data>
+  <data name="UI.Column.UninstallString" xml:space="preserve"><value>アンインストール文字列</value></data>
+  <data name="UI.Common.Abort" xml:space="preserve"><value>中止</value></data>
+  <data name="UI.Common.All" xml:space="preserve"><value>すべて</value></data>
+  <data name="UI.Common.AlwaysYes" xml:space="preserve"><value>常に「はい」</value></data>
+  <data name="UI.Common.AppName" xml:space="preserve"><value>Fluent Uninstaller</value></data>
+  <data name="UI.Common.Ask" xml:space="preserve"><value>毎回確認</value></data>
+  <data name="UI.Common.Back" xml:space="preserve"><value>戻る</value></data>
+  <data name="UI.Common.Browse" xml:space="preserve"><value>参照...</value></data>
+  <data name="UI.Common.Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="UI.Common.Clear" xml:space="preserve"><value>クリア</value></data>
+  <data name="UI.Common.Close" xml:space="preserve"><value>閉じる</value></data>
+  <data name="UI.Common.Continue" xml:space="preserve"><value>続行</value></data>
+  <data name="UI.Common.Copy" xml:space="preserve"><value>コピー</value></data>
+  <data name="UI.Common.Debug" xml:space="preserve"><value>デバッグ</value></data>
+  <data name="UI.Common.Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="UI.Common.Disable" xml:space="preserve"><value>無効化</value></data>
+  <data name="UI.Common.Enable" xml:space="preserve"><value>有効化</value></data>
+  <data name="UI.Common.Export" xml:space="preserve"><value>エクスポート</value></data>
+  <data name="UI.Common.Finish" xml:space="preserve"><value>完了</value></data>
+  <data name="UI.Common.Kill" xml:space="preserve"><value>強制終了</value></data>
+  <data name="UI.Common.Legend" xml:space="preserve"><value>凡例</value></data>
+  <data name="UI.Common.Never" xml:space="preserve"><value>しない</value></data>
+  <data name="UI.Common.Next" xml:space="preserve"><value>次へ</value></data>
+  <data name="UI.Common.No" xml:space="preserve"><value>いいえ</value></data>
+  <data name="UI.Common.None" xml:space="preserve"><value>なし</value></data>
+  <data name="UI.Common.Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="UI.Common.Pause" xml:space="preserve"><value>一時停止</value></data>
+  <data name="UI.Common.PleaseWait" xml:space="preserve"><value>しばらくお待ちください...</value></data>
+  <data name="UI.Common.Portable" xml:space="preserve"><value>ポータブル</value></data>
+  <data name="UI.Common.Properties" xml:space="preserve"><value>プロパティ</value></data>
+  <data name="UI.Common.Ready" xml:space="preserve"><value>準備完了</value></data>
+  <data name="UI.Common.Refresh" xml:space="preserve"><value>更新</value></data>
+  <data name="UI.Common.Remove" xml:space="preserve"><value>削除</value></data>
+  <data name="UI.Common.Resume" xml:space="preserve"><value>再開</value></data>
+  <data name="UI.Common.Run" xml:space="preserve"><value>実行</value></data>
+  <data name="UI.Common.Running" xml:space="preserve"><value>実行中</value></data>
+  <data name="UI.Common.Save" xml:space="preserve"><value>保存</value></data>
+  <data name="UI.Common.Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="UI.Common.Simulate" xml:space="preserve"><value>シミュレーション</value></data>
+  <data name="UI.Common.Skip" xml:space="preserve"><value>スキップ</value></data>
+  <data name="UI.Common.Working" xml:space="preserve"><value>処理中...</value></data>
+  <data name="UI.Common.Yes" xml:space="preserve"><value>はい</value></data>
+  <data name="UI.ComparisonMethod.Any" xml:space="preserve"><value>任意 (スマート)</value></data>
+  <data name="UI.ComparisonMethod.Contains" xml:space="preserve"><value>次を含む</value></data>
+  <data name="UI.ComparisonMethod.EndsWith" xml:space="preserve"><value>次で終わる</value></data>
+  <data name="UI.ComparisonMethod.Equals" xml:space="preserve"><value>次と一致</value></data>
+  <data name="UI.ComparisonMethod.Regex" xml:space="preserve"><value>正規表現</value></data>
+  <data name="UI.ComparisonMethod.StartsWith" xml:space="preserve"><value>次で始まる</value></data>
+  <data name="UI.Crash.Copied" xml:space="preserve"><value>コピーしました！</value></data>
+  <data name="UI.Crash.Subtitle" xml:space="preserve"><value>この問題を修正できるよう、以下の診断レポートをコピーするか、GitHub で Issue を作成できます。</value></data>
+  <data name="UI.Debug.ForceGc" xml:space="preserve"><value>GC を強制実行</value></data>
+  <data name="UI.Debug.Header" xml:space="preserve"><value>開発者デバッグツール</value></data>
+  <data name="UI.Debug.OpenAppDir" xml:space="preserve"><value>アプリ ディレクトリを開く</value></data>
+  <data name="UI.Debug.Probes" xml:space="preserve"><value>ダイアログおよび例外プローブ</value></data>
+  <data name="UI.Debug.RuntimeDiagnostics" xml:space="preserve"><value>ランタイム診断</value></data>
+  <data name="UI.Debug.TestCrash" xml:space="preserve"><value>クラッシュ ダイアログをテスト</value></data>
+  <data name="UI.Debug.TestError" xml:space="preserve"><value>エラー ダイアログをテスト</value></data>
+  <data name="UI.Debug.WindowTitle" xml:space="preserve"><value>開発者デバッグツール — Fluent Uninstaller</value></data>
+  <data name="UI.Dialog.About.Description" xml:space="preserve"><value>最小限の操作で大量の不要なアプリをすばやく削除し、残留項目の徹底クリーンアップ、スタートアップ管理、完全自動化を実現します。</value></data>
+  <data name="UI.Dialog.About.Github" xml:space="preserve"><value>GitHub リポジトリ</value></data>
+  <data name="UI.Dialog.About.Homepage" xml:space="preserve"><value>プロジェクト ホームページ</value></data>
+  <data name="UI.Dialog.About.LicenseTitle" xml:space="preserve"><value>ライセンスと謝辞</value></data>
+  <data name="UI.Dialog.About.OpenLicence" xml:space="preserve"><value>ライセンスを開く</value></data>
+  <data name="UI.Dialog.About.Title" xml:space="preserve"><value>Fluent Uninstaller について</value></data>
+  <data name="UI.Dialog.AdvCopy.CopyBtn" xml:space="preserve"><value>クリップボードにコピー</value></data>
+  <data name="UI.Dialog.AdvCopy.PatternHeader" xml:space="preserve"><value>パターン (下のプレースホルダーをクリックして挿入)</value></data>
+  <data name="UI.Dialog.AdvCopy.Preview" xml:space="preserve"><value>ライブ プレビュー</value></data>
+  <data name="UI.Dialog.AdvCopy.Title" xml:space="preserve"><value>高度なクリップボード コピー</value></data>
+  <data name="UI.Dialog.AdvCopy.Tokens" xml:space="preserve"><value>使用可能なトークン</value></data>
+  <data name="UI.Dialog.AdvCopy.TokensPlaceholder" xml:space="preserve"><value>挿入するフィールド トークンを選択...</value></data>
+  <data name="UI.Dialog.AdvCopy.Unescape" xml:space="preserve"><value>エスケープ シーケンス (\t, \n) を解釈する</value></data>
+  <data name="UI.Dialog.BackupFailed.ContinueBtn" xml:space="preserve"><value>削除を続行</value></data>
+  <data name="UI.Dialog.BackupFailed.MessageFormat" xml:space="preserve"><value>{0} 件の残留項目をバックアップできませんでした。このまま削除を続行しますか？</value></data>
+  <data name="UI.Dialog.BackupFailed.Title" xml:space="preserve"><value>一部のバックアップに失敗しました</value></data>
+  <data name="UI.Dialog.BackupLeftovers.BackupBtn" xml:space="preserve"><value>バックアップして削除</value></data>
+  <data name="UI.Dialog.BackupLeftovers.DeleteDirectBtn" xml:space="preserve"><value>直接削除</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Message" xml:space="preserve"><value>削除する前に、選択した残留項目の圧縮 NTFS バックアップを作成しますか？</value></data>
+  <data name="UI.Dialog.BackupLeftovers.Title" xml:space="preserve"><value>削除前に残留項目をバックアップしますか？</value></data>
+  <data name="UI.Dialog.Common.ErrorTitle" xml:space="preserve"><value>エラー</value></data>
+  <data name="UI.Dialog.Crash.CopyBtn" xml:space="preserve"><value>レポートをコピー</value></data>
+  <data name="UI.Dialog.Crash.Headline" xml:space="preserve"><value>未処理のエラーが発生しました</value></data>
+  <data name="UI.Dialog.Crash.ReportGithub" xml:space="preserve"><value>GitHub で報告</value></data>
+  <data name="UI.Dialog.Crash.Title" xml:space="preserve"><value>予期しないエラー</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.DeleteBtn" xml:space="preserve"><value>キーを削除</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.MessageFormat" xml:space="preserve"><value>{0} 件の項目について、アンインストーラーを実行せずレジストリのアンインストール項目のみを削除します。続行しますか？</value></data>
+  <data name="UI.Dialog.DeleteRegKeys.Title" xml:space="preserve"><value>レジストリ項目を削除しますか？</value></data>
+  <data name="UI.Dialog.Feedback.Body" xml:space="preserve"><value>フィードバック フォームは既定の Web ブラウザーで開きます。バグ報告、機能リクエスト、特殊なアンインストーラーの事例を GitHub に送信できます。</value></data>
+  <data name="UI.Dialog.Feedback.Headline" xml:space="preserve"><value>Fluent Uninstaller を気に入っていただけましたか？</value></data>
+  <data name="UI.Dialog.Feedback.NeverRemind" xml:space="preserve"><value>今後フィードバックの案内を表示しない</value></data>
+  <data name="UI.Dialog.Feedback.OpenForm" xml:space="preserve"><value>フィードバック フォームを開く</value></data>
+  <data name="UI.Dialog.Feedback.OpenIssues" xml:space="preserve"><value>GitHub Issues</value></data>
+  <data name="UI.Dialog.Feedback.Title" xml:space="preserve"><value>フィードバックを送信</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Negatives" xml:space="preserve"><value>マイナス要因:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.None" xml:space="preserve"><value>(なし)</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Positives" xml:space="preserve"><value>プラス要因:</value></data>
+  <data name="UI.Dialog.JunkBreakdown.RawScoreFormat" xml:space="preserve"><value>生の信頼度スコア: {0}</value></data>
+  <data name="UI.Dialog.JunkBreakdown.Title" xml:space="preserve"><value>残留項目の信頼度内訳</value></data>
+  <data name="UI.Dialog.JunkBreakdown.TotalFormat" xml:space="preserve"><value>合計信頼度スコア: {0}</value></data>
+  <data name="UI.Dialog.LowConfidence.KeepHiddenBtn" xml:space="preserve"><value>非表示のまま</value></data>
+  <data name="UI.Dialog.LowConfidence.Message" xml:space="preserve"><value>信頼度が低い項目は誤検出である可能性や、他のインストール済みプログラムに属している可能性が高くなります。削除する前に各項目を慎重に確認してください。</value></data>
+  <data name="UI.Dialog.LowConfidence.ShowBtn" xml:space="preserve"><value>低信頼度を表示</value></data>
+  <data name="UI.Dialog.LowConfidence.Title" xml:space="preserve"><value>信頼度が低い残留項目を表示しますか？</value></data>
+  <data name="UI.Dialog.News.Headline" xml:space="preserve"><value>Windows 11 Fluent Design (WinUI 3) で刷新</value></data>
+  <data name="UI.Dialog.News.ReleaseNotes" xml:space="preserve"><value>リリース ノートを開く</value></data>
+  <data name="UI.Dialog.News.Title" xml:space="preserve"><value>Fluent Uninstaller の新機能</value></data>
+  <data name="UI.Dialog.Note.ClearBtn" xml:space="preserve"><value>メモをクリア</value></data>
+  <data name="UI.Dialog.Note.Placeholder" xml:space="preserve"><value>選択したアプリのカスタムメモを入力...</value></data>
+  <data name="UI.Dialog.Note.Title" xml:space="preserve"><value>カスタムメモの編集</value></data>
+  <data name="UI.Dialog.OpenFolders.MessageFormat" xml:space="preserve"><value>{0} 個のフォルダーを開きますか？</value></data>
+  <data name="UI.Dialog.OpenFolders.Title" xml:space="preserve"><value>フォルダーを開く</value></data>
+  <data name="UI.Dialog.OpenLocations.MessageFormat" xml:space="preserve"><value>{0} 件の場所を開きますか？</value></data>
+  <data name="UI.Dialog.OpenLocations.Title" xml:space="preserve"><value>場所を開く</value></data>
+  <data name="UI.Dialog.OpenMultiple.MessageFormat" xml:space="preserve"><value>{0} ({1} 件)</value></data>
+  <data name="UI.Dialog.OpenMultiple.OpenAllBtn" xml:space="preserve"><value>すべて開く</value></data>
+  <data name="UI.Dialog.OpenUrls.MessageFormat" xml:space="preserve"><value>ブラウザーで {0} 件の Web ページを開きますか？</value></data>
+  <data name="UI.Dialog.OpenUrls.Title" xml:space="preserve"><value>Web ページを開く</value></data>
+  <data name="UI.Dialog.Processes.CloseAll" xml:space="preserve"><value>すべて正常終了</value></data>
+  <data name="UI.Dialog.Processes.ForceKillAll" xml:space="preserve"><value>すべて強制終了</value></data>
+  <data name="UI.Dialog.Processes.Headline" xml:space="preserve"><value>続行する前に実行中のアプリを閉じてください</value></data>
+  <data name="UI.Dialog.Processes.Title" xml:space="preserve"><value>実行中のプロセスを検出</value></data>
+  <data name="UI.Dialog.ProtectedItems.ExcludeBtn" xml:space="preserve"><value>保護済み除外</value></data>
+  <data name="UI.Dialog.ProtectedItems.KeepBtn" xml:space="preserve"><value>保護済み維持</value></data>
+  <data name="UI.Dialog.ProtectedItems.MessageFormat" xml:space="preserve"><value>保護されたアプリが {0} 件選択されています。保護されたシステム項目を削除するとシステムが不安定になる可能性があります。</value></data>
+  <data name="UI.Dialog.ProtectedItems.Title" xml:space="preserve"><value>保護されたアプリが選択されています</value></data>
+  <data name="UI.Dialog.RegeditFailed.Message" xml:space="preserve"><value>レジストリ エディターでキーを開けませんでした。</value></data>
+  <data name="UI.Dialog.RegeditFailed.Title" xml:space="preserve"><value>レジストリ エディター</value></data>
+  <data name="UI.Dialog.ResetSettings.Message" xml:space="preserve"><value>すべての設定を既定値にリセットしますか？</value></data>
+  <data name="UI.Dialog.ResetSettings.Title" xml:space="preserve"><value>設定のリセット</value></data>
+  <data name="UI.Dialog.RestorePoint.CreateBtn" xml:space="preserve"><value>作成する</value></data>
+  <data name="UI.Dialog.RestorePoint.MessageFormat" xml:space="preserve"><value>{0} 件のアプリをアンインストールする前に Windows システムの復元ポイントを作成しますか？</value></data>
+  <data name="UI.Dialog.RestorePoint.Title" xml:space="preserve"><value>システムの復元ポイントを作成しますか？</value></data>
+  <data name="UI.Dialog.RestorePointFailed.ContinueBtn" xml:space="preserve"><value>そのまま続行</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Message" xml:space="preserve"><value>システムの復元ポイントを作成できませんでした。このままアンインストールを続行しますか？</value></data>
+  <data name="UI.Dialog.RestorePointFailed.Title" xml:space="preserve"><value>復元ポイントの作成に失敗</value></data>
+  <data name="UI.Dialog.RetryQuiet.MessageFormat" xml:space="preserve"><value>{0} 件のサイレントアンインストーラーが失敗したか、正常に完了しませんでした。対話モード (通常モード) で再試行しますか？</value></data>
+  <data name="UI.Dialog.RetryQuiet.RetryBtn" xml:space="preserve"><value>対話モードで再試行</value></data>
+  <data name="UI.Dialog.RetryQuiet.Title" xml:space="preserve"><value>失敗したサイレントアンインストールを再試行しますか？</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Message" xml:space="preserve"><value>アンインストールが完了しました。残留ファイル、フォルダー、レジストリ キーをスキャンしますか？</value></data>
+  <data name="UI.Dialog.ScanLeftovers.ScanBtn" xml:space="preserve"><value>残留項目をスキャン</value></data>
+  <data name="UI.Dialog.ScanLeftovers.Title" xml:space="preserve"><value>残留項目をスキャンしますか？</value></data>
+  <data name="UI.Dialog.SelfUninstall.ConfirmBtn" xml:space="preserve"><value>FU をアンインストール</value></data>
+  <data name="UI.Dialog.SelfUninstall.Message" xml:space="preserve"><value>Fluent Uninstaller 自体をアンインストールしてもよろしいですか？</value></data>
+  <data name="UI.Dialog.SelfUninstall.Title" xml:space="preserve"><value>Fluent Uninstaller をアンインストールしますか？</value></data>
+  <data name="UI.Dialog.StopTask.AbortBtn" xml:space="preserve"><value>キューを中止</value></data>
+  <data name="UI.Dialog.StopTask.KeepRunningBtn" xml:space="preserve"><value>実行を継続</value></data>
+  <data name="UI.Dialog.StopTask.Message" xml:space="preserve"><value>実行中のアンインストール キューを停止してもよろしいですか？現在実行中のインストーラーは完了を待つ必要がある場合があります。</value></data>
+  <data name="UI.Dialog.StopTask.Title" xml:space="preserve"><value>アンインストール キューを中止しますか？</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Message" xml:space="preserve"><value>基本フィルターに戻る前に、現在のアンインストール リストの変更を保存しますか？</value></data>
+  <data name="UI.Dialog.UnsavedFilterList.Title" xml:space="preserve"><value>未保存の変更</value></data>
+  <data name="UI.Dialog.UpdateDownload.LaterBtn" xml:space="preserve"><value>後で</value></data>
+  <data name="UI.Dialog.UpdateDownload.MessageFormat" xml:space="preserve"><value>Fluent Uninstaller の新しいバージョン (v{0}) が利用可能です。ダウンロード ページを開きますか？</value></data>
+  <data name="UI.Dialog.UpdateDownload.OpenBtn" xml:space="preserve"><value>ダウンロード ページ</value></data>
+  <data name="UI.Dialog.UpdateDownload.Title" xml:space="preserve"><value>更新プログラムが利用可能</value></data>
+  <data name="UI.Dialog.WalkAway.Message" xml:space="preserve"><value>キューに残っているすべてのアンインストーラーはサイレントまたは自動で実行されています。完了するまで PC から離れても安全です。</value></data>
+  <data name="UI.Dialog.WalkAway.Title" xml:space="preserve"><value>席を離れても大丈夫です</value></data>
+  <data name="UI.FilterName.ExcludeRule" xml:space="preserve"><value>除外ルール</value></data>
+  <data name="UI.FilterName.IncludeAll" xml:space="preserve"><value>すべて含める</value></data>
+  <data name="UI.FilterName.IncludeRule" xml:space="preserve"><value>包含ルール</value></data>
+  <data name="UI.FilterName.OrphanedApps" xml:space="preserve"><value>孤立アプリ</value></data>
+  <data name="UI.FilterName.ProtectedApps" xml:space="preserve"><value>保護されたアプリ</value></data>
+  <data name="UI.FilterName.PublishedByMicrosoft" xml:space="preserve"><value>Microsoft 発行</value></data>
+  <data name="UI.FilterName.StoreApps" xml:space="preserve"><value>Store アプリ</value></data>
+  <data name="UI.FilterName.SystemComponents" xml:space="preserve"><value>システム コンポーネント</value></data>
+  <data name="UI.FilterName.Tweaks" xml:space="preserve"><value>Tweaks</value></data>
+  <data name="UI.FilterName.Updates" xml:space="preserve"><value>更新プログラム</value></data>
+  <data name="UI.FilterName.WindowsFeatures" xml:space="preserve"><value>Windows の機能</value></data>
+  <data name="UI.FirstStart.AllSet" xml:space="preserve"><value>準備が完了しました！</value></data>
+  <data name="UI.FirstStart.AllSetMessage" xml:space="preserve"><value>テーマ、アクセント カラー、Mica/Acrylic マテリアル、スキャン対象はいつでも設定からカスタマイズできます。</value></data>
+  <data name="UI.FirstStart.ChooseLanguage" xml:space="preserve"><value>表示言語を選択 (22 言語に対応)</value></data>
+  <data name="UI.FirstStart.Exit" xml:space="preserve"><value>終了</value></data>
+  <data name="UI.FirstStart.Header" xml:space="preserve"><value>初回セットアップ ウィザード</value></data>
+  <data name="UI.FirstStart.Help" xml:space="preserve"><value>ヘルプ</value></data>
+  <data name="UI.FirstStart.MoreSettings" xml:space="preserve"><value>その他の設定</value></data>
+  <data name="UI.FirstStart.OpenSettingsAfter" xml:space="preserve"><value>このウィザードを閉じた後に設定ウィンドウを開く</value></data>
+  <data name="UI.FirstStart.Page0Subtitle" xml:space="preserve"><value>まず使用する表示言語を選択してください。</value></data>
+  <data name="UI.FirstStart.Page0Title" xml:space="preserve"><value>Fluent Uninstaller へようこそ</value></data>
+  <data name="UI.FirstStart.Page1Subtitle" xml:space="preserve"><value>インストール済みアプリの表示と選択方法をカスタマイズします。</value></data>
+  <data name="UI.FirstStart.Page1Title" xml:space="preserve"><value>アプリ一覧の外観</value></data>
+  <data name="UI.FirstStart.Page2Subtitle" xml:space="preserve"><value>重要なシステム項目や Microsoft 項目を表示するかどうかを設定します。</value></data>
+  <data name="UI.FirstStart.Page2Title" xml:space="preserve"><value>安全性と保護された項目</value></data>
+  <data name="UI.FirstStart.Page3Subtitle" xml:space="preserve"><value>バックグラウンド証明書チェック、孤立アプリ検出、Store アプリを構成します。</value></data>
+  <data name="UI.FirstStart.Page3Title" xml:space="preserve"><value>検出と検証</value></data>
+  <data name="UI.FirstStart.Page4Subtitle" xml:space="preserve"><value>すべてのオンライン機能はオプトイン形式で、既定では無効です。</value></data>
+  <data name="UI.FirstStart.Page4Title" xml:space="preserve"><value>プライバシーとオンライン機能</value></data>
+  <data name="UI.FirstStart.Page5Subtitle" xml:space="preserve"><value>すべての設定はいつでも設定画面から変更できます。</value></data>
+  <data name="UI.FirstStart.Page5Title" xml:space="preserve"><value>準備完了</value></data>
+  <data name="UI.FirstStart.PageProgressFormat" xml:space="preserve"><value>ページ {0} / {1}</value></data>
+  <data name="UI.FirstStart.PrivacyFirst" xml:space="preserve"><value>プライバシー優先</value></data>
+  <data name="UI.FirstStart.PrivacyMessage" xml:space="preserve"><value>以下のネットワーク機能はすべてオプションであり、有効にしない限り既定では無効です。</value></data>
+  <data name="UI.FirstStart.ToggleCheckboxes" xml:space="preserve"><value>複数選択用のチェックボックスをアプリの横に表示する</value></data>
+  <data name="UI.FirstStart.ToggleCheckUpdates" xml:space="preserve"><value>新しい FU リリースを自動的に確認する</value></data>
+  <data name="UI.FirstStart.ToggleDisplayOrphans" xml:space="preserve"><value>未登録 / 孤立アプリ フォルダーを検出する</value></data>
+  <data name="UI.FirstStart.ToggleGroups" xml:space="preserve"><value>並べ替え列でアプリをグループ化する</value></data>
+  <data name="UI.FirstStart.ToggleHideMicrosoft" xml:space="preserve"><value>Microsoft 発行のアプリを非表示にする</value></data>
+  <data name="UI.FirstStart.ToggleHighlight" xml:space="preserve"><value>アプリの状態をセマンティック カラーで強調表示する</value></data>
+  <data name="UI.FirstStart.ToggleSendStats" xml:space="preserve"><value>匿名の使用統計を送信する</value></data>
+  <data name="UI.FirstStart.ToggleShowProtected" xml:space="preserve"><value>保護されたアプリを一覧に表示する</value></data>
+  <data name="UI.FirstStart.ToggleShowStoreApps" xml:space="preserve"><value>Microsoft Store (AppX/MSIX) アプリを含める</value></data>
+  <data name="UI.FirstStart.ToggleShowSystemComp" xml:space="preserve"><value>非表示の Windows システム コンポーネントを表示する</value></data>
+  <data name="UI.FirstStart.ToggleTestCerts" xml:space="preserve"><value>バックグラウンドでデジタル証明書を検証する</value></data>
+  <data name="UI.FirstStart.ToggleTestInvalid" xml:space="preserve"><value>破損または無効なアンインストーラー項目を検出する</value></data>
+  <data name="UI.FirstStart.ToggleTreeMap" xml:space="preserve"><value>下部にインタラクティブなディスク使用量 TreeMap を表示する</value></data>
+  <data name="UI.FirstStart.WelcomeBody" xml:space="preserve"><value>Fluent Uninstaller を使うと、アプリの一括クリーン削除、孤立した残留項目の検出、スタートアップ項目の管理、サイレントアンインストーラーの自動化を簡単に行えます。</value></data>
+  <data name="UI.FirstStart.WindowTitle" xml:space="preserve"><value>Fluent Uninstaller へようこそ</value></data>
+  <data name="UI.Junk.AllIncludingBad" xml:space="preserve"><value>「不良」を含むすべて</value></data>
+  <data name="UI.Junk.BackupAccessDeniedMessage" xml:space="preserve"><value>このパスへのアクセス権がありません。別のパスを選択してください。コントロールされたフォルダー アクセスを使用している場合は、無効にするか FU を除外に追加してみてください。</value></data>
+  <data name="UI.Junk.BackupAccessDeniedTitle" xml:space="preserve"><value>バックアップへのアクセスが拒否されました</value></data>
+  <data name="UI.Junk.ConfidenceDetails" xml:space="preserve"><value>信頼度の詳細</value></data>
+  <data name="UI.Junk.DeleteDeletedFormat" xml:space="preserve"><value>{0} 件の項目を削除しました。</value></data>
+  <data name="UI.Junk.DeleteFailuresFormat" xml:space="preserve"><value>{0} 件の項目を削除できませんでした:</value></data>
+  <data name="UI.Junk.DeleteResultTitle" xml:space="preserve"><value>残留項目削除の概要</value></data>
+  <data name="UI.Junk.DeleteScheduledRebootFormat" xml:space="preserve"><value>ロックされている {0} 件の項目は直ちに削除できなかったため、次回の Windows 再起動時に削除するよう予約されました。</value></data>
+  <data name="UI.Junk.ExportList" xml:space="preserve"><value>リストをエクスポート...</value></data>
+  <data name="UI.Junk.GoodAndAbove" xml:space="preserve"><value>「良好」以上 (推奨)</value></data>
+  <data name="UI.Junk.Header" xml:space="preserve"><value>残留ジャンクのクリーンアップ</value></data>
+  <data name="UI.Junk.HideLowConfidence" xml:space="preserve"><value>低信頼度の項目を非表示</value></data>
+  <data name="UI.Junk.HideLowConfidenceFormat" xml:space="preserve"><value>低信頼度の項目を非表示 ({0})</value></data>
+  <data name="UI.Junk.OpenSelected" xml:space="preserve"><value>場所を開く</value></data>
+  <data name="UI.Junk.QuestionableAndAbove" xml:space="preserve"><value>「要確認」以上</value></data>
+  <data name="UI.Junk.RemoveSelected" xml:space="preserve"><value>選択項目を削除</value></data>
+  <data name="UI.Junk.SelectByConfidence" xml:space="preserve"><value>信頼度で選択</value></data>
+  <data name="UI.Junk.SkipCancel" xml:space="preserve"><value>スキップ / キャンセル</value></data>
+  <data name="UI.Junk.StatusFormat" xml:space="preserve"><value>{0} 件選択中 / {1} 件表示中</value></data>
+  <data name="UI.Junk.UncheckAll" xml:space="preserve"><value>すべて選択解除</value></data>
+  <data name="UI.Junk.VeryGoodOnly" xml:space="preserve"><value>「非常に良好」のみ</value></data>
+  <data name="UI.Junk.Why" xml:space="preserve"><value>理由</value></data>
+  <data name="UI.Junk.WindowTitle" xml:space="preserve"><value>残留項目の削除 — Fluent Uninstaller</value></data>
+  <data name="UI.Legend.Invalid" xml:space="preserve"><value>無効 / アンインストーラー欠落</value></data>
+  <data name="UI.Legend.StoreApp" xml:space="preserve"><value>Microsoft Store アプリ</value></data>
+  <data name="UI.Legend.SubtitleColorblind" xml:space="preserve"><value>色覚多様性対応セマンティック パレット</value></data>
+  <data name="UI.Legend.SubtitleStandard" xml:space="preserve"><value>標準 Fluent セマンティック パレット</value></data>
+  <data name="UI.Legend.Title" xml:space="preserve"><value>アプリ強調表示の凡例</value></data>
+  <data name="UI.Legend.Unregistered" xml:space="preserve"><value>未登録 / 孤立アプリ</value></data>
+  <data name="UI.Legend.Unverified" xml:space="preserve"><value>未検証の証明書</value></data>
+  <data name="UI.Legend.Verified" xml:space="preserve"><value>検証済みの証明書</value></data>
+  <data name="UI.Legend.WindowsFeature" xml:space="preserve"><value>Windows の機能</value></data>
+  <data name="UI.MainPage.ColumnsChooserTitle" xml:space="preserve"><value>表示する列を選択</value></data>
+  <data name="UI.MainPage.ScanningApps" xml:space="preserve"><value>インストール済みアプリをスキャンしています...</value></data>
+  <data name="UI.MainWindow.AllProperties" xml:space="preserve"><value>すべてのプロパティ</value></data>
+  <data name="UI.MainWindow.ComparisonMethod" xml:space="preserve"><value>比較方法</value></data>
+  <data name="UI.MainWindow.CycleThemeTooltip" xml:space="preserve"><value>テーマを切り替え (システム / ライト / ダーク)</value></data>
+  <data name="UI.MainWindow.InvertMatch" xml:space="preserve"><value>一致結果を反転</value></data>
+  <data name="UI.MainWindow.SearchOptionsTitle" xml:space="preserve"><value>検索オプション</value></data>
+  <data name="UI.MainWindow.SearchOptionsTooltip" xml:space="preserve"><value>検索比較オプション</value></data>
+  <data name="UI.MainWindow.SearchPlaceholder" xml:space="preserve"><value>アプリを検索 (Ctrl+F)...</value></data>
+  <data name="UI.MainWindow.SettingsTooltip" xml:space="preserve"><value>設定 (Ctrl+P)</value></data>
+  <data name="UI.MainWindow.TargetProperty" xml:space="preserve"><value>対象プロパティ</value></data>
+  <data name="UI.Menu.AdvancedOperations" xml:space="preserve"><value>高度な操作</value></data>
+  <data name="UI.Menu.BasicOperations" xml:space="preserve"><value>基本操作</value></data>
+  <data name="UI.Menu.File" xml:space="preserve"><value>ファイル</value></data>
+  <data name="UI.Menu.File.Exit" xml:space="preserve"><value>終了</value></data>
+  <data name="UI.Menu.File.ExportBat" xml:space="preserve"><value>一括アンインストール スクリプトをエクスポート (.bat)...</value></data>
+  <data name="UI.Menu.File.ExportPs1" xml:space="preserve"><value>Store アプリ スクリプトをエクスポート (.ps1)...</value></data>
+  <data name="UI.Menu.File.ExportSelected" xml:space="preserve"><value>選択項目をエクスポート (XML / JSON)...</value></data>
+  <data name="UI.Menu.File.OpenBcul" xml:space="preserve"><value>.bcul リストを開く...</value></data>
+  <data name="UI.Menu.File.Refresh" xml:space="preserve"><value>アプリ一覧を更新</value></data>
+  <data name="UI.Menu.Filtering" xml:space="preserve"><value>フィルター</value></data>
+  <data name="UI.Menu.Filtering.FocusSearch" xml:space="preserve"><value>検索ボックスにフォーカス</value></data>
+  <data name="UI.Menu.Filtering.PresetAdvanced" xml:space="preserve"><value>プリセット: 上級向けアプリ</value></data>
+  <data name="UI.Menu.Filtering.PresetAutoStart" xml:space="preserve"><value>プリセット: 自動起動</value></data>
+  <data name="UI.Menu.Filtering.PresetBasic" xml:space="preserve"><value>プリセット: 基本アプリ</value></data>
+  <data name="UI.Menu.Filtering.PresetBrowsers" xml:space="preserve"><value>プリセット: Web ブラウザー</value></data>
+  <data name="UI.Menu.Filtering.PresetEverything" xml:space="preserve"><value>プリセット: すべて</value></data>
+  <data name="UI.Menu.Filtering.PresetInvalid" xml:space="preserve"><value>プリセット: 無効な項目</value></data>
+  <data name="UI.Menu.Filtering.PresetStoreApps" xml:space="preserve"><value>プリセット: Microsoft Store アプリ</value></data>
+  <data name="UI.Menu.Filtering.PresetSystem" xml:space="preserve"><value>プリセット: システム コンポーネント</value></data>
+  <data name="UI.Menu.Filtering.PresetTweaks" xml:space="preserve"><value>プリセット: Tweaks</value></data>
+  <data name="UI.Menu.Filtering.PresetUnregistered" xml:space="preserve"><value>プリセット: 未登録 / 孤立</value></data>
+  <data name="UI.Menu.Filtering.PresetUpdates" xml:space="preserve"><value>プリセット: Windows 更新プログラム</value></data>
+  <data name="UI.Menu.Filtering.PresetWinFeatures" xml:space="preserve"><value>プリセット: Windows の機能</value></data>
+  <data name="UI.Menu.Filtering.SwitchAdvanced" xml:space="preserve"><value>高度なフィルター (.bcul) に切り替え</value></data>
+  <data name="UI.Menu.Help" xml:space="preserve"><value>ヘルプ</value></data>
+  <data name="UI.Menu.Help.About" xml:space="preserve"><value>Fluent Uninstaller について</value></data>
+  <data name="UI.Menu.Help.CheckUpdates" xml:space="preserve"><value>更新プログラムを確認</value></data>
+  <data name="UI.Menu.Help.DebugTools" xml:space="preserve"><value>開発者デバッグツール...</value></data>
+  <data name="UI.Menu.Help.Feedback" xml:space="preserve"><value>フィードバックを送信...</value></data>
+  <data name="UI.Menu.Help.FirstStart" xml:space="preserve"><value>初回セットアップ ウィザードを再実行...</value></data>
+  <data name="UI.Menu.Help.Manual" xml:space="preserve"><value>マニュアルを開く (FU_manual.html)</value></data>
+  <data name="UI.Menu.Help.ResetSettings" xml:space="preserve"><value>すべての設定をリセット...</value></data>
+  <data name="UI.Menu.Help.SelfUninstall" xml:space="preserve"><value>Fluent Uninstaller をアンインストール</value></data>
+  <data name="UI.Menu.Op.AddToFilter" xml:space="preserve"><value>高度なフィルターに追加</value></data>
+  <data name="UI.Menu.Op.AdvancedCopy" xml:space="preserve"><value>高度なカスタム コピー...</value></data>
+  <data name="UI.Menu.Op.BackupRegistry" xml:space="preserve"><value>レジストリ項目をバックアップ...</value></data>
+  <data name="UI.Menu.Op.CopyFullInfo" xml:space="preserve"><value>詳細情報</value></data>
+  <data name="UI.Menu.Op.CopyGuids" xml:space="preserve"><value>GUID</value></data>
+  <data name="UI.Menu.Op.CopyNames" xml:space="preserve"><value>アプリ名</value></data>
+  <data name="UI.Menu.Op.CopyRegPaths" xml:space="preserve"><value>レジストリ パス</value></data>
+  <data name="UI.Menu.Op.CopyToClipboard" xml:space="preserve"><value>クリップボードにコピー</value></data>
+  <data name="UI.Menu.Op.CopyUninstallStrings" xml:space="preserve"><value>アンインストール文字列</value></data>
+  <data name="UI.Menu.Op.DeleteRegistry" xml:space="preserve"><value>レジストリ項目を削除</value></data>
+  <data name="UI.Menu.Op.DisableAutostart" xml:space="preserve"><value>自動起動を無効化</value></data>
+  <data name="UI.Menu.Op.EditNote" xml:space="preserve"><value>カスタムメモを編集...</value></data>
+  <data name="UI.Menu.Op.ExcludeSelected" xml:space="preserve"><value>選択項目を除外</value></data>
+  <data name="UI.Menu.Op.IncludeSelected" xml:space="preserve"><value>選択項目を含める</value></data>
+  <data name="UI.Menu.Op.ManualUninstall" xml:space="preserve"><value>手動アンインストール (アンインストーラーをスキップ)</value></data>
+  <data name="UI.Menu.Op.ManualUninstallShort" xml:space="preserve"><value>手動アンインストール</value></data>
+  <data name="UI.Menu.Op.Modify" xml:space="preserve"><value>変更 / 修復</value></data>
+  <data name="UI.Menu.Op.MsiInstallModify" xml:space="preserve"><value>MSI インストール / 変更</value></data>
+  <data name="UI.Menu.Op.MsiModes" xml:space="preserve"><value>MSI アンインストール モード</value></data>
+  <data name="UI.Menu.Op.MsiQuiet" xml:space="preserve"><value>MSI サイレントアンインストール</value></data>
+  <data name="UI.Menu.Op.MsiUninstall" xml:space="preserve"><value>MSI アンインストール</value></data>
+  <data name="UI.Menu.Op.MsiUninstallSub" xml:space="preserve"><value>MSI アンインストール</value></data>
+  <data name="UI.Menu.Op.OpenInstallLocation" xml:space="preserve"><value>インストール先を開く</value></data>
+  <data name="UI.Menu.Op.OpenInstallSource" xml:space="preserve"><value>インストール元を開く</value></data>
+  <data name="UI.Menu.Op.OpenRegedit" xml:space="preserve"><value>レジストリ エディターで開く</value></data>
+  <data name="UI.Menu.Op.OpenUninstallerLocation" xml:space="preserve"><value>アンインストーラーの場所を開く</value></data>
+  <data name="UI.Menu.Op.OpenWebsite" xml:space="preserve"><value>Web サイトを開く (関連URL)</value></data>
+  <data name="UI.Menu.Op.OpenWebsiteShort" xml:space="preserve"><value>Web サイトを開く</value></data>
+  <data name="UI.Menu.Op.Properties" xml:space="preserve"><value>プロパティ</value></data>
+  <data name="UI.Menu.Op.QuietUninstall" xml:space="preserve"><value>サイレントアンインストール</value></data>
+  <data name="UI.Menu.Op.Rename" xml:space="preserve"><value>項目名を変更</value></data>
+  <data name="UI.Menu.Op.RunExecutable" xml:space="preserve"><value>実行ファイルを実行</value></data>
+  <data name="UI.Menu.Op.SearchOnline" xml:space="preserve"><value>オンラインで検索</value></data>
+  <data name="UI.Menu.Op.TakeOwnership" xml:space="preserve"><value>インストール ディレクトリの所有権を取得</value></data>
+  <data name="UI.Menu.Op.Uninstall" xml:space="preserve"><value>アンインストール</value></data>
+  <data name="UI.Menu.Tools" xml:space="preserve"><value>ツール</value></data>
+  <data name="UI.Menu.Tools.CleanProgramFiles" xml:space="preserve"><value>Program Files のクリーンアップ...</value></data>
+  <data name="UI.Menu.Tools.CreateRestorePoint" xml:space="preserve"><value>システムの復元ポイントを作成</value></data>
+  <data name="UI.Menu.Tools.DiskCleanup" xml:space="preserve"><value>ディスク クリーンアップ</value></data>
+  <data name="UI.Menu.Tools.InstallNet35" xml:space="preserve"><value>.NET Framework 3.5 をインストール</value></data>
+  <data name="UI.Menu.Tools.ProgramsAndFeatures" xml:space="preserve"><value>プログラムと機能を開く</value></data>
+  <data name="UI.Menu.Tools.Settings" xml:space="preserve"><value>設定...</value></data>
+  <data name="UI.Menu.Tools.StartupManager" xml:space="preserve"><value>スタートアップ マネージャー...</value></data>
+  <data name="UI.Menu.Tools.SystemRestoreUi" xml:space="preserve"><value>システムの復元 UI を開く</value></data>
+  <data name="UI.Menu.Tools.TargetWindow" xml:space="preserve"><value>ウィンドウまたはファイルからアプリを検索...</value></data>
+  <data name="UI.Menu.Tools.Troubleshooter" xml:space="preserve"><value>Microsoft アンインストール トラブルシューティング ツール</value></data>
+  <data name="UI.Menu.Tools.UninstallFromDir" xml:space="preserve"><value>ディレクトリからアンインストール...</value></data>
+  <data name="UI.Menu.View" xml:space="preserve"><value>表示</value></data>
+  <data name="UI.Menu.View.AppearanceSettings" xml:space="preserve"><value>外観とテーマの設定...</value></data>
+  <data name="UI.Menu.View.Checkboxes" xml:space="preserve"><value>チェックボックス選択モード</value></data>
+  <data name="UI.Menu.View.ColorLegend" xml:space="preserve"><value>カラーの凡例...</value></data>
+  <data name="UI.Menu.View.ColumnsChooser" xml:space="preserve"><value>列の選択...</value></data>
+  <data name="UI.Menu.View.GroupByColumn" xml:space="preserve"><value>列で項目をグループ化</value></data>
+  <data name="UI.Menu.View.ShowSidebar" xml:space="preserve"><value>フィルター サイドバーを表示</value></data>
+  <data name="UI.Menu.View.ShowStatusbar" xml:space="preserve"><value>ステータス バーを表示</value></data>
+  <data name="UI.Menu.View.ShowToolbar" xml:space="preserve"><value>コマンド ツールバーを表示</value></data>
+  <data name="UI.Menu.View.ShowTreeMap" xml:space="preserve"><value>TreeMap を表示</value></data>
+  <data name="UI.Progress.CancelSleep" xml:space="preserve"><value>スリープをキャンセル</value></data>
+  <data name="UI.Progress.ConcurrencySettings" xml:space="preserve"><value>同時実行設定</value></data>
+  <data name="UI.Progress.Header" xml:space="preserve"><value>アプリをアンインストールしています</value></data>
+  <data name="UI.Progress.ManualUninstall" xml:space="preserve"><value>手動アンインストール</value></data>
+  <data name="UI.Progress.OpenFolder" xml:space="preserve"><value>フォルダーを開く</value></data>
+  <data name="UI.Progress.PreventSleep" xml:space="preserve"><value>スリープ / シャットダウンを防止</value></data>
+  <data name="UI.Progress.RunLoud" xml:space="preserve"><value>通常モードで実行</value></data>
+  <data name="UI.Progress.SleepCountdownTitle" xml:space="preserve"><value>まもなく PC をスリープします</value></data>
+  <data name="UI.Progress.SleepPreventionReason" xml:space="preserve"><value>一括アンインストールを実行中です。</value></data>
+  <data name="UI.Progress.SleepWhenDone" xml:space="preserve"><value>完了後に PC をスリープ (30 秒カウントダウン)</value></data>
+  <data name="UI.Progress.Starting" xml:space="preserve"><value>開始しています...</value></data>
+  <data name="UI.Progress.Terminate" xml:space="preserve"><value>強制終了</value></data>
+  <data name="UI.Progress.WalkAwayTitle" xml:space="preserve"><value>席を離れても大丈夫です</value></data>
+  <data name="UI.Progress.WindowTitle" xml:space="preserve"><value>アプリをアンインストールしています — Fluent Uninstaller</value></data>
+  <data name="UI.Prop.IsScriptTweak" xml:space="preserve"><value>スクリプト Tweak</value></data>
+  <data name="UI.Properties.ApplicationLabel" xml:space="preserve"><value>アプリ:</value></data>
+  <data name="UI.Properties.CopyTab" xml:space="preserve"><value>現在のタブをコピー</value></data>
+  <data name="UI.Properties.Empty" xml:space="preserve"><value>利用可能なプロパティがありません。</value></data>
+  <data name="UI.Properties.ExportText" xml:space="preserve"><value>テキストにエクスポート...</value></data>
+  <data name="UI.Properties.Header" xml:space="preserve"><value>アプリのプロパティ</value></data>
+  <data name="UI.Properties.RegistryDefault" xml:space="preserve"><value>(既定)</value></data>
+  <data name="UI.Properties.SelectedCountFormat" xml:space="preserve"><value>{0} 件選択中</value></data>
+  <data name="UI.Properties.TabCertificate" xml:space="preserve"><value>証明書</value></data>
+  <data name="UI.Properties.TabFileInfo" xml:space="preserve"><value>ファイル情報</value></data>
+  <data name="UI.Properties.TabOverview" xml:space="preserve"><value>概要</value></data>
+  <data name="UI.Properties.TabRegistry" xml:space="preserve"><value>レジストリ</value></data>
+  <data name="UI.Properties.UnnamedApp" xml:space="preserve"><value>(名称未設定)</value></data>
+  <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>アプリのプロパティ — Fluent Uninstaller</value></data>
+  <data name="UI.Settings.AccentColor" xml:space="preserve"><value>アクセント カラー</value></data>
+  <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Windows のシステム アクセント カラーにリアルタイム連動するか、カスタム Fluent カラーを選択して 7 階調パレットを即時更新します。</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (ベース)</value></data>
+  <data name="UI.Settings.AddFolder" xml:space="preserve"><value>フォルダーを追加...</value></data>
+  <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>キャッシュ、プライバシーと詳細設定</value></data>
+  <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>アプリ情報キャッシュをクリアしました。</value></data>
+  <data name="UI.Settings.AppTheme" xml:space="preserve"><value>アプリ テーマ</value></data>
+  <data name="UI.Settings.AppThemeDesc" xml:space="preserve"><value>Fluent Uninstaller を Windows テーマに合わせるか、ライト / ダーク モードを使用するか選択します。</value></data>
+  <data name="UI.Settings.AutoLoadDefaultList" xml:space="preserve"><value>既定の .bcul リストを自動読み込み</value></data>
+  <data name="UI.Settings.AutoLoadDefaultListDesc" xml:space="preserve"><value>起動時に Default.bcul が存在する場合に自動的に読み込みます。</value></data>
+  <data name="UI.Settings.BackupFolder" xml:space="preserve"><value>既定の残留項目バックアップ フォルダー</value></data>
+  <data name="UI.Settings.BackupFolderDesc" xml:space="preserve"><value>圧縮された残留項目のバックアップを保存するフォルダーです。</value></data>
+  <data name="UI.Settings.BackupFolderPlaceholder" xml:space="preserve"><value>毎回確認する</value></data>
+  <data name="UI.Settings.BackupLeftovers" xml:space="preserve"><value>削除前に残留項目をバックアップ</value></data>
+  <data name="UI.Settings.BackupLeftoversDesc" xml:space="preserve"><value>残留キーやファイルを削除する前に NTFS 圧縮バックアップを作成します。</value></data>
+  <data name="UI.Settings.CacheAppInfo" xml:space="preserve"><value>アプリ情報をキャッシュ</value></data>
+  <data name="UI.Settings.CacheAppInfoDesc" xml:space="preserve"><value>抽出したメタデータをキャッシュして再スキャンを高速化します。</value></data>
+  <data name="UI.Settings.CacheCert" xml:space="preserve"><value>デジタル証明書をキャッシュ</value></data>
+  <data name="UI.Settings.CacheCertDesc" xml:space="preserve"><value>検証済みの Authenticode 署名を CertCache.xml に保存します。</value></data>
+  <data name="UI.Settings.CacheClearedTitle" xml:space="preserve"><value>キャッシュをクリアしました</value></data>
+  <data name="UI.Settings.CertCacheCleared" xml:space="preserve"><value>証明書検証キャッシュをクリアしました。</value></data>
+  <data name="UI.Settings.CheckUpdates" xml:space="preserve"><value>起動時に更新を確認</value></data>
+  <data name="UI.Settings.CheckUpdatesDesc" xml:space="preserve"><value>GitHub で新しいリリースが公開された際に通知します。</value></data>
+  <data name="UI.Settings.ClearCache" xml:space="preserve"><value>キャッシュをクリア</value></data>
+  <data name="UI.Settings.ColorblindMode" xml:space="preserve"><value>色覚多様性対応パレット</value></data>
+  <data name="UI.Settings.ColorblindModeDesc" xml:space="preserve"><value>アプリ状態インジケーターや TreeMap タイルに識別しやすいセマンティック カラーを使用します。</value></data>
+  <data name="UI.Settings.Concurrency" xml:space="preserve"><value>並列アンインストール</value></data>
+  <data name="UI.Settings.ConcurrencyDesc" xml:space="preserve"><value>複数の独立したアンインストーラーを同時に実行して時間を短縮します。</value></data>
+  <data name="UI.Settings.Custom" xml:space="preserve"><value>カスタム</value></data>
+  <data name="UI.Settings.CustomColorPicker" xml:space="preserve"><value>カスタム カラー ピッカー</value></data>
+  <data name="UI.Settings.CustomColorPickerDesc" xml:space="preserve"><value>ライブ プレビュー付きで色相・彩度・明度を微調整します。</value></data>
+  <data name="UI.Settings.CustomDirs" xml:space="preserve"><value>カスタム プログラム ディレクトリ (1 行につき 1 つ)</value></data>
+  <data name="UI.Settings.CustomHex" xml:space="preserve"><value>カスタム Hex と 7 階調ランプ</value></data>
+  <data name="UI.Settings.CustomHexDesc" xml:space="preserve"><value>#RRGGBB を入力するか下から色を選択して、Base・Light 1–3・Dark 1–3 トークンを生成します。</value></data>
+  <data name="UI.Settings.Dark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="UI.Settings.DebugMode" xml:space="preserve"><value>開発者デバッグ モード</value></data>
+  <data name="UI.Settings.DebugModeDesc" xml:space="preserve"><value>タイトル バーの診断バッジおよび開発者デバッグツール メニューを表示します。</value></data>
+  <data name="UI.Settings.DisableProtection" xml:space="preserve"><value>組み込みの安全保護を無効化</value></data>
+  <data name="UI.Settings.DisableProtectionDesc" xml:space="preserve"><value>保護されたシステム項目のアンインストールを許可します (細心の注意を払って使用してください)。</value></data>
+  <data name="UI.Settings.DisplayLanguage" xml:space="preserve"><value>表示言語</value></data>
+  <data name="UI.Settings.DisplayLanguageDesc" xml:space="preserve"><value>コミュニティ翻訳された 22 言語から選択するか、Windows のシステム ロケールに従います。</value></data>
+  <data name="UI.Settings.DoubleClickAction" xml:space="preserve"><value>一覧ダブルクリック時の動作</value></data>
+  <data name="UI.Settings.DoubleClickActionDesc" xml:space="preserve"><value>アプリの行をダブルクリックしたときに実行される操作です。</value></data>
+  <data name="UI.Settings.DoubleClickDoNothing" xml:space="preserve"><value>何もしない</value></data>
+  <data name="UI.Settings.DoubleClickOpenProps" xml:space="preserve"><value>プロパティを開く</value></data>
+  <data name="UI.Settings.DoubleClickUninstall" xml:space="preserve"><value>アンインストールを開始</value></data>
+  <data name="UI.Settings.ExternalEnable" xml:space="preserve"><value>外部コマンドを有効にする</value></data>
+  <data name="UI.Settings.ExternalEnableDesc" xml:space="preserve"><value>一括アンインストールの前後にカスタム シェル コマンドを自動実行します。</value></data>
+  <data name="UI.Settings.ExternalTitle" xml:space="preserve"><value>外部 実行前 / 実行後コマンド</value></data>
+  <data name="UI.Settings.FluentPresets" xml:space="preserve"><value>Fluent アクセント プリセット</value></data>
+  <data name="UI.Settings.FluentPresetsDesc" xml:space="preserve"><value>厳選されたスウォッチをクリックして即座に適用します。</value></data>
+  <data name="UI.Settings.FoldersAutoDetect" xml:space="preserve"><value>プログラム フォルダーを自動検出</value></data>
+  <data name="UI.Settings.FoldersAutoDetectDesc" xml:space="preserve"><value>ローカル ドライブ全体から Program Files フォルダーを自動的に検出します。</value></data>
+  <data name="UI.Settings.FoldersRemovable" xml:space="preserve"><value>リムーバブル ドライブをスキャン</value></data>
+  <data name="UI.Settings.FoldersRemovableDesc" xml:space="preserve"><value>フォルダーのスキャン対象に USB / リムーバブル ドライブを含めます。</value></data>
+  <data name="UI.Settings.FollowSystem" xml:space="preserve"><value>システムに従う</value></data>
+  <data name="UI.Settings.FollowSystemAccent" xml:space="preserve"><value>システムのアクセント カラーに従う</value></data>
+  <data name="UI.Settings.FollowSystemAccentDesc" xml:space="preserve"><value>アクセント トークンを Windows の個人用設定と自動的に同期します。</value></data>
+  <data name="UI.Settings.IntelligentSorting" xml:space="preserve"><value>インテリジェント アンインストーラー並べ替え</value></data>
+  <data name="UI.Settings.IntelligentSortingDesc" xml:space="preserve"><value>依存項目やサイレント インストーラーが円滑に実行されるようアンインストール キューを並べ替えます。</value></data>
+  <data name="UI.Settings.LanguageUpdatedMessage" xml:space="preserve"><value>インターフェイス言語が即座に更新されました。</value></data>
+  <data name="UI.Settings.LanguageUpdatedTitle" xml:space="preserve"><value>言語を更新しました</value></data>
+  <data name="UI.Settings.Light" xml:space="preserve"><value>ライト</value></data>
+  <data name="UI.Settings.MaxConcurrent" xml:space="preserve"><value>最大同時アンインストーラー数</value></data>
+  <data name="UI.Settings.MaxConcurrentDesc" xml:space="preserve"><value>並列実行を許可するアンインストーラーの最大数です。</value></data>
+  <data name="UI.Settings.Mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="UI.Settings.MicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="UI.Settings.Nav.Advanced" xml:space="preserve"><value>キャッシュと詳細設定</value></data>
+  <data name="UI.Settings.Nav.Appearance" xml:space="preserve"><value>外観</value></data>
+  <data name="UI.Settings.Nav.Behavior" xml:space="preserve"><value>動作と確認ダイアログ</value></data>
+  <data name="UI.Settings.Nav.External" xml:space="preserve"><value>外部コマンド</value></data>
+  <data name="UI.Settings.Nav.Scan" xml:space="preserve"><value>スキャン対象とフォルダー</value></data>
+  <data name="UI.Settings.Nav.Uninstall" xml:space="preserve"><value>アンインストールと同時実行</value></data>
+  <data name="UI.Settings.OneLoud" xml:space="preserve"><value>対話型 (通常) アンインストーラーは 1 つずつ実行</value></data>
+  <data name="UI.Settings.OneLoudDesc" xml:space="preserve"><value>サイレント版を並列実行しつつ、対話型ウィザードは一度に 1 つだけに制限します。</value></data>
+  <data name="UI.Settings.OpenColorPicker" xml:space="preserve"><value>カラー ピッカーを開く</value></data>
+  <data name="UI.Settings.PostCommands" xml:space="preserve"><value>アンインストール後コマンド (1 行につき 1 つ)</value></data>
+  <data name="UI.Settings.PreCommands" xml:space="preserve"><value>アンインストール前コマンド (1 行につき 1 つ)</value></data>
+  <data name="UI.Settings.PreventShutdown" xml:space="preserve"><value>スリープ / シャットダウンを防止</value></data>
+  <data name="UI.Settings.PreventShutdownDesc" xml:space="preserve"><value>アンインストール キューの実行中は PC をスリープさせません。</value></data>
+  <data name="UI.Settings.QuietAutoKill" xml:space="preserve"><value>応答しないサイレントアンインストーラーを自動終了</value></data>
+  <data name="UI.Settings.QuietAutoKillDesc" xml:space="preserve"><value>タイムアウト後に応答のないサイレントアンインストーラーを強制終了します。</value></data>
+  <data name="UI.Settings.QuietAutomatization" xml:space="preserve"><value>非サイレントアンインストーラーを自動化</value></data>
+  <data name="UI.Settings.QuietAutomatizationDesc" xml:space="preserve"><value>UninstallerAutomatizer UIA3 エンジンで標準アンインストール ウィザードを自動操作します。</value></data>
+  <data name="UI.Settings.QuietDaemon" xml:space="preserve"><value>自動化デーモン モードを使用</value></data>
+  <data name="UI.Settings.QuietDaemonDesc" xml:space="preserve"><value>連続した自動アンインストールの間、UninstallerAutomatizer デーモンを常駐させます。</value></data>
+  <data name="UI.Settings.QuietRetry" xml:space="preserve"><value>失敗したサイレントアンインストーラーを対話モードで再試行</value></data>
+  <data name="UI.Settings.QuietRetryDesc" xml:space="preserve"><value>失敗したサイレントアンインストーラーを UI 表示付きで再実行するか自動的に確認します。</value></data>
+  <data name="UI.Settings.ResetAll" xml:space="preserve"><value>すべての設定をリセット</value></data>
+  <data name="UI.Settings.ResetAllDesc" xml:space="preserve"><value>すべての環境設定、フィルター、外観設定を初期状態に戻します。</value></data>
+  <data name="UI.Settings.ResetConfirmMessage" xml:space="preserve"><value>Fluent Uninstaller のすべての設定を既定値にリセットしますか？</value></data>
+  <data name="UI.Settings.ResetConfirmTitle" xml:space="preserve"><value>設定のリセット</value></data>
+  <data name="UI.Settings.ResetToDefaults" xml:space="preserve"><value>既定値にリセット</value></data>
+  <data name="UI.Settings.RestorePoints" xml:space="preserve"><value>システムの復元ポイント</value></data>
+  <data name="UI.Settings.RestorePointsDesc" xml:space="preserve"><value>アプリをアンインストールする前に Windows の復元ポイントを作成します。</value></data>
+  <data name="UI.Settings.ScanChoco" xml:space="preserve"><value>Chocolatey パッケージ</value></data>
+  <data name="UI.Settings.ScanChocoDesc" xml:space="preserve"><value>Chocolatey 経由でインストールされたアプリを検出します。</value></data>
+  <data name="UI.Settings.ScanDrives" xml:space="preserve"><value>ドライブをスキャンして未登録アプリを検出</value></data>
+  <data name="UI.Settings.ScanDrivesDesc" xml:space="preserve"><value>ポータブル アプリや孤立したプログラム ディレクトリを検出します。</value></data>
+  <data name="UI.Settings.ScanLeftovers" xml:space="preserve"><value>アンインストール後に残留項目をスキャン</value></data>
+  <data name="UI.Settings.ScanLeftoversDesc" xml:space="preserve"><value>残留ファイルやレジストリ項目を自動的に検索します。</value></data>
+  <data name="UI.Settings.ScanOculus" xml:space="preserve"><value>Oculus アプリ</value></data>
+  <data name="UI.Settings.ScanOculusDesc" xml:space="preserve"><value>Oculus ライブラリのアプリを検出します。</value></data>
+  <data name="UI.Settings.ScanRegistry" xml:space="preserve"><value>Windows レジストリ アンインストーラー</value></data>
+  <data name="UI.Settings.ScanRegistryDesc" xml:space="preserve"><value>標準の Win32/MSI レジストリ アンインストール キー。</value></data>
+  <data name="UI.Settings.ScanScoop" xml:space="preserve"><value>Scoop パッケージ</value></data>
+  <data name="UI.Settings.ScanScoopDesc" xml:space="preserve"><value>Scoop 経由でインストールされたアプリを検出します。</value></data>
+  <data name="UI.Settings.ScanSteam" xml:space="preserve"><value>Steam ゲームとツール</value></data>
+  <data name="UI.Settings.ScanSteamDesc" xml:space="preserve"><value>Steam ライブラリのインストール項目を検出します。</value></data>
+  <data name="UI.Settings.ScanStoreApps" xml:space="preserve"><value>Microsoft Store アプリ (AppX/MSIX)</value></data>
+  <data name="UI.Settings.ScanStoreAppsDesc" xml:space="preserve"><value>インストール済みの UWP および Store パッケージ。</value></data>
+  <data name="UI.Settings.ScanTitle" xml:space="preserve"><value>スキャン対象とカスタム フォルダー</value></data>
+  <data name="UI.Settings.ScanWinFeatures" xml:space="preserve"><value>Windows の機能 (DISM)</value></data>
+  <data name="UI.Settings.ScanWinFeaturesDesc" xml:space="preserve"><value>Windows のオプション機能を含めます (スキャンが遅くなります)。</value></data>
+  <data name="UI.Settings.ScanWinUpdates" xml:space="preserve"><value>Windows 更新プログラム</value></data>
+  <data name="UI.Settings.ScanWinUpdatesDesc" xml:space="preserve"><value>インストール済みの Windows 更新プログラムを含めます (スキャンが遅くなります)。</value></data>
+  <data name="UI.Settings.SendStats" xml:space="preserve"><value>匿名の使用統計 (オプトイン)</value></data>
+  <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>既定では無効です。匿名のバージョン・機能統計を共有します。</value></data>
+  <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>アンインストールのシミュレーション (ドライラン)</value></data>
+  <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>実際のプログラムや残留項目を削除せずにワークフローをテストします。</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>ウィンドウ背景マテリアル</value></data>
+  <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>開いているすべてのウィンドウで Windows 11 の Mica、Mica Alt、Desktop Acrylic、Thin Acrylic をリアルタイムに切り替えます。</value></data>
+  <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>設定 — Fluent Uninstaller</value></data>
+  <data name="UI.Sidebar.AddExclude" xml:space="preserve"><value>+ 除外</value></data>
+  <data name="UI.Sidebar.AddInclude" xml:space="preserve"><value>+ 包含</value></data>
+  <data name="UI.Sidebar.Advanced" xml:space="preserve"><value>高度</value></data>
+  <data name="UI.Sidebar.AdvancedFilterTitle" xml:space="preserve"><value>高度なフィルター (.bcul)</value></data>
+  <data name="UI.Sidebar.Basic" xml:space="preserve"><value>基本</value></data>
+  <data name="UI.Sidebar.Comparison" xml:space="preserve"><value>比較</value></data>
+  <data name="UI.Sidebar.DeleteDefault" xml:space="preserve"><value>既定を削除</value></data>
+  <data name="UI.Sidebar.DetectInvalid" xml:space="preserve"><value>無効な項目を検出</value></data>
+  <data name="UI.Sidebar.ExcludeMatching" xml:space="preserve"><value>一致するアプリを除外</value></data>
+  <data name="UI.Sidebar.Filters" xml:space="preserve"><value>フィルター</value></data>
+  <data name="UI.Sidebar.GroupByColumn" xml:space="preserve"><value>列でグループ化</value></data>
+  <data name="UI.Sidebar.HideMicrosoft" xml:space="preserve"><value>Microsoft アプリを非表示</value></data>
+  <data name="UI.Sidebar.HighlightSpecial" xml:space="preserve"><value>特殊な行を強調表示</value></data>
+  <data name="UI.Sidebar.InvertComparison" xml:space="preserve"><value>比較を反転</value></data>
+  <data name="UI.Sidebar.ListAndVerification" xml:space="preserve"><value>一覧と検証</value></data>
+  <data name="UI.Sidebar.MatchText" xml:space="preserve"><value>一致テキスト</value></data>
+  <data name="UI.Sidebar.Open" xml:space="preserve"><value>開く</value></data>
+  <data name="UI.Sidebar.RuleName" xml:space="preserve"><value>ルール名</value></data>
+  <data name="UI.Sidebar.Save" xml:space="preserve"><value>保存</value></data>
+  <data name="UI.Sidebar.SaveAs" xml:space="preserve"><value>名前を付けて保存</value></data>
+  <data name="UI.Sidebar.SetDefault" xml:space="preserve"><value>既定に設定</value></data>
+  <data name="UI.Sidebar.ShowCheckboxes" xml:space="preserve"><value>チェックボックスを表示</value></data>
+  <data name="UI.Sidebar.ShowOrphans" xml:space="preserve"><value>未登録 / 孤立を表示</value></data>
+  <data name="UI.Sidebar.ShowProtected" xml:space="preserve"><value>保護された項目を表示</value></data>
+  <data name="UI.Sidebar.ShowStoreApps" xml:space="preserve"><value>Microsoft Store アプリを表示</value></data>
+  <data name="UI.Sidebar.ShowSystem" xml:space="preserve"><value>システム コンポーネントを表示</value></data>
+  <data name="UI.Sidebar.ShowTweaks" xml:space="preserve"><value>Tweaks スクリプトを表示</value></data>
+  <data name="UI.Sidebar.ShowUpdates" xml:space="preserve"><value>Windows 更新プログラムを表示</value></data>
+  <data name="UI.Sidebar.ShowWinFeatures" xml:space="preserve"><value>Windows の機能を表示</value></data>
+  <data name="UI.Sidebar.SwitchAdvancedTooltip" xml:space="preserve"><value>高度な .bcul フィルター エディターに切り替え</value></data>
+  <data name="UI.Sidebar.UnsavedList" xml:space="preserve"><value>未保存のリスト *</value></data>
+  <data name="UI.Sidebar.VerifyCertificates" xml:space="preserve"><value>証明書を検証</value></data>
+  <data name="UI.Sidebar.VisibilityFilters" xml:space="preserve"><value>表示フィルター</value></data>
+  <data name="UI.Startup.AccessDenied" xml:space="preserve"><value>アクセスが拒否されました</value></data>
+  <data name="UI.Startup.CatAll" xml:space="preserve"><value>すべて</value></data>
+  <data name="UI.Startup.CatBrowser" xml:space="preserve"><value>ブラウザー ヘルパー</value></data>
+  <data name="UI.Startup.CatNormal" xml:space="preserve"><value>通常スタートアップ</value></data>
+  <data name="UI.Startup.CatServices" xml:space="preserve"><value>サービス</value></data>
+  <data name="UI.Startup.CatTasks" xml:space="preserve"><value>スケジュールされたタスク</value></data>
+  <data name="UI.Startup.CopyInfo" xml:space="preserve"><value>情報をコピー</value></data>
+  <data name="UI.Startup.CreateBackup" xml:space="preserve"><value>バックアップを作成...</value></data>
+  <data name="UI.Startup.DeleteDetails" xml:space="preserve"><value>この操作は元に戻せません。先に無効化するかバックアップを作成することをおすすめします。</value></data>
+  <data name="UI.Startup.DeleteMessage" xml:space="preserve"><value>選択したスタートアップ項目を完全に削除してもよろしいですか？</value></data>
+  <data name="UI.Startup.DeleteTitle" xml:space="preserve"><value>スタートアップ項目の削除</value></data>
+  <data name="UI.Startup.ExportSelected" xml:space="preserve"><value>選択項目をエクスポート...</value></data>
+  <data name="UI.Startup.Header" xml:space="preserve"><value>スタートアップ マネージャー</value></data>
+  <data name="UI.Startup.Loading" xml:space="preserve"><value>スタートアップ項目を読み込んでいます...</value></data>
+  <data name="UI.Startup.MoveToRegistry" xml:space="preserve"><value>レジストリに移動</value></data>
+  <data name="UI.Startup.OpenFile" xml:space="preserve"><value>ファイルを開く</value></data>
+  <data name="UI.Startup.OpenLocation" xml:space="preserve"><value>場所を開く</value></data>
+  <data name="UI.Startup.SearchPlaceholder" xml:space="preserve"><value>スタートアップ項目、コマンド、パスを検索...</value></data>
+  <data name="UI.Startup.StatusCountFormat" xml:space="preserve"><value>{0} 件のスタートアップ項目を表示中</value></data>
+  <data name="UI.Startup.StatusDisabled" xml:space="preserve"><value>無効</value></data>
+  <data name="UI.Startup.StatusEnabled" xml:space="preserve"><value>有効</value></data>
+  <data name="UI.Startup.ToggleAllUsers" xml:space="preserve"><value>全ユーザー切り替え</value></data>
+  <data name="UI.Startup.WindowTitle" xml:space="preserve"><value>スタートアップ マネージャー — Fluent Uninstaller</value></data>
+  <data name="UI.TableCorner.ClearFiltering" xml:space="preserve"><value>フィルターをクリア</value></data>
+  <data name="UI.TableCorner.ClearSorting" xml:space="preserve"><value>並べ替えをクリア</value></data>
+  <data name="UI.TableCorner.Copy" xml:space="preserve"><value>コピー</value></data>
+  <data name="UI.TableCorner.CopyWithHeaders" xml:space="preserve"><value>ヘッダー付きでコピー</value></data>
+  <data name="UI.TableCorner.DeselectAll" xml:space="preserve"><value>すべて選択解除</value></data>
+  <data name="UI.TableCorner.ExportCsv" xml:space="preserve"><value>CSV にエクスポート</value></data>
+  <data name="UI.TableCorner.ExportSelectedCsv" xml:space="preserve"><value>選択項目を CSV にエクスポート</value></data>
+  <data name="UI.TableCorner.Paste" xml:space="preserve"><value>貼り付け</value></data>
+  <data name="UI.TableCorner.SelectAll" xml:space="preserve"><value>すべて選択</value></data>
+  <data name="UI.TableCorner.UngroupAll" xml:space="preserve"><value>すべてグループ解除</value></data>
+  <data name="UI.Target.BrowseFile" xml:space="preserve"><value>ファイルを参照...</value></data>
+  <data name="UI.Target.BrowseFolder" xml:space="preserve"><value>フォルダーを参照...</value></data>
+  <data name="UI.Target.DropFilesDesc" xml:space="preserve"><value>実行ファイル、ショートカット、またはインストール フォルダーをこのウィンドウに直接ドロップ (管理者モード用 UIPI 対応) するか、下から参照してください。</value></data>
+  <data name="UI.Target.DropFilesTitle" xml:space="preserve"><value>ファイル / フォルダーを選択またはドロップ</value></data>
+  <data name="UI.Target.FindMatching" xml:space="preserve"><value>一致するアプリを検索</value></data>
+  <data name="UI.Target.Header" xml:space="preserve"><value>ウィンドウまたはファイルからアプリを検索</value></data>
+  <data name="UI.Target.PickWindowDesc" xml:space="preserve"><value>ターゲット ボタンをクリックした後、外部アプリ ウィンドウにカーソルを合わせてクリックします (Esc でキャンセル)。</value></data>
+  <data name="UI.Target.PickWindowTitle" xml:space="preserve"><value>開いているウィンドウを選択</value></data>
+  <data name="UI.Target.TargetedPaths" xml:space="preserve"><value>対象パス</value></data>
+  <data name="UI.Target.WindowTitle" xml:space="preserve"><value>ウィンドウ / ファイルを指定 — Fluent Uninstaller</value></data>
+  <data name="UI.Toolbar.ColorLegend" xml:space="preserve"><value>カラー凡例</value></data>
+  <data name="UI.Toolbar.Columns" xml:space="preserve"><value>列...</value></data>
+  <data name="UI.Toolbar.Invert" xml:space="preserve"><value>反転</value></data>
+  <data name="UI.Toolbar.Manual" xml:space="preserve"><value>手動</value></data>
+  <data name="UI.Toolbar.Properties" xml:space="preserve"><value>プロパティ</value></data>
+  <data name="UI.Toolbar.QuietUninstall" xml:space="preserve"><value>サイレント削除</value></data>
+  <data name="UI.Toolbar.Refresh" xml:space="preserve"><value>更新</value></data>
+  <data name="UI.Toolbar.SelectAll" xml:space="preserve"><value>すべて選択</value></data>
+  <data name="UI.Toolbar.SelectNone" xml:space="preserve"><value>解除</value></data>
+  <data name="UI.Toolbar.Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="UI.Toolbar.Startup" xml:space="preserve"><value>スタートアップ</value></data>
+  <data name="UI.Toolbar.TargetWindow" xml:space="preserve"><value>ウィンドウ指定</value></data>
+  <data name="UI.Toolbar.Uninstall" xml:space="preserve"><value>アンインストール</value></data>
+  <data name="UI.Universal.DeleteSelected" xml:space="preserve"><value>選択項目を削除</value></data>
+  <data name="UI.Universal.Header" xml:space="preserve"><value>ユニバーサル アンインストーラー</value></data>
+  <data name="UI.Universal.SelectToDelete" xml:space="preserve"><value>削除するファイルとフォルダーを選択</value></data>
+  <data name="UI.Universal.WindowTitle" xml:space="preserve"><value>ユニバーサル アンインストーラー — Fluent Uninstaller</value></data>
+  <data name="UI.Wizard.BeginUninstall" xml:space="preserve"><value>アンインストールを開始</value></data>
+  <data name="UI.Wizard.ConcurrencyPowerHeader" xml:space="preserve"><value>同時実行と電源</value></data>
+  <data name="UI.Wizard.ConcurrencyToggle" xml:space="preserve"><value>複数のアンインストーラーを同時に実行する</value></data>
+  <data name="UI.Wizard.Header" xml:space="preserve"><value>アンインストール タスク開始ウィザード</value></data>
+  <data name="UI.Wizard.MaxConcurrent" xml:space="preserve"><value>最大同時アンインストーラー数</value></data>
+  <data name="UI.Wizard.NoRelatedApps" xml:space="preserve"><value>追加の関連アプリは検出されませんでした。そのまま次の手順に進めます。</value></data>
+  <data name="UI.Wizard.NoRunningProcesses" xml:space="preserve"><value>選択したアプリをロックしている実行中のプロセスはありません。安全に続行できます。</value></data>
+  <data name="UI.Wizard.OneLoudToggle" xml:space="preserve"><value>対話型 (通常) アンインストーラーは一度に 1 つだけ許可する</value></data>
+  <data name="UI.Wizard.PreventShutdownToggle" xml:space="preserve"><value>アンインストール中の PC のスリープ / シャットダウンを防止する</value></data>
+  <data name="UI.Wizard.ProcessesTitle" xml:space="preserve"><value>実行中のプロセスが使用しているファイル</value></data>
+  <data name="UI.Wizard.QueueHint" xml:space="preserve"><value>以下のアンインストール キューを確認してください。アプリは FU のインテリジェント ヒューリスティック並べ替えで順序付けされています。</value></data>
+  <data name="UI.Wizard.QuietAutomationHeader" xml:space="preserve"><value>サイレント モードと自動化</value></data>
+  <data name="UI.Wizard.QuietAutomatizationToggle" xml:space="preserve"><value>非サイレントアンインストーラーを自動化する (UIA3)</value></data>
+  <data name="UI.Wizard.QuietRetryToggle" xml:space="preserve"><value>失敗したサイレントアンインストーラーを対話モードで 1 回再試行する</value></data>
+  <data name="UI.Wizard.RefreshProcesses" xml:space="preserve"><value>プロセス一覧を更新</value></data>
+  <data name="UI.Wizard.RelatedFoundTitle" xml:space="preserve"><value>関連アプリが見つかりました</value></data>
+  <data name="UI.Wizard.RelatedToPrefix" xml:space="preserve"><value> — 関連先: </value></data>
+  <data name="UI.Wizard.ScanningProcesses" xml:space="preserve"><value>実行中のプロセスを確認しています...</value></data>
+  <data name="UI.Wizard.SimulateToggle" xml:space="preserve"><value>アンインストールをシミュレーションする (安全なドライラン)</value></data>
+  <data name="UI.Wizard.SimulateWarningMessage" xml:space="preserve"><value>実際のアプリやファイルは変更・削除されません。</value></data>
+  <data name="UI.Wizard.SimulateWarningTitle" xml:space="preserve"><value>シミュレーション モードが有効です</value></data>
+  <data name="UI.Wizard.Simulating" xml:space="preserve"><value>シミュレーション中</value></data>
+  <data name="UI.Wizard.Step0Subtitle" xml:space="preserve"><value>選択項目とあわせて検出された関連アプリを任意で含めます。</value></data>
+  <data name="UI.Wizard.Step0Title" xml:space="preserve"><value>関連アプリ</value></data>
+  <data name="UI.Wizard.Step1Subtitle" xml:space="preserve"><value>アンインストールする項目とインテリジェントな実行順序を確認します。</value></data>
+  <data name="UI.Wizard.Step1Title" xml:space="preserve"><value>アプリの確認</value></data>
+  <data name="UI.Wizard.Step2Subtitle" xml:space="preserve"><value>アンインストール前にファイルをロックしているアプリを閉じます。</value></data>
+  <data name="UI.Wizard.Step2Title" xml:space="preserve"><value>実行中のプロセス</value></data>
+  <data name="UI.Wizard.Step3Subtitle" xml:space="preserve"><value>同時実行、サイレント再試行、自動化、シミュレーション設定を調整します。</value></data>
+  <data name="UI.Wizard.Step3Title" xml:space="preserve"><value>アンインストール設定</value></data>
+  <data name="UI.Wizard.Step4Subtitle" xml:space="preserve"><value>アンインストールを開始する前にすべての詳細を再確認します。</value></data>
+  <data name="UI.Wizard.Step4Title" xml:space="preserve"><value>最終確認</value></data>
+  <data name="UI.Wizard.StepBadgeFormat" xml:space="preserve"><value>ステップ {0} / {1}</value></data>
+  <data name="UI.Wizard.SummaryApps" xml:space="preserve"><value>アプリ</value></data>
+  <data name="UI.Wizard.SummaryConcurrent" xml:space="preserve"><value>並列アンインストール</value></data>
+  <data name="UI.Wizard.SummaryFilesInUse" xml:space="preserve"><value>使用中のファイル</value></data>
+  <data name="UI.Wizard.SummaryOther" xml:space="preserve"><value>その他</value></data>
+  <data name="UI.Wizard.SummaryQuiet" xml:space="preserve"><value>サイレント モード</value></data>
+  <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>システムの復元ポイント</value></data>
+  <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>推定合計サイズ</value></data>
+  <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>アンインストール ウィザード — Fluent Uninstaller</value></data>
+</root>
