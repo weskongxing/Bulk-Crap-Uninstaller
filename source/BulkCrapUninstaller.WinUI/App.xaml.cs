@@ -27,9 +27,17 @@ public partial class App : Microsoft.UI.Xaml.Application
         _launchTarget = launchTarget;
         _rawArgs = rawArgs;
 
-        InitializeComponent();
-
         Services = ConfigureServices();
+
+        // Set Application.RequestedTheme before InitializeComponent / Window creation so
+        // PopupRoot / ContentDialog SmokeLayer / MenuFlyouts resolve the exact saved theme on frame 0.
+        var savedTheme = Services.GetRequiredService<ISettingsService>().Settings.AppThemeMode;
+        if (savedTheme == AppThemeMode.Dark)
+            RequestedTheme = ApplicationTheme.Dark;
+        else if (savedTheme == AppThemeMode.Light)
+            RequestedTheme = ApplicationTheme.Light;
+
+        InitializeComponent();
         WireGlobalExceptionHandlers();
     }
 
@@ -159,7 +167,11 @@ public partial class App : Microsoft.UI.Xaml.Application
             {
                 if (w.Content is FrameworkElement fe)
                 {
-                    fe.Loaded += (_, _) => Helpers.FlyoutBackdropHelper.AttachToTree(fe);
+                    fe.Loaded += (_, _) =>
+                    {
+                        Helpers.FlyoutBackdropHelper.AttachToTree(fe);
+                        Helpers.AutoHideScrollBarHelper.AttachToTree(fe);
+                    };
                 }
             };
 

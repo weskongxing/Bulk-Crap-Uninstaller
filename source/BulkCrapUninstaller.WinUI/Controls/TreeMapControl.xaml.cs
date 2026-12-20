@@ -1,7 +1,9 @@
+using System.Numerics;
 using Microsoft.UI;
 using Microsoft.UI.Input;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Xaml.Hosting;
 using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
 using Windows.Foundation;
@@ -50,11 +52,17 @@ public sealed partial class TreeMapControl : UserControl
     private static readonly SolidColorBrush WhiteBrush = new(Colors.White);
 
     private readonly List<TileSlot> _slots = new();
+    private readonly List<Border> _borderPool = new();
+    private readonly List<TextBlock> _textPool = new();
     private TileSlot? _hoveredSlot;
     private Func<double, double, IReadOnlyList<TreeMapVisualTile>>? _layoutProvider;
     private readonly Microsoft.UI.Dispatching.DispatcherQueueTimer _resizeDebounceTimer;
+    private readonly RectangleGeometry _rootClipGeometry = new();
+    private Microsoft.UI.Composition.Visual? _tilesVisual;
     private double _lastRenderedWidth;
     private double _lastRenderedHeight;
+    private bool _isInteractiveResizing;
+    private bool _needsRefreshAfterResize;
 
     public event EventHandler<TreeMapTileInteractionEventArgs>? TileClicked;
     public event EventHandler<TreeMapTileInteractionEventArgs>? TileRightClicked;
@@ -63,11 +71,30 @@ public sealed partial class TreeMapControl : UserControl
     public TreeMapControl()
     {
         InitializeComponent();
-        TilesCanvas.CacheMode = new BitmapCache();
+        RootGrid.Clip = _rootClipGeometry;
+        _tilesVisual = ElementCompositionPreview.GetElementVisual(TilesCanvas);
         _resizeDebounceTimer = DispatcherQueue.CreateTimer();
-        _resizeDebounceTimer.Interval = TimeSpan.FromMilliseconds(150);
+        _resizeDebounceTimer.Interval = TimeSpan.FromMilliseconds(180);
         _resizeDebounceTimer.IsRepeating = false;
         _resizeDebounceTimer.Tick += (_, _) => RefreshLayout();
+    }
+
+    public void BeginInteractiveResize()
+    {
+        _isInteractiveResizing = true;
+        _needsRefreshAfterResize = false;
+        _resizeDebounceTimer.Stop();
+        HoverTipBorder.Visibility = Visibility.Collapsed;
+    }
+
+    public void EndInteractiveResize()
+    {
+        _isInteractiveResizing = false;
+        if (_needsRefreshAfterResize)
+        {
+            _needsRefreshAfterResize = false;
+            RefreshLayout();
+        }
     }
 
     public void SetLayoutProvider(Func<double, double, IReadOnlyList<TreeMapVisualTile>> layoutProvider)
@@ -78,7 +105,8 @@ public sealed partial class TreeMapControl : UserControl
 
     public void RefreshLayout()
     {
-        TilesCanvas.Children.Clear();
+        if (_tilesVisual != null)
+            _tilesVisual.Scale = Vector3.One;
         _slots.Clear();
         _hoveredSlot = null;
         HoverTipBorder.Visibility = Visibility.Collapsed;
@@ -87,12 +115,18 @@ public sealed partial class TreeMapControl : UserControl
         var height = RootGrid.ActualHeight;
         if (_layoutProvider == null || width < 16 || height < 16)
         {
+            HideUnusedPooledBorders(0);
             EmptyStateText.Visibility = Visibility.Collapsed;
             return;
         }
 
         _lastRenderedWidth = width;
         _lastRenderedHeight = height;
+        // Pin TilesCanvas layout size to the rendered dimensions so Composition Visual.Scale during
+        // window resize NEVER triggers XAML re-measure or BitmapCache re-rasterization of 120 tiles.
+        TilesCanvas.Width = width;
+        TilesCanvas.Height = height;
+        _rootClipGeometry.Rect = new Rect(0, 0, width, height);
 
         var tiles = _layoutProvider(width, height);
         EmptyStateText.Visibility = tiles.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
@@ -101,6 +135,7 @@ public sealed partial class TreeMapControl : UserControl
         var borderDefaultBrush = GetTileStrokeBrush();
 
         var rendered = 0;
+        var textIndex = 0;
         foreach (var tile in tiles)
         {
             if (rendered >= MaxRenderedTiles)
@@ -113,51 +148,118 @@ public sealed partial class TreeMapControl : UserControl
             var w = Math.Max(4, tile.Width - pad * 2);
             var h = Math.Max(4, tile.Height - pad * 2);
 
-            var border = new Border
+            Border border;
+            if (rendered < _borderPool.Count)
             {
-                Width = w,
-                Height = h,
-                CornerRadius = new CornerRadius(Math.Min(4, Math.Min(w, h) / 3)),
-                Background = GetCachedBrush(tile.FillColor),
-                BorderBrush = tile.IsSelected ? accentBrush : borderDefaultBrush,
-                BorderThickness = tile.IsSelected ? new Thickness(2) : new Thickness(1),
-                Padding = new Thickness(4, 2, 4, 2)
-            };
+                border = _borderPool[rendered];
+                border.Visibility = Visibility.Visible;
+            }
+            else
+            {
+                border = new Border { Padding = new Thickness(4, 2, 4, 2) };
+                _borderPool.Add(border);
+                TilesCanvas.Children.Add(border);
+            }
+
+            border.Width = w;
+            border.Height = h;
+            border.CornerRadius = new CornerRadius(Math.Min(4, Math.Min(w, h) / 3));
+            border.Background = GetCachedBrush(tile.FillColor);
+            border.BorderBrush = tile.IsSelected ? accentBrush : borderDefaultBrush;
+            border.BorderThickness = tile.IsSelected ? new Thickness(2) : new Thickness(1);
 
             if (w >= 48 && h >= 22)
             {
-                var fgBrush = GetContrastingForegroundBrush(tile.FillColor);
-                var tb = new TextBlock
+                TextBlock tb;
+                if (border.Child is TextBlock existingTb)
                 {
-                    Text = tile.Label,
-                    FontSize = h >= 44 ? 12 : 10,
-                    FontWeight = tile.IsSelected ? Microsoft.UI.Text.FontWeights.SemiBold : Microsoft.UI.Text.FontWeights.Normal,
-                    Foreground = fgBrush,
-                    TextTrimming = TextTrimming.CharacterEllipsis,
-                    TextWrapping = h >= 42 ? TextWrapping.Wrap : TextWrapping.NoWrap,
-                    VerticalAlignment = VerticalAlignment.Top
-                };
-                border.Child = tb;
+                    tb = existingTb;
+                }
+                else
+                {
+                    if (textIndex < _textPool.Count)
+                    {
+                        tb = _textPool[textIndex];
+                    }
+                    else
+                    {
+                        tb = new TextBlock
+                        {
+                            TextTrimming = TextTrimming.CharacterEllipsis,
+                            VerticalAlignment = VerticalAlignment.Top
+                        };
+                        _textPool.Add(tb);
+                    }
+                    if (tb.Parent is Border oldParent && !ReferenceEquals(oldParent, border))
+                        oldParent.Child = null;
+                    border.Child = tb;
+                }
+                textIndex++;
+
+                tb.Text = tile.Label;
+                tb.FontSize = h >= 44 ? 12 : 10;
+                tb.FontWeight = tile.IsSelected ? Microsoft.UI.Text.FontWeights.SemiBold : Microsoft.UI.Text.FontWeights.Normal;
+                tb.Foreground = GetContrastingForegroundBrush(tile.FillColor);
+                tb.TextWrapping = h >= 42 ? TextWrapping.Wrap : TextWrapping.NoWrap;
+            }
+            else if (border.Child != null)
+            {
+                border.Child = null;
             }
 
             Canvas.SetLeft(border, tile.X + pad);
             Canvas.SetTop(border, tile.Y + pad);
-            TilesCanvas.Children.Add(border);
 
             _slots.Add(new TileSlot(tile, border, new Rect(tile.X, tile.Y, tile.Width, tile.Height)));
             rendered++;
+        }
+
+        HideUnusedPooledBorders(rendered);
+    }
+
+    private void HideUnusedPooledBorders(int usedCount)
+    {
+        for (var i = usedCount; i < _borderPool.Count; i++)
+        {
+            var b = _borderPool[i];
+            if (b.Visibility != Visibility.Collapsed)
+            {
+                b.Visibility = Visibility.Collapsed;
+                b.Child = null;
+            }
         }
     }
 
     private void RootGrid_SizeChanged(object sender, SizeChangedEventArgs e)
     {
+        _rootClipGeometry.Rect = new Rect(0, 0, e.NewSize.Width, e.NewSize.Height);
+
         if (Math.Abs(e.NewSize.Width - _lastRenderedWidth) < 4 &&
             Math.Abs(e.NewSize.Height - _lastRenderedHeight) < 4)
         {
             return;
         }
 
-        // Debounce relayout during interactive window resize to prevent frame drops.
+        // Pure DWM Composition Visual.Scale over the fixed-size TilesCanvas:
+        // zero XAML RenderTransform invalidation, zero BitmapCache re-rasterization, zero allocations!
+        if (_tilesVisual != null &&
+            _lastRenderedWidth > 16 && _lastRenderedHeight > 16 &&
+            e.NewSize.Width > 16 && e.NewSize.Height > 16)
+        {
+            _tilesVisual.Scale = new Vector3(
+                (float)(e.NewSize.Width / _lastRenderedWidth),
+                (float)(e.NewSize.Height / _lastRenderedHeight),
+                1f);
+            if (HoverTipBorder.Visibility != Visibility.Collapsed)
+                HoverTipBorder.Visibility = Visibility.Collapsed;
+        }
+
+        if (_isInteractiveResizing)
+        {
+            _needsRefreshAfterResize = true;
+            return;
+        }
+
         _resizeDebounceTimer.Stop();
         _resizeDebounceTimer.Start();
     }

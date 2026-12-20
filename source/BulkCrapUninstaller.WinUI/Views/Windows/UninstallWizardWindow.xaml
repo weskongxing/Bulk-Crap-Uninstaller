@@ -161,8 +161,8 @@
                                         <TextBlock Text="{x:Bind ProcessName}" Style="{StaticResource BodyStrongTextBlockStyle}" />
                                         <TextBlock Text="{x:Bind ExecutablePath}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" />
                                     </StackPanel>
-                                    <Button Grid.Column="1" Content="Close" Tag="{x:Bind}" Click="CloseProc_Click" />
-                                    <Button Grid.Column="2" Content="Kill" Tag="{x:Bind}" Click="KillProc_Click" />
+                                    <Button Grid.Column="1" Content="Close" Tag="{x:Bind}" Loaded="CloseProcButton_Loaded" Click="CloseProc_Click" />
+                                    <Button Grid.Column="2" Content="Kill" Tag="{x:Bind}" Loaded="KillProcButton_Loaded" Click="KillProc_Click" />
                                 </Grid>
                             </DataTemplate>
                         </ListView.ItemTemplate>

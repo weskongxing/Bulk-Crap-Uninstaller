@@ -1993,7 +1993,7 @@ Si el proceso parece atascarse pulse "Saltar" para evitar tener que esperar a qu
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Propiedades de la aplicación — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Color de énfasis</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Sigue el color de énfasis de Windows en directo o elige cualquier color Fluent personalizado con actualización instantánea de 7 tonos.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Base)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrílico</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Añadir carpeta...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Cachés, privacidad y avanzado</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Se ha vaciado la caché de información de aplicaciones.</value></data>
@@ -2111,7 +2111,7 @@ Si el proceso parece atascarse pulse "Saltar" para evitar tener que esperar a qu
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Desactivado por defecto. Comparte estadísticas anónimas de versión y funciones.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simular desinstalación (prueba sin cambios)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Prueba flujos de trabajo sin eliminar ningún programa ni resto real.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Acrílico fino</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Material de fondo de ventana</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Cambia en directo entre Windows 11 Mica, Mica Alt, Desktop Acrylic y Thin Acrylic en todas las ventanas abiertas.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Configuración — Fluent Uninstaller</value></data>
@@ -2249,4 +2249,45 @@ Si el proceso parece atascarse pulse "Saltar" para evitar tener que esperar a qu
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Punto de restauración del sistema</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tamaño total estimado</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Asistente de desinstalación — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Buscar en Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Finalizar</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Listo</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Estos procesos están utilizando archivos de las aplicaciones seleccionadas.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Cierra las aplicaciones en ejecución antes de continuar</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Cerrar todo normalmente</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Forzar cierre de todo</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Procesos en ejecución detectados</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Pausar</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Reanudar</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>En ejecución</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>En pausa</value>
+  </data>
 </root>

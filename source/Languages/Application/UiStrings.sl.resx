@@ -1946,7 +1946,7 @@ Izberete lahko mapo, ki vsebuje več aplikacij, da jih vse odstranite.</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Lastnosti aplikacije — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Poudarna barva</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Sledite sistemski poudarni barvi Windows v živo ali izberite poljubno barvo Fluent s takojšnjo osvežitvijo 7-odtenkovne palete.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Osnovni)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akril</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Dodaj mapo...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Predpomnilniki, zasebnost in napredno</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Predpomnilnik podatkov o aplikacijah je bil počiščen.</value></data>
@@ -2064,7 +2064,7 @@ Izberete lahko mapo, ki vsebuje več aplikacij, da jih vse odstranite.</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Privzeto onemogočeno. Deli anonimno statistiko različic in funkcij.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simuliraj odstranjevanje (suhi zagon)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Preizkusi poteke dela brez odstranjevanja dejanskih programov ali ostankov.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Tanek akril</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Material ozadja okna</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>V živo preklapljajte med Windows 11 Mica, Mica Alt, Desktop Acrylic in Thin Acrylic v vseh odprtih oknih.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Nastavitve — Fluent Uninstaller</value></data>
@@ -2202,4 +2202,45 @@ Izberete lahko mapo, ki vsebuje več aplikacij, da jih vse odstranite.</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Obnovitvena točka sistema</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Ocenjena skupna velikost</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Čarovnik za odstranjevanje — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Išči v Bingu</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Končaj</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Zapri</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Pripravljeno</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Ti procesi trenutno uporabljajo datoteke izbranih aplikacij.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Pred nadaljevanjem zaprite zagnane aplikacije</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Zapri vse običajno</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Vsili končanje vseh</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Osveži</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Zaznani aktivni procesi</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Nadaljuj</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Prekliči</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Prekini</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Premor</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Nadaljuj</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Se izvaja</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Začasno ustavljeno</value>
+  </data>
 </root>

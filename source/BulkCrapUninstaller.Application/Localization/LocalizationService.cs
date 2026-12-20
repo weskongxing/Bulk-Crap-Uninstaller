@@ -212,13 +212,35 @@ namespace BulkCrapUninstaller.Application.Localization
 
                 foreach (var c in _supportedCultures)
                 {
-                    // Re-fetch CultureInfo by name so DisplayName reflects current UI culture cleanly
                     var fresh = CultureInfo.GetCultureInfo(c.Name);
-                    list.Add(new LanguageOption(fresh.Name, fresh.DisplayName, fresh.NativeName, fresh));
+                    var cleanNative = FormatCleanNativeName(fresh);
+                    list.Add(new LanguageOption(fresh.Name, cleanNative, cleanNative, fresh));
                 }
 
                 return list;
             }
+        }
+
+        /// <summary>
+        /// Formats a clean native language name without redundant translated parentheses
+        /// (e.g., "日本語", "Deutsch", "Français", "Русский") while preserving genuine script/region
+        /// qualifiers ("中文(简体)", "中文(繁體)", "English (United States)", "Português (Brasil)", "Português (Portugal)").
+        /// </summary>
+        public static string FormatCleanNativeName(CultureInfo culture)
+        {
+            if (culture == null) throw new ArgumentNullException(nameof(culture));
+
+            if (culture.Name.Equals("pt", StringComparison.OrdinalIgnoreCase))
+                return "Português (Portugal)";
+
+            var native = culture.NativeName;
+            if (string.IsNullOrWhiteSpace(native))
+                return culture.Name;
+
+            if (char.IsLower(native[0]))
+                return char.ToUpper(native[0], culture) + native.Substring(1);
+
+            return native;
         }
 
         public CultureInfo CurrentCulture { get; private set; }

@@ -1,5 +1,5 @@
 ﻿; Tested with innosetup-6.4.3
-; Fluent Uninstaller (FU) v0.6.0 Installer Script
+; Fluent Uninstaller (FU) v0.7.8 Installer Script
 ;
 ; Default (Normal): self-contained WinUI 3 Unpackaged binaries for x64 and ARM64 (supports Standard & Portable install)
 ; Light (#define Light): framework-dependent binaries for x64 and ARM64 (downloads .NET 8 Desktop Runtime if needed)

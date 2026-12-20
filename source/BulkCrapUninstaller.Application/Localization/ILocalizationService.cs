@@ -10,9 +10,7 @@ namespace BulkCrapUninstaller.Application.Localization
     {
         public string Label => string.IsNullOrEmpty(Code)
             ? DisplayName
-            : (string.Equals(NativeName, DisplayName, StringComparison.OrdinalIgnoreCase)
-                ? NativeName
-                : $"{NativeName} ({DisplayName})");
+            : NativeName;
 
         public override string ToString() => Label;
     }

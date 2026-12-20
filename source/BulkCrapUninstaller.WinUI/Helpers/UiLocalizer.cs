@@ -447,10 +447,12 @@ internal static class UiLocalizer
         map.TryAdd("Display Name", "UI.Column.DisplayName");
         map.TryAdd("Select None", "UI.Toolbar.SelectNone");
         map.TryAdd("All remaining uninstallers are quiet or automated and require no further input.", "UI.Dialog.WalkAway.Message");
-        map.TryAdd("These processes are currently using files belonging to the target application(s).", "UI.Wizard.Step2Subtitle");
+        map.TryAdd("Close running applications before proceeding", "UI.RunningProc.HeaderTitle");
+        map.TryAdd("These processes are currently using files belonging to the target application(s).", "UI.RunningProc.Message");
         map.TryAdd("Checked items will be permanently removed from disk. Uncheck anything you want to keep.", "UI.Universal.SelectToDelete");
         map.TryAdd("Click or drag to pick any open application window", "UI.Target.PickWindowDesc");
         map.TryAdd("Your feedback helps improve detection accuracy, leftover rules, and Windows 11 support.", "UI.Dialog.Feedback.Body");
+        map.TryAdd("Acrylic (Base)", "UI.Settings.Acrylic");
         map.TryAdd("Enjoy native Mica/Acrylic materials, customizable live accent colors, Segoe UI Variable typography, and full feature parity.", "UI.Dialog.About.Description");
 
         return map;

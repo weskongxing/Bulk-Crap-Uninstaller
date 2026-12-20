@@ -1868,7 +1868,7 @@ uninstaller</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>خصائص التطبيق — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>لون التمييز</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>اتبع لون تمييز نظام Windows مباشرة أو اختر أي لون Fluent مخصص مع تحديث فوري للوحة من 7 درجات.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (أساسي)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>أكريليك</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>إضافة مجلد...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>الذاكرة المؤقتة، الخصوصية والمتقدم</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>تم مسح ذاكرة التخزين المؤقت لمعلومات التطبيقات.</value></data>
@@ -1986,7 +1986,7 @@ uninstaller</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>معطلة افتراضياً. مشاركة إحصاءات مجهولة حول الإصدار والميزات.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>محاكاة إلغاء التثبيت (تجربة آمنة)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>اختبار سير العمل دون إزالة أي برامج أو بقايا فعلية.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>أكريليك رقيق</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>خامة خلفية النافذة</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>التبديل الفوري بين Mica وMica Alt وDesktop Acrylic وThin Acrylic في Windows 11 عبر جميع النوافذ المفتوحة.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>الإعدادات — Fluent Uninstaller</value></data>
@@ -2124,4 +2124,45 @@ uninstaller</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>نقطة استعادة النظام</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>إجمالي الحجم التقديري</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>معالج إلغاء التثبيت — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>البحث في Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>جاهز</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>تستخدم هذه العمليات حاليًا ملفات تابعة للتطبيقات المحددة.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>أغلق التطبيقات قيد التشغيل قبل المتابعة</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>إغلاق الكل بلطف</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>إنهاء الكل بالقوة</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>تم اكتشاف عمليات قيد التشغيل</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>متابعة</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>إيقاف</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>إيقاف مؤقت</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>استئناف</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>قيد التشغيل</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>متوقف مؤقتًا</value>
+  </data>
 </root>

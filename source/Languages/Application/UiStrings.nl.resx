@@ -2004,7 +2004,7 @@ Dit kan gebeuren als de de-installer 'crasht' of een nieuw proces start en deze 
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>App-eigenschappen — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Accentkleur</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Volg de Windows-systeemaccentkleur live of kies een eigen Fluent-kleur met directe vernieuwing van het 7-tintenpalet.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Basis)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acryl</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Map toevoegen...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Caches, privacy &amp; geavanceerd</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>De cache met app-informatie is gewist.</value></data>
@@ -2122,7 +2122,7 @@ Dit kan gebeuren als de de-installer 'crasht' of een nieuw proces start en deze 
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Standaard uitgeschakeld. Deel anonieme versie-/functiestatistieken.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Verwijdering simuleren (proefrun)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Test workflows zonder echte programma's of restanten te verwijderen.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Dun acryl</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Vensterachtergrondmateriaal</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Schakel live tussen Windows 11 Mica, Mica Alt, Desktop Acrylic en Thin Acrylic in alle open vensters.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Instellingen — Fluent Uninstaller</value></data>
@@ -2260,4 +2260,45 @@ Dit kan gebeuren als de de-installer 'crasht' of een nieuw proces start en deze 
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Systeemherstelpunt</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Totale geschatte grootte</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Verwijderwizard — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Zoeken met Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Beëindigen</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Sluiten</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Gereed</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Deze processen gebruiken momenteel bestanden van de geselecteerde toepassing(en).</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Sluit actieve apps voordat u doorgaat</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Alles netjes sluiten</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Alles geforceerd sluiten</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Actieve processen gedetecteerd</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Afbreken</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Pauzeren</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Hervatten</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Gepauzeerd</value>
+  </data>
 </root>

@@ -31,6 +31,7 @@ public sealed class WinUIWindowService : IWindowService
     private SettingsWindow? _openSettingsWindow;
     private StartupManagerWindow? _openStartupManagerWindow;
     private DebugWindow? _openDebugWindow;
+    private readonly Dictionary<string, PropertiesWindow> _openPropertiesWindows = new(StringComparer.OrdinalIgnoreCase);
 
     public WinUIWindowService(IServiceProvider services, WindowRegistry windowRegistry)
     {
@@ -164,14 +165,62 @@ public sealed class WinUIWindowService : IWindowService
 
     public Task ShowPropertiesAsync(IReadOnlyList<ApplicationUninstallerEntry> entries)
     {
-        return ShowWindowAndWaitAsync<bool>(
-            () => new PropertiesWindow(
-                entries,
-                _services.GetRequiredService<IAppPropertiesService>(),
-                _services.GetRequiredService<IClipboardService>(),
-                _services.GetRequiredService<IFilePickerService>(),
-                _services.GetRequiredService<IDialogService>()),
-            _ => true);
+        var key = BuildPropertiesKey(entries);
+        var tcs = new TaskCompletionSource<bool>();
+
+        PostToUiThread(() =>
+        {
+            try
+            {
+                if (_openPropertiesWindows.TryGetValue(key, out var existing) &&
+                    _windowRegistry.IsWindowOpen(existing))
+                {
+                    BringWindowToFront(existing);
+                    tcs.TrySetResult(true);
+                    return;
+                }
+
+                var window = new PropertiesWindow(
+                    entries,
+                    _services.GetRequiredService<IAppPropertiesService>(),
+                    _services.GetRequiredService<IClipboardService>(),
+                    _services.GetRequiredService<IFilePickerService>(),
+                    _services.GetRequiredService<IDialogService>());
+
+                _openPropertiesWindows[key] = window;
+                _windowRegistry.Register(window);
+                WindowPositionHelper.CenterOverParent(window, _windowRegistry.GetMainWindow());
+                window.Closed += (_, _) =>
+                {
+                    if (_openPropertiesWindows.TryGetValue(key, out var current) && ReferenceEquals(current, window))
+                        _openPropertiesWindows.Remove(key);
+                    tcs.TrySetResult(true);
+                };
+                Win32Interop.ActivateSmoothly(window);
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine("[WinUIWindowService.ShowPropertiesAsync] " + ex);
+                tcs.TrySetException(ex);
+            }
+        });
+
+        return tcs.Task;
+    }
+
+    private static string BuildPropertiesKey(IReadOnlyList<ApplicationUninstallerEntry> entries)
+    {
+        if (entries == null || entries.Count == 0)
+            return "__empty__";
+
+        return string.Join("|", entries
+            .Select(e =>
+                !string.IsNullOrWhiteSpace(e.RegistryPath) ? e.RegistryPath :
+                !string.IsNullOrWhiteSpace(e.RegistryKeyName) ? e.RegistryKeyName :
+                !string.IsNullOrWhiteSpace(e.InstallLocation) ? $"{e.DisplayName}@{e.InstallLocation}" :
+                !string.IsNullOrWhiteSpace(e.DisplayName) ? e.DisplayName :
+                e.GetHashCode().ToString())
+            .OrderBy(k => k, StringComparer.OrdinalIgnoreCase));
     }
 
     public Task ShowSettingsAsync(int initialTabIndex = 0)
@@ -454,39 +503,49 @@ public sealed class WinUIWindowService : IWindowService
 
     private async Task<T> ShowContentDialogAsync<T>(Func<XamlRoot, Task<T>> showAsync)
     {
-        await _windowRegistry.DialogGate.WaitAsync();
-        try
+        var tcs = new TaskCompletionSource<T>(TaskCreationOptions.RunContinuationsAsynchronously);
+        RunOnUiThread(async () =>
         {
-            var tcs = new TaskCompletionSource<T>();
-            RunOnUiThread(async () =>
+            SemaphoreSlim? gate = null;
+            var acquired = false;
+            try
             {
-                try
+                // Yield one tick so any invoking MenuBar/MenuFlyout finishes closing cleanly before ContentDialog opens.
+                await Task.Yield();
+                var hostWindow = _windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow();
+                ContentDialogHelper.EnsureHostWindowVisible(hostWindow);
+                var root = _windowRegistry.TryGetXamlRoot(hostWindow) ?? _windowRegistry.GetActiveXamlRoot();
+                if (root == null)
                 {
-                    // Yield one tick so any invoking MenuBar/MenuFlyout finishes closing cleanly before ContentDialog opens.
-                    await Task.Yield();
-                    ContentDialogHelper.EnsureHostWindowVisible(_windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow());
-                    var root = _windowRegistry.GetActiveXamlRoot();
-                    if (root == null)
-                    {
-                        tcs.TrySetResult(default!);
-                        return;
-                    }
-
-                    var result = await showAsync(root);
-                    tcs.TrySetResult(result);
-                }
-                catch (Exception ex)
-                {
-                    Console.Error.WriteLine("[WinUIWindowService.ShowContentDialog] " + ex);
                     tcs.TrySetResult(default!);
+                    return;
                 }
-            });
-            return await tcs.Task;
-        }
-        finally
-        {
-            _windowRegistry.DialogGate.Release();
-        }
+
+                gate = _windowRegistry.GetDialogGate(root);
+                await gate.WaitAsync();
+                acquired = true;
+
+                root = _windowRegistry.TryGetXamlRoot(hostWindow) ?? _windowRegistry.GetActiveXamlRoot();
+                if (root == null)
+                {
+                    tcs.TrySetResult(default!);
+                    return;
+                }
+
+                var result = await showAsync(root);
+                tcs.TrySetResult(result);
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine("[WinUIWindowService.ShowContentDialog] " + ex);
+                tcs.TrySetResult(default!);
+            }
+            finally
+            {
+                if (acquired) gate?.Release();
+            }
+        });
+        return await tcs.Task;
     }
 
     private void PostToUiThread(Action action)

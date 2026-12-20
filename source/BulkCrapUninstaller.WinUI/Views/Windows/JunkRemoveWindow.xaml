@@ -111,6 +111,9 @@
                         </Grid>
                     </DataTemplate>
                 </ListView.ItemTemplate>
+                <ListView.Footer>
+                    <Border Height="28" IsHitTestVisible="False" />
+                </ListView.Footer>
             </ListView>
         </Border>
 

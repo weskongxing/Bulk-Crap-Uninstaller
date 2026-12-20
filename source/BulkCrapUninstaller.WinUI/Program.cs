@@ -114,6 +114,13 @@ public static class Program
             }
         }
 
+        // Guarantee clean process exit after WinUI Application.Start returns so no lingering
+        // WinRT/COM worker thread can keep FluentUninstaller.exe alive in Task Manager.
+        if (mode == HostLaunchMode.Main)
+        {
+            Environment.Exit(exitCode);
+        }
+
         return exitCode;
     }
 

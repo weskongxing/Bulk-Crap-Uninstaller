@@ -19,6 +19,7 @@ namespace BulkCrapUninstaller.Application.Services
     public enum OnlineSearchEngine
     {
         Google,
+        Bing,
         AlternativeTo,
         Slant,
         FossHub,
@@ -42,6 +43,7 @@ namespace BulkCrapUninstaller.Application.Services
             var (prefix, useFullName, separator) = engine switch
             {
                 OnlineSearchEngine.Google => ("https://www.google.com/search?q=", true, SearchSeparatorType.Plus),
+                OnlineSearchEngine.Bing => ("https://www.bing.com/search?q=", true, SearchSeparatorType.Plus),
                 OnlineSearchEngine.FileHippo => ("http://filehippo.com/search?q=", false, SearchSeparatorType.Plus),
                 OnlineSearchEngine.SourceForge => ("https://sourceforge.net/directory/?q=", false, SearchSeparatorType.Escaped),
                 OnlineSearchEngine.FossHub => ("https://www.fosshub.com/search/", false, SearchSeparatorType.Escaped),

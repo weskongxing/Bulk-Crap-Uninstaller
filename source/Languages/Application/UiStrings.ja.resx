@@ -1989,7 +1989,7 @@ Fluent Uninstallerは「手動でアンインストール」オプションを�
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>アプリのプロパティ — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>アクセント カラー</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Windows のシステム アクセント カラーにリアルタイム連動するか、カスタム Fluent カラーを選択して 7 階調パレットを即時更新します。</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (ベース)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>アクリル</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>フォルダーを追加...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>キャッシュ、プライバシーと詳細設定</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>アプリ情報キャッシュをクリアしました。</value></data>
@@ -2107,7 +2107,7 @@ Fluent Uninstallerは「手動でアンインストール」オプションを�
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>既定では無効です。匿名のバージョン・機能統計を共有します。</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>アンインストールのシミュレーション (ドライラン)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>実際のプログラムや残留項目を削除せずにワークフローをテストします。</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>薄型アクリル</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>ウィンドウ背景マテリアル</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>開いているすべてのウィンドウで Windows 11 の Mica、Mica Alt、Desktop Acrylic、Thin Acrylic をリアルタイムに切り替えます。</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>設定 — Fluent Uninstaller</value></data>
@@ -2245,4 +2245,45 @@ Fluent Uninstallerは「手動でアンインストール」オプションを�
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>システムの復元ポイント</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>推定合計サイズ</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>アンインストール ウィザード — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Bing で検索</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>終了</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>閉じる</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>準備完了</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>これらのプロセスは現在、対象アプリケーションのファイルを使用しています。</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>続行する前に実行中のアプリを閉じてください</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>すべて正常終了</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>すべて強制終了</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>実行中のプロセスを検出</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>中止</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>実行中</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>一時停止中</value>
+  </data>
 </root>

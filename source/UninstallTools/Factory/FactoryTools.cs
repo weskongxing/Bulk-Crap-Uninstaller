@@ -17,6 +17,8 @@ namespace UninstallTools.Factory
 {
     internal static class FactoryTools
     {
+        private const int HelperProcessTimeoutMs = 45000;
+
         /// <summary>
         /// Warning: only use with helpers that output unicode and use 0 as success return code.
         /// </summary>
@@ -33,16 +35,33 @@ namespace UninstallTools.Factory
                 StandardOutputEncoding = Encoding.Unicode
             }))
             {
+                if (process == null) return null;
+
                 try
                 {
                     var sw = Stopwatch.StartNew();
-                    var output = process?.StandardOutput.ReadToEnd();
+                    var readTask = process.StandardOutput.ReadToEndAsync();
+                    var exited = process.WaitForExit(HelperProcessTimeoutMs);
+                    if (!exited)
+                    {
+                        Trace.WriteLine($"[Timeout] Helper command timed out after {HelperProcessTimeoutMs}ms: {filename} {args}");
+                        try { process.Kill(true); } catch { }
+                        return null;
+                    }
+
+                    // Ensure async stdout reader finishes after process exit
+                    var output = readTask.Wait(5000) ? readTask.Result : null;
                     Trace.WriteLine($"[Performance] Running command {filename} {args} took {sw.ElapsedMilliseconds}ms");
-                    return process?.ExitCode == 0 ? output : null;
+                    return process.ExitCode == 0 ? output : null;
                 }
                 catch (Win32Exception ex)
                 {
                     PremadeDialogs.GenericError(ex);
+                    return null;
+                }
+                catch (InvalidOperationException ex)
+                {
+                    Trace.WriteLine($"[HelperError] {filename} {args}: {ex.Message}");
                     return null;
                 }
             }

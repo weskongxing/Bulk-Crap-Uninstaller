@@ -1,11 +1,14 @@
 using BulkCrapUninstaller.Application.Abstractions;
 using BulkCrapUninstaller.WinUI.Views.Dialogs;
+using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 
 namespace BulkCrapUninstaller.WinUI.Services;
 
 /// <summary>
 /// Dual-progress-bar cancellable Fluent progress dialog service (replaces legacy KlocTools LoadingDialog).
+/// Leak-proof per-XamlRoot gating and race-safe fast-completion dismissal guarantee that
+/// ProgressOverlayDialog can never hang awaiting dialogTask or leak DialogGate.
 /// </summary>
 public sealed class WinUIProgressService : IProgressService
 {
@@ -23,20 +26,10 @@ public sealed class WinUIProgressService : IProgressService
         dq ??= window?.DispatcherQueue;
         if (window == null || dq == null)
         {
-            using var headlessCts = new CancellationTokenSource();
-            var headlessReporter = new NullProgressReporter(headlessCts.Token);
-            try
-            {
-                await work(headlessReporter);
-                return null;
-            }
-            catch (Exception ex)
-            {
-                return ex;
-            }
+            return await RunHeadlessAsync(work);
         }
 
-        var tcs = new TaskCompletionSource<Exception?>();
+        var tcs = new TaskCompletionSource<Exception?>(TaskCreationOptions.RunContinuationsAsynchronously);
         void Start()
         {
             _ = ExecuteOnUiThreadAsync(window, title, work, canCancel, tcs);
@@ -44,50 +37,99 @@ public sealed class WinUIProgressService : IProgressService
 
         if (dq.HasThreadAccess)
             Start();
-        else
-            dq.TryEnqueue(Start);
+        else if (!dq.TryEnqueue(Start))
+            return await RunHeadlessAsync(work);
 
         return await tcs.Task;
     }
 
+    private static async Task<Exception?> RunHeadlessAsync(Func<IProgressReporter, Task> work)
+    {
+        using var headlessCts = new CancellationTokenSource();
+        var headlessReporter = new NullProgressReporter(headlessCts.Token);
+        try
+        {
+            await Task.Run(() => work(headlessReporter));
+            return null;
+        }
+        catch (OperationCanceledException)
+        {
+            return null;
+        }
+        catch (Exception ex)
+        {
+            return ex;
+        }
+    }
+
     private async Task ExecuteOnUiThreadAsync(
-        Microsoft.UI.Xaml.Window window,
+        Window fallbackWindow,
         string title,
         Func<IProgressReporter, Task> work,
         bool canCancel,
         TaskCompletionSource<Exception?> tcs)
     {
-        await _windowRegistry.DialogGate.WaitAsync();
         using var cts = new CancellationTokenSource();
-        var xamlRoot = _windowRegistry.GetActiveXamlRoot();
+
+        // Pick a live XamlRoot (prefer active window, fall back to main window) and acquire its per-XamlRoot gate.
+        var hostWindow = _windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow() ?? fallbackWindow;
+        var xamlRoot = _windowRegistry.TryGetXamlRoot(hostWindow) ?? _windowRegistry.GetActiveXamlRoot();
         if (xamlRoot == null)
         {
-            _windowRegistry.DialogGate.Release();
-            try
-            {
-                await Task.Run(() => work(new NullProgressReporter(cts.Token)));
-                tcs.TrySetResult(null);
-            }
-            catch (Exception ex)
-            {
-                tcs.TrySetResult(ex);
-            }
+            var err = await RunHeadlessAsync(work);
+            tcs.TrySetResult(err);
             return;
         }
 
-        var dialog = new ProgressOverlayDialog(title, canCancel, cts, window.DispatcherQueue);
-        Helpers.ContentDialogHelper.Prepare(dialog, xamlRoot);
-
+        var gate = _windowRegistry.GetDialogGate(xamlRoot);
+        await gate.WaitAsync();
         Exception? captured = null;
-        var dialogTask = dialog.ShowAsync().AsTask();
+        ProgressOverlayDialog? dialog = null;
+        Task<ContentDialogResult>? dialogTask = null;
+        var workFinished = false;
 
         try
         {
+            // Re-verify XamlRoot after waiting on the gate in case the host window closed while waiting.
+            xamlRoot = _windowRegistry.TryGetXamlRoot(hostWindow) ?? _windowRegistry.GetActiveXamlRoot();
+            if (xamlRoot == null)
+            {
+                captured = await RunHeadlessAsync(work);
+                return;
+            }
+
+            dialog = new ProgressOverlayDialog(title, canCancel, cts, hostWindow.DispatcherQueue);
+            Helpers.ContentDialogHelper.Prepare(dialog, xamlRoot);
+
+            // Race-safe fast-completion guard: if work finishes before WinUI completes the open animation,
+            // calling Hide() before Opened is a WinUI 3 no-op. Hiding inside Opened guarantees immediate dismissal!
+            dialog.Opened += (sender, _) =>
+            {
+                if (Volatile.Read(ref workFinished))
+                {
+                    try { sender.Hide(); } catch { }
+                }
+            };
+
+            try
+            {
+                dialogTask = dialog.ShowAsync().AsTask();
+            }
+            catch (Exception showEx)
+            {
+                // If WinUI rejects ShowAsync (e.g., 0x80000019 or window closing), still execute work
+                // cleanly without blocking or leaking the gate!
+                Console.Error.WriteLine("[WinUIProgressService.ShowAsync] " + showEx.Message);
+                dialog = null;
+                dialogTask = null;
+            }
+
+            IProgressReporter reporter = dialog != null ? dialog : new NullProgressReporter(cts.Token);
             await Task.Run(async () =>
             {
                 try
                 {
-                    await work(dialog);
+                    await work(reporter);
                 }
                 catch (OperationCanceledException)
                 {
@@ -99,27 +141,32 @@ public sealed class WinUIProgressService : IProgressService
                 }
             });
         }
+        catch (Exception outerEx)
+        {
+            captured ??= outerEx;
+        }
         finally
         {
-            try
+            Volatile.Write(ref workFinished, true);
+
+            if (dialog != null)
             {
-                dialog.Hide();
-            }
-            catch
-            {
-                // Dialog may already be closed.
+                try { dialog.Hide(); } catch { }
+
+                if (dialogTask != null && !dialogTask.IsCompleted)
+                {
+                    // Wait briefly for WinUI to finish dismissing, retry Hide() once if it was mid-open,
+                    // and NEVER hang indefinitely if a window tore down mid-dialog.
+                    var completed = await Task.WhenAny(dialogTask, Task.Delay(600));
+                    if (completed != dialogTask)
+                    {
+                        try { dialog.Hide(); } catch { }
+                        await Task.WhenAny(dialogTask, Task.Delay(600));
+                    }
+                }
             }
 
-            try
-            {
-                await dialogTask;
-            }
-            catch
-            {
-                // Ignore dialog dismissal cancellation.
-            }
-
-            _windowRegistry.DialogGate.Release();
+            gate.Release();
             tcs.TrySetResult(captured);
         }
     }

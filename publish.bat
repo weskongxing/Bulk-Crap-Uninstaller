@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 
-rem Fluent Uninstaller (FU) v0.6.0 — WinUI 3 Unpackaged Release Publisher
+rem Fluent Uninstaller (FU) v0.7.8 — WinUI 3 Unpackaged Release Publisher
 rem Release or Debug (override with FU_CONFIG or legacy BCU_CONFIG)
 set "config=Release"
 if defined BCU_CONFIG set "config=%BCU_CONFIG%"
@@ -87,7 +87,7 @@ if errorlevel 1 (call :maybePause & exit /b 1)
 if exist "%launcherDir%" rmdir /q /s "%launcherDir%"
 
 echo.
-echo ====== Publishing Fluent Uninstaller (FU) v0.6.0 finished! ======
+echo ====== Publishing Fluent Uninstaller (FU) v0.7.8 finished! ======
 echo   Portable (Self-Contained) : %publishPortable%
 echo   Framework-Dependent       : %publishFrameworkDep%
 call :maybePause

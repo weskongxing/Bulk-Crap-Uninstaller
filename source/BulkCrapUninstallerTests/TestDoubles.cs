@@ -478,12 +478,13 @@ namespace BulkCrapUninstallerTests
     internal sealed class FakeAppDiscoveryService : IAppDiscoveryService
     {
         public IReadOnlyList<ApplicationUninstallerEntry> Apps { get; set; } = Array.Empty<ApplicationUninstallerEntry>();
+        public Func<CancellationToken, Task<IReadOnlyList<ApplicationUninstallerEntry>>>? DiscoverOverride { get; set; }
         public int ReassignStartupEntriesCallCount { get; private set; }
 
         public Task<IReadOnlyList<ApplicationUninstallerEntry>> DiscoverApplicationsAsync(
             IProgress<AppDiscoveryProgress>? progress = null,
             CancellationToken cancellationToken = default)
-            => Task.FromResult(Apps);
+            => DiscoverOverride != null ? DiscoverOverride(cancellationToken) : Task.FromResult(Apps);
 
         public void ReassignStartupEntries(
             IEnumerable<ApplicationUninstallerEntry> applications,

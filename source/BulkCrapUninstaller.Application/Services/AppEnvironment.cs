@@ -47,7 +47,7 @@ namespace BulkCrapUninstaller.Application.Services
         public static Version AssemblyVersion =>
             Assembly.GetEntryAssembly()?.GetName().Version
             ?? typeof(AppEnvironment).Assembly.GetName().Version
-            ?? new Version(0, 6, 0, 0);
+            ?? new Version(0, 7, 8, 0);
 
         public static string DisplayVersion
         {

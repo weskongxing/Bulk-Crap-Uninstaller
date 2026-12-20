@@ -2302,16 +2302,16 @@ FU将等待当前运行的命令完成后再执行下一个命令。</value>
     <value>在 Windows 11 Mica、Mica Alt、亚克力与细亚克力四种材质间实时切换，覆盖全部窗口。</value>
   </data>
   <data name="UI.Settings.Mica" xml:space="preserve">
-    <value>Mica 云母</value>
+    <value>Mica</value>
   </data>
   <data name="UI.Settings.MicaAlt" xml:space="preserve">
-    <value>Mica Alt 增强云母</value>
+    <value>Mica Alt</value>
   </data>
   <data name="UI.Settings.Acrylic" xml:space="preserve">
-    <value>亚克力 (标准)</value>
+    <value>亚克力</value>
   </data>
   <data name="UI.Settings.ThinAcrylic" xml:space="preserve">
-    <value>细亚克力 (轻透)</value>
+    <value>细亚克力</value>
   </data>
   <data name="UI.Settings.AccentColor" xml:space="preserve">
     <value>强调色</value>
@@ -3373,4 +3373,45 @@ FU将等待当前运行的命令完成后再执行下一个命令。</value>
   <data name="UI.AdvFilter.UnsavedList" xml:space="preserve"><value>未保存列表</value></data>
   <data name="UI.Crash.Subtitle" xml:space="preserve"><value>您可以复制下方的诊断报告，或前往 GitHub 提交反馈以帮助修复此问题。</value></data>
   <data name="UI.Crash.Copied" xml:space="preserve"><value>已复制！</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>使用 Bing 搜索</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>结束</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>关闭</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>就绪</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>以下进程当前正在占用目标应用程序的文件。</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>请先关闭占用文件的运行中程序后再继续</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>全部温和关闭</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>全部强制结束</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>检测到正在运行的进程</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>中止</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
 </root>

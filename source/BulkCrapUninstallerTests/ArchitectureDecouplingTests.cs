@@ -261,13 +261,22 @@ namespace BulkCrapUninstallerTests
             if (root == null)
                 return null;
 
-            var candidates = new[]
-            {
-                Path.Combine(root, "bin", "Release", "x64"),
-                Path.Combine(root, "bin", "Debug", "x64"),
-                Path.Combine(root, "bin", "Release", "ARM64"),
-                Path.Combine(root, "bin", "Debug", "ARM64")
-            };
+            var isDebug = AppContext.BaseDirectory.Contains($"{Path.DirectorySeparatorChar}Debug{Path.DirectorySeparatorChar}", StringComparison.OrdinalIgnoreCase);
+            var candidates = isDebug
+                ? new[]
+                {
+                    Path.Combine(root, "bin", "Debug", "x64"),
+                    Path.Combine(root, "bin", "Release", "x64"),
+                    Path.Combine(root, "bin", "Debug", "ARM64"),
+                    Path.Combine(root, "bin", "Release", "ARM64")
+                }
+                : new[]
+                {
+                    Path.Combine(root, "bin", "Release", "x64"),
+                    Path.Combine(root, "bin", "Debug", "x64"),
+                    Path.Combine(root, "bin", "Release", "ARM64"),
+                    Path.Combine(root, "bin", "Debug", "ARM64")
+                };
 
             return candidates.FirstOrDefault(d => Directory.Exists(d) && File.Exists(Path.Combine(d, "UninstallTools.dll")));
         }

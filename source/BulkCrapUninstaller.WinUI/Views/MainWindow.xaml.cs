@@ -19,9 +19,12 @@ public sealed partial class MainWindow : Window
     private readonly ISettingsService _settingsService;
     private readonly IAppearanceService _appearanceService;
     private readonly ILocalizationService _localizationService;
+    private readonly Services.WindowRegistry _windowRegistry;
     private readonly MainPage _mainPage;
+    private readonly Microsoft.UI.Dispatching.DispatcherQueueTimer _searchDebounceTimer;
     private List<ComparisonMethodOption> _searchMethodOptions = new();
     private bool _isInitialized;
+    private bool _isClosing;
     private bool _syncingSearchOptions;
 
     public MainWindow(
@@ -29,16 +32,27 @@ public sealed partial class MainWindow : Window
         MainPage mainPage,
         ISettingsService settingsService,
         IAppearanceService appearanceService,
-        ILocalizationService localizationService)
+        ILocalizationService localizationService,
+        Services.WindowRegistry windowRegistry)
     {
         _vm = viewModel;
         _mainPage = mainPage;
         _settingsService = settingsService;
         _appearanceService = appearanceService;
         _localizationService = localizationService;
+        _windowRegistry = windowRegistry;
 
         InitializeComponent();
         _isInitialized = true;
+
+        _searchDebounceTimer = DispatcherQueue.CreateTimer();
+        _searchDebounceTimer.Interval = TimeSpan.FromMilliseconds(50);
+        _searchDebounceTimer.IsRepeating = false;
+        _searchDebounceTimer.Tick += (_, _) =>
+        {
+            if (!_isClosing)
+                _vm.SearchText = GlobalSearchBox.Text;
+        };
 
         Win32Interop.ApplyAppIcon(this);
         TitleBarHelper.Configure(
@@ -53,6 +67,11 @@ public sealed partial class MainWindow : Window
             SettingsButton);
 
         PageHost.Content = _mainPage;
+
+        Win32Interop.RegisterSizeMoveCallbacks(
+            this,
+            onEnter: () => _mainPage.OnEnterInteractiveResize(),
+            onExit: () => _mainPage.OnExitInteractiveResize());
 
         FlyoutBackdropHelper.Attach(SearchFilterFlyout);
         PopulateSearchMethodCombo();
@@ -76,11 +95,20 @@ public sealed partial class MainWindow : Window
             GlobalSearchBox.Focus(FocusState.Programmatic);
         });
 
-        Activated += (_, args) =>
+        try
         {
-            if (args.WindowActivationState != WindowActivationState.Deactivated)
-                _mainPage.SchedulePostLayoutHighlightRefresh();
-        };
+            var appWin = Win32Interop.GetAppWindow(this);
+            appWin.Closing += (_, args) =>
+            {
+                if (args.Cancel) return;
+                BeginFullAppShutdown();
+            };
+        }
+        catch
+        {
+            // Ignore AppWindow hook errors.
+        }
+
         Closed += OnWindowClosed;
     }
 
@@ -147,8 +175,26 @@ public sealed partial class MainWindow : Window
 
     private void GlobalSearchBox_TextChanged(AutoSuggestBox sender, AutoSuggestBoxTextChangedEventArgs args)
     {
-        if (!_isInitialized) return;
-        _vm.SearchText = sender.Text;
+        if (!_isInitialized || _isClosing) return;
+
+        // Apply immediately when cleared; debounce rapid typing (160ms) to keep typing silky smooth.
+        if (string.IsNullOrEmpty(sender.Text))
+        {
+            _searchDebounceTimer.Stop();
+            _vm.SearchText = string.Empty;
+        }
+        else
+        {
+            _searchDebounceTimer.Stop();
+            _searchDebounceTimer.Start();
+        }
+    }
+
+    private void GlobalSearchBox_QuerySubmitted(AutoSuggestBox sender, AutoSuggestBoxQuerySubmittedEventArgs args)
+    {
+        if (!_isInitialized || _isClosing) return;
+        _searchDebounceTimer.Stop();
+        _vm.SearchText = sender.Text ?? string.Empty;
     }
 
     private void OnCultureChanged(object? sender, CultureInfo culture)
@@ -211,11 +257,44 @@ public sealed partial class MainWindow : Window
     private void OpenSettings_Click(object sender, RoutedEventArgs e)
         => _vm.OpenSettingsCommand.Execute(null);
 
-    private async void OnWindowClosed(object sender, WindowEventArgs args)
+    private void BeginFullAppShutdown()
     {
+        if (_isClosing) return;
+        _isClosing = true;
+        _searchDebounceTimer.Stop();
         _localizationService.CultureChanged -= OnCultureChanged;
-        SaveWindowGeometry();
-        await _vm.OnClosedAsync();
-        _vm.Dispose();
+
+        try
+        {
+            SaveWindowGeometry();
+            _settingsService.Save();
+        }
+        catch
+        {
+            // Ignore settings save errors during shutdown.
+        }
+
+        // Immediately close EVERY open secondary window (Settings, Properties, Startup, Wizard, etc.)
+        _windowRegistry.CloseAllSecondaryWindows(this);
+
+        // Start a brief daemon watchdog so no lingering WinRT/COM background thread can stall exit.
+        var watchdog = new Thread(() =>
+        {
+            Thread.Sleep(1500);
+            Environment.Exit(0);
+        })
+        {
+            IsBackground = true,
+            Name = "FU-ShutdownWatchdog"
+        };
+        watchdog.Start();
+    }
+
+    private void OnWindowClosed(object sender, WindowEventArgs args)
+    {
+        BeginFullAppShutdown();
+
+        try { _vm.Dispose(); } catch { }
+        try { Microsoft.UI.Xaml.Application.Current?.Exit(); } catch { }
     }
 }

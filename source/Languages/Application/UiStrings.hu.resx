@@ -1985,7 +1985,7 @@ kézzel indítja az eltávolítót</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Alkalmazás tulajdonságai — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Kiemelőszín</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Kövesse élőben a Windows rendszer kiemelőszínét, vagy válasszon tetszőleges Fluent színt azonnali 7 árnyalatú palettafrissítéssel.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Alap)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akril</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Mappa hozzáadása...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Gyorsítótárak, adatvédelem és haladó</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Az alkalmazásadatok gyorsítótára törölve lett.</value></data>
@@ -2103,7 +2103,7 @@ kézzel indítja az eltávolítót</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Alapértelmezés szerint kikapcsolva. Névtelen verzió- és funkcióstatisztikák megosztása.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Eltávolítás szimulálása (próbafutás)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Munkafolyamatok tesztelése valódi programok vagy maradványok törlése nélkül.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Vékony akril</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Ablakháttér anyaga</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Élő váltás a Windows 11 Mica, Mica Alt, Desktop Acrylic és Thin Acrylic között minden nyitott ablakon.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Beállítások — Fluent Uninstaller</value></data>
@@ -2241,4 +2241,45 @@ kézzel indítja az eltávolítót</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Rendszer-visszaállítási pont</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Becsült teljes méret</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Eltávolítási varázsló — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Keresés a Bingben</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Leállítás</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Kész</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Ezek a folyamatok jelenleg a kiválasztott alkalmazás(ok) fájljait használják.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Zárja be a futó alkalmazásokat a folytatás előtt</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Összes normál bezárása</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Összes kényszerített leállítása</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Futó folyamatok észlelve</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Megszakítás</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Szünet</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Szüneteltetve</value>
+  </data>
 </root>

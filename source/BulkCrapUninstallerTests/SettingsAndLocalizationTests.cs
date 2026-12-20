@@ -716,13 +716,13 @@ namespace BulkCrapUninstallerTests
         }
 
         [TestMethod]
-        public async System.Threading.Tasks.Task Rebrand_FluentUninstallerV060_LinksUpdateCheckCrashReportAndZeroLegacyResxStrings()
+        public async System.Threading.Tasks.Task Rebrand_FluentUninstallerV078_LinksUpdateCheckCrashReportAndZeroLegacyResxStrings()
         {
-            // 1. Brand metadata & Version 0.6.0
+            // 1. Brand metadata & Version 0.7.8
             Assert.AreEqual("Fluent Uninstaller", (string)BulkCrapUninstaller.Application.Services.AppEnvironment.ProductName);
             Assert.AreEqual("FU", (string)BulkCrapUninstaller.Application.Services.AppEnvironment.ShortProductName);
             var appAsmVersion = typeof(BulkCrapUninstaller.Application.Services.AppEnvironment).Assembly.GetName().Version;
-            Assert.AreEqual(new Version(0, 6, 0, 0), appAsmVersion);
+            Assert.AreEqual(new Version(0, 7, 8, 0), appAsmVersion);
 
             // 2. User independent GitHub repo links (zero Donate)
             var links = new[]
@@ -742,17 +742,17 @@ namespace BulkCrapUninstallerTests
             Assert.StartsWith("Fluent Uninstaller v", formattedCrash);
             Assert.Contains("InvalidOperationException: Boom", formattedCrash);
 
-            // 4. UpdateCheckService parses GitHub Releases API JSON and compares semver against 0.6.0
+            // 4. UpdateCheckService parses GitHub Releases API JSON and compares semver against 0.7.8
             using var mockHandler = new MockJsonHttpHandler(
-                """{"tag_name":"v0.7.0","html_url":"https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases/tag/v0.7.0"}""");
+                """{"tag_name":"v0.8.0","html_url":"https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases/tag/v0.8.0"}""");
             var updateSvc = new BulkCrapUninstaller.Application.Services.UpdateCheckService(mockHandler);
-            var updateResult = await updateSvc.CheckForUpdatesAsync(new Version(0, 6, 0, 0));
+            var updateResult = await updateSvc.CheckForUpdatesAsync(new Version(0, 7, 8, 0));
             Assert.IsTrue(updateResult.Succeeded);
             Assert.IsTrue(updateResult.IsUpdateAvailable);
-            Assert.AreEqual(new Version(0, 7, 0), updateResult.LatestVersion);
-            Assert.AreEqual("https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases/tag/v0.7.0", updateResult.ReleaseUrl);
+            Assert.AreEqual(new Version(0, 8, 0), updateResult.LatestVersion);
+            Assert.AreEqual("https://github.com/weskongxing/Bulk-Crap-Uninstaller/releases/tag/v0.8.0", updateResult.ReleaseUrl);
 
-            var upToDateResult = await updateSvc.CheckForUpdatesAsync(new Version(0, 7, 0, 0));
+            var upToDateResult = await updateSvc.CheckForUpdatesAsync(new Version(0, 8, 0, 0));
             Assert.IsTrue(upToDateResult.Succeeded);
             Assert.IsFalse(upToDateResult.IsUpdateAvailable);
 
@@ -985,6 +985,151 @@ namespace BulkCrapUninstallerTests
                 UiStrings.Culture = prevUiCulture;
                 UninstallTools.Properties.Localisation.Culture = prevUtCulture;
             }
+        }
+
+        [TestMethod]
+        public void WindowMaterialLabels_All23Cultures_SimplifiedWithZeroParentheses()
+        {
+            var invariantSet = UiStrings.ResourceManager.GetResourceSet(CultureInfo.InvariantCulture, true, true)!;
+            var sets = new System.Collections.Generic.List<(string Code, System.Resources.ResourceSet Set)>
+            {
+                ("en-US", invariantSet)
+            };
+
+            foreach (var code in LocalizationService.BundledCultureCodes
+                .Where(c => !string.Equals(c, "en-US", StringComparison.OrdinalIgnoreCase)))
+            {
+                var set = UiStrings.ResourceManager.GetResourceSet(CultureInfo.GetCultureInfo(code), true, false);
+                Assert.IsNotNull(set, $"Failed to load UiStrings resource set for '{code}'.");
+                sets.Add((code, set));
+            }
+
+            Assert.HasCount(23, sets);
+
+            foreach (var (code, set) in sets)
+            {
+                var mica = set.GetString("UI.Settings.Mica");
+                var micaAlt = set.GetString("UI.Settings.MicaAlt");
+                var acrylic = set.GetString("UI.Settings.Acrylic");
+                var thinAcrylic = set.GetString("UI.Settings.ThinAcrylic");
+
+                Assert.AreEqual("Mica", mica, $"Culture '{code}' UI.Settings.Mica must be exact 'Mica'.");
+                Assert.AreEqual("Mica Alt", micaAlt, $"Culture '{code}' UI.Settings.MicaAlt must be exact 'Mica Alt'.");
+
+                Assert.IsFalse(string.IsNullOrWhiteSpace(acrylic), $"Culture '{code}' UI.Settings.Acrylic is empty.");
+                Assert.IsFalse(string.IsNullOrWhiteSpace(thinAcrylic), $"Culture '{code}' UI.Settings.ThinAcrylic is empty.");
+
+                foreach (var (key, val) in new[] { ("UI.Settings.Acrylic", acrylic!), ("UI.Settings.ThinAcrylic", thinAcrylic!) })
+                {
+                    Assert.IsFalse(val.Contains('(') || val.Contains(')') || val.Contains('（') || val.Contains('）'),
+                        $"Culture '{code}' {key} must not contain parenthetical descriptions, got '{val}'.");
+                }
+            }
+        }
+
+        [TestMethod]
+        public void Wave10_CleanNativeLanguageNamesAndBingAndRunningProcKeysInAll23Cultures()
+        {
+            var settingsSvc = new PortableSettingsService(Path.Combine(_tempDir, "lang-names.settings"));
+            var locSvc = new LocalizationService(settingsSvc);
+            var options = locSvc.AvailableLanguageOptions.ToDictionary(o => o.Code, o => o.Label, StringComparer.OrdinalIgnoreCase);
+
+            // Single-region/script languages must have clean native names with ZERO redundant translated parentheses
+            foreach (var code in new[] { "ja", "de", "fr", "ru", "ko", "ar", "es", "it" })
+            {
+                Assert.IsTrue(options.TryGetValue(code, out var label), $"Missing language option '{code}'.");
+                Assert.IsFalse(label.Contains('(') || label.Contains('（'), $"Language '{code}' label must not have redundant translated parentheses: '{label}'.");
+            }
+
+            // Distinguishing region/script qualifiers remain clear
+            Assert.AreEqual("Português (Portugal)", options["pt"]);
+            Assert.Contains("Brasil", options["pt-BR"]);
+
+            // All 23 cultures must have Bing + RunningProcessesDialog keys
+            var requiredWave10Keys = new[]
+            {
+                "UI.Menu.Search.Bing",
+                "UI.RunningProc.Kill",
+                "UI.RunningProc.Close",
+                "UI.RunningProc.StatusOk",
+                "UI.RunningProc.Message"
+            };
+
+            var invariantSet = UiStrings.ResourceManager.GetResourceSet(CultureInfo.InvariantCulture, true, true)!;
+            foreach (var key in requiredWave10Keys)
+                Assert.IsFalse(string.IsNullOrWhiteSpace(invariantSet.GetString(key)), $"Missing neutral key '{key}'.");
+
+            foreach (var code in LocalizationService.BundledCultureCodes
+                .Where(c => !string.Equals(c, "en-US", StringComparison.OrdinalIgnoreCase)))
+            {
+                var set = UiStrings.ResourceManager.GetResourceSet(CultureInfo.GetCultureInfo(code), true, false);
+                Assert.IsNotNull(set, $"Failed to load UiStrings for '{code}'.");
+                foreach (var key in requiredWave10Keys)
+                {
+                    var val = set.GetString(key);
+                    Assert.IsFalse(string.IsNullOrWhiteSpace(val), $"Culture '{code}' missing Wave 10 key '{key}'.");
+                }
+            }
+
+            // Explicit zh-Hans localized check for RunningProcessesDialog (not English fallback)
+            var zhHans = UiStrings.ResourceManager.GetResourceSet(CultureInfo.GetCultureInfo("zh-Hans"), true, false)!;
+            Assert.AreNotEqual("Kill", zhHans.GetString("UI.RunningProc.Kill"));
+            Assert.AreNotEqual("Close", zhHans.GetString("UI.RunningProc.Close"));
+            Assert.AreNotEqual("OK", zhHans.GetString("UI.RunningProc.StatusOk"));
+            Assert.AreNotEqual(invariantSet.GetString("UI.RunningProc.Message"), zhHans.GetString("UI.RunningProc.Message"));
+        }
+
+        [TestMethod]
+        public void Wave13_RunningProcAndProgressKeysLocalizedAcrossAll23Cultures()
+        {
+            var requiredWave13Keys = new[]
+            {
+                "UI.RunningProc.HeaderTitle",
+                "UI.RunningProc.CloseAll",
+                "UI.RunningProc.KillAll",
+                "UI.RunningProc.Refresh",
+                "UI.RunningProc.Title",
+                "UI.RunningProc.Continue",
+                "UI.RunningProc.Cancel",
+                "UI.RunningProc.Close",
+                "UI.RunningProc.Kill",
+                "UI.RunningProc.StatusOk",
+                "UI.RunningProc.Message",
+                "UI.Progress.Abort",
+                "UI.Progress.Pause",
+                "UI.Progress.Paused",
+                "UI.Progress.Resume",
+                "UI.Progress.Running"
+            };
+
+            var invariantSet = UiStrings.ResourceManager.GetResourceSet(CultureInfo.InvariantCulture, true, true)!;
+            foreach (var key in requiredWave13Keys)
+                Assert.IsFalse(string.IsNullOrWhiteSpace(invariantSet.GetString(key)), $"Missing neutral Wave 13 key '{key}'.");
+
+            foreach (var code in LocalizationService.BundledCultureCodes
+                .Where(c => !string.Equals(c, "en-US", StringComparison.OrdinalIgnoreCase)))
+            {
+                var set = UiStrings.ResourceManager.GetResourceSet(CultureInfo.GetCultureInfo(code), true, false);
+                Assert.IsNotNull(set, $"Failed to load UiStrings for '{code}'.");
+                foreach (var key in requiredWave13Keys)
+                {
+                    var val = set.GetString(key);
+                    Assert.IsFalse(string.IsNullOrWhiteSpace(val), $"Culture '{code}' missing Wave 13 key '{key}'.");
+                }
+            }
+
+            // Explicit zh-Hans check: every Wave 13 key must be localized (none equal to English neutral value)
+            var zhHans = UiStrings.ResourceManager.GetResourceSet(CultureInfo.GetCultureInfo("zh-Hans"), true, false)!;
+            foreach (var key in requiredWave13Keys)
+            {
+                var enVal = invariantSet.GetString(key);
+                var zhVal = zhHans.GetString(key);
+                Assert.AreNotEqual(enVal, zhVal, $"zh-Hans key '{key}' must be translated, not English '{enVal}'.");
+            }
+
+            Assert.AreEqual("关闭", zhHans.GetString("UI.RunningProc.Close"));
+            Assert.AreEqual("结束", zhHans.GetString("UI.RunningProc.Kill"));
+            Assert.AreEqual("全部温和关闭", zhHans.GetString("UI.RunningProc.CloseAll"));
         }
     }
 }

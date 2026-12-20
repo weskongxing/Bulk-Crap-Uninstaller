@@ -282,7 +282,15 @@ namespace UninstallTools
 
             try
             {
-                return IsSystemDirectory(new DirectoryInfo(installLocation));
+                var cleaned = installLocation.Trim().Trim('"');
+                if (cleaned.StartsWith(@"\\?\", StringComparison.Ordinal))
+                    cleaned = cleaned.Substring(4);
+                else if (cleaned.StartsWith(@"?\", StringComparison.Ordinal))
+                    cleaned = cleaned.Substring(2);
+                if (string.IsNullOrEmpty(cleaned) || cleaned.IndexOfAny(Path.GetInvalidPathChars()) >= 0 || cleaned.Contains('?'))
+                    return true;
+
+                return IsSystemDirectory(new DirectoryInfo(cleaned));
             }
             catch (ArgumentException ex)
             {
@@ -296,6 +304,158 @@ namespace UninstallTools
                 // Treat this as a no-touch directory just to be safe
                 return true;
             }
+        }
+
+        private static readonly HashSet<string> OwnHelperExecutableNames = new(StringComparer.OrdinalIgnoreCase)
+        {
+            "FluentUninstaller.exe",
+            "BCUninstaller.exe",
+            "UniversalUninstaller.exe",
+            "UninstallerAutomatizer.exe",
+            "BCU-console.exe",
+            "StoreAppHelper.exe",
+            "SteamHelper.exe",
+            "OculusHelper.exe",
+            "WinUpdateHelper.exe",
+            "ScriptHelper.exe"
+        };
+
+        /// <summary>
+        ///     Returns true if <paramref name="path"/> points to Fluent Uninstaller itself or one of its bundled helper binaries
+        ///     (such as UniversalUninstaller.exe), so we never accidentally assign Fluent Uninstaller's own icon to listed apps.
+        ///     Allows the icon if <paramref name="entryInstallLocation"/> actually points to this app's own install directory.
+        /// </summary>
+        public static bool IsOwnHelperBinary(string path, string entryInstallLocation = null)
+        {
+            if (string.IsNullOrWhiteSpace(path))
+                return false;
+
+            if (!string.IsNullOrWhiteSpace(entryInstallLocation) &&
+                !string.IsNullOrWhiteSpace(AssemblyLocation) &&
+                PathTools.PathsEqual(entryInstallLocation, AssemblyLocation))
+            {
+                return false;
+            }
+
+            try
+            {
+                var cleaned = path.Trim().Trim('"');
+                var commaIdx = cleaned.LastIndexOf(',');
+                if (commaIdx > 0 && int.TryParse(cleaned.Substring(commaIdx + 1).Trim(), out _))
+                    cleaned = cleaned.Substring(0, commaIdx).Trim().Trim('"');
+
+                if (string.IsNullOrWhiteSpace(cleaned))
+                    return false;
+
+                var fileName = Path.GetFileName(cleaned);
+                if (!string.IsNullOrEmpty(fileName) && OwnHelperExecutableNames.Contains(fileName))
+                    return true;
+
+                var procPath = Environment.ProcessPath;
+                if (!string.IsNullOrEmpty(procPath) && PathTools.PathsEqual(cleaned, procPath))
+                    return true;
+
+                if (!string.IsNullOrEmpty(AssemblyLocation) &&
+                    PathTools.SubPathIsInsideBasePath(AssemblyLocation, cleaned, true, true))
+                {
+                    return true;
+                }
+            }
+            catch
+            {
+                // Ignore malformed paths
+            }
+
+            return false;
+        }
+
+        /// <summary>
+        ///     Parses a Windows DisplayIcon specification (handling quotes, environment variables, and optional ",index" suffix).
+        /// </summary>
+        internal static bool TryParseIconLocation(string rawIconSpec, out string iconPath, out int iconIndex)
+        {
+            iconPath = null;
+            iconIndex = 0;
+
+            if (string.IsNullOrWhiteSpace(rawIconSpec))
+                return false;
+
+            var expanded = Environment.ExpandEnvironmentVariables(rawIconSpec.Trim());
+            if (string.IsNullOrWhiteSpace(expanded))
+                return false;
+
+            // 1. Direct existing path
+            var direct = expanded.Trim('"');
+            if (File.Exists(direct))
+            {
+                iconPath = direct;
+                return true;
+            }
+
+            // 2. Strip optional trailing ",index" (e.g. "C:\...\Code.exe",0 or C:\...\app.dll,-101)
+            var candidate = expanded;
+            var commaIdx = candidate.LastIndexOf(',');
+            if (commaIdx > 0)
+            {
+                var indexPart = candidate.Substring(commaIdx + 1).Trim().Trim('"');
+                if (int.TryParse(indexPart, out var parsedIndex))
+                {
+                    var pathPart = candidate.Substring(0, commaIdx).Trim().Trim('"');
+                    if (File.Exists(pathPart))
+                    {
+                        iconPath = pathPart;
+                        iconIndex = parsedIndex;
+                        return true;
+                    }
+                    candidate = pathPart;
+                }
+            }
+
+            // 3. Fallback to command-line parser for paths with arguments
+            try
+            {
+                var fName = ProcessTools.SeparateArgsFromCommand(candidate).FileName;
+                if (!string.IsNullOrWhiteSpace(fName))
+                {
+                    fName = fName.Trim('"');
+                    if (File.Exists(fName))
+                    {
+                        iconPath = fName;
+                        return true;
+                    }
+                }
+            }
+            catch
+            {
+                // Ignore malformed command strings
+            }
+
+            return false;
+        }
+
+        /// <summary>
+        ///     Safely try to extract icon from specified file (with optional icon index). Return null if failed.
+        /// </summary>
+        internal static Icon TryExtractIcon(string path, int iconIndex)
+        {
+            if (string.IsNullOrWhiteSpace(path) || !File.Exists(path))
+                return null;
+
+            if (iconIndex != 0)
+            {
+                try
+                {
+                    var indexed = DrawingTools.ExtractIconByIndex(path, iconIndex);
+                    if (indexed != null)
+                        return indexed;
+                }
+                catch (Exception ex)
+                {
+                    Trace.WriteLine(ex);
+                }
+            }
+
+            return TryExtractAssociatedIcon(path);
         }
 
         /// <summary>

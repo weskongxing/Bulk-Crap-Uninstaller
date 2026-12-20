@@ -45,8 +45,13 @@ namespace UninstallTools.Factory.InfoAdders
             try
             {
                 // Look for icons with known names in InstallLocation and UninstallerLocation
-                var query = from targetDir in new[] {entry.InstallLocation, entry.UninstallerLocation}
-                    where !string.IsNullOrEmpty(targetDir) && Directory.Exists(targetDir)
+                // (never scan Fluent Uninstaller's own AssemblyLocation unless it is the app's own InstallLocation)
+                var dirs = new[] { entry.InstallLocation, entry.UninstallerLocation }
+                    .Where(d => !string.IsNullOrEmpty(d) && Directory.Exists(d))
+                    .Where(d => !Klocman.Tools.PathTools.PathsEqual(d, UninstallToolsGlobalConfig.AssemblyLocation) ||
+                                Klocman.Tools.PathTools.PathsEqual(entry.InstallLocation, UninstallToolsGlobalConfig.AssemblyLocation));
+
+                var query = from targetDir in dirs
                     from iconName in IconNames
                     let combinedIconPath = Path.Combine(targetDir, iconName)
                     where File.Exists(combinedIconPath)

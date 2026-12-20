@@ -1985,7 +1985,7 @@ FU будет ждать завершения одной команды для �
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Свойства приложения — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Акцентный цвет</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Синхронизация с системным акцентом Windows или выбор своего цвета Fluent с мгновенным обновлением 7-оттеночной палитры.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (базовый)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Акрил</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Добавить папку...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Кэши, приватность и дополнительно</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Кэш сведений о приложениях очищен.</value></data>
@@ -2103,7 +2103,7 @@ FU будет ждать завершения одной команды для �
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Отключено по умолчанию. Отправляет анонимную статистику версий и функций.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Режим симуляции (пробный запуск)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Проверка сценариев без реального удаления программ или остатков.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Тонкий акрил</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Материал фона окна</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Мгновенное переключение между Mica, Mica Alt, Acrylic и Thin Acrylic в Windows 11 для всех открытых окон.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Параметры — Fluent Uninstaller</value></data>
@@ -2241,4 +2241,45 @@ FU будет ждать завершения одной команды для �
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Точка восстановления системы</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Оценочный общий размер</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Мастер удаления — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Искать в Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Завершить</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Готово</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Эти процессы сейчас используют файлы выбранных приложений.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Закройте запущенные приложения перед продолжением</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Закрыть корректно</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Завершить принудительно</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Обнаружены запущенные процессы</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Прервать</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Выполняется</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Приостановлено</value>
+  </data>
 </root>

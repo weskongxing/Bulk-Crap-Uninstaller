@@ -61,6 +61,7 @@ namespace BulkCrapUninstaller.Application.Services
 
         event EventHandler<bool>? ApplicationLockChanged;
         event EventHandler? ListRefreshRequested;
+        event EventHandler<IReadOnlyList<ApplicationUninstallerEntry>>? EntriesUninstalled;
     }
 
     public sealed class UninstallWorkflowService : IUninstallWorkflowService
@@ -103,6 +104,7 @@ namespace BulkCrapUninstaller.Application.Services
 
         public event EventHandler<bool>? ApplicationLockChanged;
         public event EventHandler? ListRefreshRequested;
+        public event EventHandler<IReadOnlyList<ApplicationUninstallerEntry>>? EntriesUninstalled;
 
         /// <summary>
         /// 100% original multi-factor heuristic sorting algorithm from legacy AppUninstaller.SortIntelligently.
@@ -227,6 +229,18 @@ namespace BulkCrapUninstaller.Application.Services
                              || (e.CurrentStatus == UninstallStatus.Skipped && !e.UninstallerEntry.RegKeyStillExists()))
                     .Select(e => e.UninstallerEntry)
                     .ToList();
+
+                // Immediately prune uninstalled entries from the visible list BEFORE MainWindow becomes
+                // visible again for junk confirmation/review, so the user never sees a stale uninstalled app
+                // sitting in MainWindow while JunkRemoveWindow is open (full authoritative rescan still runs in finally).
+                if (!_settings.AdvancedSimulate && junkTargets.Count > 0)
+                {
+                    EntriesUninstalled?.Invoke(this, junkTargets);
+                }
+
+                // Restore MainWindow visibility BEFORE showing ConfirmLookForJunkAsync / ProgressOverlayDialog
+                // so WinUI never attempts to display a ContentDialog on a hidden Window.
+                _windowService.SetMainWindowVisible(true);
 
                 var shouldLookForJunk = _settings.MessagesRemoveJunk == YesNoAsk.Yes
                     || (_settings.MessagesRemoveJunk == YesNoAsk.Ask && await _dialogService.ConfirmLookForJunkAsync().ConfigureAwait(false));
@@ -846,18 +860,26 @@ namespace BulkCrapUninstaller.Application.Services
                 return false;
             }
 
-            Monitor.Enter(PublicUninstallLock);
+            // Do NOT acquire a thread-affined Monitor across async/await boundaries (ConfigureAwait(false)
+            // resumes on ThreadPool threads where Monitor.IsEntered is false, permanently leaking the lock).
+            // _uninstallLock (SemaphoreSlim) + _isRunningFlag provide thread-agnostic mutual exclusion.
             Interlocked.Exchange(ref _isRunningFlag, 1);
             return true;
         }
 
         private void ReleaseLock()
         {
-            Interlocked.Exchange(ref _isRunningFlag, 0);
-            if (Monitor.IsEntered(PublicUninstallLock))
-                Monitor.Exit(PublicUninstallLock);
-            if (_uninstallLock.CurrentCount == 0)
-                _uninstallLock.Release();
+            if (Interlocked.Exchange(ref _isRunningFlag, 0) != 0)
+            {
+                try
+                {
+                    _uninstallLock.Release();
+                }
+                catch (SemaphoreFullException)
+                {
+                    // Guard against unexpected double release.
+                }
+            }
         }
     }
 }

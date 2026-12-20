@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Dispatching;
 using Microsoft.UI.Xaml;
@@ -18,6 +19,7 @@ public sealed class WindowRegistry
     private readonly object _gate = new();
     private readonly List<WeakReference<Window>> _windows = new();
     private readonly HashSet<Window> _closedWindows = new(ReferenceEqualityComparer.Instance);
+    private readonly ConditionalWeakTable<XamlRoot, SemaphoreSlim> _perRootDialogGates = new();
     private WeakReference<Window>? _mainWindow;
     private WeakReference<Window>? _activeWindow;
     private DispatcherQueue? _uiDispatcher;
@@ -28,10 +30,23 @@ public sealed class WindowRegistry
     public DispatcherQueue? UiDispatcher => _uiDispatcher;
 
     /// <summary>
-    /// Shared serialization gate for all ContentDialog displays across WinUIDialogService,
-    /// WinUIWindowService, WinUIProgressService, and page-local dialogs (prevents 0x80000019 collisions).
+    /// Fallback process-wide dialog gate used only when no XamlRoot is available.
+    /// Prefer <see cref="GetDialogGate(XamlRoot?)"/> so dialogs on secondary windows
+    /// (e.g. JunkRemoveWindow) never block MainWindow dialogs or Refresh progress.
     /// </summary>
     public SemaphoreSlim DialogGate { get; } = new(1, 1);
+
+    /// <summary>
+    /// Returns the per-XamlRoot dialog gate (WinUI 3's 1-ContentDialog limit is per-XamlRoot,
+    /// not process-wide). Prevents cross-window dialog deadlocks.
+    /// </summary>
+    public SemaphoreSlim GetDialogGate(XamlRoot? xamlRoot)
+    {
+        if (xamlRoot == null)
+            return DialogGate;
+
+        return _perRootDialogGates.GetValue(xamlRoot, _ => new SemaphoreSlim(1, 1));
+    }
 
     public event Action<Window>? WindowRegistered;
 
@@ -76,6 +91,7 @@ public sealed class WindowRegistry
         Win32Interop.SetWindowCloaked(window, true);
         Win32Interop.ApplyAppIcon(window);
         Win32Interop.ApplyRoundedCorners(window);
+        FlyoutBackdropHelper.AttachToWindow(window);
 
         try
         {
@@ -196,6 +212,26 @@ public sealed class WindowRegistry
         return GetMainWindow();
     }
 
+    public void CloseAllSecondaryWindows(Window? exceptWindow = null)
+    {
+        var targets = GetAllOpenWindows()
+            .Where(w => exceptWindow == null || !ReferenceEquals(w, exceptWindow))
+            .ToList();
+
+        foreach (var w in targets)
+        {
+            try
+            {
+                Win32Interop.SetWindowCloaked(w, true);
+                w.Close();
+            }
+            catch
+            {
+                // Ignore windows already tearing down.
+            }
+        }
+    }
+
     public IReadOnlyList<Window> GetAllOpenWindows()
     {
         List<Window> snapshot;
@@ -248,7 +284,7 @@ public sealed class WindowRegistry
         }
     }
 
-    private XamlRoot? TryGetXamlRoot(Window? window)
+    public XamlRoot? TryGetXamlRoot(Window? window)
     {
         if (window == null) return null;
         try

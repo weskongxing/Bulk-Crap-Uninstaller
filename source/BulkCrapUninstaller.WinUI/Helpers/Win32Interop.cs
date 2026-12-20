@@ -18,6 +18,8 @@ internal static class Win32Interop
 {
     public const uint WM_ERASEBKGND = 0x0014;
     public const uint WM_NCDESTROY = 0x0082;
+    public const uint WM_ENTERSIZEMOVE = 0x0231;
+    public const uint WM_EXITSIZEMOVE = 0x0232;
     public const uint WM_DROPFILES = 0x0233;
     public const uint WM_COPYDATA = 0x004A;
     public const uint WM_COPYGLOBALDATA = 0x0049;
@@ -187,7 +189,11 @@ internal static class Win32Interop
     private sealed class ThemeBgSubclassState
     {
         public volatile bool IsDark;
+        public volatile bool HasUncloaked;
+        public volatile bool IsInSizeMove;
         public SUBCLASSPROC Proc = null!;
+        public readonly object SizeMoveGate = new();
+        public readonly List<(Action? OnEnter, Action? OnExit)> SizeMoveCallbacks = new();
     }
 
     [DllImport("gdi32.dll")]
@@ -345,6 +351,7 @@ internal static class Win32Interop
 
             if (shouldUncloak)
             {
+                MarkWindowUncloaked(window);
                 SetWindowCloaked(window, false);
             }
         }
@@ -372,6 +379,60 @@ internal static class Win32Interop
         window.Activate();
     }
 
+    public static bool IsWindowInSizeMove(Window window)
+    {
+        try
+        {
+            var hwnd = GetHwnd(window);
+            return hwnd != 0 && ThemeBgSubclasses.TryGetValue(hwnd, out var state) && state.IsInSizeMove;
+        }
+        catch
+        {
+            return false;
+        }
+    }
+
+    public static void RegisterSizeMoveCallbacks(Window window, Action? onEnter, Action? onExit)
+    {
+        try
+        {
+            var hwnd = GetHwnd(window);
+            if (hwnd == 0) return;
+
+            if (!ThemeBgSubclasses.TryGetValue(hwnd, out var state))
+            {
+                InstallOrUpdateThemeBackgroundSubclass(hwnd, isDark: true);
+                if (!ThemeBgSubclasses.TryGetValue(hwnd, out state))
+                    return;
+            }
+
+            lock (state.SizeMoveGate)
+            {
+                state.SizeMoveCallbacks.Add((onEnter, onExit));
+            }
+        }
+        catch
+        {
+            // Ignore on closing windows.
+        }
+    }
+
+    public static void MarkWindowUncloaked(Window window)
+    {
+        try
+        {
+            var hwnd = GetHwnd(window);
+            if (hwnd != 0 && ThemeBgSubclasses.TryGetValue(hwnd, out var state))
+            {
+                state.HasUncloaked = true;
+            }
+        }
+        catch
+        {
+            // Ignore on closing windows.
+        }
+    }
+
     private static void InstallOrUpdateThemeBackgroundSubclass(nint hwnd, bool isDark)
     {
         if (ThemeBgSubclasses.TryGetValue(hwnd, out var existing))
@@ -383,15 +444,51 @@ internal static class Win32Interop
         var state = new ThemeBgSubclassState { IsDark = isDark };
         state.Proc = (hWnd, uMsg, wParam, lParam, uIdSubclass, dwRefData) =>
         {
+            // Ultra-fast path for high-frequency drag/move/hover messages (WM_MOVING, WM_MOVE,
+            // WM_MOUSEMOVE, WM_NCHITTEST, WM_WINDOWPOSCHANGED) — zero try/catch or allocation overhead.
+            if (uMsg != WM_ERASEBKGND &&
+                uMsg != WM_ENTERSIZEMOVE &&
+                uMsg != WM_EXITSIZEMOVE &&
+                uMsg != WM_NCDESTROY)
+            {
+                return DefSubclassProc(hWnd, uMsg, wParam, lParam);
+            }
+
             try
             {
                 if (uMsg == WM_ERASEBKGND && wParam != 0)
                 {
-                    if (GetClientRect(hWnd, out var rc))
+                    // Before the window has finished its first composed frame, fill with the theme
+                    // frame color so initial activation never flashes white. Once uncloaked, simply
+                    // suppress Win32's default white erase (return 1 without FillRect) so DWM Mica/
+                    // Acrylic composites cleanly during interactive window resize with zero opaque lag slab.
+                    if (!state.HasUncloaked && GetClientRect(hWnd, out var rc))
                     {
                         var brush = state.IsDark ? DarkFrameBrush : LightFrameBrush;
                         _ = FillRect(unchecked((nint)wParam), ref rc, brush);
-                        return 1;
+                    }
+                    return 1;
+                }
+                else if (uMsg == WM_ENTERSIZEMOVE)
+                {
+                    state.IsInSizeMove = true;
+                    List<(Action? OnEnter, Action? OnExit)> snapshot;
+                    lock (state.SizeMoveGate)
+                        snapshot = new List<(Action?, Action?)>(state.SizeMoveCallbacks);
+                    foreach (var cb in snapshot)
+                    {
+                        try { cb.OnEnter?.Invoke(); } catch { }
+                    }
+                }
+                else if (uMsg == WM_EXITSIZEMOVE)
+                {
+                    state.IsInSizeMove = false;
+                    List<(Action? OnEnter, Action? OnExit)> snapshot;
+                    lock (state.SizeMoveGate)
+                        snapshot = new List<(Action?, Action?)>(state.SizeMoveCallbacks);
+                    foreach (var cb in snapshot)
+                    {
+                        try { cb.OnExit?.Invoke(); } catch { }
                     }
                 }
                 else if (uMsg == WM_NCDESTROY)
@@ -418,6 +515,21 @@ internal static class Win32Interop
         else if (ThemeBgSubclasses.TryGetValue(hwnd, out var raced))
         {
             raced.IsDark = isDark;
+        }
+    }
+
+    public static bool IsCurrentProcessForeground()
+    {
+        try
+        {
+            var fg = GetForegroundWindow();
+            if (fg == 0) return false;
+            _ = GetWindowThreadProcessId(fg, out var fgPid);
+            return fgPid == (uint)Environment.ProcessId;
+        }
+        catch
+        {
+            return true;
         }
     }
 

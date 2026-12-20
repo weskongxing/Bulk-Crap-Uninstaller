@@ -34,9 +34,27 @@ public sealed partial class SettingsWindow : Window
         BuildSwatches();
         LoadFromViewModel();
         SelectSection(Math.Clamp(initialSectionIndex, 0, 5));
+        SettingsScrollViewer.Loaded += (_, _) => UpdateCenteredContentWidth();
 
         _vm.PropertyChanged += OnViewModelPropertyChanged;
         Closed += OnWindowClosed;
+    }
+
+    private void SettingsScrollViewer_SizeChanged(object sender, SizeChangedEventArgs e)
+    {
+        UpdateCenteredContentWidth();
+    }
+
+    private void UpdateCenteredContentWidth()
+    {
+        var viewport = SettingsScrollViewer.ViewportWidth;
+        if (viewport <= 0)
+            viewport = SettingsScrollViewer.ActualWidth;
+        if (viewport <= 0)
+            return;
+
+        // Clamp content width to 860px max and leave symmetric 24px side margins on narrow windows.
+        SettingsContentHost.Width = Math.Min(860.0, Math.Max(300.0, viewport - 48.0));
     }
 
     private void OnViewModelPropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs args)

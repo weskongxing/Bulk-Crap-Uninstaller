@@ -65,7 +65,8 @@
                     VerticalAlignment="Center"
                     QueryIcon="Find"
                     PlaceholderText="Search applications (Ctrl+F)..."
-                    TextChanged="GlobalSearchBox_TextChanged" />
+                    TextChanged="GlobalSearchBox_TextChanged"
+                    QuerySubmitted="GlobalSearchBox_QuerySubmitted" />
 
                 <DropDownButton
                     x:Name="SearchFilterButton"

@@ -1974,7 +1974,7 @@ Om processen verkar fastna kan du klicka på knappen "Hoppa över" för att undv
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Programegenskaper — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Accentfärg</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Följ Windows systemaccentfärg direkt eller välj valfri Fluent-färg med omedelbar uppdatering av 7-nyanspaletten.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Bas)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akryl</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Lägg till mapp...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Cacheminnen, integritet &amp; avancerat</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Cacheminnet för programinformation har rensats.</value></data>
@@ -2092,7 +2092,7 @@ Om processen verkar fastna kan du klicka på knappen "Hoppa över" för att undv
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Inaktiverat som standard. Dela anonym versions- och funktionsstatistik.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simulera avinstallation (torrkörning)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Testa arbetsflöden utan att ta bort några riktiga program eller rester.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Tunn akryl</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Fönsterbakgrundsmaterial</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Växla direkt mellan Windows 11 Mica, Mica Alt, Desktop Acrylic och Thin Acrylic i alla öppna fönster.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Inställningar — Fluent Uninstaller</value></data>
@@ -2230,4 +2230,45 @@ Om processen verkar fastna kan du klicka på knappen "Hoppa över" för att undv
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Systemåterställningspunkt</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Total beräknad storlek</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Avinstallationsguide — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Sök på Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Avsluta</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Stäng</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Redo</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Dessa processer använder för närvarande filer som tillhör de valda programmen.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Stäng program som körs innan du fortsätter</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Stäng alla normalt</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Tvångsavsluta alla</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Uppdatera</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Aktiva processer upptäcktes</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Fortsätt</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Återuppta</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Körs</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Pausad</value>
+  </data>
 </root>

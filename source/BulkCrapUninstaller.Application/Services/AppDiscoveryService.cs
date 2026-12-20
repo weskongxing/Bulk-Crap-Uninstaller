@@ -34,7 +34,7 @@ namespace BulkCrapUninstaller.Application.Services
             IProgress<AppDiscoveryProgress>? progress = null,
             CancellationToken cancellationToken = default)
         {
-            return Task.Run<IReadOnlyList<ApplicationUninstallerEntry>>(() =>
+            var discoveryTask = Task.Run<IReadOnlyList<ApplicationUninstallerEntry>>(() =>
             {
                 cancellationToken.ThrowIfCancellationRequested();
 
@@ -53,6 +53,28 @@ namespace BulkCrapUninstaller.Application.Services
 
                 return results.ToList();
             }, cancellationToken);
+
+            return AwaitWithCancellationAsync(discoveryTask, cancellationToken);
+        }
+
+        private static async Task<IReadOnlyList<ApplicationUninstallerEntry>> AwaitWithCancellationAsync(
+            Task<IReadOnlyList<ApplicationUninstallerEntry>> discoveryTask,
+            CancellationToken cancellationToken)
+        {
+            try
+            {
+                return await discoveryTask.WaitAsync(cancellationToken).ConfigureAwait(false);
+            }
+            catch (OperationCanceledException)
+            {
+                // Observe any fault that occurs if the underlying synchronous factory finishes after cancel.
+                _ = discoveryTask.ContinueWith(
+                    static t => _ = t.Exception,
+                    CancellationToken.None,
+                    TaskContinuationOptions.OnlyOnFaulted | TaskContinuationOptions.ExecuteSynchronously,
+                    TaskScheduler.Default);
+                throw;
+            }
         }
 
         public void ReassignStartupEntries(

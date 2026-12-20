@@ -1987,7 +1987,7 @@ gỡ cài đặt theo cách thủ công</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Thuộc tính ứng dụng — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Màu nhấn</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Đồng bộ trực tiếp màu nhấn hệ thống Windows hoặc chọn màu Fluent tùy chỉnh với bảng 7 sắc độ cập nhật tức thì.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Cơ bản)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Thêm thư mục...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Bộ nhớ đệm, Quyền riêng tư &amp; Nâng cao</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Đã xóa bộ nhớ đệm thông tin ứng dụng.</value></data>
@@ -2105,7 +2105,7 @@ gỡ cài đặt theo cách thủ công</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Tắt theo mặc định. Chia sẻ thống kê ẩn danh về phiên bản/tính năng.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Mô phỏng gỡ cài đặt (Chạy thử)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Kiểm thử quy trình mà không xóa bất kỳ chương trình hay mục còn sót nào thật sự.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Acrylic mỏng</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Chất liệu nền cửa sổ</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Chuyển đổi trực tiếp giữa Windows 11 Mica, Mica Alt, Desktop Acrylic và Thin Acrylic trên tất cả cửa sổ đang mở.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Cài đặt — Fluent Uninstaller</value></data>
@@ -2243,4 +2243,45 @@ gỡ cài đặt theo cách thủ công</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Điểm khôi phục hệ thống</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tổng dung lượng ước tính</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Trình hướng dẫn gỡ cài đặt — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Tìm trên Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Buộc dừng</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Đóng</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Sẵn sàng</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Các tiến trình này hiện đang sử dụng tệp của ứng dụng đã chọn.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Đóng các ứng dụng đang chạy trước khi tiếp tục</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Đóng êm tất cả</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Buộc dừng tất cả</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Làm mới</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Phát hiện tiến trình đang chạy</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Tạm dừng</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Đang chạy</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Đã tạm dừng</value>
+  </data>
 </root>

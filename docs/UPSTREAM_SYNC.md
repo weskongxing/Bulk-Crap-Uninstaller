@@ -1,6 +1,6 @@
 # Optional Upstream Reference & Backend Sync Guide
 
-**Fluent Uninstaller (`FU`) v0.6.0** (`https://github.com/weskongxing/Bulk-Crap-Uninstaller`) is an **independent WinUI 3 (Windows 11 Fluent Design)** application (`FluentUninstaller.exe`) derived under the Apache 2.0 license from the original Bulk Crap Uninstaller backend engines.
+**Fluent Uninstaller (`FU`) v0.7.8** (`https://github.com/weskongxing/Bulk-Crap-Uninstaller`) is an **independent WinUI 3 (Windows 11 Fluent Design)** application (`FluentUninstaller.exe`) derived under the Apache 2.0 license from the original Bulk Crap Uninstaller backend engines.
 
 All legacy WinForms (`System.Windows.Forms`), `ObjectListView`, `NBug_custom`, `NetSettingBinder`, and community Rating features have been permanently removed, while the core C# backend engines (`UninstallTools`, `KlocTools`, `HelperTools`, `BCU-console`, CLI helpers, and `UninstallerAutomatizer/Automation`) remain at their original directory layout and namespaces.
 

@@ -77,8 +77,16 @@ namespace UninstallTools.Factory
                 {
                     var cacheEntry = group.Single();
 
-                    if (SerializeIcons && cacheEntry.Icon != null)
+                    if (UninstallToolsGlobalConfig.IsOwnHelperBinary(cacheEntry.Entry.DisplayIcon, cacheEntry.Entry.InstallLocation))
+                    {
+                        // Discard poisoned icon cache entries that previously pointed to UniversalUninstaller.exe / helper binaries
+                        cacheEntry.Entry.DisplayIcon = null;
+                        cacheEntry.Entry.IconBitmap = null;
+                    }
+                    else if (SerializeIcons && cacheEntry.Icon != null)
+                    {
                         cacheEntry.Entry.IconBitmap = DeserializeIcon(cacheEntry.Icon);
+                    }
 
                     Cache.Add(group.Key, cacheEntry.Entry);
                 }

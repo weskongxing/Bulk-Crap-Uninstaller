@@ -14,7 +14,11 @@
         PointerPressed="RootGrid_PointerPressed"
         RightTapped="RootGrid_RightTapped">
 
-        <Canvas x:Name="TilesCanvas" IsHitTestVisible="False" />
+        <Canvas
+            x:Name="TilesCanvas"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            IsHitTestVisible="False" />
 
         <!-- Fluent hover tooltip floating badge -->
         <Border

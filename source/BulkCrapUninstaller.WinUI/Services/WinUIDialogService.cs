@@ -315,13 +315,28 @@ public sealed class WinUIDialogService : IDialogService
 
             if (!string.IsNullOrWhiteSpace(details))
             {
-                stack.Children.Add(new TextBox
+                var detailsText = new TextBlock
                 {
                     Text = details,
-                    IsReadOnly = true,
-                    AcceptsReturn = true,
+                    IsTextSelectionEnabled = true,
                     TextWrapping = TextWrapping.Wrap,
-                    MaxHeight = 200
+                    Margin = new Thickness(0)
+                };
+                if (Microsoft.UI.Xaml.Application.Current?.Resources.TryGetValue(
+                        "TextFillColorSecondaryBrush", out var secObj) == true &&
+                    secObj is Microsoft.UI.Xaml.Media.Brush secBrush)
+                {
+                    detailsText.Foreground = secBrush;
+                }
+
+                stack.Children.Add(new ScrollViewer
+                {
+                    Content = detailsText,
+                    MaxHeight = 220,
+                    Padding = new Thickness(0),
+                    HorizontalScrollMode = ScrollMode.Disabled,
+                    HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
+                    VerticalScrollBarVisibility = ScrollBarVisibility.Auto
                 });
             }
 
@@ -354,59 +369,64 @@ public sealed class WinUIDialogService : IDialogService
 
     private async Task<T> RunDialogOnUiThreadAsync<T>(Func<XamlRoot, Task<T>> showAsync)
     {
-        await _windowRegistry.DialogGate.WaitAsync();
-        try
-        {
-            var dispatcher = _windowRegistry.UiDispatcher
-                ?? (_windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow())?.DispatcherQueue;
-            if (dispatcher == null)
-                return default!;
+        var dispatcher = _windowRegistry.UiDispatcher
+            ?? (_windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow())?.DispatcherQueue;
+        if (dispatcher == null)
+            return default!;
 
-            if (dispatcher.HasThreadAccess)
+        async Task<T> ExecuteSerializedOnUiThreadAsync()
+        {
+            var window = _windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow();
+            Helpers.ContentDialogHelper.EnsureHostWindowVisible(window);
+            var root = _windowRegistry.TryGetXamlRoot(window) ?? _windowRegistry.GetActiveXamlRoot();
+            if (root == null) return default!;
+
+            var gate = _windowRegistry.GetDialogGate(root);
+            await gate.WaitAsync();
+            try
             {
-                var window = _windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow();
-                Helpers.ContentDialogHelper.EnsureHostWindowVisible(window);
-                var root = _windowRegistry.GetActiveXamlRoot();
+                root = _windowRegistry.TryGetXamlRoot(window) ?? _windowRegistry.GetActiveXamlRoot();
                 if (root == null) return default!;
                 return await showAsync(root);
             }
-
-            var tcs = new TaskCompletionSource<T>();
-            async void RunCore()
+            catch (Exception ex)
             {
-                try
-                {
-                    var window = _windowRegistry.GetActiveWindow() ?? _windowRegistry.GetMainWindow();
-                    Helpers.ContentDialogHelper.EnsureHostWindowVisible(window);
-                    var root = _windowRegistry.GetActiveXamlRoot();
-                    if (root == null)
-                    {
-                        tcs.TrySetResult(default!);
-                        return;
-                    }
-
-                    var result = await showAsync(root);
-                    tcs.TrySetResult(result);
-                }
-                catch (Exception ex)
-                {
-                    Console.Error.WriteLine("[WinUIDialogService] " + ex);
-                    tcs.TrySetResult(default!);
-                }
+                Console.Error.WriteLine("[WinUIDialogService] " + ex);
+                return default!;
             }
-
-            if (!dispatcher.TryEnqueue(RunCore))
+            finally
             {
-                var mainDq = _windowRegistry.GetMainWindow()?.DispatcherQueue;
-                if (mainDq == null || !mainDq.TryEnqueue(RunCore))
-                    return default!;
+                gate.Release();
             }
-
-            return await tcs.Task;
         }
-        finally
+
+        if (dispatcher.HasThreadAccess)
         {
-            _windowRegistry.DialogGate.Release();
+            return await ExecuteSerializedOnUiThreadAsync();
         }
+
+        var tcs = new TaskCompletionSource<T>(TaskCreationOptions.RunContinuationsAsynchronously);
+        async void RunCore()
+        {
+            try
+            {
+                var result = await ExecuteSerializedOnUiThreadAsync();
+                tcs.TrySetResult(result);
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine("[WinUIDialogService] " + ex);
+                tcs.TrySetResult(default!);
+            }
+        }
+
+        if (!dispatcher.TryEnqueue(RunCore))
+        {
+            var mainDq = _windowRegistry.GetMainWindow()?.DispatcherQueue;
+            if (mainDq == null || !mainDq.TryEnqueue(RunCore))
+                return default!;
+        }
+
+        return await tcs.Task;
     }
 }

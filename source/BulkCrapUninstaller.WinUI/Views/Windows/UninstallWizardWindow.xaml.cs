@@ -180,6 +180,18 @@ public sealed partial class UninstallWizardWindow : Window
         _vm.Settings.UninstallConcurrentMaxCount = Math.Clamp((int)args.NewValue, 1, 16);
     }
 
+    private void CloseProcButton_Loaded(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button btn)
+            btn.Content = UiLocalizer.T("UI.RunningProc.Close", "Close");
+    }
+
+    private void KillProcButton_Loaded(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button btn)
+            btn.Content = UiLocalizer.T("UI.RunningProc.Kill", "Kill");
+    }
+
     private void CloseProc_Click(object sender, RoutedEventArgs e)
     {
         if (sender is Button { Tag: RunningProcessItem proc })

@@ -1981,7 +1981,7 @@ Hepsini kaldırmak için birden çok uygulama içeren bir dizin seçebilirsiniz.
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Uygulama Özellikleri — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Vurgu Rengi</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Windows sistem vurgu rengini canlı takip edin veya 7 tonlu palet yenilemesiyle özel bir Fluent rengi seçin.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Temel)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akrilik</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Klasör Ekle...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Önbellekler, Gizlilik ve Gelişmiş</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Uygulama bilgileri önbelleği temizlendi.</value></data>
@@ -2099,7 +2099,7 @@ Hepsini kaldırmak için birden çok uygulama içeren bir dizin seçebilirsiniz.
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Varsayılan olarak kapalıdır. Anonim sürüm/özellik istatistiklerini paylaşır.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Kaldırmayı Simüle Et (Güvenli Deneme)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Gerçek programları veya artıkları silmeden iş akışlarını test eder.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>İnce akrilik</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Pencere Arka Plan Malzemesi</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Tüm açık pencerelerde Windows 11 Mica, Mica Alt, Desktop Acrylic ve Thin Acrylic arasında canlı geçiş yapın.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Ayarlar — Fluent Uninstaller</value></data>
@@ -2237,4 +2237,45 @@ Hepsini kaldırmak için birden çok uygulama içeren bir dizin seçebilirsiniz.
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Sistem Geri Yükleme Noktası</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Tahmini Toplam Boyut</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Kaldırma Sihirbazı — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Bing ile Ara</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Sonlandır</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Hazır</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Bu işlemler şu anda seçili uygulamalara ait dosyaları kullanıyor.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Devam etmeden önce çalışan uygulamaları kapatın</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Tümünü Normal Kapat</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Tümünü Zorla Kapat</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Çalışan İşlemler Algılandı</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Devam</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Duraklat</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Sürdür</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Duraklatıldı</value>
+  </data>
 </root>

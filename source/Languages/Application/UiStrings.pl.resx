@@ -1946,7 +1946,7 @@ dezinstalatorów ręcznie</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Właściwości aplikacji — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Kolor wiodący</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Używaj na żywo koloru wiodącego systemu Windows lub wybierz własny kolor Fluent z natychmiastową 7-odcieniową paletą.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (bazowy)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akryl</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Dodaj folder...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Pamięć podręczna, prywatność i zaawansowane</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Pamięć podręczna informacji o aplikacjach została wyczyszczona.</value></data>
@@ -2064,7 +2064,7 @@ dezinstalatorów ręcznie</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Domyślnie wyłączone. Wysyła anonimowe statystyki wersji i funkcji.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Symulacja dezinstalacji (próba na sucho)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Testuj procesy bez usuwania rzeczywistych programów ani pozostałości.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Cienki akryl</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Materiał tła okna</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Przełączaj na żywo między Mica, Mica Alt, Acrylic i Thin Acrylic w Windows 11 we wszystkich otwartych oknach.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Ustawienia — Fluent Uninstaller</value></data>
@@ -2202,4 +2202,45 @@ dezinstalatorów ręcznie</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Punkt przywracania systemu</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Szacowany łączny rozmiar</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Kreator dezinstalacji — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Szukaj w Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Zakończ</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Gotowe</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Te procesy używają obecnie plików należących do wybranych aplikacji.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Zamknij uruchomione aplikacje przed kontynuowaniem</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Zamknij łagodnie</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Wymuś zamknięcie</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Odśwież</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Wykryto uruchomione procesy</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Kontynuuj</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Przerwij</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Wstrzymaj</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Wznów</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Uruchomiono</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Wstrzymano</value>
+  </data>
 </root>

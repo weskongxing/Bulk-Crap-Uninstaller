@@ -45,7 +45,7 @@ namespace Klocman.Tools
                 if (!File.Exists(filePath))
                     throw new FileNotFoundException(filePath);
 
-                var iconPath = new StringBuilder(260);
+                var iconPath = new StringBuilder(Math.Max(260, filePath.Length + 32));
                 iconPath.Append(filePath);
                 
                 var index = 0;
@@ -53,6 +53,51 @@ namespace Klocman.Tools
                 if (handle != IntPtr.Zero)
                     return CreateOwnedIconFromHandle(handle);
             }
+            return null;
+        }
+
+        /// <summary>
+        /// Extracts an icon at a specific index (or negative resource ID) from an executable, DLL, or ICO file.
+        /// Returns null if extraction fails.
+        /// </summary>
+        public static Icon ExtractIconByIndex(string filePath, int iconIndex)
+        {
+            if (string.IsNullOrWhiteSpace(filePath) || !File.Exists(filePath))
+                return null;
+
+            var largeIcons = new IntPtr[1];
+            var smallIcons = new IntPtr[1];
+            try
+            {
+                var count = SafeNativeMethods.ExtractIconEx(filePath, iconIndex, largeIcons, smallIcons, 1);
+                if (count > 0)
+                {
+                    if (largeIcons[0] != IntPtr.Zero)
+                    {
+                        if (smallIcons[0] != IntPtr.Zero)
+                        {
+                            SafeNativeMethods.DestroyIcon(smallIcons[0]);
+                            smallIcons[0] = IntPtr.Zero;
+                        }
+                        var handle = largeIcons[0];
+                        largeIcons[0] = IntPtr.Zero;
+                        return CreateOwnedIconFromHandle(handle);
+                    }
+
+                    if (smallIcons[0] != IntPtr.Zero)
+                    {
+                        var handle = smallIcons[0];
+                        smallIcons[0] = IntPtr.Zero;
+                        return CreateOwnedIconFromHandle(handle);
+                    }
+                }
+            }
+            finally
+            {
+                if (largeIcons[0] != IntPtr.Zero) SafeNativeMethods.DestroyIcon(largeIcons[0]);
+                if (smallIcons[0] != IntPtr.Zero) SafeNativeMethods.DestroyIcon(smallIcons[0]);
+            }
+
             return null;
         }
 
@@ -90,6 +135,9 @@ namespace Klocman.Tools
         {
             [DllImport("shell32.dll", EntryPoint = "ExtractAssociatedIcon", CharSet = CharSet.Auto)]
             internal static extern IntPtr ExtractAssociatedIcon(HandleRef hInst, StringBuilder iconPath, ref int index);
+
+            [DllImport("shell32.dll", CharSet = CharSet.Auto)]
+            internal static extern uint ExtractIconEx(string lpszFile, int nIconIndex, [Out] IntPtr[] phiconLarge, [Out] IntPtr[] phiconSmall, uint nIcons);
 
             [DllImport("user32.dll", SetLastError = true)]
             [return: MarshalAs(UnmanagedType.Bool)]

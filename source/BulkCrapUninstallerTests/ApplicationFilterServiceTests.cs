@@ -359,5 +359,30 @@ namespace BulkCrapUninstallerTests
                 System.Threading.Thread.CurrentThread.CurrentUICulture = prevThreadUiCulture;
             }
         }
+
+        [TestMethod]
+        public void SearchCondition_InvalidRegexNeverThrows_AndBulkObservableCollectionFiresSingleReset()
+        {
+            var catalog = CreateSampleCatalog();
+            var service = new ApplicationFilterService(CreatePermissiveSettings());
+
+            foreach (var invalidPattern in new[] { "[(", "*unclosed", "\\", "[a-z" })
+            {
+                service.SetSearch(invalidPattern, ComparisonMethod.Regex, nameof(ApplicationUninstallerEntry.DisplayName));
+                var matches = service.FilterEntries(catalog);
+                Assert.IsNotNull(matches);
+                Assert.IsEmpty(matches, $"Invalid regex '{invalidPattern}' should safely return 0 matches instead of throwing.");
+            }
+
+            // BulkObservableCollection.ReplaceRange must fire a single Reset notification for 200 items
+            var col = new BulkObservableCollection<int>();
+            var events = new List<System.Collections.Specialized.NotifyCollectionChangedAction>();
+            col.CollectionChanged += (_, e) => events.Add(e.Action);
+
+            col.ReplaceRange(Enumerable.Range(1, 200));
+            Assert.HasCount(200, col);
+            Assert.HasCount(1, events, "ReplaceRange must emit exactly 1 Reset notification instead of 200 Add events.");
+            Assert.AreEqual(System.Collections.Specialized.NotifyCollectionChangedAction.Reset, events[0]);
+        }
     }
 }

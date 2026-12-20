@@ -18,7 +18,7 @@ namespace BulkCrapUninstallerTests
             Assert.AreEqual(0, exitCode, $"BCU-console help failed. StdErr: {stderr}");
             var combined = stdout + "\n" + stderr;
             Assert.Contains("Fluent Uninstaller", combined, StringComparison.OrdinalIgnoreCase);
-            Assert.Contains("0.6.0", combined, StringComparison.OrdinalIgnoreCase);
+            Assert.Contains("0.7.8", combined, StringComparison.OrdinalIgnoreCase);
             Assert.Contains("list", combined, StringComparison.OrdinalIgnoreCase);
             Assert.Contains("uninstall", combined, StringComparison.OrdinalIgnoreCase);
         }

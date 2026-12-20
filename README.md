@@ -2,7 +2,7 @@
 [![CI](https://github.com/weskongxing/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml/badge.svg)](https://github.com/weskongxing/Bulk-Crap-Uninstaller/actions/workflows/ci.yaml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](Licence.txt)
 
-# Fluent Uninstaller (FU) v0.6.0
+# Fluent Uninstaller (FU) v0.7.8
 
 **Fluent Uninstaller (FU)** is a free, open-source Windows bulk program uninstaller built with **WinUI 3** and the **Microsoft Windows 11 Fluent Design System**. It is designed for removing large numbers of applications cleanly with minimal manual effort — detecting orphaned/unregistered programs, automating uninstaller queues, cleaning up leftover files and registry entries, and managing Windows startup items in a native Fluent interface.
 

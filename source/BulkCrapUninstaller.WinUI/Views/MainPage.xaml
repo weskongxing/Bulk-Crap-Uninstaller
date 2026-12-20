@@ -6,7 +6,28 @@
     xmlns:ctk="using:CommunityToolkit.WinUI.Controls"
     xmlns:controls="using:BulkCrapUninstaller.WinUI.Controls"
     xmlns:models="using:BulkCrapUninstaller.Application.Models"
-    Background="Transparent">
+    Background="Transparent"
+    KeyboardAcceleratorPlacementMode="Hidden">
+
+    <Page.Resources>
+        <Style x:Key="FluentToolbarButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="4" />
+            <Setter Property="Height" Value="34" />
+            <Setter Property="Padding" Value="10,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="KeyboardAcceleratorPlacementMode" Value="Hidden" />
+        </Style>
+        <Style x:Key="FluentToolbarSeparatorStyle" TargetType="Border">
+            <Setter Property="Width" Value="1" />
+            <Setter Property="Height" Value="18" />
+            <Setter Property="Margin" Value="4,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Background" Value="{ThemeResource DividerStrokeColorDefaultBrush}" />
+        </Style>
+    </Page.Resources>
 
     <Page.KeyboardAccelerators>
         <KeyboardAccelerator Key="F5" Invoked="Accel_Refresh" />
@@ -89,6 +110,7 @@
                 <MenuFlyoutItem Text="Open Website (About URL)" Click="OpenAboutUrl_Click" />
                 <MenuFlyoutSubItem Text="Search Online">
                     <MenuFlyoutItem Text="Google" Tag="Google" Click="SearchOnline_Click" />
+                    <MenuFlyoutItem Text="Bing" Tag="Bing" Click="SearchOnline_Click" />
                     <MenuFlyoutItem Text="AlternativeTo" Tag="AlternativeTo" Click="SearchOnline_Click" />
                     <MenuFlyoutItem Text="Slant" Tag="Slant" Click="SearchOnline_Click" />
                     <MenuFlyoutItem Text="FossHub" Tag="FossHub" Click="SearchOnline_Click" />
@@ -148,7 +170,7 @@
             </MenuBarItem>
         </MenuBar>
 
-        <!-- 2. Fluent Action CommandBar (all actions in PrimaryCommands so nothing folds unnecessarily; transparent open state) -->
+        <!-- 2. Single-Pass Adaptive Fluent Action Toolbar (zero CommandBar dynamic-overflow resize lag + native blurred MenuFlyout overflow) -->
         <Border
             x:Name="ToolbarHost"
             Grid.Row="1"
@@ -158,50 +180,93 @@
             BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
             BorderThickness="1"
             CornerRadius="8">
-            <CommandBar
-                x:Name="MainCommandBar"
-                DefaultLabelPosition="Right"
-                Background="Transparent"
-                IsDynamicOverflowEnabled="True"
-                OverflowButtonVisibility="Auto"
-                Opening="MainCommandBar_Opening">
-                <AppBarButton x:Name="BtnUninstall" Label="Uninstall" Icon="Delete" IsEnabled="False" Click="Uninstall_Click" />
-                <AppBarButton x:Name="BtnQuietUninstall" Label="Quiet Uninstall" IsEnabled="False" Click="QuietUninstall_Click">
-                    <AppBarButton.Icon>
-                        <FontIcon Glyph="&#xE74D;" />
-                    </AppBarButton.Icon>
-                </AppBarButton>
-                <AppBarButton x:Name="BtnManualUninstall" Label="Manual" Icon="Repair" IsEnabled="False" Click="ManualUninstall_Click" />
-                <AppBarSeparator />
-                <AppBarButton Label="Select All" Icon="SelectAll" Click="SelectAll_Click" />
-                <AppBarButton Label="None" Icon="ClearSelection" Click="SelectNone_Click" />
-                <AppBarButton Label="Invert" Click="InvertSelection_Click">
-                    <AppBarButton.Icon>
-                        <FontIcon Glyph="&#xE8AB;" />
-                    </AppBarButton.Icon>
-                </AppBarButton>
-                <AppBarSeparator />
-                <AppBarButton x:Name="BtnProperties" Label="Properties" Icon="Tag" IsEnabled="False" Click="Properties_Click" />
-                <AppBarButton Label="Target Window" Click="TargetWindow_Click">
-                    <AppBarButton.Icon>
-                        <FontIcon Glyph="&#xE81D;" />
-                    </AppBarButton.Icon>
-                </AppBarButton>
-                <AppBarButton Label="Startup" Click="StartupManager_Click">
-                    <AppBarButton.Icon>
-                        <FontIcon Glyph="&#xE7E8;" />
-                    </AppBarButton.Icon>
-                </AppBarButton>
-                <AppBarButton Label="Refresh" Icon="Refresh" Click="Refresh_Click" />
-                <AppBarSeparator />
-                <AppBarButton Label="Columns..." Icon="ViewAll" Click="ColumnChooser_Click" />
-                <AppBarButton Label="Color Legend" Click="Legend_Click">
-                    <AppBarButton.Icon>
-                        <FontIcon Glyph="&#xE790;" />
-                    </AppBarButton.Icon>
-                </AppBarButton>
-                <AppBarButton Label="Settings" Icon="Setting" Click="Settings_Click" />
-            </CommandBar>
+            <Border.Resources>
+                <SolidColorBrush x:Key="ButtonBackgroundDisabled" Color="Transparent" />
+                <SolidColorBrush x:Key="ButtonBorderBrushDisabled" Color="Transparent" />
+            </Border.Resources>
+            <controls:AdaptiveFluentToolbar x:Name="MainToolbar">
+                <Button x:Name="BtnUninstall" Style="{StaticResource FluentToolbarButtonStyle}" IsEnabled="False" Click="Uninstall_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE74D;" FontSize="14" />
+                        <TextBlock Text="Uninstall" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="BtnQuietUninstall" Style="{StaticResource FluentToolbarButtonStyle}" IsEnabled="False" Click="QuietUninstall_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE74D;" FontSize="14" />
+                        <TextBlock Text="Quiet Uninstall" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="BtnManualUninstall" Style="{StaticResource FluentToolbarButtonStyle}" IsEnabled="False" Click="ManualUninstall_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE90F;" FontSize="14" />
+                        <TextBlock Text="Manual" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Border Style="{StaticResource FluentToolbarSeparatorStyle}" />
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="SelectAll_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8B3;" FontSize="14" />
+                        <TextBlock Text="Select All" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="SelectNone_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8E6;" FontSize="14" />
+                        <TextBlock Text="None" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="InvertSelection_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8AB;" FontSize="14" />
+                        <TextBlock Text="Invert" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Border Style="{StaticResource FluentToolbarSeparatorStyle}" />
+                <Button x:Name="BtnProperties" Style="{StaticResource FluentToolbarButtonStyle}" IsEnabled="False" Click="Properties_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8EC;" FontSize="14" />
+                        <TextBlock Text="Properties" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="TargetWindow_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE81D;" FontSize="14" />
+                        <TextBlock Text="Target Window" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="StartupManager_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE7E8;" FontSize="14" />
+                        <TextBlock Text="Startup" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="BtnRefresh" Style="{StaticResource FluentToolbarButtonStyle}" Click="Refresh_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE72C;" FontSize="14" />
+                        <TextBlock Text="Refresh" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Border Style="{StaticResource FluentToolbarSeparatorStyle}" />
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="ColumnChooser_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8A9;" FontSize="14" />
+                        <TextBlock Text="Columns..." VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="Legend_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE790;" FontSize="14" />
+                        <TextBlock Text="Color Legend" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource FluentToolbarButtonStyle}" Click="Settings_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE713;" FontSize="14" />
+                        <TextBlock Text="Settings" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+            </controls:AdaptiveFluentToolbar>
         </Border>
 
         <!-- 3. Three-Pane Adaptive Workspace -->
@@ -403,10 +468,9 @@
                             CanSortColumns="True"
                             CanReorderColumns="True"
                             CanResizeColumns="True"
-                            CanFilterColumns="True"
+                            CanFilterColumns="False"
                             ShowExportOptions="True"
                             Loaded="AppsTableView_Loaded"
-                            LayoutUpdated="AppsTableView_LayoutUpdated"
                             PointerExited="AppsTableView_PointerExited"
                             ContainerContentChanging="AppsTableView_ContainerContentChanging"
                             SelectionChanged="AppsTableView_SelectionChanged"
@@ -415,6 +479,13 @@
                             <tv:TableView.Resources>
                                 <CornerRadius x:Key="ListViewItemCornerRadius">0</CornerRadius>
                                 <Thickness x:Key="ListViewItemContentMargin">0</Thickness>
+                                <Style TargetType="tv:TableViewHeaderRow">
+                                    <Setter Property="CornerRadius" Value="0" />
+                                    <Setter Property="Margin" Value="0" />
+                                </Style>
+                                <Style TargetType="tv:TableViewColumnHeader">
+                                    <Setter Property="CornerRadius" Value="0" />
+                                </Style>
                             </tv:TableView.Resources>
 
                             <tv:TableView.ItemContainerStyle>
@@ -458,6 +529,7 @@
                                     <MenuFlyoutItem Text="Open Website" Click="OpenAboutUrl_Click" />
                                     <MenuFlyoutSubItem Text="Search Online">
                                         <MenuFlyoutItem Text="Google" Tag="Google" Click="SearchOnline_Click" />
+                                        <MenuFlyoutItem Text="Bing" Tag="Bing" Click="SearchOnline_Click" />
                                         <MenuFlyoutItem Text="AlternativeTo" Tag="AlternativeTo" Click="SearchOnline_Click" />
                                         <MenuFlyoutItem Text="Slant" Tag="Slant" Click="SearchOnline_Click" />
                                         <MenuFlyoutItem Text="FossHub" Tag="FossHub" Click="SearchOnline_Click" />
@@ -483,24 +555,19 @@
                                 <tv:TableViewTemplateColumn x:Name="ColDisplayName" Header="Name" Width="260" CanSort="True">
                                     <tv:TableViewTemplateColumn.CellTemplate>
                                         <DataTemplate x:DataType="models:ApplicationListItem">
-                                            <Grid ColumnSpacing="8" Padding="2,2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
-                                                <Grid.ColumnDefinitions>
-                                                    <ColumnDefinition Width="Auto" />
-                                                    <ColumnDefinition Width="*" />
-                                                </Grid.ColumnDefinitions>
+                                            <StackPanel Orientation="Horizontal" Spacing="8" Padding="2,0" VerticalAlignment="Center">
                                                 <Image
-                                                    Grid.Column="0"
                                                     Width="18"
                                                     Height="18"
                                                     Tag="{x:Bind}"
-                                                    Loaded="AppIcon_Loaded" />
+                                                    Loaded="AppIcon_Loaded"
+                                                    DataContextChanged="AppIcon_DataContextChanged" />
                                                 <TextBlock
-                                                    Grid.Column="1"
                                                     Text="{x:Bind DisplayName}"
                                                     Style="{StaticResource BodyStrongTextBlockStyle}"
                                                     VerticalAlignment="Center"
                                                     TextTrimming="CharacterEllipsis" />
-                                            </Grid>
+                                            </StackPanel>
                                         </DataTemplate>
                                     </tv:TableViewTemplateColumn.CellTemplate>
                                 </tv:TableViewTemplateColumn>
@@ -526,6 +593,10 @@
                                 <tv:TableViewTextColumn x:Name="ColQuietString" Header="Quiet Uninstall String" Binding="{Binding QuietUninstallString}" Width="220" Visibility="Collapsed" />
                                 <tv:TableViewTextColumn x:Name="ColCustomNote" Header="Custom Note" Binding="{Binding CustomNote}" Width="160" />
                             </tv:TableView.Columns>
+
+                            <tv:TableView.Footer>
+                                <Border Height="36" IsHitTestVisible="False" />
+                            </tv:TableView.Footer>
                         </tv:TableView>
 
                         <!-- Empty/Loading Overlay -->
@@ -598,7 +669,7 @@
                     Spacing="6"
                     Visibility="Collapsed"
                     VerticalAlignment="Center">
-                    <ProgressRing Width="14" Height="14" IsActive="True" />
+                    <ProgressRing x:Name="CertVerifyRing" Width="14" Height="14" IsActive="False" />
                     <TextBlock
                         x:Name="CertVerifyText"
                         Style="{StaticResource CaptionTextBlockStyle}"

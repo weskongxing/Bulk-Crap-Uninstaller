@@ -27,7 +27,7 @@ namespace BCU_console
     {
         private static void ShowHelp()
         {
-            Console.WriteLine(@"Fluent Uninstaller (FU) v0.6.0 - Command Line Interface
+            Console.WriteLine(@"Fluent Uninstaller (FU) v0.7.8 - Command Line Interface
 https://github.com/weskongxing/Bulk-Crap-Uninstaller
 
 BCU-console [help | /?] - Show help (this screen)
@@ -128,7 +128,7 @@ Return codes:
 
             var info = Assembly.GetExecutingAssembly();
             var asmName = info.GetName();
-            var ver = asmName.Version != null ? $"{asmName.Version.Major}.{asmName.Version.Minor}.{asmName.Version.Build}" : "0.6.0";
+            var ver = asmName.Version != null ? $"{asmName.Version.Major}.{asmName.Version.Minor}.{asmName.Version.Build}" : "0.7.8";
             Console.WriteLine($"Fluent Uninstaller (FU) v{ver} ({asmName.Name})");
             Console.WriteLine();
 

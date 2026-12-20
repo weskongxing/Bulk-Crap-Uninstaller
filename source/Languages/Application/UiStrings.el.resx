@@ -1683,7 +1683,7 @@
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Ιδιότητες εφαρμογής — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Χρώμα έμφασης</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Ακολουθήστε το χρώμα έμφασης των Windows ζωντανά ή επιλέξτε προσαρμοσμένο χρώμα Fluent με άμεση ανανέωση παλέτας 7 αποχρώσεων.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (Βασικό)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Ακρυλικό</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Προσθήκη φακέλου...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Κρυφές μνήμες, απόρρητο και προηγμένα</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Η κρυφή μνήμη πληροφοριών εφαρμογών εκκαθαρίστηκε.</value></data>
@@ -1801,7 +1801,7 @@
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Απενεργοποιημένο από προεπιλογή. Κοινοποιεί ανώνυμα στατιστικά έκδοσης/δυνατοτήτων.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Προσομοίωση απεγκατάστασης (Δοκιμαστικά)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Δοκιμάζει ροές εργασίας χωρίς κατάργηση πραγματικών προγραμμάτων ή υπολειμμάτων.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Λεπτό ακρυλικό</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Υλικό φόντου παραθύρου</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Εναλλαγή ζωντανά μεταξύ Windows 11 Mica, Mica Alt, Desktop Acrylic και Thin Acrylic σε όλα τα ανοιχτά παράθυρα.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Ρυθμίσεις — Fluent Uninstaller</value></data>
@@ -1939,4 +1939,45 @@
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Σημείο επαναφοράς συστήματος</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Συνολικό εκτιμώμενο μέγεθος</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Οδηγός απεγκατάστασης — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Αναζήτηση στο Bing</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Τερματισμός</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Έτοιμο</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Αυτές οι διεργασίες χρησιμοποιούν αυτήν τη στιγμή αρχεία των επιλεγμένων εφαρμογών.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Κλείστε τις εκτελούμενες εφαρμογές πριν συνεχίσετε</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Ομαλό κλείσιμο όλων</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Βίαιος τερματισμός</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Ανανέωση</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Εντοπίστηκαν εκτελούμενες διεργασίες</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Άκυρο</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Ματαίωση</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Παύση</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Συνέχιση</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Σε εκτέλεση</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Σε παύση</value>
+  </data>
 </root>

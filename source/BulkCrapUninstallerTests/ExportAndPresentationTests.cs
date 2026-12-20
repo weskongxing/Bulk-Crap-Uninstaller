@@ -201,10 +201,12 @@ namespace BulkCrapUninstallerTests
         }
 
         [TestMethod]
-        public void OnlineSearchTools_GeneratesValidUrlsForAll7SearchEngines()
+        public void OnlineSearchTools_GeneratesValidUrlsForAll8SearchEnginesIncludingBing()
         {
             var allEngines = Enum.GetValues<OnlineSearchEngine>();
-            Assert.HasCount(7, allEngines);
+            Assert.HasCount(8, allEngines);
+            Assert.AreEqual(OnlineSearchEngine.Google, allEngines[0]);
+            Assert.AreEqual(OnlineSearchEngine.Bing, allEngines[1]);
 
             var entry = new ApplicationUninstallerEntry
             {
@@ -214,6 +216,7 @@ namespace BulkCrapUninstallerTests
             var expectedHosts = new Dictionary<OnlineSearchEngine, (string Prefix, string ExpectedSpaceEncoding)>
             {
                 [OnlineSearchEngine.Google] = ("https://www.google.com/search?q=", "+"),
+                [OnlineSearchEngine.Bing] = ("https://www.bing.com/search?q=", "+"),
                 [OnlineSearchEngine.AlternativeTo] = ("https://alternativeto.net/browse/search/?q=", "+"),
                 [OnlineSearchEngine.Slant] = ("https://www.slant.co/search?query=", "%20"),
                 [OnlineSearchEngine.FossHub] = ("https://www.fosshub.com/search/", "%20"),
@@ -493,6 +496,196 @@ namespace BulkCrapUninstallerTests
             Assert.AreEqual(2, refreshedEvents);
             var reloadedItem = mainVm.FilteredApplications.Single();
             Assert.AreEqual(ApplicationHighlightKind.Verified, reloadedItem.HighlightKind, "Cached verified certificate must preserve green row highlight after refresh.");
+
+            // 5. Wave 9 Item 7: Cancelling a mid-flight RefreshApplicationsAsync preserves 100% of pre-refresh list & HighlightKind
+            var scanStarted = new System.Threading.Tasks.TaskCompletionSource<bool>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
+            discovery.DiscoverOverride = async ct =>
+            {
+                scanStarted.TrySetResult(true);
+                await System.Threading.Tasks.Task.Delay(5000, ct);
+                return Array.Empty<ApplicationUninstallerEntry>();
+            };
+
+            var refreshTask = mainVm.RefreshApplicationsAsync();
+            await scanStarted.Task;
+            mainVm.CancelRefreshCommand.Execute(null);
+            await refreshTask;
+
+            Assert.IsFalse(mainVm.IsRefreshing, "IsRefreshing must reset to false after cancel.");
+            Assert.IsFalse(mainVm.IsApplicationLocked, "IsApplicationLocked must reset to false after cancel.");
+            Assert.HasCount(1, mainVm.AllEntries, "Pre-refresh AllEntries must be preserved intact when refresh is cancelled.");
+            Assert.HasCount(1, mainVm.FilteredApplications, "Pre-refresh FilteredApplications must NEVER be cleared on cancel.");
+            Assert.AreEqual("Visual Studio Code", mainVm.FilteredApplications[0].DisplayName);
+            Assert.AreEqual(ApplicationHighlightKind.Verified, mainVm.FilteredApplications[0].HighlightKind, "Row highlight must remain intact after cancelled refresh.");
+        }
+
+        [TestMethod]
+        public void IconExtractionGuards_RejectOwnHelpersAndParseQuotedIndexedDisplayIcon()
+        {
+            var appBinDir = UninstallToolsGlobalConfig.AssemblyLocation;
+            Assert.IsTrue(UninstallToolsGlobalConfig.IsOwnHelperBinary(Path.Combine(appBinDir, "UniversalUninstaller.exe"), @"C:\Program Files\VSCode"));
+            Assert.IsTrue(UninstallToolsGlobalConfig.IsOwnHelperBinary(Path.Combine(appBinDir, "FluentUninstaller.exe"), @"C:\Program Files\VSCode"));
+            Assert.IsTrue(UninstallToolsGlobalConfig.IsOwnHelperBinary(Path.Combine(appBinDir, "UninstallerAutomatizer.exe"), @"C:\Program Files\VSCode"));
+            Assert.IsFalse(UninstallToolsGlobalConfig.IsOwnHelperBinary(@"C:\Program Files\Microsoft VS Code\Code.exe", @"C:\Program Files\Microsoft VS Code"));
+
+            var fakeCodeExe = Path.Combine(_tempDir, "Code.exe");
+            var fakeShellDll = Path.Combine(_tempDir, "shell.dll");
+            File.WriteAllBytes(fakeCodeExe, Array.Empty<byte>());
+            File.WriteAllBytes(fakeShellDll, Array.Empty<byte>());
+
+            var parsed = UninstallToolsGlobalConfig.TryParseIconLocation($"\"{fakeCodeExe}\",0", out var iconPath, out var iconIndex);
+            Assert.IsTrue(parsed);
+            Assert.AreEqual(fakeCodeExe, iconPath);
+            Assert.AreEqual(0, iconIndex);
+
+            var parsedNeg = UninstallToolsGlobalConfig.TryParseIconLocation($"{fakeShellDll},-101", out var dllPath, out var negIndex);
+            Assert.IsTrue(parsedNeg);
+            Assert.AreEqual(fakeShellDll, dllPath);
+            Assert.AreEqual(-101, negIndex);
+
+            // Environment variable expansion + non-existent path rejection
+            var relFromTemp = Path.GetRelativePath(Path.GetTempPath(), fakeCodeExe);
+            var parsedEnv = UninstallToolsGlobalConfig.TryParseIconLocation($"\"%TEMP%\\{relFromTemp}\",2", out var envPath, out var envIndex);
+            Assert.IsTrue(parsedEnv);
+            Assert.AreEqual(Path.GetFullPath(fakeCodeExe), Path.GetFullPath(envPath!));
+            Assert.AreEqual(2, envIndex);
+
+            Assert.IsFalse(UninstallToolsGlobalConfig.TryParseIconLocation(@"C:\Definitely\NonExistent\Icon.exe,0", out _, out _));
+        }
+
+        [TestMethod]
+        public void Wave12_IsSystemDirectory_HandlesExtendedLengthPrefixesWithoutThrowing()
+        {
+            var winDir = Environment.GetFolderPath(Environment.SpecialFolder.Windows);
+            var secHealth = Path.Combine(winDir, "System32", "SecurityHealth");
+
+            Assert.IsTrue(UninstallToolsGlobalConfig.IsSystemDirectory(@"\\?\" + secHealth));
+            Assert.IsTrue(UninstallToolsGlobalConfig.IsSystemDirectory(@"?\" + secHealth));
+            Assert.IsFalse(UninstallToolsGlobalConfig.IsSystemDirectory(@"\\?\" + _tempDir));
+            Assert.IsFalse(UninstallToolsGlobalConfig.IsSystemDirectory(@"?\" + _tempDir));
+        }
+
+        [TestMethod]
+        public async System.Threading.Tasks.Task Wave12_MainViewModel_PrunesEntriesUninstalledImmediately_AndCoalescesConcurrentRefresh()
+        {
+            var settingsSvc = new PortableSettingsService(Path.Combine(_tempDir, "mainvm-wave12.settings"));
+            var locSvc = new BulkCrapUninstaller.Application.Localization.LocalizationService(settingsSvc);
+            var dialog = new FakeDialogService();
+            var launcher = new FakeProcessLauncher();
+            var picker = new FakeFilePickerService();
+            var windowSvc = new FakeWindowService();
+            var mapper = new ApplicationPresentationMapper(settingsSvc.Settings);
+
+            var appA = new ApplicationUninstallerEntry { DisplayName = "App Alpha", IsValid = true, RegistryPath = @"HKLM\SOFTWARE\Alpha" };
+            var appB = new ApplicationUninstallerEntry { DisplayName = "App Beta", IsValid = true, RegistryPath = @"HKLM\SOFTWARE\Beta" };
+            var discovery = new FakeAppDiscoveryService { Apps = new[] { appA, appB } };
+            var workflow = new StubUninstallWorkflowService();
+
+            using var certSvc = new CertificateVerificationService(settingsSvc.Settings, new CertificateCache(Path.Combine(_tempDir, "certs-w12.cache")));
+            using var mainVm = new MainViewModel(
+                settingsSvc,
+                new FakeAppearanceService(),
+                locSvc,
+                discovery,
+                new ApplicationFilterService(settingsSvc.Settings),
+                mapper,
+                certSvc,
+                workflow,
+                new FakeUpdateCheckService(),
+                new ExportService(),
+                new FakeUsageTrackingService(),
+                dialog,
+                new FakeProgressService(),
+                picker,
+                windowSvc,
+                new FakeClipboardService(),
+                launcher,
+                new FilterSidebarViewModel(settingsSvc.Settings),
+                new AdvancedFilterEditorViewModel(picker, dialog),
+                new TreeMapViewModel(mapper));
+
+            mainVm.SetUiDispatcher(action => action());
+
+            await mainVm.RefreshApplicationsAsync();
+            Assert.HasCount(2, mainVm.AllEntries);
+            Assert.HasCount(2, mainVm.FilteredApplications);
+            mainVm.UpdateSelection(new[] { mainVm.FilteredApplications.Single(x => x.DisplayName == "App Alpha") });
+            Assert.HasCount(1, mainVm.SelectedApplications);
+
+            // 1. EntriesUninstalled immediately prunes uninstalled entries from AllEntries, FilteredApplications, and SelectedApplications
+            workflow.RaiseEntriesUninstalled(new[] { appA });
+            Assert.HasCount(1, mainVm.AllEntries);
+            Assert.HasCount(1, mainVm.FilteredApplications);
+            Assert.AreEqual("App Beta", mainVm.FilteredApplications[0].DisplayName);
+            Assert.IsEmpty(mainVm.SelectedApplications);
+
+            // 2. Concurrent ListRefreshRequested during an in-flight refresh coalesces into an automatic follow-up scan
+            var scanCalls = 0;
+            var firstScanStarted = new System.Threading.Tasks.TaskCompletionSource<bool>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
+            var releaseFirstScan = new System.Threading.Tasks.TaskCompletionSource<bool>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
+            var secondScanFinished = new System.Threading.Tasks.TaskCompletionSource<bool>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
+
+            discovery.DiscoverOverride = async ct =>
+            {
+                var call = System.Threading.Interlocked.Increment(ref scanCalls);
+                if (call == 1)
+                {
+                    firstScanStarted.TrySetResult(true);
+                    await releaseFirstScan.Task.WaitAsync(ct);
+                    return new[] { appA, appB };
+                }
+
+                secondScanFinished.TrySetResult(true);
+                return new[] { appB };
+            };
+
+            var firstRefreshTask = mainVm.RefreshApplicationsAsync();
+            await firstScanStarted.Task;
+            Assert.IsTrue(mainVm.IsRefreshing);
+
+            // Fire ListRefreshRequested mid-scan -> must set _pendingRefreshRequested instead of dropping
+            workflow.RaiseListRefreshRequested();
+            releaseFirstScan.TrySetResult(true);
+
+            await firstRefreshTask;
+            await secondScanFinished.Task.WaitAsync(TimeSpan.FromSeconds(5));
+
+            // Allow coalesced follow-up refresh to finish cleanly
+            var deadline = DateTime.UtcNow.AddSeconds(5);
+            while (mainVm.IsRefreshing && DateTime.UtcNow < deadline)
+                await System.Threading.Tasks.Task.Delay(20);
+
+            Assert.AreEqual(2, scanCalls, "Coalesced ListRefreshRequested must trigger an authoritative second scan.");
+            Assert.IsFalse(mainVm.IsRefreshing, "IsRefreshing must reset to false after coalesced refresh.");
+            Assert.IsFalse(mainVm.IsApplicationLocked, "IsApplicationLocked must reset to false after coalesced refresh.");
+            Assert.HasCount(1, mainVm.FilteredApplications);
+            Assert.AreEqual("App Beta", mainVm.FilteredApplications[0].DisplayName);
+        }
+
+        private sealed class StubUninstallWorkflowService : IUninstallWorkflowService
+        {
+            public object PublicUninstallLock { get; } = new();
+            public bool IsUninstallRunning => false;
+            public event EventHandler<bool>? ApplicationLockChanged;
+            public event EventHandler? ListRefreshRequested;
+            public event EventHandler<IReadOnlyList<ApplicationUninstallerEntry>>? EntriesUninstalled;
+
+            public void RaiseEntriesUninstalled(IReadOnlyList<ApplicationUninstallerEntry> entries) => EntriesUninstalled?.Invoke(this, entries);
+            public void RaiseListRefreshRequested() => ListRefreshRequested?.Invoke(this, EventArgs.Empty);
+
+            public System.Threading.Tasks.Task<bool> RunBulkUninstallAsync(IEnumerable<ApplicationUninstallerEntry> s, IEnumerable<ApplicationUninstallerEntry> a, bool q) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<bool> RunManualUninstallAsync(IEnumerable<ApplicationUninstallerEntry> s, IEnumerable<ApplicationUninstallerEntry> a) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<bool> RunMsiUninstallAsync(UninstallTools.Uninstaller.MsiUninstallModes m, IEnumerable<ApplicationUninstallerEntry> s) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<bool> RunModifyAsync(IEnumerable<ApplicationUninstallerEntry> s) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<bool> RunProgramFilesCleanupAsync(IEnumerable<ApplicationUninstallerEntry> a) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<bool> RunUninstallFromDirectoryAsync(IEnumerable<ApplicationUninstallerEntry> a) => System.Threading.Tasks.Task.FromResult(true);
+            public System.Threading.Tasks.Task<IReadOnlyList<ApplicationUninstallerEntry>> ResolveAppsFromDirectoriesAsync(IEnumerable<ApplicationUninstallerEntry> a, IEnumerable<DirectoryInfo> d) => System.Threading.Tasks.Task.FromResult<IReadOnlyList<ApplicationUninstallerEntry>>(Array.Empty<ApplicationUninstallerEntry>());
+            public System.Threading.Tasks.Task<bool> BeginSystemRestoreAsync(int c, bool ask = true) => System.Threading.Tasks.Task.FromResult(false);
+            public void EndSystemRestore() { }
+            public void CancelSystemRestore() { }
+            public System.Threading.Tasks.Task RunExternalCommandsAsync(string commands, BulkCrapUninstaller.Application.Abstractions.IProgressReporter? p = null) => System.Threading.Tasks.Task.CompletedTask;
+            public System.Threading.Tasks.Task<bool> AskToSelfUninstallAsync() => System.Threading.Tasks.Task.FromResult(false);
+            public System.Threading.Tasks.Task<bool> SearchForAndRemoveJunkAsync(IEnumerable<ApplicationUninstallerEntry> t, IEnumerable<ApplicationUninstallerEntry> a) => System.Threading.Tasks.Task.FromResult(true);
         }
     }
 }

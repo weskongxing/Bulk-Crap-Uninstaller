@@ -42,6 +42,12 @@ namespace BulkCrapUninstaller.Application.Services
         /// </summary>
         public object UninstallerFileLock { get; set; } = new();
 
+        /// <summary>
+        /// Optional async-safe predicate returning true while an uninstall workflow is actively running,
+        /// allowing background certificate verification to pause without holding a thread-affined Monitor across awaits.
+        /// </summary>
+        public Func<bool>? IsUninstallRunningCheck { get; set; }
+
         public int RemainingCount => Volatile.Read(ref _remainingCount);
 
         public event EventHandler<CertificateVerificationBatchEventArgs>? BatchUpdated;
@@ -152,6 +158,13 @@ namespace BulkCrapUninstaller.Application.Services
                         var updated = false;
                         if (_settings.AdvancedTestCertificates)
                         {
+                            while (IsUninstallRunningCheck?.Invoke() == true)
+                            {
+                                await Task.Delay(150, ct).ConfigureAwait(false);
+                                if (Volatile.Read(ref _generation) != generation)
+                                    return;
+                            }
+
                             lock (UninstallerFileLock)
                             {
                                 var cert = GetOrVerifyCertificate(entry);

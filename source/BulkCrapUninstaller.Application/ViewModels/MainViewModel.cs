@@ -54,6 +54,8 @@ namespace BulkCrapUninstaller.Application.ViewModels
         private Action<Action>? _uiDispatcher;
         private CancellationTokenSource? _searchDebounceCts;
         private CancellationTokenSource? _refreshCts;
+        private int _refreshingGuard;
+        private int _pendingRefreshRequested;
         private bool _firstRefreshCompleted;
         private bool _disposed;
 
@@ -102,11 +104,13 @@ namespace BulkCrapUninstaller.Application.ViewModels
             TreeMap = treeMap ?? throw new ArgumentNullException(nameof(treeMap));
 
             _certificateService.UninstallerFileLock = _uninstallWorkflow.PublicUninstallLock;
+            _certificateService.IsUninstallRunningCheck = () => _uninstallWorkflow.IsUninstallRunning;
             _certificateService.BatchUpdated += OnCertificateBatchUpdated;
             _certificateService.ProgressChanged += OnCertificateProgressChanged;
 
-            _uninstallWorkflow.ApplicationLockChanged += (_, locked) => RunOnUiThread(() => IsApplicationLocked = locked);
-            _uninstallWorkflow.ListRefreshRequested += (_, _) => RunOnUiThread(() => _ = RefreshApplicationsAsync());
+            _uninstallWorkflow.ApplicationLockChanged += (_, locked) => RunOnUiThread(() => IsApplicationLocked = locked || IsRefreshing);
+            _uninstallWorkflow.EntriesUninstalled += (_, removed) => RunOnUiThread(() => RemoveUninstalledEntriesImmediately(removed));
+            _uninstallWorkflow.ListRefreshRequested += (_, _) => RequestCoalescedRefresh();
 
             FilterSidebar.SwitchToAdvancedFilteringRequested += (_, _) => SwitchToAdvancedFiltering();
             AdvancedFilterEditor.ActiveListChanged += OnAdvancedFilterListChanged;
@@ -124,9 +128,10 @@ namespace BulkCrapUninstaller.Application.ViewModels
         public AdvancedFilterEditorViewModel AdvancedFilterEditor { get; }
         public TreeMapViewModel TreeMap { get; }
 
-        public ObservableCollection<ApplicationListItem> FilteredApplications { get; } = new();
-        public ObservableCollection<ApplicationGroup> GroupedApplications { get; } = new();
+        public BulkObservableCollection<ApplicationListItem> FilteredApplications { get; } = new();
+        public BulkObservableCollection<ApplicationGroup> GroupedApplications { get; } = new();
         public ObservableCollection<ApplicationListItem> SelectedApplications { get; } = new();
+        public IReadOnlyList<ApplicationListItem> CurrentFilteredSnapshot { get; private set; } = Array.Empty<ApplicationListItem>();
 
         [ObservableProperty] private string _titleBarText = AppEnvironment.ProductName;
         [ObservableProperty] private bool _isRefreshing;
@@ -294,26 +299,86 @@ namespace BulkCrapUninstaller.Application.ViewModels
             }
         }
 
+        private void RequestCoalescedRefresh()
+        {
+            if (_disposed) return;
+
+            if (Volatile.Read(ref _refreshingGuard) != 0)
+            {
+                // A refresh is already in flight; coalesce so an authoritative post-uninstall rescan
+                // runs immediately after the current pass finishes instead of being silently dropped.
+                Interlocked.Exchange(ref _pendingRefreshRequested, 1);
+                return;
+            }
+
+            RunOnUiThread(() => _ = RefreshApplicationsAsync());
+        }
+
+        private void RemoveUninstalledEntriesImmediately(IReadOnlyList<ApplicationUninstallerEntry> removedEntries)
+        {
+            if (_disposed || removedEntries == null || removedEntries.Count == 0 || _allItems.Count == 0)
+                return;
+
+            var removedSet = new HashSet<ApplicationUninstallerEntry>(removedEntries);
+            var removedRegPaths = new HashSet<string>(
+                removedEntries.Where(e => !string.IsNullOrWhiteSpace(e.RegistryPath)).Select(e => e.RegistryPath!),
+                StringComparer.OrdinalIgnoreCase);
+
+            var removedCount = _allItems.RemoveAll(item =>
+                removedSet.Contains(item.Entry) ||
+                (!string.IsNullOrWhiteSpace(item.Entry.RegistryPath) && removedRegPaths.Contains(item.Entry.RegistryPath!)));
+
+            if (removedCount <= 0)
+                return;
+
+            for (var i = SelectedApplications.Count - 1; i >= 0; i--)
+            {
+                var entry = SelectedApplications[i].Entry;
+                if (removedSet.Contains(entry) ||
+                    (!string.IsNullOrWhiteSpace(entry.RegistryPath) && removedRegPaths.Contains(entry.RegistryPath!)))
+                {
+                    SelectedApplications.RemoveAt(i);
+                }
+            }
+
+            TotalApplicationCount = _allItems.Count;
+            ApplyFilteringAndSorting();
+            UpdateStatusAndSelectionFlags();
+            ApplicationsRefreshed?.Invoke(this, EventArgs.Empty);
+        }
+
+        [RelayCommand]
+        public void CancelRefresh()
+        {
+            try { _refreshCts?.Cancel(); } catch (ObjectDisposedException) { }
+        }
+
         [RelayCommand]
         public async Task RefreshApplicationsAsync()
         {
-            if (IsRefreshing) return;
+            if (_disposed) return;
+            if (Interlocked.CompareExchange(ref _refreshingGuard, 1, 0) != 0)
+                return;
 
-            _certificateService.Stop();
-            _refreshCts?.Cancel();
-            _refreshCts?.Dispose();
-            _refreshCts = new CancellationTokenSource();
-
-            await RunOnUiThreadAsync(() =>
-            {
-                IsRefreshing = true;
-                IsApplicationLocked = true;
-                StatusText = Localisable.LoadingDialogTitlePopulatingList;
-            }).ConfigureAwait(false);
-
+            var rerunAfterFinish = false;
             try
             {
-                IReadOnlyList<ApplicationUninstallerEntry> entries = Array.Empty<ApplicationUninstallerEntry>();
+                _certificateService.Stop();
+                _refreshCts?.Cancel();
+                _refreshCts?.Dispose();
+                _refreshCts = new CancellationTokenSource();
+                var refreshToken = _refreshCts.Token;
+
+                await RunOnUiThreadAsync(() =>
+                {
+                    IsRefreshing = true;
+                    IsApplicationLocked = true;
+                    StatusText = Localisable.LoadingDialogTitlePopulatingList;
+                }).ConfigureAwait(false);
+
+                IReadOnlyList<ApplicationUninstallerEntry>? discoveredEntries = null;
+                var cancelled = false;
+
                 var error = await _progressService.RunWithProgressAsync(
                     Localisable.LoadingDialogTitlePopulatingList,
                     async reporter =>
@@ -332,14 +397,50 @@ namespace BulkCrapUninstaller.Application.ViewModels
                             }
                         });
 
-                        using var linked = CancellationTokenSource.CreateLinkedTokenSource(_refreshCts.Token, reporter.CancellationToken);
-                        entries = await _discoveryService.DiscoverApplicationsAsync(progress, linked.Token).ConfigureAwait(false);
+                        using var linked = CancellationTokenSource.CreateLinkedTokenSource(refreshToken, reporter.CancellationToken);
+                        try
+                        {
+                            var found = await _discoveryService.DiscoverApplicationsAsync(progress, linked.Token).ConfigureAwait(false);
+                            if (linked.IsCancellationRequested)
+                            {
+                                cancelled = true;
+                                return;
+                            }
+                            discoveredEntries = found;
+                        }
+                        catch (OperationCanceledException)
+                        {
+                            cancelled = true;
+                            throw;
+                        }
                     }).ConfigureAwait(false);
 
-                if (error != null && error is not OperationCanceledException)
+                if (error is OperationCanceledException || refreshToken.IsCancellationRequested)
+                    cancelled = true;
+
+                if (cancelled)
+                {
+                    // Preserve pre-refresh list, colors, selection, and summary cleanly without clearing!
+                    await RunOnUiThreadAsync(() =>
+                    {
+                        if (Settings.AdvancedTestCertificates && FilteredApplications.Count > 0)
+                        {
+                            var unverified = FilteredEntries.Where(e => e.IsCertificateValid(true) == null).ToList();
+                            if (unverified.Count > 0)
+                                _certificateService.EnqueueRange(unverified);
+                        }
+                    }).ConfigureAwait(false);
+                    return;
+                }
+
+                if (error != null)
                 {
                     await _dialogService.ShowExceptionAsync(error).ConfigureAwait(false);
+                    if (discoveredEntries == null)
+                        return;
                 }
+
+                var entries = discoveredEntries ?? Array.Empty<ApplicationUninstallerEntry>();
 
                 // Pre-hydrate cached certificates before creating list items so initial HighlightKind
                 // is immediately accurate (prevents post-uninstall colorless rows before async cert pass).
@@ -376,12 +477,25 @@ namespace BulkCrapUninstaller.Application.ViewModels
             }
             finally
             {
-                await RunOnUiThreadAsync(() =>
+                try
                 {
-                    IsRefreshing = false;
-                    IsApplicationLocked = false;
-                    UpdateStatusAndSelectionFlags();
-                }).ConfigureAwait(false);
+                    await RunOnUiThreadAsync(() =>
+                    {
+                        IsRefreshing = false;
+                        IsApplicationLocked = _uninstallWorkflow.IsUninstallRunning;
+                        UpdateStatusAndSelectionFlags();
+                    }).ConfigureAwait(false);
+                }
+                finally
+                {
+                    Interlocked.Exchange(ref _refreshingGuard, 0);
+                    rerunAfterFinish = Interlocked.Exchange(ref _pendingRefreshRequested, 0) != 0 && !_disposed;
+                }
+            }
+
+            if (rerunAfterFinish)
+            {
+                RunOnUiThread(() => _ = RefreshApplicationsAsync());
             }
         }
 
@@ -398,12 +512,18 @@ namespace BulkCrapUninstaller.Application.ViewModels
             _searchDebounceCts = new CancellationTokenSource();
             var ct = _searchDebounceCts.Token;
 
+            if (string.IsNullOrEmpty(SearchText))
+            {
+                RunOnUiThread(ApplyFilteringAndSorting);
+                return;
+            }
+
             _ = Task.Run(async () =>
             {
                 try
                 {
-                    await Task.Delay(500, ct).ConfigureAwait(false);
-                    if (!ct.IsCancellationRequested)
+                    await Task.Delay(160, ct).ConfigureAwait(false);
+                    if (!ct.IsCancellationRequested && !_disposed)
                         RunOnUiThread(ApplyFilteringAndSorting);
                 }
                 catch (OperationCanceledException)
@@ -414,6 +534,8 @@ namespace BulkCrapUninstaller.Application.ViewModels
 
         public void ApplyFilteringAndSorting()
         {
+            if (_disposed) return;
+
             _filterService.SetSearch(SearchText, SearchComparisonMethod, SearchTargetPropertyId, SearchInvertResults);
             _filterService.FilteringOverride = AdvancedFilterEditor.CurrentList;
 
@@ -426,18 +548,22 @@ namespace BulkCrapUninstaller.Application.ViewModels
                          .ThenBy(i => i.Publisher, StringComparer.CurrentCultureIgnoreCase);
 
             var finalList = ordered.ToList();
-
-            FilteredApplications.Clear();
-            foreach (var item in finalList)
-                FilteredApplications.Add(item);
+            CurrentFilteredSnapshot = finalList;
+            FilteredApplications.ReplaceRange(finalList);
 
             FilteredApplicationCount = finalList.Count;
 
-            GroupedApplications.Clear();
             if (Settings.UninstallerListUseGroups)
             {
-                foreach (var group in finalList.GroupBy(i => i.GetGroupKey(SortColumn)))
-                    GroupedApplications.Add(new ApplicationGroup(group.Key, group.ToList()));
+                var groups = finalList
+                    .GroupBy(i => i.GetGroupKey(SortColumn))
+                    .Select(g => new ApplicationGroup(g.Key, g.ToList()))
+                    .ToList();
+                GroupedApplications.ReplaceRange(groups);
+            }
+            else if (GroupedApplications.Count > 0)
+            {
+                GroupedApplications.Clear();
             }
 
             var filteredTotalSize = FileSize.SumFileSizes(finalList.Select(x => x.Entry.EstimatedSize));

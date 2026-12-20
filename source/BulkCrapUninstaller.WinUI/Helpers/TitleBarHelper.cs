@@ -50,7 +50,7 @@ internal static class TitleBarHelper
         var isClosed = false;
 
         var debounceTimer = window.DispatcherQueue.CreateTimer();
-        debounceTimer.Interval = TimeSpan.FromMilliseconds(60);
+        debounceTimer.Interval = TimeSpan.FromMilliseconds(220);
         debounceTimer.IsRepeating = false;
 
         void UpdateRegionsCore()
@@ -148,9 +148,20 @@ internal static class TitleBarHelper
         void ScheduleUpdate()
         {
             if (isClosed) return;
+            // Never run TransformToVisual / InputNonClientPointerSource COM updates mid-drag!
+            if (Win32Interop.IsWindowInSizeMove(window))
+            {
+                debounceTimer.Stop();
+                return;
+            }
             debounceTimer.Stop();
             debounceTimer.Start();
         }
+
+        Win32Interop.RegisterSizeMoveCallbacks(
+            window,
+            onEnter: () => debounceTimer.Stop(),
+            onExit: () => window.DispatcherQueue.TryEnqueue(UpdateRegionsCore));
 
         debounceTimer.Tick += (_, _) => UpdateRegionsCore();
         titleBarContainer.Loaded += (_, _) =>
@@ -169,15 +180,9 @@ internal static class TitleBarHelper
             }
         }
 
-        appWindow.Changed += (_, args) =>
-        {
-            // NEVER run anything on DidPositionChange (window dragging)!
-            if (args.DidSizeChange || args.DidPresenterChange)
-            {
-                window.DispatcherQueue.TryEnqueue(ScheduleUpdate);
-            }
-        };
-
+        // Never subscribe to appWindow.Changed (fires managed WinRT callbacks on every pixel of
+        // DidPositionChange window drag!); titleBarContainer.SizeChanged + WM_EXITSIZEMOVE cover
+        // every size, maximize, and restore transition with zero drag-time overhead.
         window.Closed += (_, _) =>
         {
             isClosed = true;

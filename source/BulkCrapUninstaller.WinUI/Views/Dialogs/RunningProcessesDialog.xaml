@@ -4,10 +4,8 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     Title="Running Processes Detected"
     PrimaryButtonText="Continue"
-    SecondaryButtonText="Close All Gracefully"
     CloseButtonText="Cancel"
-    DefaultButton="Primary"
-    SecondaryButtonClick="ContentDialog_SecondaryButtonClick">
+    DefaultButton="Primary">
 
     <Grid RowSpacing="12" MinWidth="500" MaxWidth="620" MinHeight="260">
         <Grid.RowDefinitions>
@@ -61,10 +59,12 @@
                             <Button
                                 Content="Close"
                                 Tag="{Binding ProcessId}"
+                                Loaded="CloseRowButton_Loaded"
                                 Click="CloseOne_Click" />
                             <Button
                                 Content="Kill"
                                 Tag="{Binding ProcessId}"
+                                Loaded="KillRowButton_Loaded"
                                 Click="KillOne_Click" />
                         </StackPanel>
                     </Grid>
@@ -73,8 +73,9 @@
         </ListView>
 
         <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-            <Button Content="Refresh" Click="Refresh_Click" />
-            <Button Content="Force Kill All" Click="KillAll_Click" />
+            <Button x:Name="RefreshProcessesButton" Content="Refresh" Click="Refresh_Click" />
+            <Button x:Name="CloseAllButton" Content="Close All Gracefully" Click="CloseAll_Click" />
+            <Button x:Name="KillAllButton" Content="Force Kill All" Click="KillAll_Click" />
         </StackPanel>
     </Grid>
 </ContentDialog>

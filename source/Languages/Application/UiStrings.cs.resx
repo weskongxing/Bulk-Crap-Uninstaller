@@ -1865,7 +1865,7 @@ Odinstalovat ručně</value>
   <data name="UI.Properties.WindowTitle" xml:space="preserve"><value>Vlastnosti aplikace — Fluent Uninstaller</value></data>
   <data name="UI.Settings.AccentColor" xml:space="preserve"><value>Barva zvýraznění</value></data>
   <data name="UI.Settings.AccentColorDesc" xml:space="preserve"><value>Sledujte živě systémovou barvu Windows nebo zvolte vlastní barvu Fluent s okamžitým obnovením 7odstínové palety.</value></data>
-  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Acrylic (základní)</value></data>
+  <data name="UI.Settings.Acrylic" xml:space="preserve"><value>Akryl</value></data>
   <data name="UI.Settings.AddFolder" xml:space="preserve"><value>Přidat složku...</value></data>
   <data name="UI.Settings.AdvancedTitle" xml:space="preserve"><value>Mezipaměť, soukromí a pokročilé</value></data>
   <data name="UI.Settings.AppInfoCacheCleared" xml:space="preserve"><value>Mezipaměť informací o aplikacích byla vymazána.</value></data>
@@ -1983,7 +1983,7 @@ Odinstalovat ručně</value>
   <data name="UI.Settings.SendStatsDesc" xml:space="preserve"><value>Ve výchozím nastavení vypnuto. Sdílí anonymní statistiky verzí a funkcí.</value></data>
   <data name="UI.Settings.SimulateMode" xml:space="preserve"><value>Simulace odinstalace (zkušební běh)</value></data>
   <data name="UI.Settings.SimulateModeDesc" xml:space="preserve"><value>Testovat postupy bez odstraňování skutečných programů nebo zbytků.</value></data>
-  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Thin Acrylic</value></data>
+  <data name="UI.Settings.ThinAcrylic" xml:space="preserve"><value>Tenký akryl</value></data>
   <data name="UI.Settings.WindowMaterial" xml:space="preserve"><value>Materiál pozadí okna</value></data>
   <data name="UI.Settings.WindowMaterialDesc" xml:space="preserve"><value>Přepínejte živě mezi Mica, Mica Alt, Acrylic a Thin Acrylic ve Windows 11 napříč všemi okny.</value></data>
   <data name="UI.Settings.WindowTitle" xml:space="preserve"><value>Nastavení — Fluent Uninstaller</value></data>
@@ -2121,4 +2121,45 @@ Odinstalovat ručně</value>
   <data name="UI.Wizard.SummaryRestorePoint" xml:space="preserve"><value>Bod obnovení systému</value></data>
   <data name="UI.Wizard.SummaryTotalSize" xml:space="preserve"><value>Odhadovaná celková velikost</value></data>
   <data name="UI.Wizard.WindowTitle" xml:space="preserve"><value>Průvodce odinstalací — Fluent Uninstaller</value></data>
+  <data name="UI.Menu.Search.Bing" xml:space="preserve"><value>Hledat v Bingu</value></data>
+  <data name="UI.RunningProc.Kill" xml:space="preserve"><value>Ukončit</value></data>
+  <data name="UI.RunningProc.Close" xml:space="preserve"><value>Zavřít</value></data>
+  <data name="UI.RunningProc.StatusOk" xml:space="preserve"><value>Připraveno</value></data>
+  <data name="UI.RunningProc.Message" xml:space="preserve"><value>Tyto procesy aktuálně používají soubory vybraných aplikací.</value></data>
+  <data name="UI.RunningProc.HeaderTitle" xml:space="preserve">
+    <value>Před pokračováním zavřete spuštěné aplikace</value>
+  </data>
+  <data name="UI.RunningProc.CloseAll" xml:space="preserve">
+    <value>Zavřít šetrně</value>
+  </data>
+  <data name="UI.RunningProc.KillAll" xml:space="preserve">
+    <value>Vynutit ukončení</value>
+  </data>
+  <data name="UI.RunningProc.Refresh" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="UI.RunningProc.Title" xml:space="preserve">
+    <value>Zjištěny spuštěné procesy</value>
+  </data>
+  <data name="UI.RunningProc.Continue" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="UI.RunningProc.Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="UI.Progress.Abort" xml:space="preserve">
+    <value>Přerušit</value>
+  </data>
+  <data name="UI.Progress.Pause" xml:space="preserve">
+    <value>Pozastavit</value>
+  </data>
+  <data name="UI.Progress.Resume" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="UI.Progress.Running" xml:space="preserve">
+    <value>Probíhá</value>
+  </data>
+  <data name="UI.Progress.Paused" xml:space="preserve">
+    <value>Pozastaveno</value>
+  </data>
 </root>

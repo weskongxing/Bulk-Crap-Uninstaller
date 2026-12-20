@@ -57,6 +57,9 @@
                     <SolidColorBrush x:Key="SliderThumbBackground" Color="#005FB8" />
                     <SolidColorBrush x:Key="SliderThumbBackgroundPointerOver" Color="#E6005FB8" />
                     <SolidColorBrush x:Key="SliderThumbBackgroundPressed" Color="#CC005FB8" />
+                    <SolidColorBrush x:Key="SmokeFillColorDefaultBrush" Color="#4D000000" />
+                    <SolidColorBrush x:Key="ContentDialogSmokeLayerBackground" Color="#4D000000" />
+                    <SolidColorBrush x:Key="ContentDialogBackground" Color="#F3F3F3" />
                 </ResourceDictionary>
 
                 <ResourceDictionary x:Key="Dark">
@@ -102,6 +105,9 @@
                     <SolidColorBrush x:Key="SliderThumbBackground" Color="#60CDFF" />
                     <SolidColorBrush x:Key="SliderThumbBackgroundPointerOver" Color="#E660CDFF" />
                     <SolidColorBrush x:Key="SliderThumbBackgroundPressed" Color="#CC60CDFF" />
+                    <SolidColorBrush x:Key="SmokeFillColorDefaultBrush" Color="#4D000000" />
+                    <SolidColorBrush x:Key="ContentDialogSmokeLayerBackground" Color="#4D000000" />
+                    <SolidColorBrush x:Key="ContentDialogBackground" Color="#2C2C2C" />
                 </ResourceDictionary>
             </ResourceDictionary.ThemeDictionaries>
 
@@ -110,6 +116,8 @@
             <SolidColorBrush x:Key="CommandBarBackground" Color="Transparent" />
             <SolidColorBrush x:Key="CommandBarBackgroundOpen" Color="Transparent" />
             <SolidColorBrush x:Key="CommandBarBorderBrushOpen" Color="Transparent" />
+            <SolidColorBrush x:Key="SmokeFillColorDefaultBrush" Color="#4D000000" />
+            <SolidColorBrush x:Key="ContentDialogSmokeLayerBackground" Color="#4D000000" />
 
             <!-- Global Value Converters -->
             <conv:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter" />

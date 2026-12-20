@@ -3,48 +3,37 @@
     Apache License Version 2.0
 */
 
-using System.IO;
-using Klocman.Tools;
-
 namespace UninstallTools.Factory.InfoAdders
 {
-    public class BasicIconGetter :IMissingInfoAdder
+    public class BasicIconGetter : IMissingInfoAdder
     {
         public void AddMissingInformation(ApplicationUninstallerEntry entry)
         {
             if (entry.IconBitmap != null)
                 return;
 
+            // Reject poisoned DisplayIcon values pointing to our own app/helper binaries (e.g. UniversalUninstaller.exe)
+            if (!string.IsNullOrEmpty(entry.DisplayIcon) &&
+                UninstallToolsGlobalConfig.IsOwnHelperBinary(entry.DisplayIcon, entry.InstallLocation))
+            {
+                entry.DisplayIcon = null;
+                return;
+            }
+
             // Check for any specified icons
             if (!string.IsNullOrEmpty(entry.DisplayIcon) &&
                 !ApplicationEntryTools.PathPointsToMsiExec(entry.DisplayIcon))
             {
-                string resultFilename = null;
-
-                if (File.Exists(entry.DisplayIcon))
-                    resultFilename = entry.DisplayIcon;
-
-                if (resultFilename == null)
+                if (UninstallToolsGlobalConfig.TryParseIconLocation(entry.DisplayIcon, out var resultFilename, out var iconIndex) &&
+                    !ApplicationEntryTools.PathPointsToMsiExec(resultFilename) &&
+                    !UninstallToolsGlobalConfig.IsOwnHelperBinary(resultFilename, entry.InstallLocation))
                 {
-                    try
+                    var icon = UninstallToolsGlobalConfig.TryExtractIcon(resultFilename, iconIndex);
+                    if (icon != null)
                     {
-                        var fName = ProcessTools.SeparateArgsFromCommand(entry.DisplayIcon).FileName;
-                        if (fName != null && File.Exists(fName))
-                        {
-                            resultFilename = fName;
-                        }
+                        entry.DisplayIcon = resultFilename;
+                        entry.IconBitmap = icon;
                     }
-                    catch
-                    {
-                        // Ignore error and try another method
-                    }
-                }
-
-                var icon = UninstallToolsGlobalConfig.TryExtractAssociatedIcon(resultFilename);
-                if (icon != null)
-                {
-                    entry.DisplayIcon = resultFilename;
-                    entry.IconBitmap = icon;
                 }
             }
         }

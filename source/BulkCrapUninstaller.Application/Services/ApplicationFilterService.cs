@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 using BulkCrapUninstaller.Application.Configuration;
 using BulkCrapUninstaller.Application.Models;
 using BulkCrapUninstaller.Application.Resources;
@@ -10,12 +11,71 @@ using UninstallTools.Lists;
 namespace BulkCrapUninstaller.Application.Services
 {
     /// <summary>
-    /// Encapsulates all 8 basic filter toggles, search FilterCondition, advanced UninstallList (.bcul) override,
-    /// GenerateEquivalentFilter(), and all 12 built-in filter presets.
+    /// Encapsulates all 8 basic filter toggles, fast zero-allocation search FilterCondition,
+    /// advanced UninstallList (.bcul) override, GenerateEquivalentFilter(), and all 12 built-in filter presets.
     /// </summary>
     public sealed class ApplicationFilterService
     {
+        private static readonly Dictionary<string, Func<ApplicationUninstallerEntry, string?>> TargetGettersById = BuildTargetGetters();
+        private static readonly Func<ApplicationUninstallerEntry, string?>[] AllTextGetters = BuildAllTextGetters();
+
         private readonly AppSettings _settings;
+
+        private string _cachedFilterText = string.Empty;
+        private ComparisonMethod _cachedMethod = ComparisonMethod.Any;
+        private string? _cachedTargetPropertyId;
+        private string[] _cachedAnyTokens = Array.Empty<string>();
+        private Regex? _cachedRegex;
+        private bool _cachedRegexInvalid;
+        private Func<ApplicationUninstallerEntry, string?>? _cachedSpecificGetter;
+
+        private static Dictionary<string, Func<ApplicationUninstallerEntry, string?>> BuildTargetGetters()
+        {
+            return new Dictionary<string, Func<ApplicationUninstallerEntry, string?>>(StringComparer.OrdinalIgnoreCase)
+            {
+                [nameof(ApplicationUninstallerEntry.DisplayName)] = e => e.DisplayName,
+                [nameof(ApplicationUninstallerEntry.Publisher)] = e => e.Publisher,
+                [nameof(ApplicationUninstallerEntry.DisplayVersion)] = e => e.DisplayVersion,
+                [nameof(ApplicationUninstallerEntry.AboutUrl)] = e => e.AboutUrl,
+                [nameof(ApplicationUninstallerEntry.InstallLocation)] = e => e.InstallLocation,
+                [nameof(ApplicationUninstallerEntry.InstallSource)] = e => e.InstallSource,
+                [nameof(ApplicationUninstallerEntry.ModifyPath)] = e => e.ModifyPath,
+                [nameof(ApplicationUninstallerEntry.QuietUninstallString)] = e => e.QuietUninstallString,
+                [nameof(ApplicationUninstallerEntry.RegistryKeyName)] = e => e.RegistryKeyName,
+                [nameof(ApplicationUninstallerEntry.UninstallerFullFilename)] = e => e.UninstallerFullFilename,
+                [nameof(ApplicationUninstallerEntry.UninstallString)] = e => e.UninstallString,
+                [nameof(ApplicationUninstallerEntry.BundleProviderKey)] = e => e.BundleProviderKey == Guid.Empty ? string.Empty : e.BundleProviderKey.ToString(),
+                [nameof(ApplicationUninstallerEntry.Is64Bit)] = e => e.Is64Bit.ToString(),
+                [nameof(ApplicationUninstallerEntry.IsProtected)] = e => e.IsProtected ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.IsOrphaned)] = e => e.IsOrphaned ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.IsUpdate)] = e => e.IsUpdate ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.IsScriptTweak)] = e => e.IsScriptTweak ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.IsValid)] = e => e.IsValid ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.IsWebBrowser)] = e => e.IsWebBrowser ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.HasStartups)] = e => e.HasStartups ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.SystemComponent)] = e => e.SystemComponent ? "True" : "False",
+                [nameof(ApplicationUninstallerEntry.UninstallerKind)] = e => e.UninstallerKind.ToString()
+            };
+        }
+
+        private static Func<ApplicationUninstallerEntry, string?>[] BuildAllTextGetters()
+        {
+            return new Func<ApplicationUninstallerEntry, string?>[]
+            {
+                e => e.DisplayName,
+                e => e.Publisher,
+                e => e.DisplayVersion,
+                e => e.AboutUrl,
+                e => e.InstallLocation,
+                e => e.InstallSource,
+                e => e.ModifyPath,
+                e => e.QuietUninstallString,
+                e => e.RegistryKeyName,
+                e => e.UninstallerFullFilename,
+                e => e.UninstallString,
+                e => e.BundleProviderKey == Guid.Empty ? string.Empty : e.BundleProviderKey.ToString()
+            };
+        }
 
         public ApplicationFilterService(AppSettings settings)
         {
@@ -38,7 +98,11 @@ namespace BulkCrapUninstaller.Application.Services
                 return false;
 
             if (FilteringOverride != null)
-                return FilteringOverride.TestEntry(entry) == true;
+            {
+                try { return FilteringOverride.TestEntry(entry) == true; }
+                catch (ArgumentException) { return false; }
+                catch (RegexMatchTimeoutException) { return false; }
+            }
 
             if (_settings.FilterHideMicrosoft &&
                 !string.IsNullOrEmpty(entry.Publisher) &&
@@ -69,7 +133,130 @@ namespace BulkCrapUninstaller.Application.Services
             if (string.IsNullOrEmpty(SearchCondition.FilterText))
                 return true;
 
-            return SearchCondition.TestEntry(entry) == true;
+            return MatchesSearchConditionFast(entry);
+        }
+
+        private void EnsureSearchCacheCurrent()
+        {
+            var text = SearchCondition.FilterText ?? string.Empty;
+            var method = SearchCondition.ComparisonMethod;
+            var propId = SearchCondition.TargetPropertyId;
+
+            if (string.Equals(_cachedFilterText, text, StringComparison.Ordinal) &&
+                _cachedMethod == method &&
+                string.Equals(_cachedTargetPropertyId, propId, StringComparison.Ordinal))
+            {
+                return;
+            }
+
+            _cachedFilterText = text;
+            _cachedMethod = method;
+            _cachedTargetPropertyId = propId;
+            _cachedRegex = null;
+            _cachedRegexInvalid = false;
+
+            _cachedAnyTokens = method == ComparisonMethod.Any
+                ? text.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries)
+                : Array.Empty<string>();
+
+            if (method == ComparisonMethod.Regex && !string.IsNullOrEmpty(text))
+            {
+                try
+                {
+                    _cachedRegex = new Regex(text, RegexOptions.CultureInvariant | RegexOptions.Compiled, TimeSpan.FromMilliseconds(200));
+                }
+                catch (ArgumentException)
+                {
+                    _cachedRegexInvalid = true;
+                }
+            }
+
+            _cachedSpecificGetter = !string.IsNullOrEmpty(propId) && TargetGettersById.TryGetValue(propId, out var getter)
+                ? getter
+                : null;
+        }
+
+        private bool MatchesSearchConditionFast(ApplicationUninstallerEntry entry)
+        {
+            if (!SearchCondition.Enabled)
+                return false;
+
+            EnsureSearchCacheCurrent();
+
+            var invert = SearchCondition.InvertResults;
+            if (_cachedMethod == ComparisonMethod.Regex && _cachedRegexInvalid)
+                return false;
+
+            bool? result = null;
+            if (_cachedSpecificGetter != null)
+            {
+                var target = _cachedSpecificGetter(entry);
+                if (!string.IsNullOrEmpty(target))
+                {
+                    result = TestSingleTarget(target);
+                    if (result == true)
+                        return !invert;
+                }
+            }
+            else
+            {
+                for (var i = 0; i < AllTextGetters.Length; i++)
+                {
+                    var target = AllTextGetters[i](entry);
+                    if (string.IsNullOrEmpty(target))
+                        continue;
+
+                    result = TestSingleTarget(target);
+                    if (result == true)
+                        return !invert;
+                }
+            }
+
+            if (!result.HasValue)
+                return false;
+
+            return invert ? !result.Value : result.Value;
+        }
+
+        private bool? TestSingleTarget(string target)
+        {
+            switch (_cachedMethod)
+            {
+                case ComparisonMethod.Equals:
+                    return target.Equals(_cachedFilterText, StringComparison.OrdinalIgnoreCase);
+
+                case ComparisonMethod.Any:
+                    for (var i = 0; i < _cachedAnyTokens.Length; i++)
+                    {
+                        if (target.Contains(_cachedAnyTokens[i], StringComparison.OrdinalIgnoreCase))
+                            return true;
+                    }
+                    return false;
+
+                case ComparisonMethod.StartsWith:
+                    return target.StartsWith(_cachedFilterText, StringComparison.OrdinalIgnoreCase);
+
+                case ComparisonMethod.EndsWith:
+                    return target.EndsWith(_cachedFilterText, StringComparison.OrdinalIgnoreCase);
+
+                case ComparisonMethod.Contains:
+                    return target.Contains(_cachedFilterText, StringComparison.OrdinalIgnoreCase);
+
+                case ComparisonMethod.Regex:
+                    if (_cachedRegex == null)
+                        return null;
+                    try
+                    {
+                        return _cachedRegex.IsMatch(target);
+                    }
+                    catch (RegexMatchTimeoutException)
+                    {
+                        return false;
+                    }
+
+                default:
+                    return null;
+            }
         }
 
         public IReadOnlyList<ApplicationUninstallerEntry> FilterEntries(IEnumerable<ApplicationUninstallerEntry> entries)
@@ -83,6 +270,7 @@ namespace BulkCrapUninstaller.Application.Services
             SearchCondition.ComparisonMethod = method;
             SearchCondition.TargetPropertyId = targetPropertyId;
             SearchCondition.InvertResults = invert;
+            EnsureSearchCacheCurrent();
         }
 
         /// <summary>

@@ -65,11 +65,18 @@
             </NavigationView.MenuItems>
 
             <ScrollViewer
-                Padding="20,12,20,24"
+                x:Name="SettingsScrollViewer"
+                Padding="0"
                 HorizontalScrollMode="Disabled"
                 HorizontalScrollBarVisibility="Disabled"
-                VerticalScrollBarVisibility="Auto">
-                <Grid MaxWidth="900" HorizontalAlignment="Stretch">
+                VerticalScrollBarVisibility="Auto"
+                SizeChanged="SettingsScrollViewer_SizeChanged">
+                <ScrollViewer.Resources>
+                    <Style TargetType="ToggleSwitch">
+                        <Setter Property="MinWidth" Value="0" />
+                    </Style>
+                </ScrollViewer.Resources>
+                <Grid x:Name="SettingsContentHost" HorizontalAlignment="Center" Margin="24,12,24,40">
 
                     <!-- SECTION 0: APPEARANCE (Fluent Design Flagship Section) -->
                     <StackPanel x:Name="SectionAppearance" Spacing="6" Visibility="Visible">
@@ -109,7 +116,7 @@
                             <ComboBox x:Name="BackdropCombo" MinWidth="168" SelectionChanged="BackdropCombo_SelectionChanged">
                                 <ComboBoxItem x:Name="MatItemMica" Content="Mica" Tag="Mica" />
                                 <ComboBoxItem x:Name="MatItemMicaAlt" Content="Mica Alt" Tag="MicaAlt" />
-                                <ComboBoxItem x:Name="MatItemAcrylic" Content="Acrylic (Base)" Tag="Acrylic" />
+                                <ComboBoxItem x:Name="MatItemAcrylic" Content="Acrylic" Tag="Acrylic" />
                                 <ComboBoxItem x:Name="MatItemThinAcrylic" Content="Thin Acrylic" Tag="ThinAcrylic" />
                             </ComboBox>
                         </ctk:SettingsCard>

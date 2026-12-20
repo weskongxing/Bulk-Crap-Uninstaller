@@ -29,6 +29,9 @@ public sealed partial class MainPage : Page
     private static readonly SolidColorBrush TransparentBrush = new(Microsoft.UI.Colors.Transparent);
     private static readonly Dictionary<(ApplicationHighlightKind Kind, bool IsDark, bool Colorblind), Brush> RowTintCache = new();
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Control, object> HoverResetHooked = new();
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Control, Panel> RowInnerPanelCache = new();
+    private static readonly CornerRadius ZeroCornerRadius = new(0);
+    private static readonly Thickness ZeroThickness = new(0);
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<UIElement, object> HeaderCornerWired = new();
 
     private readonly MainViewModel _vm;
@@ -36,7 +39,7 @@ public sealed partial class MainPage : Page
     private readonly ISettingsService _settingsService;
     private readonly ILocalizationService _localizationService;
     private readonly WindowRegistry _windowRegistry;
-    private readonly ObservableCollection<ApplicationListItem> _uiApplications = new();
+    private List<ApplicationListItem> _uiApplications = new();
     private readonly ObservableCollection<FilterRuleItem> _uiRules = new();
     private List<ComparisonMethodOption> _comparisonMethodOptions = new();
 
@@ -46,13 +49,15 @@ public sealed partial class MainPage : Page
     private bool _syncingRuleEditor;
     private bool _syncingRulesList;
     private bool _useCheckboxSelection = true;
-    private bool _pendingHighlightRefresh;
+    private bool _headerWired;
+    private bool _headerCheckboxAligned;
     private bool _wasLoading;
     private bool _wasLocked;
     private long _lastHeaderRowRightTapTick;
     private long _lastHeaderMenuTick;
     private Control? _lastHoveredRow;
     private Microsoft.UI.Dispatching.DispatcherQueueTimer? _postLayoutHighlightTimer;
+    private Microsoft.UI.Dispatching.DispatcherQueueTimer? _treeMapRefreshTimer;
 
     public MainViewModel ViewModel => _vm;
 
@@ -138,11 +143,16 @@ public sealed partial class MainPage : Page
         SyncAllState();
     }
 
+    public void OnEnterInteractiveResize() => AppTreeMap.BeginInteractiveResize();
+
+    public void OnExitInteractiveResize() => AppTreeMap.EndInteractiveResize();
+
     private void OnCultureChanged()
     {
         PopulateRuleMethodCombo();
         LegendControl.RefreshLocalizedText();
         UpdateGroupingBannerText();
+        MainToolbar.InvalidateItemWidths();
         SyncAllState();
     }
 
@@ -174,26 +184,76 @@ public sealed partial class MainPage : Page
 
     private void RefreshApplicationsView()
     {
-        var snapshot = _vm.FilteredApplications.ToList();
-        _uiApplications.Clear();
-        foreach (var item in snapshot)
-            _uiApplications.Add(item);
+        try
+        {
+            var snapshot = _vm.FilteredApplications.ToList();
+            var prevSelected = new HashSet<ApplicationListItem>(_vm.SelectedApplications);
 
-        UpdateGroupingBannerText();
+            _syncingSelection = true;
+            try
+            {
+                // Atomic ItemsSource swap avoids firing hundreds of individual CollectionChanged.Add
+                // events into WinUI.TableView's CollectionView (prevents search lag & grouped-mode crashes).
+                _uiApplications = snapshot;
+                AppsTableView.ItemsSource = _uiApplications;
 
-        AppTreeMap.RefreshLayout();
-        SyncAllState();
-        RefreshAllRowHighlights();
-        SchedulePostLayoutHighlightRefresh();
+                if (prevSelected.Count > 0)
+                {
+                    var restored = new List<ApplicationListItem>();
+                    foreach (var item in _uiApplications)
+                    {
+                        if (prevSelected.Contains(item))
+                        {
+                            AppsTableView.SelectedItems.Add(item);
+                            restored.Add(item);
+                        }
+                    }
+
+                    if (restored.Count != prevSelected.Count)
+                    {
+                        _vm.UpdateSelection(restored);
+                    }
+                }
+            }
+            finally
+            {
+                _syncingSelection = false;
+            }
+
+            UpdateGroupingBannerText();
+            ScheduleTreeMapRefresh();
+            SyncAllState();
+            RefreshAllRowHighlights();
+            SchedulePostLayoutHighlightRefresh();
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine("[MainPage.RefreshApplicationsView] " + ex);
+        }
+    }
+
+    private void ScheduleTreeMapRefresh()
+    {
+        if (_treeMapRefreshTimer == null)
+        {
+            _treeMapRefreshTimer = DispatcherQueue.CreateTimer();
+            _treeMapRefreshTimer.Interval = TimeSpan.FromMilliseconds(100);
+            _treeMapRefreshTimer.IsRepeating = false;
+            _treeMapRefreshTimer.Tick += (_, _) => AppTreeMap.RefreshLayout();
+        }
+        _treeMapRefreshTimer.Stop();
+        _treeMapRefreshTimer.Start();
     }
 
     public void SchedulePostLayoutHighlightRefresh()
     {
-        _pendingHighlightRefresh = true;
         DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, () =>
         {
             RefreshAllRowHighlights();
-            TryWireHeaderSelectAllContextMenu();
+            if (!_headerWired)
+                TryWireHeaderSelectAllContextMenu();
+            if (!_headerCheckboxAligned)
+                AlignHeaderSelectAllCheckBox();
         });
 
         // Debounced 180ms one-shot timer catches post-Clear()/post-appWindow.Show() container
@@ -206,7 +266,10 @@ public sealed partial class MainPage : Page
             _postLayoutHighlightTimer.Tick += (_, _) =>
             {
                 RefreshAllRowHighlights();
-                TryWireHeaderSelectAllContextMenu();
+                if (!_headerWired)
+                    TryWireHeaderSelectAllContextMenu();
+                if (!_headerCheckboxAligned)
+                    AlignHeaderSelectAllCheckBox();
             };
         }
         _postLayoutHighlightTimer.Stop();
@@ -247,6 +310,11 @@ public sealed partial class MainPage : Page
                 var isSelected = container is Microsoft.UI.Xaml.Controls.Primitives.SelectorItem si && si.IsSelected;
                 VisualStateManager.GoToState(container, isSelected ? "Selected" : "Normal", false);
                 ApplyFullRowHighlight(container, item);
+
+                if (!_headerCheckboxAligned && AppsTableView.SelectionMode == ListViewSelectionMode.Multiple)
+                {
+                    DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, AlignHeaderSelectAllCheckBox);
+                }
             }
         }
     }
@@ -401,37 +469,54 @@ public sealed partial class MainPage : Page
     /// </summary>
     private bool SetSingleRowSurfaceBackground(Control rowContainer, Brush brush)
     {
-        rowContainer.Background = TransparentBrush;
-        rowContainer.CornerRadius = new CornerRadius(0);
-        rowContainer.Margin = new Thickness(0);
-        rowContainer.Padding = new Thickness(0);
+        // Fast O(1) path once the row's inner Panel has been discovered — avoids two recursive
+        // VisualTreeHelper walks on every row realization/recycle during vertical resize & scrolling.
+        if (RowInnerPanelCache.TryGetValue(rowContainer, out var cachedPanel))
+        {
+            if (!ReferenceEquals(cachedPanel.Background, brush))
+                cachedPanel.Background = brush;
+            return true;
+        }
+
+        if (!ReferenceEquals(rowContainer.Background, TransparentBrush))
+            rowContainer.Background = TransparentBrush;
+        if (rowContainer.CornerRadius != ZeroCornerRadius)
+            rowContainer.CornerRadius = ZeroCornerRadius;
+        if (rowContainer.Margin != ZeroThickness)
+            rowContainer.Margin = ZeroThickness;
+        if (rowContainer.Padding != ZeroThickness)
+            rowContainer.Padding = ZeroThickness;
 
         if (FindDescendant<Microsoft.UI.Xaml.Controls.Primitives.ListViewItemPresenter>(rowContainer) is { } lvip)
         {
-            lvip.CornerRadius = new CornerRadius(0);
-            lvip.ContentMargin = new Thickness(0);
+            if (lvip.CornerRadius != ZeroCornerRadius)
+                lvip.CornerRadius = ZeroCornerRadius;
+            if (lvip.ContentMargin != ZeroThickness)
+                lvip.ContentMargin = ZeroThickness;
         }
 
         if (FindDescendant<TableViewRowPresenter>(rowContainer) is { } presenter)
         {
-            presenter.CornerRadius = new CornerRadius(0);
-            presenter.Margin = new Thickness(0);
-            presenter.Padding = new Thickness(0);
-            presenter.Background = TransparentBrush;
-
             var pCount = VisualTreeHelper.GetChildrenCount(presenter);
             for (var j = 0; j < pCount; j++)
             {
                 if (VisualTreeHelper.GetChild(presenter, j) is Panel innerPanel)
                 {
-                    if (innerPanel is Grid innerGrid) innerGrid.CornerRadius = new CornerRadius(0);
-                    innerPanel.Margin = new Thickness(0);
-                    innerPanel.Background = brush;
+                    presenter.CornerRadius = ZeroCornerRadius;
+                    presenter.Margin = ZeroThickness;
+                    presenter.Padding = ZeroThickness;
+                    presenter.Background = TransparentBrush;
+                    if (innerPanel is Grid innerGrid) innerGrid.CornerRadius = ZeroCornerRadius;
+                    innerPanel.Margin = ZeroThickness;
+                    if (!ReferenceEquals(innerPanel.Background, brush))
+                        innerPanel.Background = brush;
+                    RowInnerPanelCache.AddOrUpdate(rowContainer, innerPanel);
                     return true;
                 }
             }
 
-            presenter.Background = brush;
+            if (!ReferenceEquals(presenter.Background, brush))
+                presenter.Background = brush;
             return true;
         }
 
@@ -440,10 +525,17 @@ public sealed partial class MainPage : Page
 
     private void AppsTableView_Loaded(object sender, RoutedEventArgs e)
     {
+        Helpers.AutoHideScrollBarHelper.AttachToTree(AppsTableView);
         TryWireHeaderSelectAllContextMenu();
+        if (FindDescendant<TableViewHeaderRow>(AppsTableView) is { } hrNow)
+            FlattenHeaderRowCorners(hrNow);
         DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, () =>
         {
+            Helpers.AutoHideScrollBarHelper.AttachToTree(AppsTableView);
             TryWireHeaderSelectAllContextMenu();
+            if (FindDescendant<TableViewHeaderRow>(AppsTableView) is { } hrLater)
+                FlattenHeaderRowCorners(hrLater);
+            AlignHeaderSelectAllCheckBox();
             foreach (var item in _uiApplications)
             {
                 if (AppsTableView.ContainerFromItem(item) is Control container)
@@ -454,14 +546,80 @@ public sealed partial class MainPage : Page
         });
     }
 
-    private void AppsTableView_LayoutUpdated(object? sender, object e)
+    private void AlignHeaderSelectAllCheckBox()
     {
-        TryWireHeaderSelectAllContextMenu();
-        if (_pendingHighlightRefresh)
+        if (AppsTableView.SelectionMode != ListViewSelectionMode.Multiple)
+            return;
+
+        try
         {
-            _pendingHighlightRefresh = false;
-            DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, RefreshAllRowHighlights);
+            var headerRow = FindDescendant<TableViewHeaderRow>(AppsTableView);
+            if (headerRow == null) return;
+
+            var selectAllCheckBox = FindDescendant<CheckBox>(headerRow, cb =>
+                string.Equals(cb.Name, "selectAllCheckBox", StringComparison.OrdinalIgnoreCase))
+                ?? FindDescendant<CheckBox>(headerRow);
+            if (selectAllCheckBox == null || !selectAllCheckBox.IsLoaded || selectAllCheckBox.ActualWidth <= 0)
+                return;
+
+            // Find the first realized TableViewRow with a visible CheckBox (or ListViewItemPresenter checkbox box)
+            TableViewRow? sampleRow = null;
+            foreach (var app in _uiApplications)
+            {
+                if (AppsTableView.ContainerFromItem(app) is TableViewRow r && r.IsLoaded && r.ActualWidth > 0)
+                {
+                    sampleRow = r;
+                    break;
+                }
+            }
+            if (sampleRow == null) return;
+
+            var headerVisual = FindCheckBoxGlyphVisual(selectAllCheckBox) ?? selectAllCheckBox;
+            var existingShift = selectAllCheckBox.RenderTransform is TranslateTransform tt ? tt.X : 0.0;
+            var headerPt = headerVisual.TransformToVisual(AppsTableView).TransformPoint(new global::Windows.Foundation.Point(0, 0));
+            var baseHeaderX = headerPt.X - existingShift;
+
+            double? rowBoxLeft = null;
+            var rowCheckBox = FindDescendant<CheckBox>(sampleRow);
+            if (rowCheckBox != null && rowCheckBox.ActualWidth > 0)
+            {
+                var rowVisual = FindCheckBoxGlyphVisual(rowCheckBox) ?? rowCheckBox;
+                rowBoxLeft = rowVisual.TransformToVisual(AppsTableView).TransformPoint(new global::Windows.Foundation.Point(0, 0)).X;
+            }
+            else if (FindDescendant<Microsoft.UI.Xaml.Controls.Primitives.ListViewItemPresenter>(sampleRow) is { } lvip)
+            {
+                // WinUI 3 ListViewItemPresenter paints its built-in multi-select checkbox at Left + 14.7 DIPs.
+                var lvipPt = lvip.TransformToVisual(AppsTableView).TransformPoint(new global::Windows.Foundation.Point(0, 0));
+                rowBoxLeft = lvipPt.X + 14.7;
+            }
+
+            if (!rowBoxLeft.HasValue)
+                return;
+
+            var deltaX = Math.Clamp(Math.Round(rowBoxLeft.Value - baseHeaderX, 1), -6.0, 6.0);
+            if (Math.Abs(deltaX) > 0.2)
+            {
+                selectAllCheckBox.RenderTransform = new TranslateTransform { X = deltaX };
+            }
+            else if (selectAllCheckBox.RenderTransform is TranslateTransform)
+            {
+                selectAllCheckBox.RenderTransform = null;
+            }
+
+            _headerCheckboxAligned = true;
         }
+        catch
+        {
+            // Ignore while visual tree is still realizing.
+        }
+    }
+
+    private static FrameworkElement? FindCheckBoxGlyphVisual(CheckBox cb)
+    {
+        return FindDescendant<FrameworkElement>(cb, fe =>
+            string.Equals(fe.Name, "NormalRectangle", StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(fe.Name, "CheckGlyph", StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(fe.Name, "ContentPresenter", StringComparison.OrdinalIgnoreCase) && false);
     }
 
     private void TryWireHeaderSelectAllContextMenu()
@@ -538,21 +696,221 @@ public sealed partial class MainPage : Page
         }
 
         // Attach Fluent Acrylic blur to every TableViewColumnHeader's native OptionsFlyout
+        // and collapse any empty-menu trailing OptionsButton so clicking "..." never shows an empty box.
         AttachAcrylicToColumnHeaderFlyouts(headerRow);
+        CleanColumnHeaderDragVisual(headerRow);
+        _headerWired = true;
     }
 
-    private static void AttachAcrylicToColumnHeaderFlyouts(TableViewHeaderRow headerRow)
+    private void CleanColumnHeaderDragVisual(TableViewHeaderRow headerRow)
     {
+        try
+        {
+            // Strip sharp rectangular backing and outer halo shadow from WinUI.TableView's
+            // column-reorder DragHeaderImage and its host wrappers.
+            var dragImg = FindDescendant<FrameworkElement>(headerRow, fe =>
+                string.Equals(fe.Name, "DragHeaderImage", StringComparison.OrdinalIgnoreCase))
+                ?? FindDescendant<FrameworkElement>(AppsTableView, fe =>
+                string.Equals(fe.Name, "DragHeaderImage", StringComparison.OrdinalIgnoreCase));
+
+            if (dragImg != null)
+            {
+                StripDragVisualHalo(dragImg);
+            }
+
+            var headers = new List<TableViewColumnHeader>();
+            CollectDescendants(headerRow, headers);
+            foreach (var colHeader in headers)
+            {
+                if (colHeader.Shadow != null) colHeader.Shadow = null;
+                if (colHeader.Translation != System.Numerics.Vector3.Zero) colHeader.Translation = System.Numerics.Vector3.Zero;
+
+                if (!HeaderCornerWired.TryGetValue(colHeader, out _))
+                {
+                    HeaderCornerWired.Add(colHeader, new object());
+                    colHeader.DragStarting += (_, _) =>
+                    {
+                        DispatcherQueue.TryEnqueue(() => CleanOpenDragVisualPopups(headerRow));
+                    };
+                    colHeader.ManipulationStarted += (_, _) =>
+                    {
+                        DispatcherQueue.TryEnqueue(() => CleanOpenDragVisualPopups(headerRow));
+                    };
+                }
+            }
+        }
+        catch
+        {
+            // Ignore transient visual-tree errors.
+        }
+    }
+
+    private void CleanOpenDragVisualPopups(TableViewHeaderRow headerRow)
+    {
+        try
+        {
+            var dragImg = FindDescendant<FrameworkElement>(headerRow, fe =>
+                string.Equals(fe.Name, "DragHeaderImage", StringComparison.OrdinalIgnoreCase))
+                ?? FindDescendant<FrameworkElement>(AppsTableView, fe =>
+                string.Equals(fe.Name, "DragHeaderImage", StringComparison.OrdinalIgnoreCase));
+            if (dragImg != null)
+                StripDragVisualHalo(dragImg);
+
+            if (AppsTableView.XamlRoot != null)
+            {
+                foreach (var popup in VisualTreeHelper.GetOpenPopupsForXamlRoot(AppsTableView.XamlRoot))
+                {
+                    if (popup.Child is FrameworkElement child &&
+                        FindDescendant<FrameworkElement>(child, fe =>
+                            string.Equals(fe.Name, "DragHeaderImage", StringComparison.OrdinalIgnoreCase)) is { } popupDragImg)
+                    {
+                        StripDragVisualHalo(popupDragImg);
+                    }
+                }
+            }
+        }
+        catch
+        {
+            // Ignore transient popup errors.
+        }
+    }
+
+    private static void StripDragVisualHalo(FrameworkElement dragImg)
+    {
+        dragImg.Shadow = null;
+        dragImg.Translation = System.Numerics.Vector3.Zero;
+
+        DependencyObject? cur = VisualTreeHelper.GetParent(dragImg);
+        for (var depth = 0; depth < 3 && cur != null; depth++)
+        {
+            if (cur is TableViewHeaderRow or TableView)
+                break;
+
+            if (cur is Border b)
+            {
+                b.Shadow = null;
+                b.Translation = System.Numerics.Vector3.Zero;
+                b.Background = TransparentBrush;
+                b.BorderThickness = new Thickness(0);
+                b.CornerRadius = new CornerRadius(6);
+            }
+            else if (cur is Panel p)
+            {
+                p.Shadow = null;
+                p.Translation = System.Numerics.Vector3.Zero;
+                if (p is Grid g) g.CornerRadius = new CornerRadius(6);
+            }
+            else if (cur is UIElement ue)
+            {
+                ue.Shadow = null;
+                ue.Translation = System.Numerics.Vector3.Zero;
+            }
+
+            cur = VisualTreeHelper.GetParent(cur);
+        }
+    }
+
+    private void AttachAcrylicToColumnHeaderFlyouts(TableViewHeaderRow headerRow)
+    {
+        FlattenHeaderRowCorners(headerRow);
+
         var headers = new List<TableViewColumnHeader>();
         CollectDescendants(headerRow, headers);
         foreach (var colHeader in headers)
         {
+            if (colHeader.CornerRadius != ZeroCornerRadius)
+                colHeader.CornerRadius = ZeroCornerRadius;
+
             if (colHeader.ContextFlyout != null)
                 Helpers.FlyoutBackdropHelper.Attach(colHeader.ContextFlyout);
 
             var optionsBtn = FindDescendant<Button>(colHeader, b => b.Flyout != null);
             if (optionsBtn?.Flyout != null)
                 Helpers.FlyoutBackdropHelper.Attach(optionsBtn.Flyout);
+        }
+
+        // Collapse any empty-flyout OptionsButton directly on TableViewHeaderRow outside column headers
+        // (e.g. WinUI.TableView's trailing "..." button when no commands/filters are present).
+        var allHeaderButtons = new List<Button>();
+        CollectDescendants(headerRow, allHeaderButtons);
+        foreach (var btn in allHeaderButtons)
+        {
+            if (FindAncestor<TableViewColumnHeader>(btn) != null)
+                continue;
+
+            if (btn.Flyout is MenuFlyout mf && mf.Items.Count == 0)
+            {
+                btn.Visibility = Visibility.Collapsed;
+                btn.IsHitTestVisible = false;
+            }
+            else if (btn.Flyout is Flyout f && f.Content == null)
+            {
+                btn.Visibility = Visibility.Collapsed;
+                btn.IsHitTestVisible = false;
+            }
+        }
+    }
+
+    private void FlattenHeaderRowCorners(TableViewHeaderRow headerRow)
+    {
+        if (headerRow.CornerRadius != ZeroCornerRadius)
+            headerRow.CornerRadius = ZeroCornerRadius;
+        if (headerRow.Margin != ZeroThickness)
+            headerRow.Margin = ZeroThickness;
+
+        // 1. Flatten any wrapper Border/Grid/ContentPresenter immediately above TableViewHeaderRow
+        //    inside AppsTableView's template (stop before AppsTableView / TableHost card border!).
+        DependencyObject? parent = VisualTreeHelper.GetParent(headerRow);
+        for (var up = 0; up < 4 && parent != null && !ReferenceEquals(parent, AppsTableView); up++)
+        {
+            if (parent is Border pb && pb.CornerRadius != ZeroCornerRadius)
+                pb.CornerRadius = ZeroCornerRadius;
+            else if (parent is Grid pg && pg.CornerRadius != ZeroCornerRadius)
+                pg.CornerRadius = ZeroCornerRadius;
+            else if (parent is ContentPresenter pcp && pcp.CornerRadius != ZeroCornerRadius)
+                pcp.CornerRadius = ZeroCornerRadius;
+            else if (parent is StackPanel psp && psp.CornerRadius != ZeroCornerRadius)
+                psp.CornerRadius = ZeroCornerRadius;
+            else if (parent is Control pc && pc is not TableView && pc.CornerRadius != ZeroCornerRadius)
+                pc.CornerRadius = ZeroCornerRadius;
+
+            parent = VisualTreeHelper.GetParent(parent);
+        }
+
+        // 2. Flatten ALL non-CheckBox / non-Button descendants inside TableViewHeaderRow
+        //    (preserving the Select-All CheckBox's standard Fluent 4px rounded corners).
+        var queue = new Queue<DependencyObject>();
+        queue.Enqueue(headerRow);
+        while (queue.Count > 0)
+        {
+            var node = queue.Dequeue();
+            var count = VisualTreeHelper.GetChildrenCount(node);
+            for (var i = 0; i < count; i++)
+            {
+                var child = VisualTreeHelper.GetChild(node, i);
+                if (child is CheckBox || child is Button)
+                    continue;
+
+                if (child is Grid g && g.CornerRadius != ZeroCornerRadius)
+                    g.CornerRadius = ZeroCornerRadius;
+                else if (child is Border b && b.CornerRadius != ZeroCornerRadius)
+                    b.CornerRadius = ZeroCornerRadius;
+                else if (child is ContentPresenter cp && cp.CornerRadius != ZeroCornerRadius)
+                    cp.CornerRadius = ZeroCornerRadius;
+                else if (child is StackPanel sp && sp.CornerRadius != ZeroCornerRadius)
+                    sp.CornerRadius = ZeroCornerRadius;
+                else if (child is RelativePanel rp && rp.CornerRadius != ZeroCornerRadius)
+                    rp.CornerRadius = ZeroCornerRadius;
+                else if (child is Control ctrl && ctrl.CornerRadius != ZeroCornerRadius)
+                    ctrl.CornerRadius = ZeroCornerRadius;
+                else if (child is Microsoft.UI.Xaml.Shapes.Rectangle rect && (rect.RadiusX != 0 || rect.RadiusY != 0))
+                {
+                    rect.RadiusX = 0;
+                    rect.RadiusY = 0;
+                }
+
+                queue.Enqueue(child);
+            }
         }
     }
 
@@ -787,27 +1145,6 @@ public sealed partial class MainPage : Page
         return null;
     }
 
-    private void MainCommandBar_Opening(object? sender, object e)
-    {
-        DispatcherQueue.TryEnqueue(() =>
-        {
-            try
-            {
-                foreach (var popup in VisualTreeHelper.GetOpenPopupsForXamlRoot(XamlRoot))
-                {
-                    if (popup.Child is FrameworkElement fe)
-                    {
-                        Helpers.FlyoutBackdropHelper.StripHaloFromAncestors(fe);
-                    }
-                }
-            }
-            catch
-            {
-                // Ignore transient popup queries.
-            }
-        });
-    }
-
     private void SyncAllState()
     {
         _syncingUi = true;
@@ -858,8 +1195,60 @@ public sealed partial class MainPage : Page
                 : ListViewSelectionMode.Extended;
             if (AppsTableView.SelectionMode != desiredSelectionMode)
             {
-                AppsTableView.SelectionMode = desiredSelectionMode;
-                DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, TryWireHeaderSelectAllContextMenu);
+                // Preserve selected items cleanly across checkbox mode toggle in BOTH directions.
+                var preservedSelection = AppsTableView.SelectedItems.OfType<ApplicationListItem>().ToList();
+                if (preservedSelection.Count == 0 && _vm.SelectedApplications.Count > 0)
+                    preservedSelection = _vm.SelectedApplications.ToList();
+
+                _syncingSelection = true;
+                try
+                {
+                    AppsTableView.SelectionMode = desiredSelectionMode;
+                    AppsTableView.SelectedItems.Clear();
+                    var restored = new List<ApplicationListItem>();
+                    foreach (var sel in preservedSelection)
+                    {
+                        if (_uiApplications.Contains(sel))
+                        {
+                            AppsTableView.SelectedItems.Add(sel);
+                            restored.Add(sel);
+                        }
+                    }
+                    _vm.UpdateSelection(restored);
+                }
+                finally
+                {
+                    _syncingSelection = false;
+                }
+
+                _headerWired = false;
+                _headerCheckboxAligned = false;
+                DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, () =>
+                {
+                    if (preservedSelection.Count > 0 && AppsTableView.SelectedItems.Count == 0)
+                    {
+                        _syncingSelection = true;
+                        try
+                        {
+                            var restored = new List<ApplicationListItem>();
+                            foreach (var sel in preservedSelection)
+                            {
+                                if (_uiApplications.Contains(sel))
+                                {
+                                    AppsTableView.SelectedItems.Add(sel);
+                                    restored.Add(sel);
+                                }
+                            }
+                            _vm.UpdateSelection(restored);
+                        }
+                        finally
+                        {
+                            _syncingSelection = false;
+                        }
+                    }
+                    TryWireHeaderSelectAllContextMenu();
+                    AlignHeaderSelectAllCheckBox();
+                });
             }
             MenuCheckboxes.IsChecked = _useCheckboxSelection;
             MenuGroups.IsChecked = s.UninstallerListUseGroups;
@@ -909,7 +1298,10 @@ public sealed partial class MainPage : Page
                 ? $"{_vm.SelectedApplicationCount} ({_vm.SelectedSizeText})"
                 : string.Empty;
 
-            CertVerifyPanel.Visibility = _vm.IsVerifyingCertificates ? Visibility.Visible : Visibility.Collapsed;
+            var verifying = _vm.IsVerifyingCertificates;
+            CertVerifyPanel.Visibility = verifying ? Visibility.Visible : Visibility.Collapsed;
+            if (CertVerifyRing.IsActive != verifying)
+                CertVerifyRing.IsActive = verifying;
             var certLabel = Helpers.UiLocalizer.T("UI.Column.Certificate", "Certificate");
             CertVerifyText.Text = $"{certLabel}: {_vm.CertVerificationRemaining}";
         }
@@ -1041,15 +1433,44 @@ public sealed partial class MainPage : Page
         AppTreeMap.RefreshLayout();
     }
 
-    private async void AppIcon_Loaded(object sender, RoutedEventArgs e)
+    private void AppIcon_Loaded(object sender, RoutedEventArgs e)
     {
-        if (sender is Image img && img.Tag is ApplicationListItem item)
+        if (sender is Image img)
         {
-            var bmp = await _iconProvider.GetBitmapImageAsync(item.Entry);
-            if (bmp != null)
-            {
-                img.Source = bmp;
-            }
+            _ = LoadRowIconAsync(img, img.DataContext as ApplicationListItem ?? img.Tag as ApplicationListItem);
+        }
+    }
+
+    private void AppIcon_DataContextChanged(FrameworkElement sender, DataContextChangedEventArgs args)
+    {
+        if (sender is Image img)
+        {
+            _ = LoadRowIconAsync(img, args.NewValue as ApplicationListItem);
+        }
+    }
+
+    private async Task LoadRowIconAsync(Image img, ApplicationListItem? item)
+    {
+        img.Tag = item;
+        if (item == null)
+        {
+            img.Source = null;
+            return;
+        }
+
+        // Fast synchronous UI-thread cache hit prevents blank/stale flash on row recycling & search.
+        var cached = _iconProvider.TryGetCachedBitmapImage(item.Entry);
+        if (cached != null)
+        {
+            img.Source = cached;
+            return;
+        }
+
+        img.Source = null;
+        var bmp = await _iconProvider.GetBitmapImageAsync(item.Entry);
+        if (ReferenceEquals(img.Tag, item))
+        {
+            img.Source = bmp;
         }
     }
 
